@@ -70,7 +70,8 @@ relations.
 ### Not yet there
 
 - AI Faculty: the Examiner works by copy-and-paste (the Academy writes the prompt and reads the graded reply back); nothing is
-  sent anywhere by the application. A live connection waits for a founder decision.
+  sent anywhere by the application. A grade that arrives this way is filed and shown as “Examiner, pasted reply”. A live
+  connection waits for a founder decision.
 - Competency levels 4 and 5 require an Examiner’s grade, so they cannot be reached by self-assessment (by design).
 - Real game data: the Workbench imports CSV shot files, but no data set is bundled; the terms of the candidate sources are
   in `research/founder-decisions-research.md`.
