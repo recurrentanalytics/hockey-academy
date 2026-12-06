@@ -9,6 +9,7 @@ import { ChartFrame, linePath } from '../../ui/chart.tsx';
 import { Button, Empty, ModelNote, PageHeader, Panel, Segmented, Select, Slider, Stat, Toggle, fmt } from '../../ui/index.tsx';
 import './analytics.css';
 import { eventsToCsv, importShots, parseCsv, suggestMapping, toCsv, FIELD_HELP, SHOT_FIELDS, type CsvTable, type ImportMessage, type ShotMapping } from './engine/csv.ts';
+import { bdcShots, detectBdc, entryOutcomes, readBdc, type BdcRead } from './engine/bdc.ts';
 import { METRIC_DEFS, gamesFromEvents, metricCounts, metricDef, standings, sumTallies, teamGameTallies, teamLine, type MetricKey, type TeamLine } from './engine/metrics.ts';
 import { DEFAULT_PULL, bestThreshold, optimalPolicy, pullCurve, type PullConfig } from './engine/pull.ts';
 import { Replicator, firstVsRestCurve, gamesToReach, sampleSizes, shrinkMetric, truthCurve, wilsonInterval, type BandPoint, type CurvePoint } from './engine/reliability.ts';
@@ -399,7 +400,15 @@ function DataTab({ ctx, setImported, simulate }: { ctx: Ctx; setImported: (d: Da
   const [title, setTitle] = useState(''); const [note, setNote] = useState(''); const [status, setStatus] = useState('');
   const PER = 25, pages = Math.max(1, Math.ceil(data.events.length / PER));
   const rows = data.events.slice(page * PER, page * PER + PER);
-  const read = (t: string) => { setText(t); const tb = parseCsv(t); setTable(tb.header.length ? tb : null); setMap(suggestMapping(tb.header)); setMsgs([]); };
+  const [bdc, setBdc] = useState<BdcRead | null>(null);
+  const read = (t: string) => { setText(t); const tb = parseCsv(t); setTable(tb.header.length ? tb : null); setMap(suggestMapping(tb.header)); setMsgs([]); setBdc(null); };
+  const isBdc = table ? detectBdc(table.header) : null;
+  const doBdc = () => {
+    if (!table) return;
+    const r = readBdc(table); const s = r.ok ? bdcShots(r) : null;
+    setMsgs([...r.messages, ...(s?.messages ?? [])]); setBdc(r.ok ? r : null);
+    if (s?.ok) { setImported({ kind: 'imported', label: `Big Data Cup · ${s.rowsKept} shots`, standard: 'NHL', teams: s.teams, events: s.events, games: gamesFromEvents(s.events) }); setPage(0); }
+  };
   const doImport = () => { if (!table) return; const r = importShots(table, map, { units, standard: 'NHL', mirror: true }); setMsgs(r.messages); if (r.ok) { setImported({ kind: 'imported', label: `Imported file · ${r.rowsKept} shots`, standard: 'NHL', teams: r.teams, events: r.events, games: gamesFromEvents(r.events) }); setPage(0); } };
   const saveDataset = async () => {
     const base = { id: newId('ds'), label: data.label, savedAt: new Date().toISOString() };
@@ -421,13 +430,19 @@ function DataTab({ ctx, setImported, simulate }: { ctx: Ctx; setImported: (d: Da
         <div className="row" style={{ padding: 12 }}><Button small variant="ghost" disabled={page === 0} onClick={() => setPage(page - 1)}>Previous</Button><span className="mono">page {page + 1} of {pages}</span><Button small variant="ghost" disabled={page >= pages - 1} onClick={() => setPage(page + 1)}>Next</Button></div>
       </Panel>
       <Synth on={!!season} />
+      {bdc ? <EntryPanel read={bdc} /> : null}
       {status ? <p className="small" role="status">{status}</p> : null}
       <div className="grid grid-2">
         <Panel title="Import a shot file (CSV)">
           <div className="stack">
             <input type="file" accept=".csv,.tsv,.txt,text/csv" aria-label="CSV file" onChange={(e) => { const f = e.target.files?.[0]; if (f) f.text().then(read); }} />
             <textarea className="csv" aria-label="Or paste CSV text" placeholder="…or paste CSV text here (header row first)" value={text.length > 20000 ? `${text.slice(0, 20000)}\n…` : text} onChange={(e) => read(e.target.value)} />
-            {table ? <>
+            {table && isBdc ? <div className="stack">
+              <p className="small">Big Data Cup event file detected ({isBdc === 'bdc-2021' ? '2021/2024 layout' : '2022 Olympic layout'}, {table.rows.length} rows). It is read with its own rules: coordinates in feet from the eventing team’s perspective, converted to metres at centre ice.</p>
+              <div className="row"><Button onClick={doBdc}>Read as Big Data Cup</Button></div>
+              <p className="small faint">Data: Stathletes Big Data Cup, used under the Stathletes Public Data User Agreement (non-profit research). The file stays on your computer; the Academy ships none of it.</p>
+            </div> : null}
+            {table && !isBdc ? <>
               <p className="small muted">{table.rows.length} rows, {table.header.length} columns, delimiter “{table.delimiter === '\t' ? 'tab' : table.delimiter}”. Map the columns:</p>
               <div className="grid grid-3">{SHOT_FIELDS.map((f) => <Select key={f} label={`${FIELD_HELP[f].label}${FIELD_HELP[f].required ? ' *' : ''}`} value={map[f] ?? ''} onChange={(v) => setMap({ ...map, [f]: v || undefined })} options={[{ value: '', label: '— none —' }, ...table.header.map((h) => ({ value: h, label: h }))]} />)}</div>
               <div className="row"><Segmented label="Units of x and y" value={units} onChange={setUnits} options={[{ value: 'm', label: 'Metres' }, { value: 'ft', label: 'Feet' }]} /><Button onClick={doImport}>Import</Button></div>
@@ -451,6 +466,25 @@ function DataTab({ ctx, setImported, simulate }: { ctx: Ctx; setImported: (d: Da
         </div>
       </div>
     </div>
+  );
+}
+
+function EntryPanel({ read }: { read: BdcRead }) {
+  const [strength, setStrength] = useState('5v5'); const [secs, setSecs] = useState(60);
+  const out = useMemo(() => entryOutcomes(read, { strength, maxSeconds: secs }), [read, strength, secs]);
+  const all = [...out.rows, out.total];
+  return (
+    <Panel title="Zone entries and the attempts that follow">
+      <div className="stack">
+        <div className="row"><Segmented label="Strength" value={strength} onChange={setStrength} options={[{ value: '5v5', label: '5 v 5' }, { value: '', label: 'All' }]} /><Slider label="Window" value={secs} min={10} max={120} step={5} onChange={setSecs} format={(v) => `${v} s`} /></div>
+        <div className="tbl-wrap"><table className="tbl"><thead><tr><th>entry type</th><th className="n">entries</th><th className="n">attempts</th><th className="n">attempts / entry</th><th className="n">goals</th><th className="n">goals / entry</th></tr></thead>
+          <tbody>{all.map((r) => <tr key={r.type}><td>{r.type === 'all' ? <b>all</b> : r.type}</td><td className="n">{r.entries}</td><td className="n">{r.attempts}</td><td className="n">{r.perEntry.toFixed(2)}</td><td className="n">{r.goals}</td><td className="n">{r.goalsPerEntry.toFixed(3)}</td></tr>)}</tbody></table></div>
+        <ModelNote cls="S">
+          These are counts from your file under the Academy’s own operational definition: after a zone entry, the entering team’s shot attempts are counted until it plays the puck outside the zone, the opponent clears it (an event outside its defending zone, a dump-out or its own entry), a face-off, the next entry, or the window ends. Events of the defending team inside its own zone do not end the count, so a forecheck after a dump-in is credited to the dump-in.
+          The definition is not Stathletes’ and not Tulsky’s, so the ratios are not directly comparable with published entry studies. A difference between entry types is a description of these games, not an effect of the entry choice: who carries and who dumps is itself chosen by game state and by players.
+        </ModelNote>
+      </div>
+    </Panel>
   );
 }
 

@@ -169,6 +169,7 @@ input[type='checkbox'], input[type='radio'] { accent-color: var(--blue); width: 
   font-family: var(--font-display); font-stretch: 94%; font-size: .82rem; line-height: 1.45; color: var(--ink-2); background: var(--plane);
 }
 .model-note .chip { flex: none; margin-top: 2px; }
+@media (max-width: 560px) { .model-note { flex-direction: column; gap: 6px; } }
 
 .level { display: inline-flex; gap: 2px; align-items: center; vertical-align: middle; }
 .level i { width: 9px; height: 12px; background: var(--line); display: block; }

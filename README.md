@@ -63,7 +63,7 @@ each with a German equivalent — 98 established terms and 47 renderings of the 
 | **Tactical Rink Laboratory** — editor, keyframe animation, 17 library scenarios, space-control and lane overlays, 2D/3D, compare | open |
 | 3D Hockey Laboratory — cameras, puck carrier’s view, slow motion, vectors, trails, compare | open |
 | Goaltending Geometry — shadow, angles, recovery, map, shooter’s-eye 3D | open |
-| Analytics Workbench — season simulator with known truth, shot maps, possession, expected goals with calibration, pulling the goalie, CSV import | open |
+| Analytics Workbench — season simulator with known truth, shot maps, possession, expected goals with calibration, pulling the goalie, CSV import, reader for Stathletes Big Data Cup files with a zone-entry table | open |
 | Biomechanics & Physics Laboratory — eight explicit models | open |
 | Video Analysis Studio — local file only; markers, clips, tracking by hand, decisions, report | open |
 | Drill Designer — board with cones and nets, drill sheet, Markdown export | open |
@@ -76,8 +76,10 @@ each with a German equivalent — 98 established terms and 47 renderings of the 
   sent anywhere by the application. A grade that arrives this way is filed and shown as “Examiner, pasted reply”. A live
   connection waits for a founder decision.
 - Competency levels 4 and 5 require an Examiner’s grade, so they cannot be reached by self-assessment (by design).
-- Real game data: the Workbench imports CSV shot files, but no data set is bundled; the terms of the candidate sources are
-  in `research/founder-decisions-research.md`.
+- Real game data is never bundled (decision 4). The Workbench reads files the student downloads: any shot CSV with a column
+  mapping, and the Stathletes Big Data Cup event files of 2021, 2024 and the 2022 Olympic file (the 2025/26 releases use
+  camera coordinates and are not read). The data stays on the student's computer and is used under the Stathletes Public
+  Data User Agreement. Rebound and rush flags are not in those files.
 - Skaters move on smooth curves through the keyframes (stopping only where the drawing makes them stand or turn back).
   The curves are interpolation, not a model of skating: no acceleration limits, no edges, no crossovers.
 - German glossary equivalents exist only where an established term was verified.
