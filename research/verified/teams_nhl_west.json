@@ -1,0 +1,554 @@
+[
+  {
+    "id": "nhl-chicago-blackhawks",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Chicago Blackhawks",
+    "city": "Chicago, Illinois",
+    "country": "United States",
+    "founded": {
+      "value": "1926 (franchise voted in Sept. 25, 1926; first season 1926-27)",
+      "quote": "The Chicago Blackhawks were officially voted in as an NHL franchise on Sept. 25, 1926",
+      "url": "https://www.nhl.com/blackhawks/news/feature-the-origins-of-the-chicago-blackhawks"
+    },
+    "arena": {
+      "value": "United Center",
+      "quote": "Since the 1994–95 season, the team has played its home games at the United Center",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Blackhawks"
+    },
+    "championships": {
+      "value": "6 Stanley Cups (1933-34, 1937-38, 1960-61, 2009-10, 2012-13, 2014-15)",
+      "quote": "The Blackhawks have won six Stanley Cup championships since their founding in 1926.",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Blackhawks"
+    },
+    "formerNames": {
+      "value": "Chicago Black Hawks (spelled as two words) until 1986",
+      "quote": "the team's name was spelled in two words as \"Black Hawks\" until 1986",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Blackhawks"
+    },
+    "summary": "Chicago team founded in 1926 that has played at the United Center since 1994-95 and has won six Stanley Cups.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chicago_Blackhawks",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.nhl.com/blackhawks/news/feature-the-origins-of-the-chicago-blackhawks",
+        "kind": "official"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Cup years taken from the Wikipedia infobox as relayed by the fetch tool. NHL.com feature (official) gives the franchise vote date; it also says the team left Chicago Stadium for the United Center in 1994. NHL.com feature does not use the 'Black Hawks' spelling."
+  },
+  {
+    "id": "nhl-colorado-avalanche",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Colorado Avalanche",
+    "city": "Denver",
+    "country": "United States",
+    "founded": {
+      "value": "1972 (founded as Quebec Nordiques, WHA charter franchise)",
+      "quote": "Founded in 1972 as the Quebec Nordiques, the team was one of the charter franchises of the World Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Colorado_Avalanche"
+    },
+    "arena": {
+      "value": "Ball Arena",
+      "quote": "The team plays its home games at Ball Arena",
+      "url": "https://en.wikipedia.org/wiki/Colorado_Avalanche"
+    },
+    "championships": {
+      "value": "3 Stanley Cups (1995-96, 2000-01, 2021-22)",
+      "quote": "In the 2022 Stanley Cup Final, the Avalanche defeated the Tampa Bay Lightning in six games to win their third championship.",
+      "url": "https://en.wikipedia.org/wiki/Colorado_Avalanche"
+    },
+    "formerNames": {
+      "value": "Quebec Nordiques 1972-1995; moved to Denver after 1994-95, renamed Avalanche 1995",
+      "quote": "The Avalanche played as the Nordiques from 1972 to 1995.",
+      "url": "https://en.wikipedia.org/wiki/Colorado_Avalanche"
+    },
+    "summary": "Denver-based team that began in 1972 as the WHA's Quebec Nordiques and moved to Denver after the 1994-95 season; it plays at Ball Arena and has won three Stanley Cups.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Colorado_Avalanche",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Cup years from infobox (not quoted). Relocation quote: 'Following the 1994–95 season, they were sold to the COMSAT Entertainment Group and moved to Denver.' Founded = WHA founding year, not NHL entry."
+  },
+  {
+    "id": "nhl-dallas-stars",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Dallas Stars",
+    "city": "Dallas",
+    "country": "United States",
+    "founded": {
+      "value": "1967 (NHL expansion, as Minnesota North Stars)",
+      "quote": "The Stars were founded during the 1967 NHL expansion as the Minnesota North Stars",
+      "url": "https://en.wikipedia.org/wiki/Dallas_Stars"
+    },
+    "arena": {
+      "value": "American Airlines Center",
+      "quote": "they moved into the American Airlines Center in Dallas's nearby Victory Park neighborhood",
+      "url": "https://en.wikipedia.org/wiki/Dallas_Stars"
+    },
+    "championships": {
+      "value": "1 Stanley Cup (1999)",
+      "quote": "the Stanley Cup in 1999, when center Joe Nieuwendyk won the Conn Smythe Trophy",
+      "url": "https://en.wikipedia.org/wiki/Dallas_Stars"
+    },
+    "formerNames": {
+      "value": "Minnesota North Stars 1967-1993; moved to Dallas for 1993-94",
+      "quote": "The franchise moved to Dallas for the 1993–94 NHL season and was renamed the Dallas Stars.",
+      "url": "https://en.wikipedia.org/wiki/Dallas_Stars"
+    },
+    "summary": "Founded in the 1967 expansion as the Minnesota North Stars, the franchise moved to Dallas in 1993; it plays at the American Airlines Center and won the Stanley Cup in 1999.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dallas_Stars",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. North Stars period 1967-1993 per fetch tool summary."
+  },
+  {
+    "id": "nhl-minnesota-wild",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Minnesota Wild",
+    "city": "Saint Paul, Minnesota",
+    "country": "United States",
+    "founded": {
+      "value": "1997 (founded June 25, 1997; first season 2000-01)",
+      "quote": "The Wild were founded on June 25, 1997, and began play in the 2000–01 season.",
+      "url": "https://en.wikipedia.org/wiki/Minnesota_Wild"
+    },
+    "arena": {
+      "value": "Grand Casino Arena",
+      "quote": "The team plays its home games at the Grand Casino Arena",
+      "url": "https://en.wikipedia.org/wiki/Minnesota_Wild"
+    },
+    "championships": {
+      "value": "none (infobox: Stanley Cups 0)",
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Minnesota_Wild"
+    },
+    "formerNames": null,
+    "summary": "Saint Paul team founded in 1997 that began play in 2000-01 after the North Stars left; it plays at Grand Casino Arena and has not won a Stanley Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Minnesota_Wild",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Championships: infobox lists Stanley Cups 0 (relayed by fetch tool, no prose quote). Page: 'The team was founded following the departure of the Minnesota North Stars.' No former names stated."
+  },
+  {
+    "id": "nhl-nashville-predators",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Nashville Predators",
+    "city": "Nashville, Tennessee",
+    "country": "United States",
+    "founded": {
+      "value": "1997 (founded; first season 1998-99)",
+      "quote": "The club was founded in 1997",
+      "url": "https://en.wikipedia.org/wiki/Nashville_Predators"
+    },
+    "arena": {
+      "value": "Bridgestone Arena",
+      "quote": "The team has played its home games at Bridgestone Arena since 1998.",
+      "url": "https://en.wikipedia.org/wiki/Nashville_Predators"
+    },
+    "championships": {
+      "value": "none (infobox: Stanley Cups 0)",
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Nashville_Predators"
+    },
+    "formerNames": null,
+    "summary": "Nashville team founded in 1997 that began play in 1998-99 at Bridgestone Arena; it has not won a Stanley Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nashville_Predators",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Championships: infobox lists 0 (relayed, no prose quote). Page mentions a Cup Final loss to the Pittsburgh Penguins in six games ('were defeated by the Pittsburgh Penguins in six games'); the year was not quoted. No former names stated."
+  },
+  {
+    "id": "nhl-st-louis-blues",
+    "league": "nhl",
+    "status": "verified",
+    "name": "St. Louis Blues",
+    "city": "St. Louis, Missouri",
+    "country": "United States",
+    "founded": {
+      "value": "1967 (NHL expansion)",
+      "quote": "The franchise was founded in 1967 as one of the six teams from the 1967 NHL expansion",
+      "url": "https://en.wikipedia.org/wiki/St._Louis_Blues"
+    },
+    "arena": {
+      "value": "Enterprise Center",
+      "quote": "They play their home games at the 18,096-seat Enterprise Center in downtown St. Louis",
+      "url": "https://en.wikipedia.org/wiki/St._Louis_Blues"
+    },
+    "championships": {
+      "value": "1 Stanley Cup (2019, season 2018-19)",
+      "quote": "The Blues won the Stanley Cup in 2019",
+      "url": "https://en.wikipedia.org/wiki/St._Louis_Blues"
+    },
+    "formerNames": null,
+    "summary": "One of the six 1967 expansion teams, the Blues play at the Enterprise Center in downtown St. Louis and won the Stanley Cup in 2019.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/St._Louis_Blues",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. No former team names stated; the arena was previously Scottrade Center, Savvis Center and Kiel Center."
+  },
+  {
+    "id": "nhl-utah-mammoth",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Utah Mammoth",
+    "city": "Salt Lake City",
+    "country": "United States",
+    "founded": {
+      "value": "2024 (created April 18, 2024; expansion team, first season 2024-25)",
+      "quote": "The franchise joined the league as an expansion team for the 2024–25 season",
+      "url": "https://en.wikipedia.org/wiki/Utah_Mammoth"
+    },
+    "arena": {
+      "value": "Delta Center",
+      "quote": "The team plays its home games at the Delta Center",
+      "url": "https://en.wikipedia.org/wiki/Utah_Mammoth"
+    },
+    "championships": {
+      "value": "none (infobox: Stanley Cups 0)",
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Utah_Mammoth"
+    },
+    "formerNames": {
+      "value": "Utah Hockey Club (temporary name, 2024-25); Utah Mammoth from 2025",
+      "quote": "The team played its inaugural season in 2024–25 with the temporary name Utah Hockey Club",
+      "url": "https://en.wikipedia.org/wiki/Utah_Mammoth"
+    },
+    "summary": "Salt Lake City team created in 2024 as an expansion team (not a successor to the Coyotes); it played 2024-25 as Utah Hockey Club and became the Utah Mammoth in 2025, playing at the Delta Center.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Utah_Mammoth",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Page: 'Utah regarded as an expansion team rather than a successor to the Coyotes'. The NHL.com Jets release (Sept. 24, 2026) says the inactive Coyotes franchise's history covers only its Arizona years (1996-2024). Championships 0 from infobox (no prose quote)."
+  },
+  {
+    "id": "nhl-winnipeg-jets",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Winnipeg Jets",
+    "city": "Winnipeg",
+    "country": "Canada",
+    "founded": {
+      "value": "1972 (franchise established in WHA, per consolidated history); Atlanta Thrashers began 1999-2000",
+      "quote": "The franchise was established in the World Hockey Association (WHA) in 1972.",
+      "url": "https://en.wikipedia.org/wiki/Winnipeg_Jets"
+    },
+    "arena": {
+      "value": "Canada Life Centre",
+      "quote": "playing its home games at Canada Life Centre",
+      "url": "https://en.wikipedia.org/wiki/Winnipeg_Jets"
+    },
+    "championships": {
+      "value": "none (infobox: Stanley Cups 0)",
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Winnipeg_Jets"
+    },
+    "formerNames": {
+      "value": "Winnipeg Jets 1972-1996 (WHA/NHL), deactivated 1996-1999; Atlanta Thrashers 1999-2011; Winnipeg Jets since 2011-12",
+      "quote": "relocated the Thrashers to Winnipeg prior to the 2011–12 season",
+      "url": "https://en.wikipedia.org/wiki/Winnipeg_Jets"
+    },
+    "summary": "Winnipeg franchise whose history, since a September 2026 NHL decision, includes the original Jets (1972-1996) and the Atlanta Thrashers (1999-2011); it plays at Canada Life Centre and has not won a Stanley Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Winnipeg_Jets",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://nhl.com/news/jets-and-nhl-announce-consolidation-of-winnipeg-jets-history",
+        "kind": "league"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. SURPRISE: NHL.com release dated 'WINNIPEG, Sept. 24, 2026' says 'the statistical history of the Winnipeg Jets now will include both iterations of the franchise.' Wikipedia now says 'the Jets were retroactively deactivated from 1996 to 1999'. Before this, the franchise was usually dated to 1997/1999 as the Thrashers ('On June 25, 1997, the NHL expanded to Atlanta, with the Atlanta Thrashers, and began play in the 1999–2000 NHL season.'). A Front Office Sports search result dated Sept. 25, 2026 described the records as 'in limbo'; it was not opened. Championships 0 from infobox."
+  },
+  {
+    "id": "nhl-anaheim-ducks",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Anaheim Ducks",
+    "city": "Anaheim, California",
+    "country": "United States",
+    "founded": {
+      "value": "1993 (expansion team, first season 1993-94)",
+      "quote": "The Ducks were founded as an expansion team for the 1993–94 season",
+      "url": "https://en.wikipedia.org/wiki/Anaheim_Ducks"
+    },
+    "arena": {
+      "value": "Honda Center",
+      "quote": "The team plays its home games at Honda Center",
+      "url": "https://en.wikipedia.org/wiki/Anaheim_Ducks"
+    },
+    "championships": {
+      "value": "1 Stanley Cup (2007, season 2006-07)",
+      "quote": "winning the Stanley Cup in 2007 over the Ottawa Senators",
+      "url": "https://en.wikipedia.org/wiki/Anaheim_Ducks"
+    },
+    "formerNames": {
+      "value": "Mighty Ducks of Anaheim 1993-2006",
+      "quote": "changed the name of the team to the Anaheim Ducks before the 2006–07 season",
+      "url": "https://en.wikipedia.org/wiki/Anaheim_Ducks"
+    },
+    "summary": "Anaheim team founded as an expansion team for 1993-94 and known as the Mighty Ducks of Anaheim until 2006; it plays at Honda Center and won the Stanley Cup in 2007.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Anaheim_Ducks",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Years of the former name are from the infobox as relayed."
+  },
+  {
+    "id": "nhl-calgary-flames",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Calgary Flames",
+    "city": "Calgary",
+    "country": "Canada",
+    "founded": {
+      "value": "1972 (founded in Atlanta as Atlanta Flames)",
+      "quote": "The team was founded in 1972 in Atlanta as the Atlanta Flames.",
+      "url": "https://en.wikipedia.org/wiki/Calgary_Flames"
+    },
+    "arena": {
+      "value": "Scotiabank Saddledome (2026-27 is stated as the final season there)",
+      "quote": "For the Flames' final season at the Saddledome in 2026–27.",
+      "url": "https://en.wikipedia.org/wiki/Calgary_Flames"
+    },
+    "championships": {
+      "value": "1 Stanley Cup (1989)",
+      "quote": "In 1989, the Flames won their first and only Stanley Cup title.",
+      "url": "https://en.wikipedia.org/wiki/Calgary_Flames"
+    },
+    "formerNames": {
+      "value": "Atlanta Flames 1972-1980; moved to Calgary in 1980",
+      "quote": "In 1980, they moved to Calgary.",
+      "url": "https://en.wikipedia.org/wiki/Calgary_Flames"
+    },
+    "summary": "Founded in 1972 as the Atlanta Flames, the team moved to Calgary in 1980; it won the Stanley Cup in 1989 and is playing its final season at the Scotiabank Saddledome in 2026-27.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Calgary_Flames",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. The arena name comes from the infobox. The successor arena was not named in the part read. The arena quote is a fragment as relayed by the fetch tool."
+  },
+  {
+    "id": "nhl-edmonton-oilers",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Edmonton Oilers",
+    "city": "Edmonton, Alberta",
+    "country": "Canada",
+    "founded": {
+      "value": "1971/1972 (founded 1971 per lead, 1972 per infobox; first season 1972-73 in WHA)",
+      "quote": "The Oilers were founded in 1971 by",
+      "url": "https://en.wikipedia.org/wiki/Edmonton_Oilers"
+    },
+    "arena": {
+      "value": "Rogers Place",
+      "quote": "They play their home games at Rogers Place, which opened in 2016.",
+      "url": "https://en.wikipedia.org/wiki/Edmonton_Oilers"
+    },
+    "championships": {
+      "value": "5 Stanley Cups (1983-84, 1984-85, 1986-87, 1987-88, 1989-90)",
+      "quote": "the Oilers won the Stanley Cup on five occasions: 1983–84, 1984–85, 1986–87, 1987–88, and 1989–90",
+      "url": "https://en.wikipedia.org/wiki/Edmonton_Oilers"
+    },
+    "formerNames": {
+      "value": "Alberta Oilers 1972-1973 (WHA); Edmonton Oilers since 1973 (NHL from 1979)",
+      "quote": "They were renamed the Edmonton Oilers the following year.",
+      "url": "https://en.wikipedia.org/wiki/Edmonton_Oilers"
+    },
+    "summary": "Edmonton team founded as one of the WHA's 12 founding franchises; it joined the NHL in 1979, plays at Rogers Place and has won five Stanley Cups.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Edmonton_Oilers",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. CONFLICT on the same page: lead says founded 1971, infobox says 1972. WHA quote: 'one of the 12 founding franchises of the major professional World Hockey Association'. Former-name years are from the infobox."
+  },
+  {
+    "id": "nhl-los-angeles-kings",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Los Angeles Kings",
+    "city": "Los Angeles",
+    "country": "United States",
+    "founded": {
+      "value": "1967 (founded June 5, 1967; first season 1967-68)",
+      "quote": "The team was founded on June 5, 1967",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Kings"
+    },
+    "arena": {
+      "value": "Crypto.com Arena",
+      "quote": "The team plays its home games at Crypto.com Arena in downtown Los Angeles",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Kings"
+    },
+    "championships": {
+      "value": "2 Stanley Cups (2011-12, 2013-14)",
+      "quote": "the Kings won two Stanley Cups in three years",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Kings"
+    },
+    "formerNames": null,
+    "summary": "Los Angeles team founded in 1967 that plays at Crypto.com Arena and won two Stanley Cups (2012, 2014).",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Los_Angeles_Kings",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Cup years from infobox as relayed. No former names stated."
+  },
+  {
+    "id": "nhl-san-jose-sharks",
+    "league": "nhl",
+    "status": "verified",
+    "name": "San Jose Sharks",
+    "city": "San Jose, California",
+    "country": "United States",
+    "founded": {
+      "value": "1990 (founded May 9, 1990; first season 1991-92)",
+      "quote": "The Sharks were founded on May 9, 1990, after the owners of the Minnesota North Stars sold that team",
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Sharks"
+    },
+    "arena": {
+      "value": "SAP Center at San Jose",
+      "quote": "now named SAP Center at San Jose",
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Sharks"
+    },
+    "championships": {
+      "value": "none (infobox: Stanley Cups 0); one Cup Final (2016)",
+      "quote": "The Sharks have advanced to the Stanley Cup Final once, losing to the Pittsburgh Penguins in 2016.",
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Sharks"
+    },
+    "formerNames": null,
+    "summary": "San Jose team founded in 1990 that began play in 1991-92 at the Cow Palace and now plays at SAP Center; it reached the Stanley Cup Final once (2016) without winning.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/San_Jose_Sharks",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. 0 Cups from infobox. The page does not connect the Sharks to the Cleveland Barons. No former names stated."
+  },
+  {
+    "id": "nhl-seattle-kraken",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Seattle Kraken",
+    "city": "Seattle",
+    "country": "United States",
+    "founded": {
+      "value": "2021 (infobox 'Founded 2021'; first season 2021-22)",
+      "quote": "began play during the league's 2021–22 season",
+      "url": "https://en.wikipedia.org/wiki/Seattle_Kraken"
+    },
+    "arena": {
+      "value": "Climate Pledge Arena",
+      "quote": "They play their home games at Climate Pledge Arena.",
+      "url": "https://en.wikipedia.org/wiki/Seattle_Kraken"
+    },
+    "championships": {
+      "value": "none (infobox: Stanley Cups 0)",
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Seattle_Kraken"
+    },
+    "formerNames": null,
+    "summary": "Seattle team founded after the NHL approved Seattle Hockey Partners' bid; it began play in 2021-22 at Climate Pledge Arena and has not won a Stanley Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Seattle_Kraken",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. The 'founded' year is the infobox value. The year the franchise was awarded was not quoted. Championships 0 from infobox."
+  },
+  {
+    "id": "nhl-vancouver-canucks",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Vancouver Canucks",
+    "city": "Vancouver, British Columbia",
+    "country": "Canada",
+    "founded": {
+      "value": "1970 (joined NHL as expansion team)",
+      "quote": "The Canucks joined the league in 1970 as an expansion team along with the Buffalo Sabres.",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Canucks"
+    },
+    "arena": {
+      "value": "Rogers Arena",
+      "quote": "The team plays its home games at Rogers Arena.",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Canucks"
+    },
+    "championships": {
+      "value": "none; three Stanley Cup Final appearances",
+      "quote": "The Canucks, along with the Sabres, are the two oldest teams in the NHL to have never won the Stanley Cup.",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Canucks"
+    },
+    "formerNames": null,
+    "summary": "Vancouver team that joined the NHL as an expansion team in 1970; it plays at Rogers Arena and has reached three Stanley Cup Finals without winning.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Vancouver_Canucks",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. A minor-league predecessor, also named Vancouver Canucks, played 1945-1970 in the PCHL and WHL; this is not a former name of the NHL franchise."
+  },
+  {
+    "id": "nhl-vegas-golden-knights",
+    "league": "nhl",
+    "status": "verified",
+    "name": "Vegas Golden Knights",
+    "city": "Paradise, Nevada (Las Vegas metropolitan area)",
+    "country": "United States",
+    "founded": {
+      "value": "2017 (expansion team; first season 2017-18)",
+      "quote": "Founded in 2017 as an expansion team, the team is the first major sports franchise to represent Las Vegas.",
+      "url": "https://en.wikipedia.org/wiki/Vegas_Golden_Knights"
+    },
+    "arena": {
+      "value": "T-Mobile Arena",
+      "quote": "Their home games are played at T-Mobile Arena on the Las Vegas Strip in Paradise, Nevada.",
+      "url": "https://en.wikipedia.org/wiki/Vegas_Golden_Knights"
+    },
+    "championships": {
+      "value": "1 Stanley Cup (2022-23)",
+      "quote": "won their first championship in their sixth season of existence",
+      "url": "https://en.wikipedia.org/wiki/Vegas_Golden_Knights"
+    },
+    "formerNames": null,
+    "summary": "Las Vegas-area expansion team founded in 2017; it plays at T-Mobile Arena in Paradise, Nevada and won the Stanley Cup in 2023, its sixth season.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Vegas_Golden_Knights",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official NHL.com team history page attempted (https://www.nhl.com/blackhawks/team/history returned an error page), so Wikipedia was used. Wikipedia infobox values were reported by the fetch tool, not quoted from prose. Cup year from infobox as relayed. The fetch tool gave a name-reveal date of 'November 22, 2017', which looks inconsistent with play starting in 2017-18, so it was not recorded. The owner had hoped for 'Black Knights' but that was never a team name."
+  }
+]

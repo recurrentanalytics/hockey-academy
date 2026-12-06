@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "del-ehc-red-bull-muenchen",
+    "league": "del",
+    "status": "verified",
+    "name": "EHC Red Bull München",
+    "city": "München",
+    "country": "Germany",
+    "founded": {
+      "value": "1998 (club founded)",
+      "quote": "Gegründet: 1998",
+      "url": "https://www.penny-del.org/teams/ehc-red-bull-muenchen/infos"
+    },
+    "arena": {
+      "value": "SAP Garden (capacity 10,796)",
+      "quote": "Spielort: SAP Garden",
+      "url": "https://www.penny-del.org/teams/ehc-red-bull-muenchen/infos"
+    },
+    "championships": {
+      "value": "4 DEL championships (2016, 2017, 2018, 2023), all DEL era",
+      "quote": "DEL-Meister '16, '17, ‘18, ’23",
+      "url": "https://www.penny-del.org/teams/ehc-red-bull-muenchen/infos"
+    },
+    "formerNames": {
+      "value": "Eishockeyclub HC München 98 (1998–2004), EHC München (2004–2012); EHC Red Bull München since 2012",
+      "quote": "EHC München (2004–2012)",
+      "url": "https://de.wikipedia.org/wiki/EHC_Red_Bull_München"
+    },
+    "summary": "Munich club founded in 1998 that plays at the SAP Garden; it has won four DEL titles (2016, 2017, 2018, 2023).",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/ehc-red-bull-muenchen/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/EHC_Red_Bull_München",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Founded per penny-del.org; de.wikipedia gives 19 January 1998 as founding date. Former-name years from de.wikipedia. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-eisbaeren-berlin",
+    "league": "del",
+    "status": "verified",
+    "name": "Eisbären Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "founded": {
+      "value": "1954 (club founded, as SC Dynamo Berlin)",
+      "quote": "Gegründet: 1954",
+      "url": "https://www.penny-del.org/teams/eisbaeren-berlin/infos"
+    },
+    "arena": {
+      "value": "Uber Arena (capacity 14,200)",
+      "quote": "Spielort: Uber Arena",
+      "url": "https://www.penny-del.org/teams/eisbaeren-berlin/infos"
+    },
+    "championships": {
+      "value": "12 DEL championships (2005, 2006, 2008, 2009, 2011, 2012, 2013, 2021, 2022, 2024, 2025, 2026); plus 15 East German (DDR) titles 1966–1988 (not all-German titles)",
+      "quote": "DEL-Meister: '05, '06, '08, '09, '11, '12, '13, '21, '22, '24, '25, '26",
+      "url": "https://www.penny-del.org/teams/eisbaeren-berlin/infos"
+    },
+    "formerNames": {
+      "value": "SC Dynamo Berlin (1954–1990), EHC Dynamo Berlin (1990–1992); Eisbären Berlin since 1992",
+      "quote": "„SC Dynamo Berlin“, 1954–1990",
+      "url": "https://de.wikipedia.org/wiki/Eisbären_Berlin"
+    },
+    "summary": "Berlin club founded in 1954 as SC Dynamo Berlin, playing at the Uber Arena; 12 DEL titles (most recently 2026) plus 15 DDR championships.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/eisbaeren-berlin/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Eisbären_Berlin",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "DDR titles per penny-del: 'DDR-Meister: '66, '67, '68, '76, '77, '78, '79, '80, '82, '83, '84, '85, '86, '87, '88'. de.wikipedia infobox calls it '12-maliger Deutscher Meister' but its running text counts some DEL titles differently (e.g. 2024 as the '10. Meistertitel'); de.wikipedia traces roots to the SV Deutsche Volkspolizei founded 1950. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-nuernberg-ice-tigers",
+    "league": "del",
+    "status": "verified",
+    "name": "Nürnberg Ice Tigers",
+    "city": "Nürnberg",
+    "country": "Germany",
+    "founded": {
+      "value": "1980 (club founded as EHC 80 Nürnberg)",
+      "quote": "Gegründet: 1980",
+      "url": "https://www.penny-del.org/teams/nuernberg-ice-tigers/infos"
+    },
+    "arena": {
+      "value": "PSD Bank Nürnberg ARENA (capacity 7,672)",
+      "quote": "PSD Bank Nürnberg ARENA",
+      "url": "https://www.penny-del.org/teams/nuernberg-ice-tigers/infos"
+    },
+    "championships": {
+      "value": "none (DEL runner-up 1999 and 2007)",
+      "quote": "DEL-Vizemeister '99 und '07",
+      "url": "https://www.penny-del.org/teams/nuernberg-ice-tigers/infos"
+    },
+    "formerNames": {
+      "value": "EHC 80 Nürnberg (1980–1995), Nürnberg Ice Tigers (1995–2006/07), Sinupret Ice Tigers (2006/07–2009), Thomas Sabo Ice Tigers (2009–2020); Nürnberg Ice Tigers again since May 2020",
+      "quote": "wurde 1980 der EHC 80 Nürnberg gegründet",
+      "url": "https://de.wikipedia.org/wiki/Nürnberg_Ice_Tigers"
+    },
+    "summary": "Nuremberg club founded in 1980 as EHC 80 Nürnberg, playing at the PSD Bank Nürnberg ARENA; twice DEL runner-up, never champion.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/nuernberg-ice-tigers/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Nürnberg_Ice_Tigers",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "'none' rests on de.wikipedia (paraphrased by fetch tool: no German championship, runner-up 1999 and 2007) and penny-del listing only runner-up finishes. de.wikipedia infobox and text differ on the end of the first 'Nürnberg Ice Tigers' period (2006 vs 2007). Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-adler-mannheim",
+    "league": "del",
+    "status": "verified",
+    "name": "Adler Mannheim",
+    "city": "Mannheim",
+    "country": "Germany",
+    "founded": {
+      "value": "1938 (club founded as Mannheimer ERC)",
+      "quote": "1938",
+      "url": "https://www.penny-del.org/teams/adler-mannheim/infos"
+    },
+    "arena": {
+      "value": "SAP Arena (capacity 13,600)",
+      "quote": "SAP Arena",
+      "url": "https://www.penny-del.org/teams/adler-mannheim/infos"
+    },
+    "championships": {
+      "value": "8 German championships: 7 DEL era (1997, 1998, 1999, 2001, 2007, 2015, 2019) + 1 pre-DEL (1980)",
+      "quote": "DEL-Meister '97, '98, '99, '01, '07, '15, '19",
+      "url": "https://www.penny-del.org/teams/adler-mannheim/infos"
+    },
+    "formerNames": {
+      "value": "Mannheimer ERC (1938–1994); Adler Mannheim since 1994",
+      "quote": "Mannheimer ERC",
+      "url": "https://de.wikipedia.org/wiki/Adler_Mannheim"
+    },
+    "summary": "Mannheim club founded in 1938 as Mannheimer ERC, playing at the SAP Arena; seven DEL titles plus the 1980 German championship.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/adler-mannheim/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Adler_Mannheim",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "penny-del lists only DEL titles; the 1980 pre-DEL title and total 'achtmaliger Deutscher Meister' are from de.wikipedia. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-augsburger-panther",
+    "league": "del",
+    "status": "verified",
+    "name": "Augsburger Panther",
+    "city": "Augsburg",
+    "country": "Germany",
+    "founded": {
+      "value": "1878 (club founded as Augsburger EV)",
+      "quote": "1878",
+      "url": "https://www.penny-del.org/teams/augsburger-panther/infos"
+    },
+    "arena": {
+      "value": "Curt-Frenzel-Stadion (capacity 6,179)",
+      "quote": "Curt-Frenzel-Stadion",
+      "url": "https://www.penny-del.org/teams/augsburger-panther/infos"
+    },
+    "championships": {
+      "value": "none (DEL runner-up 2010)",
+      "quote": "DEL-Vizemeister '10",
+      "url": "https://www.penny-del.org/teams/augsburger-panther/infos"
+    },
+    "formerNames": {
+      "value": "Augsburger EV (1878–1945), HC Augsburg Yellow Tigers (1945–1953), Augsburger ERV (1953–1962), Augsburger EV (1962–1994); Augsburger Panther since 1994",
+      "quote": "Der Augsburger EV wurde 1878 gegründet",
+      "url": "https://de.wikipedia.org/wiki/Augsburger_Panther"
+    },
+    "summary": "Augsburg club whose roots go back to the Augsburger EV of 1878; plays at the Curt-Frenzel-Stadion and has not won a German title (runner-up 2010).",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/augsburger-panther/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Augsburger_Panther",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "'none' rests on de.wikipedia (paraphrased: no German championship, best result runner-up 2010) and penny-del listing only the runner-up finish. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-koelner-haie",
+    "league": "del",
+    "status": "verified",
+    "name": "Kölner Haie",
+    "city": "Köln",
+    "country": "Germany",
+    "founded": {
+      "value": "1972 (club founded as Kölner EC, split from Kölner Eis-Klub)",
+      "quote": "Gegründet: 1972",
+      "url": "https://www.penny-del.org/teams/koelner-haie/infos"
+    },
+    "arena": {
+      "value": "LANXESS arena (capacity 18,800)",
+      "quote": "LANXESS arena",
+      "url": "https://www.penny-del.org/teams/koelner-haie/infos"
+    },
+    "championships": {
+      "value": "8 German championships: 2 DEL era (1995, 2002) + 6 Bundesliga era (1977, 1979, 1984, 1986, 1987, 1988)",
+      "quote": "DEL-Meister '95, '02",
+      "url": "https://www.penny-del.org/teams/koelner-haie/infos"
+    },
+    "formerNames": {
+      "value": "Kölner EC (1972–1994); Kölner Haie since 1994",
+      "quote": "1972 durch die Abspaltung vom Kölner Eis-Klub gegründet",
+      "url": "https://de.wikipedia.org/wiki/Kölner_Haie"
+    },
+    "summary": "Cologne club founded in 1972 that plays at the LANXESS arena; eight German titles, two of them in the DEL era.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/koelner-haie/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Kölner_Haie",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "penny-del also lists 'BL-Meister '77, '79, '84, '86, '87, '88' plus Pokalsieg '04, Spengler Cup '99. Former name from de.wikipedia. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-pinguins-bremerhaven",
+    "league": "del",
+    "status": "partial",
+    "name": "Pinguins Bremerhaven",
+    "city": "Bremerhaven",
+    "country": "Germany",
+    "founded": {
+      "value": "1983 (per league site)",
+      "quote": "Gegründet: 1983",
+      "url": "https://www.penny-del.org/teams/pinguins-bremerhaven/infos"
+    },
+    "arena": {
+      "value": "Eisarena am Wilhelm-Kaisen-Platz (capacity 4,767)",
+      "quote": "Eisarena am Wilhelm-Kaisen-Platz",
+      "url": "https://www.penny-del.org/teams/pinguins-bremerhaven/infos"
+    },
+    "championships": {
+      "value": "none listed (lower-league titles: Zweitligameister 2002, DEL2-Meister 2014; DEL runner-up 2024 per de.wikipedia)",
+      "quote": "Zweitligameister 2002",
+      "url": "https://www.penny-del.org/teams/pinguins-bremerhaven/infos"
+    },
+    "formerNames": {
+      "value": "RSC Bremerhaven (1974–1983), REV Bremerhaven (1983–2002), Fischtown Pinguins (from 2002); now listed by the league as Pinguins Bremerhaven",
+      "quote": "Zur Saison 2016/17 erhielten die Fischtown Pinguins eine Lizenz für Deutschlands höchste Spielklasse",
+      "url": "https://de.wikipedia.org/wiki/Fischtown_Pinguins"
+    },
+    "summary": "Bremerhaven club, in the DEL since 2016-17 (as Fischtown Pinguins), playing at the Eisarena am Wilhelm-Kaisen-Platz; DEL runner-up 2024.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/pinguins-bremerhaven/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Fischtown_Pinguins",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Conflict on founding: penny-del says 1983; de.wikipedia names the predecessor RSC Bremerhaven founded 1941 and gives no founding year for the current club. de.wikipedia article is still titled 'Fischtown Pinguins' and does not mention the name 'Pinguins Bremerhaven' as a club name; the rename date was not found. No source read states explicitly that no German title was won, so status partial. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-schwenninger-wild-wings",
+    "league": "del",
+    "status": "partial",
+    "name": "Schwenninger Wild Wings",
+    "city": "Villingen-Schwenningen",
+    "country": "Germany",
+    "founded": {
+      "value": "1904 (club founded as SEC Schwenningen)",
+      "quote": "Gegründet: 1904",
+      "url": "https://www.penny-del.org/teams/schwenninger-wild-wings/infos"
+    },
+    "arena": {
+      "value": "Helios-Arena (capacity 5,300)",
+      "quote": "Spielort: Helios-Arena",
+      "url": "https://www.penny-del.org/teams/schwenninger-wild-wings/infos"
+    },
+    "championships": {
+      "value": "none listed (greatest success per league: DEL playoff quarter-final 1995; German cup winner 1988 per de.wikipedia)",
+      "quote": "DEL-Playoffs-Viertelfinale '95",
+      "url": "https://www.penny-del.org/teams/schwenninger-wild-wings/infos"
+    },
+    "formerNames": {
+      "value": "SEC Schwenningen (1904–1950), Schwenninger ERC (1950–1994); Schwenninger Wild Wings since 1994",
+      "quote": "Schwenninger ERC (1950–1994)",
+      "url": "https://de.wikipedia.org/wiki/Schwenninger_Wild_Wings"
+    },
+    "summary": "Club from Villingen-Schwenningen founded on 20 July 1904, playing at the Helios-Arena; no German championship is listed.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/schwenninger-wild-wings/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Schwenninger_Wild_Wings",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "No source read states explicitly that no German title was won (de.wikipedia simply lists none), so status partial. penny-del misspells the arena address town as 'Villingen-Schweninngen'. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-straubing-tigers",
+    "league": "del",
+    "status": "partial",
+    "name": "Straubing Tigers",
+    "city": "Straubing",
+    "country": "Germany",
+    "founded": {
+      "value": "1941 (per league site; earliest predecessor Bann Straubing)",
+      "quote": "Gegründet: | 1941",
+      "url": "https://www.penny-del.org/teams/straubing-tigers/infos"
+    },
+    "arena": {
+      "value": "Eisstadion am Pulverturm (capacity 5,635)",
+      "quote": "Spielort: | Eisstadion am Pulverturm",
+      "url": "https://www.penny-del.org/teams/straubing-tigers/infos"
+    },
+    "championships": {
+      "value": "none listed (greatest success: DEL semi-final 2012)",
+      "quote": "Größte Erfolge: | DEL-Halbfinale 2012",
+      "url": "https://www.penny-del.org/teams/straubing-tigers/infos"
+    },
+    "formerNames": {
+      "value": "Bann Straubing (1941–1943), TSV Straubing (1947–1981), EHC Straubing (1981–2002); Straubing Tigers since 2002",
+      "quote": "EHC Straubing (1981–2002)",
+      "url": "https://de.wikipedia.org/wiki/Straubing_Tigers"
+    },
+    "summary": "Straubing club whose history the league dates to 1941; plays at the Eisstadion am Pulverturm, best DEL result a semi-final in 2012.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/straubing-tigers/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Straubing_Tigers",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "de.wikipedia dates the EHC Straubing to 1981 ('1981 trennte sich die Eishockeyabteilung vom TSV Straubing') while penny-del says 1941. No source read states explicitly that no German title was won, so status partial. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-erc-ingolstadt",
+    "league": "del",
+    "status": "verified",
+    "name": "ERC Ingolstadt",
+    "city": "Ingolstadt",
+    "country": "Germany",
+    "founded": {
+      "value": "1964 (club founded)",
+      "quote": "Gegründet: | 1964",
+      "url": "https://www.penny-del.org/teams/erc-ingolstadt/infos"
+    },
+    "arena": {
+      "value": "Saturn Arena (capacity 4,591)",
+      "quote": "Spielort: | Saturn Arena",
+      "url": "https://www.penny-del.org/teams/erc-ingolstadt/infos"
+    },
+    "championships": {
+      "value": "1 DEL championship (2014)",
+      "quote": "Größte Erfolge: | DEL-Meister '14",
+      "url": "https://www.penny-del.org/teams/erc-ingolstadt/infos"
+    },
+    "formerNames": {
+      "value": "Professional company named 'ERC Ingolstadt Panther' (nickname not allowed in DEL); club added 'Panther' to its name in 1996",
+      "quote": "Im selben Jahr fügte der Verein seinen Spitznamen Panther in den Vereinsnamen ein",
+      "url": "https://de.wikipedia.org/wiki/ERC_Ingolstadt"
+    },
+    "summary": "Ingolstadt club founded in 1964, playing at the Saturn Arena; DEL champion in 2014.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/erc-ingolstadt/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/ERC_Ingolstadt",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "No real renaming of the team found; formerNames records only the 'Panther' suffix per de.wikipedia. de.wikipedia also mentions a women's German title 2022 (not counted). Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-iserlohn-roosters",
+    "league": "del",
+    "status": "verified",
+    "name": "Iserlohn Roosters",
+    "city": "Iserlohn",
+    "country": "Germany",
+    "founded": {
+      "value": "1959 (predecessor EC Deilinghofen founded)",
+      "quote": "Gegründet: | 1959 |",
+      "url": "https://www.penny-del.org/teams/iserlohn-roosters/infos"
+    },
+    "arena": {
+      "value": "Eissporthalle Iserlohn (capacity 4,967)",
+      "quote": "Spielort: | Eissporthalle Iserlohn |",
+      "url": "https://www.penny-del.org/teams/iserlohn-roosters/infos"
+    },
+    "championships": {
+      "value": "none (greatest success: DEL playoff quarter-finals 2008, 2014, 2015, 2016)",
+      "quote": "DEL-Playoff-Viertelfinale '08, '14, '15, '16",
+      "url": "https://www.penny-del.org/teams/iserlohn-roosters/infos"
+    },
+    "formerNames": {
+      "value": "EC Deilinghofen (1959–1979), ECD Iserlohn (1979–1987/88), ECD Sauerland (1988–1994), Iserlohner EC (1994–2000)",
+      "quote": "",
+      "url": "https://de.wikipedia.org/wiki/Iserlohn_Roosters"
+    },
+    "summary": "Iserlohn club tracing back to the EC Deilinghofen founded in 1959; plays at the Eissporthalle Iserlohn and has never won a German title.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/iserlohn-roosters/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Iserlohn_Roosters",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "formerNames quote left empty: de.wikipedia data came back paraphrased. 'none' rests on de.wikipedia (paraphrased: no German championship) and penny-del listing only quarter-finals. Infobox and text differ on the end of the ECD Iserlohn name (1988 vs 1987). Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-krefeld-pinguine",
+    "league": "del",
+    "status": "verified",
+    "name": "Krefeld Pinguine",
+    "city": "Krefeld",
+    "country": "Germany",
+    "founded": {
+      "value": "1936 (Krefelder EV founded; current GmbH 1995)",
+      "quote": "1936",
+      "url": "https://www.penny-del.org/teams/krefeld-pinguine/infos"
+    },
+    "arena": {
+      "value": "Yayla-Arena (capacity 8,029)",
+      "quote": "Yayla-Arena",
+      "url": "https://www.penny-del.org/teams/krefeld-pinguine/infos"
+    },
+    "championships": {
+      "value": "3 German championships: 1 DEL era (2003) + 2 Bundesliga-era listed by league (1951, 1952)",
+      "quote": "DEL-Meister '03",
+      "url": "https://www.penny-del.org/teams/krefeld-pinguine/infos"
+    },
+    "formerNames": {
+      "value": "Krefelder EV (from 1936), EHC Krefeld (1978–1981), Krefelder EV (1981–1995); Krefeld Pinguine since 1995",
+      "quote": "",
+      "url": "https://de.wikipedia.org/wiki/Krefeld_Pinguine"
+    },
+    "summary": "Krefeld club founded in 1936 as Krefelder EV, back in the DEL for 2026-27 after winning DEL2; plays at the Yayla-Arena, DEL champion 2003.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/krefeld-pinguine/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Krefeld_Pinguine",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Conflict on pre-DEL titles: penny-del lists 'BL-Meister ‘51, ’52', de.wikipedia (paraphrased) names only 1952 (Oberliga) before the DEL. penny-del also lists 'DEL2-Meister & Aufstieg '26'; de.wikipedia: relegated from DEL in 2022, licence confirmed 3 June 2026 for the return in 2026/27. formerNames quote left empty because the names came back as a list, not a sentence. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-grizzlys-wolfsburg",
+    "league": "del",
+    "status": "partial",
+    "name": "Grizzlys Wolfsburg",
+    "city": "Wolfsburg",
+    "country": "Germany",
+    "founded": {
+      "value": "1996 (per league site)",
+      "quote": "1996",
+      "url": "https://www.penny-del.org/teams/grizzlys-wolfsburg/infos"
+    },
+    "arena": {
+      "value": "Eis Arena Wolfsburg (capacity 4,503)",
+      "quote": "Eis Arena Wolfsburg",
+      "url": "https://www.penny-del.org/teams/grizzlys-wolfsburg/infos"
+    },
+    "championships": {
+      "value": "none listed (DEL runner-up 2011, 2016, 2017, 2021; German cup 2009)",
+      "quote": "DEL-Vizemeister '11, '16, '17, '21",
+      "url": "https://www.penny-del.org/teams/grizzlys-wolfsburg/infos"
+    },
+    "formerNames": {
+      "value": "EHC Grizzly Adams Wolfsburg (1996–2015); earlier EHC Wolfsburg",
+      "quote": "EHC Grizzly Adams Wolfsburg (1996–2015)",
+      "url": "https://de.wikipedia.org/wiki/Grizzlys_Wolfsburg"
+    },
+    "summary": "Wolfsburg club playing at the Eis Arena Wolfsburg; four-time DEL runner-up and 2009 cup winner, no title listed.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/grizzlys-wolfsburg/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Grizzlys_Wolfsburg",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Conflict on founding: penny-del 1996; de.wikipedia says the parent club 'EHC Grizzly Adams Wolfsburg 1992 e. V.' 'entstand 1992 aus einem Fanclub'. No source read states explicitly that no German title was won, so status partial. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "del-loewen-frankfurt",
+    "league": "del",
+    "status": "partial",
+    "name": "Löwen Frankfurt",
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "founded": {
+      "value": "2010 (club founded)",
+      "quote": "2010",
+      "url": "https://www.penny-del.org/teams/loewen-frankfurt/infos"
+    },
+    "arena": {
+      "value": "NIX Eissporthalle (capacity 6,990)",
+      "quote": "NIX Eissporthalle",
+      "url": "https://www.penny-del.org/teams/loewen-frankfurt/infos"
+    },
+    "championships": {
+      "value": "none listed (DEL2 champion 2017, 2022)",
+      "quote": "DEL2-Meister: 2017, 2022",
+      "url": "https://www.penny-del.org/teams/loewen-frankfurt/infos"
+    },
+    "formerNames": null,
+    "summary": "Frankfurt club founded in 2010 and in the DEL since 2022, playing at the NIX Eissporthalle; titles so far in DEL2 (2017, 2022).",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/teams/loewen-frankfurt/infos",
+        "kind": "league"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Löwen_Frankfurt",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "de.wikipedia: 'seit 2022 in der Deutschen Eishockey Liga (DEL)'. It names no former name; the 2004 German title belongs to the Frankfurt Lions, a predecessor with which the company is not identical. No source read states explicitly that no German title was won, so status partial. Wikipedia facts were read through a fetch tool that extracts text; short quoted fragments were returned as verbatim, longer context was paraphrased."
+  },
+  {
+    "id": "pwhl-boston-fleet",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "Boston Fleet",
+    "city": "Boston",
+    "country": "United States",
+    "founded": {
+      "value": "2023 (franchise founded; first season 2023–24)",
+      "quote": "Founded in 2023–24",
+      "url": "https://en.wikipedia.org/wiki/Boston_Fleet"
+    },
+    "arena": {
+      "value": "Agganis Arena",
+      "quote": "The Fleet are back at Agganis Arena in December with our Home Opener for season four!",
+      "url": "https://www.thepwhl.com/en/teams/boston"
+    },
+    "championships": {
+      "value": "none (lost 2024 Walter Cup Final to Minnesota)",
+      "quote": "Walter Cups: 0",
+      "url": "https://en.wikipedia.org/wiki/Boston_Fleet"
+    },
+    "formerNames": {
+      "value": "PWHL Boston (2023–24); named Fleet in September 2024",
+      "quote": "The team was known as PWHL Boston",
+      "url": "https://en.wikipedia.org/wiki/Boston_Fleet"
+    },
+    "summary": "Original PWHL franchise (founded 2023, first season 2023-24), renamed Fleet in 2024; plays at Agganis Arena and lost the first Walter Cup Final in 2024.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/boston",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Boston_Fleet",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walter_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official PWHL team pages do not state the founding year (they call 2026-27 'season four'), so founded/former names come from en.wikipedia. en.wikipedia lists 'Agganis Arena (2026–present)'. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-minnesota-frost",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "Minnesota Frost",
+    "city": "Minnesota",
+    "country": "United States",
+    "founded": {
+      "value": "2023 (franchise founded; first season 2023–24)",
+      "quote": "Founded in 2023–24",
+      "url": "https://en.wikipedia.org/wiki/Minnesota_Frost"
+    },
+    "arena": {
+      "value": "Grand Casino Arena",
+      "quote": "The Frost are back at Grand Casino Arena in December",
+      "url": "https://www.thepwhl.com/en/teams/minnesota"
+    },
+    "championships": {
+      "value": "2 Walter Cups (2024, 2025)",
+      "quote": "2 (2023–24, 2024–25)",
+      "url": "https://en.wikipedia.org/wiki/Minnesota_Frost"
+    },
+    "formerNames": {
+      "value": "PWHL Minnesota (2023–24); named Frost in September 2024",
+      "quote": "the team was known as PWHL Minnesota",
+      "url": "https://en.wikipedia.org/wiki/Minnesota_Frost"
+    },
+    "summary": "Original PWHL franchise (2023) that won the first two Walter Cups (2024, 2025); plays at Grand Casino Arena.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/minnesota",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Minnesota_Frost",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walter_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official PWHL team pages do not state the founding year (they call 2026-27 'season four'), so founded/former names come from en.wikipedia. Walter Cup page: 2024 over Boston 3–2, 2025 over Ottawa 3–1. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-montreal-victoire",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "Montréal Victoire",
+    "city": "Montréal",
+    "country": "Canada",
+    "founded": {
+      "value": "2023 (franchise founded; first season 2023–24)",
+      "quote": "Founded in 2023–24",
+      "url": "https://en.wikipedia.org/wiki/Montreal_Victoire"
+    },
+    "arena": {
+      "value": "Place Bell (Laval, QC)",
+      "quote": "Place Bell | Laval, QC",
+      "url": "https://www.thepwhl.com/en/teams/montreal"
+    },
+    "championships": {
+      "value": "1 Walter Cup (2026)",
+      "quote": "2026 Walter Cup win",
+      "url": "https://www.thepwhl.com/en/teams/montreal"
+    },
+    "formerNames": {
+      "value": "PWHL Montréal (2023–24); named Victoire in September 2024",
+      "quote": "The team was known as PWHL Montréal",
+      "url": "https://en.wikipedia.org/wiki/Montreal_Victoire"
+    },
+    "summary": "Original PWHL franchise (2023), renamed Victoire in 2024; defending champion after winning the 2026 Walter Cup over Ottawa. Home games at Place Bell in Laval.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/montreal",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Montreal_Victoire",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walter_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official PWHL team pages do not state the founding year (they call 2026-27 'season four'), so founded/former names come from en.wikipedia. Official team page names Place Bell only as next home game venue; en.wikipedia infobox home arena: 'Place Bell'. Walter Cup page: 2026 Montreal over Ottawa 3–1. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-new-york-sirens",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "New York Sirens",
+    "city": "New York (home games in Newark, NJ)",
+    "country": "United States",
+    "founded": {
+      "value": "2023 (franchise founded; first season 2023–24)",
+      "quote": "Founded in 2023–24",
+      "url": "https://en.wikipedia.org/wiki/New_York_Sirens"
+    },
+    "arena": {
+      "value": "Prudential Center (Newark, NJ)",
+      "quote": "Where: Prudential Center | Newark, NJ",
+      "url": "https://www.thepwhl.com/en/teams/new-york"
+    },
+    "championships": {
+      "value": "none",
+      "quote": "Walter Cups: 0",
+      "url": "https://en.wikipedia.org/wiki/New_York_Sirens"
+    },
+    "formerNames": {
+      "value": "PWHL New York (2023–24); named Sirens in September 2024",
+      "quote": "the team was known as PWHL New York",
+      "url": "https://en.wikipedia.org/wiki/New_York_Sirens"
+    },
+    "summary": "Original PWHL franchise (2023), renamed Sirens in 2024; plays at Prudential Center in Newark with some games at Madison Square Garden.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/new-york",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/New_York_Sirens",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walter_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official PWHL team pages do not state the founding year (they call 2026-27 'season four'), so founded/former names come from en.wikipedia. en.wikipedia: 'Prudential Center (2024–present)'; mentions a 'New York Sound' trademark from 2023 that was not used as team name. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-ottawa-charge",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "Ottawa Charge",
+    "city": "Ottawa",
+    "country": "Canada",
+    "founded": {
+      "value": "2023 (franchise founded; first season 2023–24)",
+      "quote": "Founded in 2023–24",
+      "url": "https://en.wikipedia.org/wiki/Ottawa_Charge"
+    },
+    "arena": {
+      "value": "Canadian Tire Centre",
+      "quote": "Canadian Tire Centre (2026–present)",
+      "url": "https://en.wikipedia.org/wiki/Ottawa_Charge"
+    },
+    "championships": {
+      "value": "none (lost Walter Cup Finals 2025 and 2026)",
+      "quote": "Walter Cups: 0",
+      "url": "https://en.wikipedia.org/wiki/Ottawa_Charge"
+    },
+    "formerNames": {
+      "value": "PWHL Ottawa (2023–24); named Charge in September 2024",
+      "quote": "was known as PWHL Ottawa",
+      "url": "https://en.wikipedia.org/wiki/Ottawa_Charge"
+    },
+    "summary": "Original PWHL franchise (2023, first game 2 January 2024), renamed Charge in 2024; lost the Walter Cup Final in 2025 and 2026.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/ottawa",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ottawa_Charge",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walter_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official PWHL team pages do not state the founding year (they call 2026-27 'season four'), so founded/former names come from en.wikipedia. Official team page did not name the home arena; arena from en.wikipedia. Finals losses from the Walter Cup page. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-toronto-sceptres",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "Toronto Sceptres",
+    "city": "Toronto",
+    "country": "Canada",
+    "founded": {
+      "value": "2023 (franchise founded; first season 2023–24)",
+      "quote": "Founded in 2023–24",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Sceptres"
+    },
+    "arena": {
+      "value": "Coca-Cola Coliseum",
+      "quote": "Where: Coca-Cola Coliseum",
+      "url": "https://www.thepwhl.com/en/teams/toronto"
+    },
+    "championships": {
+      "value": "none (regular-season title 2023–24)",
+      "quote": "Walter Cups: 0",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Sceptres"
+    },
+    "formerNames": {
+      "value": "PWHL Toronto (2023–24); named Sceptres in September 2024",
+      "quote": "known as PWHL Toronto",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Sceptres"
+    },
+    "summary": "Original PWHL franchise (2023), renamed Sceptres in 2024; topped the inaugural regular season but has not won the Walter Cup. Plays at Coca-Cola Coliseum.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/toronto",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Toronto_Sceptres",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Walter_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official PWHL team pages do not state the founding year (they call 2026-27 'season four'), so founded/former names come from en.wikipedia. Official page lists Coca-Cola Coliseum as venue of next game; also a special game at Scotiabank Arena on 17 January. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-seattle-torrent",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "Seattle Torrent",
+    "city": "Seattle",
+    "country": "United States",
+    "founded": {
+      "value": "2025 (expansion franchise; first season 2025–26)",
+      "quote": "The PWHL announced their expansion to Seattle on April 30, 2025.",
+      "url": "https://en.wikipedia.org/wiki/Seattle_Torrent"
+    },
+    "arena": {
+      "value": "Climate Pledge Arena",
+      "quote": "The Torrent are back at Climate Pledge Arena in December with our Home Opener for season four!",
+      "url": "https://www.thepwhl.com/en/teams/seattle"
+    },
+    "championships": {
+      "value": "none",
+      "quote": "Walter Cups: 0",
+      "url": "https://en.wikipedia.org/wiki/Seattle_Torrent"
+    },
+    "formerNames": {
+      "value": "PWHL Seattle (temporary name, 2025 offseason)",
+      "quote": "the team temporarily operated as PWHL Seattle during the 2025 offseason",
+      "url": "https://en.wikipedia.org/wiki/Seattle_Torrent"
+    },
+    "summary": "Expansion team announced 30 April 2025 that began play in 2025-26 at Climate Pledge Arena; no Walter Cup yet.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/seattle",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Seattle_Torrent",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "The official Seattle page says 'season four', which is the league's season count (the team joined in 2025-26). Founding and former name from en.wikipedia. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-vancouver-goldeneyes",
+    "league": "pwhl",
+    "status": "verified",
+    "name": "Vancouver Goldeneyes",
+    "city": "Vancouver",
+    "country": "Canada",
+    "founded": {
+      "value": "2025 (expansion franchise; first season 2025–26)",
+      "quote": "Founded: 2025",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Goldeneyes"
+    },
+    "arena": {
+      "value": "Pacific Coliseum",
+      "quote": "Where: Pacific Coliseum | Vancouver, BC",
+      "url": "https://www.thepwhl.com/en/teams/vancouver"
+    },
+    "championships": {
+      "value": "none",
+      "quote": "Walter Cups: 0",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Goldeneyes"
+    },
+    "formerNames": {
+      "value": "PWHL Vancouver (temporary name); Goldeneyes name revealed 6 November 2025",
+      "quote": "The new team name, the Vancouver Goldeneyes",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Goldeneyes"
+    },
+    "summary": "The PWHL's first expansion franchise (announced 23 April 2025), playing since 2025-26 at the Pacific Coliseum; no Walter Cup yet.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/vancouver",
+        "kind": "league"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Vancouver_Goldeneyes",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Founding and former name from en.wikipedia. Wikipedia facts were read through a fetch tool; infobox fragments were returned as quoted text."
+  },
+  {
+    "id": "pwhl-detroit-clutch",
+    "league": "pwhl",
+    "status": "partial",
+    "name": "Detroit Clutch",
+    "city": "Detroit",
+    "country": "United States",
+    "founded": {
+      "value": "2026 (expansion announced 6 May 2026; first season 2026–27)",
+      "quote": "today announced expansion to Detroit, Michigan, with the newest team to begin play for the 2026-27 season",
+      "url": "https://www.thepwhl.com/en/news/2026/may/06/professional-womens-hockey-league-expands-to-detroit"
+    },
+    "arena": {
+      "value": "Little Caesars Arena",
+      "quote": "debuting in the 2026–27 season at Little Caesars Arena",
+      "url": "https://www.thepwhl.com/en/teams/detroit"
+    },
+    "championships": null,
+    "formerNames": {
+      "value": "PWHL Detroit (placeholder name until November 2026)",
+      "quote": "",
+      "url": "https://www.thepwhl.com/en/news/2026/may/06/professional-womens-hockey-league-expands-to-detroit"
+    },
+    "summary": "Expansion team announced in May 2026, debuting in 2026-27 at Little Caesars Arena.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/detroit",
+        "kind": "league"
+      },
+      {
+        "url": "https://www.thepwhl.com/en/news/2026/may/06/professional-womens-hockey-league-expands-to-detroit",
+        "kind": "league"
+      },
+      {
+        "url": "https://www.scrippsnews.com/sports/pwhl-expansion-teams-get-names-detroit-clutch-san-jose-sea-lions-vegas-vanguards-hamilton-havoc",
+        "kind": "news"
+      }
+    ],
+    "notes": "Official Detroit page calls it the league's ninth franchise. Placeholder name 'PWHL Detroit' from search results summary (quote left empty). Names and logos were unveiled on 10 November 2026 (per web search results, e.g. Scripps News headline 'PWHL expansion teams get names: Detroit Clutch, San Jose Sea Lions, Vegas Vanguards, Hamilton Havoc'; that article was not opened). Championships: none possible yet, team debuts in 2026-27; no source states this explicitly, so status partial."
+  },
+  {
+    "id": "pwhl-hamilton-havoc",
+    "league": "pwhl",
+    "status": "partial",
+    "name": "Hamilton Havoc",
+    "city": "Hamilton, Ontario",
+    "country": "Canada",
+    "founded": {
+      "value": "2026 (expansion announced 13 May 2026; first season 2026–27)",
+      "quote": "The PWHL today announced expansion to Las Vegas, Nevada and Hamilton, Ontario, with the new teams set to take the ice for the 2026-27 season.",
+      "url": "https://www.thepwhl.com/en/news/2026/may/13/professional-women-s-hockey-league-expands-to-las-vegas-and-hamilton-ontario-with-2026-27-season-debut"
+    },
+    "arena": {
+      "value": "TD Coliseum",
+      "quote": "The Hamilton Havoc will take the ice at TD Coliseum for the first time during our 2026-27 season Home Opener!",
+      "url": "https://www.thepwhl.com/en/teams/hamilton"
+    },
+    "championships": null,
+    "formerNames": {
+      "value": "PWHL Hamilton (placeholder name until November 2026)",
+      "quote": "PWHL Hamilton will play out of TD Coliseum",
+      "url": "https://www.thepwhl.com/en/news/2026/may/13/professional-women-s-hockey-league-expands-to-las-vegas-and-hamilton-ontario-with-2026-27-season-debut"
+    },
+    "summary": "Expansion team announced in May 2026, debuting in 2026-27 at the TD Coliseum in Hamilton.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/hamilton",
+        "kind": "league"
+      },
+      {
+        "url": "https://www.thepwhl.com/en/news/2026/may/13/professional-women-s-hockey-league-expands-to-las-vegas-and-hamilton-ontario-with-2026-27-season-debut",
+        "kind": "league"
+      },
+      {
+        "url": "https://www.scrippsnews.com/sports/pwhl-expansion-teams-get-names-detroit-clutch-san-jose-sea-lions-vegas-vanguards-hamilton-havoc",
+        "kind": "news"
+      }
+    ],
+    "notes": "Search-result summary (not opened) says the name 'Havoc' was originally trademarked by Hamilton's AHL franchise. Names and logos were unveiled on 10 November 2026 (per web search results, e.g. Scripps News headline 'PWHL expansion teams get names: Detroit Clutch, San Jose Sea Lions, Vegas Vanguards, Hamilton Havoc'; that article was not opened). Championships: none possible yet, team debuts in 2026-27; no source states this explicitly, so status partial."
+  },
+  {
+    "id": "pwhl-vegas-vanguards",
+    "league": "pwhl",
+    "status": "partial",
+    "name": "Vegas Vanguards",
+    "city": "Las Vegas",
+    "country": "United States",
+    "founded": {
+      "value": "2026 (expansion announced 13 May 2026; first season 2026–27)",
+      "quote": "The PWHL today announced expansion to Las Vegas, Nevada and Hamilton, Ontario, with the new teams set to take the ice for the 2026-27 season.",
+      "url": "https://www.thepwhl.com/en/news/2026/may/13/professional-women-s-hockey-league-expands-to-las-vegas-and-hamilton-ontario-with-2026-27-season-debut"
+    },
+    "arena": {
+      "value": "T-Mobile Arena",
+      "quote": "PWHL Las Vegas will play its home games at T-Mobile Arena",
+      "url": "https://www.thepwhl.com/en/news/2026/may/13/professional-women-s-hockey-league-expands-to-las-vegas-and-hamilton-ontario-with-2026-27-season-debut"
+    },
+    "championships": null,
+    "formerNames": {
+      "value": "PWHL Las Vegas (placeholder name until November 2026)",
+      "quote": "PWHL Las Vegas will play its home games at T-Mobile Arena",
+      "url": "https://www.thepwhl.com/en/news/2026/may/13/professional-women-s-hockey-league-expands-to-las-vegas-and-hamilton-ontario-with-2026-27-season-debut"
+    },
+    "summary": "Expansion team announced in May 2026 that debuts in 2026-27 at T-Mobile Arena under the city tag 'Vegas'.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/vegas",
+        "kind": "league"
+      },
+      {
+        "url": "https://www.thepwhl.com/en/news/2026/may/13/professional-women-s-hockey-league-expands-to-las-vegas-and-hamilton-ontario-with-2026-27-season-debut",
+        "kind": "league"
+      },
+      {
+        "url": "https://www.scrippsnews.com/sports/pwhl-expansion-teams-get-names-detroit-clutch-san-jose-sea-lions-vegas-vanguards-hamilton-havoc",
+        "kind": "news"
+      }
+    ],
+    "notes": "Official page: 'Meet the Vegas Vanguards'. Names and logos were unveiled on 10 November 2026 (per web search results, e.g. Scripps News headline 'PWHL expansion teams get names: Detroit Clutch, San Jose Sea Lions, Vegas Vanguards, Hamilton Havoc'; that article was not opened). Championships: none possible yet, team debuts in 2026-27; no source states this explicitly, so status partial."
+  },
+  {
+    "id": "pwhl-san-jose-sea-lions",
+    "league": "pwhl",
+    "status": "partial",
+    "name": "San Jose Sea Lions",
+    "city": "San Jose",
+    "country": "United States",
+    "founded": {
+      "value": "2026 (12th franchise announced 19 May 2026; first season 2026–27)",
+      "quote": "",
+      "url": "https://www.ksl.com/article/51499676/pwhl-goes-the-way-of-san-jose-in-adding-a-fourth-expansion-team-and-growing-to-12-overall"
+    },
+    "arena": {
+      "value": "SAP Center",
+      "quote": "set to take the ice in the 2026–27 season at SAP Center",
+      "url": "https://www.thepwhl.com/en/teams/san-jose"
+    },
+    "championships": null,
+    "formerNames": null,
+    "summary": "The PWHL's twelfth team, announced in May 2026 and playing at SAP Center from 2026-27.",
+    "sources": [
+      {
+        "url": "https://www.thepwhl.com/en/teams/san-jose",
+        "kind": "league"
+      },
+      {
+        "url": "https://www.ksl.com/article/51499676/pwhl-goes-the-way-of-san-jose-in-adding-a-fourth-expansion-team-and-growing-to-12-overall",
+        "kind": "news"
+      },
+      {
+        "url": "https://www.scrippsnews.com/sports/pwhl-expansion-teams-get-names-detroit-clutch-san-jose-sea-lions-vegas-vanguards-hamilton-havoc",
+        "kind": "news"
+      }
+    ],
+    "notes": "Founding date (19 May 2026, press conference at SAP Center) is from a web search summary; the KSL article was not opened, so quote is empty. The May 13 league release still counted only 11 teams. Placeholder name 'PWHL San Jose' from search summary only. Names and logos were unveiled on 10 November 2026 (per web search results, e.g. Scripps News headline 'PWHL expansion teams get names: Detroit Clutch, San Jose Sea Lions, Vegas Vanguards, Hamilton Havoc'; that article was not opened). Championships: none possible yet, team debuts in 2026-27; no source states this explicitly, so status partial."
+  }
+]
