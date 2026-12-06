@@ -1,7 +1,10 @@
 /* Content renderer: reading typography, claims, figures, tasks. Prefix cr-. */
 .cr-blocks { font-size: 1.09rem; line-height: 1.68; }
-.cr-blocks > * { max-width: var(--measure); }
-.cr-blocks > .cr-figure, .cr-blocks > .cr-positions { max-width: min(100%, 60rem); }
+.cr-b > * { max-width: var(--measure); }
+.cr-b > .cr-figure, .cr-b > .cr-positions { max-width: min(100%, 60rem); }
+.cr-b:first-child > .cr-h { margin-top: 0; }
+.cr-b[data-reading] { position: relative; scroll-margin: 30vh 0; }
+.cr-b[data-reading]::before { content: ''; position: absolute; left: -14px; top: 4px; bottom: 4px; width: 4px; border-radius: 2px; background: var(--blue); }
 .cr-prose { margin: 0 0 1.05em; hanging-punctuation: first; hyphens: manual; }
 .cr-h { margin: 2.2em 0 .7em; font-size: clamp(1.3rem, 2vw, 1.7rem); }
 .cr-h:first-child { margin-top: 0; }

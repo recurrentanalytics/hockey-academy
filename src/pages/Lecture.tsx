@@ -1,6 +1,6 @@
 /** Lecture Hall: the open courses with their lessons, and the reader. */
-import { useEffect } from 'react';
-import { Button, Empty, LevelMeter, LinkButton, PageHeader, Tag, fmt } from '../ui/index.tsx';
+import { useEffect, useMemo } from 'react';
+import { Button, EVIDENCE_CLASS, Empty, LevelMeter, LinkButton, PageHeader, Tag, fmt } from '../ui/index.tsx';
 import { href, useRoute } from '../app/router.ts';
 import { MODE_LABEL, type Course, type Lesson, type Task } from '../content/schema.ts';
 import { PHASES } from '../content/institution.ts';
@@ -8,6 +8,8 @@ import { catalog } from '../content/render/catalog.ts';
 import { Blocks, headingId } from '../content/render/Blocks.tsx';
 import { Inline } from '../content/render/Inline.tsx';
 import { plainText } from '../content/render/inline.ts';
+import { narrationScript } from '../content/render/narration.ts';
+import { RATES, useNarration } from '../app/speech.ts';
 import type { AutoGrade } from '../content/render/grading.ts';
 import { recordRecall, useLedger } from '../learning/ledger.ts';
 import { courseStanding, markLessonCompleted, markLessonOpened, useProgress } from '../learning/progress.ts';
@@ -91,6 +93,15 @@ function Reader({ lesson: l }: { lesson: Lesson }) {
 
   useEffect(() => { void markLessonOpened(l.id); window.scrollTo(0, 0); }, [l.id]);
 
+  const script = useMemo(() => narrationScript(l.blocks, {
+    taskPrompt: (id) => cat.task(id)?.prompt,
+    classWord: (k) => EVIDENCE_CLASS[k as keyof typeof EVIDENCE_CLASS]?.word ?? k,
+  }), [l, cat]);
+  const voice = useNarration(script);
+  useEffect(() => {
+    if (voice.block >= 0) document.getElementById(`cr-b-${voice.block}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, [voice.block]);
+
   const onRecall = (t: Task, g: AutoGrade) => {
     void recordRecall(t.id, t.concepts, g.correct, t.format, { courseId: l.courseId, note: `Lesson ${l.id}` });
     const cur = records().get<ReviewState>('reviews', t.id);
@@ -108,7 +119,8 @@ function Reader({ lesson: l }: { lesson: Lesson }) {
         <div className="kicker"><a href={href('lecture', { course: l.courseId })}>{c ? `${c.code} · ${c.title}` : l.courseId}</a> · {MODE_LABEL[l.mode]} {i + 1} of {siblings.length}</div>
         <h1>{l.title}</h1>
         <p className="st-summary"><Inline text={l.summary} /></p>
-        <div className="row small muted"><Tag>{MODE_LABEL[l.mode]}</Tag><span className="mono">{l.minutes} min</span>{recall.length ? <span className="mono">{recall.length} recall items</span> : null}</div>
+        <div className="row small muted"><Tag>{MODE_LABEL[l.mode]}</Tag><span className="mono">{l.minutes} min</span>{recall.length ? <span className="mono">{recall.length} recall items</span> : null}
+          {voice.supported && voice.status === 'idle' ? <Button variant="ghost" onClick={() => voice.play(0)} aria-label="Read this lesson aloud">▶ Listen</Button> : null}</div>
         <ul className="st-concepts" aria-label="Concepts taught">
           {l.concepts.map((id) => {
             const k = cat.concept(id), cp = competencyFor(id, ledger);
@@ -117,7 +129,7 @@ function Reader({ lesson: l }: { lesson: Lesson }) {
         </ul>
       </header>
       <div className="st-reader-body">
-        <Blocks blocks={l.blocks} ctx={{ onRecall, recallNote }} />
+        <Blocks blocks={l.blocks} ctx={{ onRecall, recallNote }} reading={voice.block} />
         {heads.length > 2 ? (
           <nav className="st-toc" aria-label="In this lesson">
             <span className="kicker">In this lesson</span>
@@ -125,6 +137,20 @@ function Reader({ lesson: l }: { lesson: Lesson }) {
           </nav>
         ) : null}
       </div>
+      {voice.supported && voice.status !== 'idle' ? (
+        <div className="st-listen" role="region" aria-label="Reading aloud">
+          <span className="mono small">{voice.status === 'waiting' ? 'Your turn — then ▶' : voice.status === 'paused' ? 'Paused' : 'Reading'} · {voice.index + 1}/{voice.total}</span>
+          <div className="st-listen-ctl">
+            <button type="button" onClick={() => voice.skip(-1)} aria-label="Previous section">⏮</button>
+            {voice.status === 'playing'
+              ? <button type="button" onClick={voice.pause} aria-label="Pause">⏸</button>
+              : <button type="button" onClick={voice.resume} aria-label={voice.status === 'waiting' ? 'Continue' : 'Resume'}>▶</button>}
+            <button type="button" onClick={() => voice.skip(1)} aria-label="Next section">⏭</button>
+            <button type="button" onClick={() => voice.setRate(RATES[(RATES.indexOf(voice.rate as typeof RATES[number]) + 1) % RATES.length])} aria-label="Reading speed">{voice.rate}×</button>
+            <button type="button" onClick={voice.stop} aria-label="Stop reading">✕</button>
+          </div>
+        </div>
+      ) : null}
       <footer className="st-reader-foot rule-top">
         <div className="spread">
           <div>

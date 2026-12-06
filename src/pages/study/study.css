@@ -56,3 +56,10 @@
   body:has(.st-transcript) .shell { display: block; }
   .st-transcript { padding: 0; max-width: none; } .st-transcript .tbl-wrap { overflow: visible; } .st-transcript tr { break-inside: avoid; }
 }
+
+/* Reading aloud: a bar at the foot of the screen while the lesson is read. */
+.st-listen { position: sticky; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  margin: 18px auto 0; padding: 8px 10px 8px 14px; max-width: 40rem; background: var(--plane); border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: 0 6px 24px rgb(0 0 0 / .18); }
+.st-listen-ctl { display: flex; gap: 4px; }
+.st-listen-ctl button { min-width: 42px; min-height: 42px; border: 1px solid var(--line); border-radius: 8px; background: var(--plane-2); color: var(--ink); font: inherit; font-size: 1rem; cursor: pointer; }
+.st-listen-ctl button:hover { border-color: var(--blue); }

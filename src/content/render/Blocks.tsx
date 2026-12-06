@@ -99,6 +99,15 @@ export function BlockView({ block: b, index, ctx }: { block: Block; index: numbe
   }
 }
 
-export function Blocks({ blocks, ctx = {} }: { blocks: Block[]; ctx?: BlockContext }) {
-  return <div className="cr-blocks">{blocks.map((b, i) => <BlockView key={i} block={b} index={i} ctx={ctx} />)}</div>;
+/** `reading`: index of the block being read aloud, highlighted and kept in view. */
+export function Blocks({ blocks, ctx = {}, reading = -1 }: { blocks: Block[]; ctx?: BlockContext; reading?: number }) {
+  return (
+    <div className="cr-blocks">
+      {blocks.map((b, i) => (
+        <div key={i} className="cr-b" id={`cr-b-${i}`} data-type={b.type} data-reading={i === reading || undefined}>
+          <BlockView block={b} index={i} ctx={ctx} />
+        </div>
+      ))}
+    </div>
+  );
 }
