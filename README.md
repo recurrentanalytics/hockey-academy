@@ -29,7 +29,7 @@ Then open http://localhost:4780. `npm start` builds the site and starts the loca
 document, in `data/` — readable, diffable, yours. The folder is ignored by git. Set `ACADEMY_DATA=/some/folder` to keep it
 elsewhere. *Records & Settings* in the app exports and imports the whole archive as one file.
 
-## Project status — Milestone 1, “Foundation Term”
+## Project status — Milestone 2 in progress (Milestone 1, “Foundation Term”, complete)
 
 Open means usable end to end. In preparation means announced with a description and outcomes, and nothing else.
 
@@ -73,8 +73,8 @@ each with a German equivalent — 98 established terms and 47 renderings of the 
 ### Not yet there
 
 - AI Faculty: the Examiner works by copy-and-paste (the Academy writes the prompt and reads the graded reply back); nothing is
-  sent anywhere by the application. A grade that arrives this way is filed and shown as “Examiner, pasted reply”. A live
-  connection waits for a founder decision.
+  sent anywhere by the application. A grade that arrives this way is filed and shown as “Examiner, pasted reply”. There is
+  no live connection, by decision 1.
 - Competency levels 4 and 5 require an Examiner’s grade, so they cannot be reached by self-assessment (by design).
 - Real game data is never bundled (decision 4). The Workbench reads files the student downloads: any shot CSV with a column
   mapping, and the Stathletes Big Data Cup event files of 2021, 2024 and the 2022 Olympic file (the 2025/26 releases use
@@ -82,8 +82,14 @@ each with a German equivalent — 98 established terms and 47 renderings of the 
   Data User Agreement. Rebound and rush flags are not in those files.
 - Skaters move on smooth curves through the keyframes (stopping only where the drawing makes them stand or turn back).
   The curves are interpolation, not a model of skating: no acceleration limits, no edges, no crossovers.
-- German glossary equivalents exist only where an established term was verified.
 - Women’s and para ice hockey are in the catalogue but have no open course yet.
+
+### Founder decisions
+
+1. No AI backend. The null adapter and the copy-and-paste Examiner stay.
+2. A private repository is approved; nothing is pushed until the founder says so.
+3. The Academy is written in English, with German equivalents in the Atlas and the glossary.
+4. Real data sets (Big Data Cup, SportsDataverse) are downloaded by the student and never bundled.
 
 ## How knowledge is handled
 
