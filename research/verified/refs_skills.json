@@ -1,0 +1,895 @@
+[
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "13",
+    "issue": "4",
+    "pages": "341-350",
+    "doi": "10.1080/14763141.2014.981852",
+    "url": "https://doi.org/10.1080/14763141.2014.981852",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "force applied by outside vs inside skate during a 90° change of direction",
+        "value": "outside skate 50-70 %BW; inside skate 12-24 %BW (p < 0.05)",
+        "population": "players with competitive ice hockey experience, rapid lateral (90°) left/right change-of-direction",
+        "sample": "n = 8",
+        "quote": "Significantly greater forces were applied by the outside skate (50-70% body weight, %BW) in comparison to the inside skate (12-24%BW, p < 0.05)."
+      },
+      {
+        "quantity": "effect of skate model and turn direction",
+        "value": "no main effect; trend for left-turn dominance",
+        "population": "same",
+        "sample": "n = 8",
+        "quote": "Skate model and turn direction had no main effect"
+      }
+    ],
+    "correctionNote": "",
+    "id": "fortier-2014-change-of-direction-skate-forces",
+    "authors": [
+      "Fortier, A.",
+      "Turcotte, R. A.",
+      "Pearsall, D. J."
+    ],
+    "year": 2014,
+    "title": "Skating mechanics of change-of-direction manoeuvres in ice hockey players",
+    "venue": "Sports Biomechanics",
+    "finding": "Eight players with competitive experience performed rapid 90° lateral left and right change-of-direction manoeuvres in two skate models of differing ankle mobility; strain-gauge force transducers on the blade holders measured the forces. The outside skate applied far more force than the inside skate; skate model and turn direction had no main effect, with a trend for left-turn dominance.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25419626%20AND%20SRC:MED&resultType=core&format=json",
+      "https://api.crossref.org/works/10.1080/14763141.2014.981852"
+    ],
+    "topics": [
+      "skating",
+      "turns",
+      "change-of-direction",
+      "edges",
+      "kinetics",
+      "skate-design"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 25419626). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "8",
+    "issue": "2",
+    "pages": "91-97",
+    "doi": "10.1007/BF02844007",
+    "url": "https://doi.org/10.1007/BF02844007",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "blade hollows tested",
+        "value": "0.25 in (6.35 mm), 0.50 in (12.7 mm), 0.75 in (19.05 mm)",
+        "population": "varsity female hockey players, treadmill skating",
+        "sample": "n = 10 (age 21.7 years)",
+        "quote": "performed skating tests at three blade hollows [0.25 in (6.35 mm), 0.50 in (12.7 mm), and 0.75 in (19.05 mm)]"
+      },
+      {
+        "quantity": "effect of hollow on VE, VO2, HR, RPE at submaximal speeds",
+        "value": "no significant difference",
+        "population": "same; treadmill at 12, 14 and 16 km/h",
+        "sample": "n = 10",
+        "quote": "skate blade hollow has no significant effect onVE, VO2, HR or RPE"
+      }
+    ],
+    "correctionNote": "The abstract writes \"No significant differences (p < 0.05)\" — the threshold sign is as printed. Springer article page is behind a bot challenge; abstract read in Springer citation export (RIS AB field).",
+    "id": "morrison-2005-blade-hollow-oxygen-consumption",
+    "authors": [
+      "Morrison, P.",
+      "Pearsall, D. J.",
+      "Turcotte, R. A.",
+      "Lockwood, K.",
+      "Montgomery, D. L."
+    ],
+    "year": 2005,
+    "title": "Skate blade hollow and oxygen consumption during forward skating",
+    "venue": "Sports Engineering",
+    "finding": "Ten varsity female players skated on a treadmill at 12, 14 and 16 km/h with three blade hollows (0.25, 0.50 and 0.75 in). Ventilation, oxygen consumption, heart rate and perceived exertion did not differ significantly across the hollows. The study concerns treadmill economy, not edge grip, turning or stopping.",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/BF02844007?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/bf02844007"
+    ],
+    "topics": [
+      "skate-blade",
+      "radius-of-hollow",
+      "skating-economy",
+      "equipment"
+    ],
+    "accessNote": "Abstract read via Springer citation export (RIS). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "31",
+    "issue": "6",
+    "pages": "e447-e452",
+    "doi": "10.1097/JSM.0000000000000816",
+    "url": "https://doi.org/10.1097/JSM.0000000000000816",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "interrater / intrarater reliability (ICC) of SBESS",
+        "value": "interrater ICC > 0.82; intrarater ICC > 0.86",
+        "population": "university hockey players on skates, off-ice rubber surface",
+        "sample": "n = 80",
+        "quote": "The intraclass correlation coefficient (ICC) for interrater reliability was above 0.82, and the intrarater reliability ICC was above 0.86 for all SBESS scores."
+      },
+      {
+        "quantity": "median SBESS error score",
+        "value": "2 and 3 (control, two attempts at rest); 2 at rest and 2 after exertion (experimental)",
+        "population": "same",
+        "sample": "n = 80",
+        "quote": "The control group's median SBESS scores were 2 and 3 on the first and second attempts at rest, respectively."
+      }
+    ],
+    "correctionNote": "",
+    "id": "robert-2021-in-skates-balance-error-scoring",
+    "authors": [
+      "Robert, A.",
+      "Moroz, M.",
+      "Correa, J. A.",
+      "Var, D.",
+      "Delaney, J. S."
+    ],
+    "year": 2021,
+    "title": "A New In-Skates Balance Error Scoring System for Ice Hockey Players",
+    "venue": "Clinical Journal of Sport Medicine",
+    "finding": "Eighty university players were tested on a skates balance error scoring system (SBESS): stances held for 20 s each on skates in full equipment on a hard rubber surface, scored from video by three reviewers. Median error scores were 2-3, no fatigue effect and no falls; reliability was high, the tandem stance was the most variable, and the SBESS did not agree with the modified BESS. It is a clinical (concussion sideline) balance test, not an on-ice skating balance measure.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31842050%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "balance",
+      "skates",
+      "assessment",
+      "concussion"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 31842050). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "18",
+    "issue": "4",
+    "pages": "680-694",
+    "doi": "",
+    "url": "https://europepmc.org/articles/PMC6873137",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "improvement in weave agility test",
+        "value": "Ice1 2.9 ± 2.8% (likely); Ice2 3.1 ± 2.5% (possible)",
+        "population": "adolescent U16 ice hockey players",
+        "sample": "n = 14 (7 per group)",
+        "quote": "weave agility (Ice1, 2.9±2.8% likely improvement; Ice2, 3.1±2.5% possible improvement)"
+      },
+      {
+        "quantity": "improvement in reactive agility test",
+        "value": "Ice1 3.1 ± 2.5% (likely); Ice2 1.7 ± 2.1% (possible)",
+        "population": "same",
+        "sample": "n = 14",
+        "quote": "reactive agility tests (Ice1, 3.1 ±2.5% likely improvement; Ice2, 1.7±2.1% possible improvement)"
+      }
+    ],
+    "correctionNote": "No DOI found in Europe PMC (PMID 31827353, PMCID PMC6873137). Results use magnitude-based decisions, a contested inference method.",
+    "id": "novak-2019-off-ice-agility-transfer",
+    "authors": [
+      "Novák, D.",
+      "Lipinska, P.",
+      "Roczniok, R.",
+      "Spieszny, M.",
+      "Stastny, P."
+    ],
+    "year": 2019,
+    "title": "Off-Ice Agility Provide Motor Transfer to On-Ice Skating Performance and Agility in Adolescent Ice Hockey Players",
+    "venue": "Journal of Sports Science and Medicine",
+    "finding": "Fourteen U16 players did 4 weeks of on-ice and 4 weeks of off-ice agility training in a crossover design, tested on straight sprints, the S corner test, a test with break, weave agility with puck and a reactive agility test. Both orders improved weave and reactive agility, with on-ice training first giving the more likely positive change; the authors conclude on-ice training is more effective but off-ice agility transfers.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31827353%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "agility",
+      "turns",
+      "on-ice-testing",
+      "training"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 31827353); open full text exists at PMC but was not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "12",
+    "issue": "",
+    "pages": "e18092",
+    "doi": "10.7717/peerj.18092",
+    "url": "https://doi.org/10.7717/peerj.18092",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "YBT anterior reach asymmetry vs 5-m backward skating",
+        "value": "rho = 0.32, p = 0.013",
+        "population": "young elite male ice hockey players, 14-18 years",
+        "sample": "n = 60",
+        "quote": "backward skating (rho = 0.32, p = 0.013)"
+      },
+      {
+        "quantity": "direction of YBT reach vs skating",
+        "value": "greater normalized reach distance corresponds to faster forward and backward skating and agility",
+        "population": "same",
+        "sample": "n = 60",
+        "quote": "indicating that greater reach distance corresponds to faster skating"
+      }
+    ],
+    "correctionNote": "",
+    "id": "grabara-2024-balance-mobility-ice-speed-agility",
+    "authors": [
+      "Grabara, M.",
+      "Bieniec, A."
+    ],
+    "year": 2024,
+    "title": "The relationship between functional movement patterns, dynamic balance and ice speed and agility in young elite male ice hockey players",
+    "venue": "PeerJ",
+    "finding": "Sixty elite male players aged 14-18 were tested with the FMS, the Y-Balance test (lower quarter) and on-ice forward/backward sprints and an agility test. Greater normalized reach distances related to faster forward and backward skating and agility, and larger left-right reach asymmetries to slower times; correlations were weak to moderate (rho/r about 0.26-0.39).",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39403194%20AND%20SRC:MED&resultType=core&format=json",
+      "https://api.crossref.org/works/10.7717/peerj.18092"
+    ],
+    "topics": [
+      "balance",
+      "backward-skating",
+      "agility",
+      "screening"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 39403194). Open-access full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "6",
+    "issue": "3",
+    "pages": "RISM.000636 (printed page numbers 505-508 seen in the PDF; first page unnumbered)",
+    "doi": "10.31031/RISM.2020.06.000636",
+    "url": "https://doi.org/10.31031/RISM.2020.06.000636",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "measured": [
+      {
+        "quantity": "skating velocity, forward vs backward (C-cut)",
+        "value": "forward 10.1 ± 1.9 m/s; backward 8.2 ± 0.2 m/s (as printed)",
+        "population": "male collegiate ice hockey players, maximal skating goal line to goal line",
+        "sample": "n = 7",
+        "quote": "forward skating (10.1 ± 1.9m/s) has a higher skating velocity than backward skating (8.2 ± 0.2m/s)"
+      },
+      {
+        "quantity": "joint angles at propulsion, backward C-cut",
+        "value": "hip 113.3 ± 10.8°, knee 123.8 ± 3.0°, ankle 75.4 ± 11.6°, trunk 49.6 ± 8.8°",
+        "population": "same",
+        "sample": "n = 7",
+        "quote": "During the propulsion phase of the backward skating, the hip, knee, and ankle joints were 113.3 ± 10.8°, 123.8 ± 3.0°,75.4 ± 11.6°, respectively"
+      },
+      {
+        "quantity": "sample",
+        "value": "seven male collegiate players, four trials each direction",
+        "population": "same",
+        "sample": "n = 7",
+        "quote": "Seven male collegiate ice hockey players participated in the study"
+      }
+    ],
+    "correctionNote": "Weak venue: an open-access title of Crimson Publishers, not a core sports-science journal. The printed mean forward speed of 10.1 m/s (about 36 km/h) is unusually high for a whole-length sprint and its SD differs much from the backward SD; treat these speeds with caution. The paper also cites an earlier study giving backward 6.57 m/s vs forward 8.03 m/s (not recorded here).",
+    "id": "wu-2020-forward-backward-skating-kinematics",
+    "authors": [
+      "Wu, Tom",
+      "Pearsall, David",
+      "Russell, Pamela J.",
+      "Imanaka, Yuko"
+    ],
+    "year": 2020,
+    "title": "The Examination of Ice Hockey Forward and Backward Skating Mechanics",
+    "venue": "Research & Investigations in Sports Medicine (Crimson Publishers)",
+    "finding": "Seven male collegiate players skated forward and backward (C-cut) at maximal intensity; 2D video kinematics at weight acceptance and propulsion. Joint angles did not differ at weight acceptance; at propulsion forward skating showed greater hip, knee and ankle extension and more forward trunk lean, and hip angular velocity differed in both phases. In backward C-cuts the foot stays on the ice, so the leg is not fully extended at push-off.",
+    "verifiedVia": [
+      "https://crimsonpublishers.com/rism/pdf/RISM.000636.pdf",
+      "https://api.crossref.org/works/10.31031/rism.2020.06.000636"
+    ],
+    "topics": [
+      "backward-skating",
+      "kinematics",
+      "body-position",
+      "c-cut"
+    ],
+    "accessNote": "Full text (PDF, CC BY 4.0) read."
+  },
+  {
+    "status": "verified",
+    "type": "conference-paper",
+    "volume": "",
+    "issue": "",
+    "pages": "78-81",
+    "doi": "",
+    "url": "https://ojs.ub.uni-konstanz.de/cpa/article/view/3780",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "measured": [
+      {
+        "quantity": "ankle dorsiflexion during forward stride",
+        "value": "7.1° at start of single support; maximum 11.8° at about 31% of stride; 1.9° after push-off",
+        "population": "varsity ice hockey players, forward skating",
+        "sample": "n = 3",
+        "quote": "the right skate increased dorsiflexion reaching a cycle maximum of 11.8°"
+      },
+      {
+        "quantity": "maximum eversion before push-off",
+        "value": "7.1°",
+        "population": "same",
+        "sample": "n = 3",
+        "quote": "the foot reached maximum eversion at 7.1 °"
+      }
+    ],
+    "correctionNote": "The abstract says \"three elite\" players, the methods \"three varsity level\" players. The protocol says each trial ended with a \"crossover stop\", while the table and methods text speak of a \"parallel stop\"; the stop values in Table 1 are not recorded here because the extracted table layout is ambiguous. Pages 78-81 are the page numbers printed in the PDF.",
+    "id": "pearsall-2001-foot-ankle-kinematics-isbs",
+    "authors": [
+      "Pearsall, D.",
+      "Turcotte, R.",
+      "Lefebvre, R.",
+      "Bateni, H.",
+      "Nicolaou, M.",
+      "Montgomery, D.",
+      "Chang, R."
+    ],
+    "year": 2001,
+    "title": "Kinematics of the foot and ankle in forward ice hockey skating",
+    "venue": "ISBS Conference Proceedings / Biomechanics Symposia 2001, University of San Francisco",
+    "finding": "Three varsity players wore twin-axis electrogoniometers at the rear foot inside the skate during a start, forward skating and a stop. In the forward stride the skate stayed dorsiflexed relative to neutral, peaking at push-off, and the foot reached maximum eversion before push-off. A table also gives ranges of motion for the stop (inside and outside edge skate). A small pilot (n = 3) showing the method.",
+    "verifiedVia": [
+      "https://ojs.ub.uni-konstanz.de/cpa/article/view/3780",
+      "https://ojs.ub.uni-konstanz.de/cpa/article/download/3780/3500"
+    ],
+    "topics": [
+      "skating",
+      "stopping",
+      "edges",
+      "ankle",
+      "kinematics"
+    ],
+    "accessNote": "Full text (4-page PDF) read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "25",
+    "issue": "5",
+    "pages": "659-672",
+    "doi": "10.1080/14763141.2025.2569580",
+    "url": "https://doi.org/10.1080/14763141.2025.2569580",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "classification accuracy of skating tasks",
+        "value": "86.5% to 98.9% (mean, across models)",
+        "population": "ice hockey players (sample size not stated in abstract)",
+        "sample": "not stated in abstract",
+        "quote": "mean accuracy scores ranging from 86.5% to 98.9%"
+      }
+    ],
+    "correctionNote": "",
+    "id": "jlassi-2026-ml-skating-task-classification",
+    "authors": [
+      "Jlassi, O.",
+      "Wilkie, E. W. C.",
+      "Kelly, M.",
+      "Renaud, P. J.",
+      "Pearsall, D. J.",
+      "Robbins, S. M.",
+      "Dixon, P. C."
+    ],
+    "year": 2026,
+    "title": "Machine learning-based classification of ice hockey skating tasks using kinematic data",
+    "venue": "Sports Biomechanics",
+    "finding": "Segment centre-of-mass accelerations from motion capture were used to classify four skating tasks (forward start, forward strides, stop & go, skating into a wrist shot) with XGBoost, SVM and random forest models; mean accuracy ranged from 86.5% to 98.9%, best from the pelvis segment. Relevant to stops only as a recognisable task; it gives no stopping forces.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41065041%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "skating",
+      "stopping",
+      "machine-learning",
+      "kinematics"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 41065041). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "70",
+    "issue": "",
+    "pages": "12-18",
+    "doi": "10.1016/j.coldregions.2011.08.009",
+    "url": "https://doi.org/10.1016/j.coldregions.2011.08.009",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "measured": [],
+    "correctionNote": "",
+    "id": "federolf-2012-flared-blade-skating-performance",
+    "authors": [
+      "Federolf, Peter",
+      "Nigg, Benno"
+    ],
+    "year": 2012,
+    "title": "Skating performance in ice hockey when using a flared skate blade design",
+    "venue": "Cold Regions Science and Technology",
+    "finding": "Bibliographic data only (Crossref: volume 70, pages 12-18, print issue January 2012; online 2011). The abstract could not be read (not in Crossref, OpenAlex, Semantic Scholar or the Elsevier API response; ScienceDirect answered 403). No result is recorded.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1016/j.coldregions.2011.08.009",
+      "https://api.elsevier.com/content/article/PII:S0165232X11001649?httpAccept=text/xml"
+    ],
+    "topics": [
+      "skate-blade",
+      "blade-profile",
+      "agility"
+    ],
+    "accessNote": "Companion to federolf-2008-ice-friction-flared-blades already in the Library."
+  },
+  {
+    "id": "notfound-crossover-tight-turn-kinematics",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "Peer-reviewed kinematic/kinetic study of ice hockey crossovers or tight turns",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Searched Europe PMC (title/abstract: crossover, tight turn, turning, cornering with hockey/skating), Crossref (ice hockey crossover skating kinematics; tight turn ISBS) and a web search for ISBS proceedings. No peer-reviewed study of forward crossover or tight-turn mechanics was found; the closest is fortier-2014-change-of-direction-skate-forces (90° change of direction).",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "https://api.crossref.org/works"
+    ],
+    "topics": [
+      "crossover",
+      "turns"
+    ]
+  },
+  {
+    "id": "notfound-hockey-stop-forces-pivot-transitions",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "Peer-reviewed study of hockey-stop forces or forward-to-backward pivot transitions",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Searched Europe PMC and Crossref for hockey stop/stopping forces and forward-backward transitions/pivots. Found only pearsall-2001-foot-ankle-kinematics-isbs (ankle range of motion during a stop, n = 3) and jlassi-2026 (stop & go as a classified task). No study giving braking forces of a hockey stop or mechanics of pivots was read. Naud & Holt (1979, 1980), cited in the ISBS paper on stop-reverse-start skills, were not looked up.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "https://api.crossref.org/works"
+    ],
+    "topics": [
+      "stopping",
+      "transitions",
+      "pivots"
+    ]
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "9",
+    "issue": "4",
+    "pages": "191-200",
+    "doi": "10.1007/BF02866057",
+    "url": "https://doi.org/10.1007/BF02866057",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "effect of shaft stiffness on puck speed",
+        "value": "influence in wrist shots, not in slap shots",
+        "population": "elite male hockey players, stationary shots in laboratory",
+        "sample": "n = 5 players, 8 sticks",
+        "quote": "shaft stiffness has an influence on puck speed in wrist but not slap shots"
+      },
+      {
+        "quantity": "energy storage by stick type",
+        "value": "flexible sticks stored the most energy",
+        "population": "same",
+        "sample": "n = 5",
+        "quote": "In general, flexible sticks were found to store the most energy."
+      }
+    ],
+    "correctionNote": "Springer page behind bot challenge; abstract read in Springer citation export (RIS AB field).",
+    "id": "worobets-2006-shaft-stiffness-puck-speed",
+    "authors": [
+      "Worobets, J. T.",
+      "Fairbairn, J. C.",
+      "Stefanyshyn, D. J."
+    ],
+    "year": 2006,
+    "title": "The influence of shaft stiffness on potential energy and puck speed during wrist and slap shots in ice hockey",
+    "venue": "Sports Engineering",
+    "finding": "Thirty pro-model composite sticks were bend-tested; eight spanning the stiffness range were used by five elite male players for stationary wrist and slap shots, with high-speed cameras for shaft deformation and puck speed. Shaft stiffness influenced puck speed in wrist but not slap shots; flexible sticks generally stored the most energy, but how the player loads the stick mattered as much as the construction.",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/BF02866057?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/bf02866057"
+    ],
+    "topics": [
+      "shooting",
+      "stick-flex",
+      "wrist-shot",
+      "slap-shot",
+      "puck-speed"
+    ],
+    "accessNote": "Abstract read via Springer citation export (RIS). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "14",
+    "issue": "2",
+    "pages": "57-65",
+    "doi": "10.1007/s12283-011-0072-5",
+    "url": "https://doi.org/10.1007/s12283-011-0072-5",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "shaft strain comparisons",
+        "value": "SS > WS; high calibre > low calibre; flex77 > flex102 (no magnitudes in abstract)",
+        "population": "adult male players, synthetic ice",
+        "sample": "n = 17",
+        "quote": "clearly distinguish between shot types (strains SS > WS), player calibre (strains HC > LC) and stick models (strain flex77 > flex102)"
+      }
+    ],
+    "correctionNote": "Crossref/OpenAlex list issue \"2-4\"; Springer export gives issue 2. Abstract read in Springer citation export.",
+    "id": "hannon-2011-stick-dynamic-strain-profile",
+    "authors": [
+      "Hannon, A.",
+      "Michaud-Paquette, Y.",
+      "Pearsall, D. J.",
+      "Turcotte, R. A."
+    ],
+    "year": 2011,
+    "title": "Dynamic strain profile of the ice hockey stick: comparisons of player calibre and stick shaft stiffness",
+    "venue": "Sports Engineering",
+    "finding": "Seventeen adult males (high and low calibre) shot slap and wrist shots on synthetic ice with two stick stiffnesses; five strain-gauge pairs along the shaft were sampled at 10 kHz. Strains were larger for slap than wrist shots, for high than low calibre players and for the flex 77 than the flex 102 stick.",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/s12283-011-0072-5?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/s12283-011-0072-5"
+    ],
+    "topics": [
+      "shooting",
+      "stick-flex",
+      "stick-bending",
+      "player-calibre"
+    ],
+    "accessNote": "Abstract read via Springer citation export (RIS). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "10",
+    "issue": "2",
+    "pages": "87-100",
+    "doi": "10.1007/BF02844206",
+    "url": "https://doi.org/10.1007/BF02844206",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "sample",
+        "value": "8 elite, 7 recreational",
+        "population": "ice hockey players, stationary slap shot",
+        "sample": "n = 15",
+        "quote": "A total of 15 subjects participated; eight were classified as elite and the remaining seven were recreational."
+      },
+      {
+        "quantity": "rocker phase",
+        "value": "unique rocker phase identified in both groups",
+        "population": "same",
+        "sample": "n = 15",
+        "quote": "These analyses identified a unique ‘rocker’ phase within the execution of the slap shot in both groups."
+      }
+    ],
+    "correctionNote": "Springer page behind bot challenge; abstract read in Springer citation export.",
+    "id": "lomond-2007-blade-contact-slap-shot",
+    "authors": [
+      "Lomond, K. V.",
+      "Turcotte, R. A.",
+      "Pearsall, D. J."
+    ],
+    "year": 2007,
+    "title": "Three-dimensional analysis of blade contact in an ice hockey slap shot, in relation to player skill",
+    "venue": "Sports Engineering",
+    "finding": "Fifteen players (8 elite, 7 recreational) took stationary slap shots; 1000 Hz video tracked the lower shaft and blade, force plates timed stick-ground contact and an accelerometer in the puck timed blade-puck contact. Elite shooters altered phase timing, displacement and blade orientation to achieve faster shots, and a distinct \"rocker\" phase was found in both groups.",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/BF02844206?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/bf02844206"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "blade-puck-contact",
+      "player-calibre"
+    ],
+    "accessNote": "Abstract read via Springer citation export (RIS). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "11",
+    "issue": "3",
+    "pages": "103-107",
+    "doi": "10.1007/s12283-009-0015-6",
+    "url": "https://doi.org/10.1007/s12283-009-0015-6",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "puck velocity change with less stiff stick and lighter puck",
+        "value": "+4.1% (p = 0.037)",
+        "population": "female ice hockey players, standing slap shots",
+        "sample": "not stated in abstract",
+        "quote": "There was a significant increase in puck velocity (4.1%, p = 0.037) when stick stiffness and puck weight were reduced."
+      },
+      {
+        "quantity": "benefit vs player puck velocity",
+        "value": "r = 0.648, p = 0.043",
+        "population": "same",
+        "sample": "not stated in abstract",
+        "quote": "participants with higher puck velocities benefitted the most when the stick flexibility and puck weight were reduced (r = 0.648, p = 0.043)"
+      }
+    ],
+    "correctionNote": "Sample size not given in the abstract. Abstract read in Springer citation export.",
+    "id": "gilenstam-2009-stick-stiffness-puck-weight-women",
+    "authors": [
+      "Gilenstam, Kajsa",
+      "Henriksson-Larsén, Karin",
+      "Thorsen, Kim"
+    ],
+    "year": 2009,
+    "title": "Influence of stick stiffness and puck weight on puck velocity during slap shots in women’s ice hockey",
+    "venue": "Sports Engineering",
+    "finding": "Female players took standing slap shots; reducing stick stiffness together with puck weight increased puck velocity by 4.1%, and players with higher puck velocities benefited most. Stick stiffness and puck weight were changed together, so their separate effects are not isolated in the abstract.",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/s12283-009-0015-6?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/s12283-009-0015-6"
+    ],
+    "topics": [
+      "shooting",
+      "stick-flex",
+      "slap-shot",
+      "women"
+    ],
+    "accessNote": "Abstract read via Springer citation export (RIS). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "20",
+    "issue": "4",
+    "pages": "245-254",
+    "doi": "10.1007/s12283-017-0232-3",
+    "url": "https://doi.org/10.1007/s12283-017-0232-3",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "slap shot: puck speed vs stick stiffness",
+        "value": "decreased as stiffness increased",
+        "population": "amateur players plus simulation",
+        "sample": "n = 6",
+        "quote": "puck speed decreased as stick stiffness increased"
+      },
+      {
+        "quantity": "wrist shot: puck speed vs stick stiffness",
+        "value": "increased as stiffness increased",
+        "population": "same",
+        "sample": "n = 6",
+        "quote": "For shots involving low stick loading, as occurs with a wrist shot, puck speed increased as stick stiffness increased."
+      },
+      {
+        "quantity": "optimal loading distance (simulation)",
+        "value": "24 cm",
+        "population": "finite element simulation of slap shot",
+        "sample": "model",
+        "quote": "to find an optimal loading distance (distance that the stick contacts the ice prior to the puck) to be 24 cm"
+      }
+    ],
+    "correctionNote": "Disagrees in direction with worobets-2006 (stiffness mattered for wrist shots, flexible sticks stored most energy; no slap-shot effect). Abstract read in Springer citation export.",
+    "id": "kays-2017-stick-stiffness-performance",
+    "authors": [
+      "Kays, Brendan T.",
+      "Smith, Lloyd V."
+    ],
+    "year": 2017,
+    "title": "Effect of ice hockey stick stiffness on performance",
+    "venue": "Sports Engineering",
+    "finding": "Six amateur players, quasi-static stiffness tests, video motion analysis and finite-element simulation. The effect of stiffness depended on shot type: with large stick loading (slap shot) puck speed fell as stiffness rose, with low loading (wrist shot) puck speed rose with stiffness. Simulation gave an optimal loading distance (stick-ice contact before the puck) of 24 cm.",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/s12283-017-0232-3?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/s12283-017-0232-3"
+    ],
+    "topics": [
+      "shooting",
+      "stick-flex",
+      "slap-shot",
+      "wrist-shot",
+      "simulation"
+    ],
+    "accessNote": "Abstract read via Springer citation export (RIS). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "39",
+    "issue": "9",
+    "pages": "1001-1009",
+    "doi": "10.1080/02640414.2020.1853336",
+    "url": "https://doi.org/10.1080/02640414.2020.1853336",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "peak trunk rotation away from net vs puck/blade speed",
+        "value": "positive relation, p < 0.05, skating and stationary",
+        "population": "elite and recreational players, on-ice wrist shots",
+        "sample": "n = 20 (10 elite, 10 recreational)",
+        "quote": "Greater peak trunk rotation away from the net was related (p < 0.05) to faster puck and blade speeds for skating and stationary wrist shots."
+      },
+      {
+        "quantity": "trunk rotation ROM vs speed",
+        "value": "related (p = 0.01) for skating wrist shots only",
+        "population": "same",
+        "sample": "n = 20",
+        "quote": "Greater trunk rotation ROM was related (p = 0.01) to faster puck and blade speeds for the skating wrist shots only."
+      }
+    ],
+    "correctionNote": "",
+    "id": "robbins-2021-trunk-rotation-wrist-shot-speed",
+    "authors": [
+      "Robbins, S. M.",
+      "Renaud, P. J.",
+      "MacInnis, N.",
+      "Pearsall, D. J."
+    ],
+    "year": 2021,
+    "title": "The relationship between trunk rotation and shot speed when performing ice hockey wrist shots",
+    "venue": "Journal of Sports Sciences",
+    "finding": "Elite (n = 10) and recreational (n = 10) players took wrist shots both while skating and stationary on real ice, recorded by 14-camera motion capture. Greater peak trunk rotation away from the net went with faster puck and blade speeds in both conditions (more strongly in recreational players when skating); trunk rotation range of motion mattered only for skating wrist shots.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33295255%20AND%20SRC:MED&resultType=core&format=json",
+      "https://api.crossref.org/works/10.1080/02640414.2020.1853336"
+    ],
+    "topics": [
+      "shooting",
+      "wrist-shot",
+      "skating-shot",
+      "trunk-rotation"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 33295255). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "24",
+    "issue": "12",
+    "pages": "3723-3738",
+    "doi": "10.1080/14763141.2025.2557398",
+    "url": "https://doi.org/10.1080/14763141.2025.2557398",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "sample",
+        "value": "25 men, 14 women",
+        "population": "collegiate ice hockey players, skating slap shots",
+        "sample": "n = 39",
+        "quote": "Thirty-nine collegiate players (25 men, 14 women) participated."
+      },
+      {
+        "quantity": "phase durations",
+        "value": "males longer backswing and downswing, longer total execution time (no values in abstract)",
+        "population": "same",
+        "sample": "n = 39",
+        "quote": "males exhibited longer backswing and downswing phases, contributing to longer overall shot execution times"
+      }
+    ],
+    "correctionNote": "",
+    "id": "wilkie-2025-sex-differences-slap-shot",
+    "authors": [
+      "Wilkie, E. W. C.",
+      "Tremblay, S.",
+      "Renaud, P. J.",
+      "Robbins, S. M."
+    ],
+    "year": 2025,
+    "title": "Breaking the ice: exploring sex-based variations in the mechanics of ice hockey slap shots",
+    "venue": "Sports Biomechanics",
+    "finding": "Thirty-nine collegiate players (25 men, 14 women) took skating slap shots wearing a 17-sensor Xsens IMU suit; joint angles compared by SPM and phase times by ANOVA. Men had longer backswing and downswing and longer total execution time, more trunk and lead-shoulder flexion; women showed more lead-shoulder abduction, elbow flexion and trail-wrist extension.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40920140%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "skating-shot",
+      "sex-differences",
+      "imu"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 40920140). Full text not read."
+  },
+  {
+    "status": "verified",
+    "type": "journal-article",
+    "volume": "6",
+    "issue": "4",
+    "pages": "99",
+    "doi": "10.3390/biomechanics6040099",
+    "url": "https://doi.org/10.3390/biomechanics6040099",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "measured": [
+      {
+        "quantity": "velocity loss with ±15 flex deviation",
+        "value": "wrist shot -2.9% both directions; snap shot -5.6% (compliant) and -1.6% (stiff)",
+        "population": "male junior players 18-19 years, on-ice shots, radar",
+        "sample": "n = 30",
+        "quote": "The wrist shot lost 2.9% with both deviations, whereas the snap shot lost 5.6% with the compliant shaft, but only 1.6% with the stiff shaft"
+      },
+      {
+        "quantity": "snap-shot accuracy loss with flex deviation",
+        "value": "9.1 and 14.4 percentage points (abstract does not say which deviation is which)",
+        "population": "same",
+        "sample": "n = 30",
+        "quote": "Snap-shot accuracy fell by 9.1 and 14.4 percentage points."
+      }
+    ],
+    "correctionNote": "Published 30 Oct 2026 (Crossref). Very recent; only abstract read.",
+    "id": "roczniok-2026-shaft-flex-snap-shot-accuracy",
+    "authors": [
+      "Roczniok, Robert",
+      "Wiśniewski, Piotr",
+      "Desperak, Szymon",
+      "Zielonka, Hanna",
+      "Woźny, Rafał",
+      "Terbalyan, Artur"
+    ],
+    "year": 2026,
+    "title": "Effects of Ice Hockey Stick Shaft Flex on Shooting Velocity and Snap-Shot Accuracy in Junior Ice Hockey Players: A Counterbalanced Crossover Study",
+    "venue": "Biomechanics (MDPI)",
+    "finding": "Thirty male junior players (18-19 y) shot on ice with their habitual flex and with shafts 15 units more compliant and 15 units stiffer, in a counterbalanced crossover. Wrist- and snap-shot velocity and snap-shot accuracy were all highest with the habitual flex; for the snap shot the over-compliant shaft cost more speed than the stiff one.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.3390/biomechanics6040099",
+      "https://api.semanticscholar.org/graph/v1/paper/DOI:10.3390/biomechanics6040099?fields=abstract"
+    ],
+    "topics": [
+      "shooting",
+      "stick-flex",
+      "snap-shot",
+      "wrist-shot",
+      "accuracy"
+    ],
+    "accessNote": "Abstract read via Crossref and Semantic Scholar (identical text). Open-access full text not read."
+  }
+]

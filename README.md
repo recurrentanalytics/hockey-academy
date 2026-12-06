@@ -120,7 +120,7 @@ each with a German equivalent — 111 established terms and 54 renderings of the
 - **Nothing is cited that was not verified.** `research/verified/*.json` holds every rule value and every reference with the
   page it was read on and a quotation; `research/PROTOCOL.md` describes the method. A work that was only confirmed
   bibliographically is marked so and may not carry an evidence claim. A test enforces this (`src/content/validate.ts`).
-  560 records: 389 rule, history and organisation facts (NHL 2026-27, IIHF 2026/27 and other rulebooks; history from the first rules of 1877 to today), 171 works. 16 are recorded as *not found* and are
+  579 records: 389 rule, history and organisation facts (NHL 2026-27, IIHF 2026/27 and other rulebooks; history from the first rules of 1877 to today), 190 works. 18 are recorded as *not found* and are
   therefore unused — among them the friction and drag coefficients of a puck, which the physics models treat as adjustable
   assumptions.
 - **Rink geometry is rulebook geometry.** Every dimension in `src/rink/rulebook.ts` is tied to a rule record; a test compares
