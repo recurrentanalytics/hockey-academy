@@ -59,7 +59,7 @@ export function rinkGeometry(standard: Standard): RinkGeometry {
     goalWidth: v(spec.goalWidth),
     goalHeight: v(spec.goalHeight),
     goalDepth: v(spec.goalDepth),
-    creaseHalfWidth: v(spec.creaseHalfWidth),
+    creaseHalfWidth: v(spec.creaseWidth) / 2,
     creaseRadius: v(spec.creaseRadius),
     circleRadius: v(spec.faceoffCircleRadius),
     spotRadius: v(spec.faceoffSpotDiameter) / 2,

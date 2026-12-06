@@ -1,0 +1,1621 @@
+[
+  {
+    "id": "montgomery-1988-physiology-ice-hockey",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Montgomery, David L."
+    ],
+    "year": 1988,
+    "title": "Physiology of ice hockey",
+    "venue": "Sports Medicine",
+    "volume": "5",
+    "issue": "2",
+    "pages": "99-126",
+    "doi": "10.2165/00007256-198805020-00003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3281210/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Narrative review (McGill University) describing ice hockey as high-intensity intermittent skating in which a typical player is on the ice 15 to 20 minutes of a 60-minute game in shifts of 30 to 80 seconds with 4 to 5 minutes of recovery. It states that both aerobic and anaerobic energy systems are important, that peak shift heart rates exceed 90% of HRmax, and that training should target aerobic endurance, anaerobic power and endurance, muscular strength and skating speed.",
+    "measured": [
+      {
+        "quantity": "playing time per game",
+        "value": "15 to 20 minutes of a 60-minute game",
+        "population": "'the typical player' as characterised in a 1988 narrative review of the ice hockey literature published up to then; the abstract does not name a league or level (elsewhere it refers to 'elite players' and 'elite hockey teams')",
+        "sample": "review; no own sample",
+        "quote": "The typical player performs for 15 to 20 minutes of a 60-minute game."
+      },
+      {
+        "quantity": "shift length and recovery between shifts",
+        "value": "30 to 80 seconds per shift; 4 to 5 minutes of recovery between shifts",
+        "population": "'the typical player' as characterised in a 1988 narrative review of the ice hockey literature published up to then; the abstract does not name a league or level (elsewhere it refers to 'elite players' and 'elite hockey teams')",
+        "sample": "review; no own sample",
+        "quote": "Each shift lasts from 30 to 80 seconds with 4 to 5 minutes of recovery between shifts."
+      },
+      {
+        "quantity": "heart rate during a shift",
+        "value": "peak > 90% of HRmax; average on-ice about 85% of HRmax",
+        "population": "'the typical player' as characterised in a 1988 narrative review of the ice hockey literature published up to then; the abstract does not name a league or level (elsewhere it refers to 'elite players' and 'elite hockey teams')",
+        "sample": "review; no own sample",
+        "quote": "Peak heart rates during a shift on the ice exceed 90% of HRmax with average on-ice values of about 85% of HRmax."
+      },
+      {
+        "quantity": "energy-system contribution (qualitative statement)",
+        "value": "both aerobic and anaerobic systems important; contribution depends on intensity and duration of the shift",
+        "population": "'the typical player' as characterised in a 1988 narrative review of the ice hockey literature published up to then; the abstract does not name a league or level (elsewhere it refers to 'elite players' and 'elite hockey teams')",
+        "sample": "review; no own sample",
+        "quote": "Both the aerobic and anaerobic energy systems are important during a hockey game."
+      },
+      {
+        "quantity": "blood lactate (qualitative statement)",
+        "value": "elevated above resting values",
+        "population": "'the typical player' as characterised in a 1988 narrative review of the ice hockey literature published up to then; the abstract does not name a league or level (elsewhere it refers to 'elite players' and 'elite hockey teams')",
+        "sample": "review; no own sample",
+        "quote": "Blood lactate is elevated above resting values confirming the anaerobic nature of the game."
+      },
+      {
+        "quantity": "effect of a season of play on laboratory fitness tests",
+        "value": "gains in anaerobic endurance, no change in aerobic endurance",
+        "population": "hockey players in the training studies reviewed (1988)",
+        "sample": "review; no own sample",
+        "quote": "a season of hockey play shows gains in anaerobic endurance but no change in aerobic endurance"
+      }
+    ],
+    "correctionNote": "Citation as given is correct. Numbers are from the published abstract/summary only; the full text (which would attribute each figure to its original study, era and league) was not accessible.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=3281210&rettype=abstract&retmode=text",
+      "https://link.springer.com/article/10.2165/00007256-198805020-00003",
+      "https://api.crossref.org/works/10.2165/00007256-198805020-00003"
+    ],
+    "topics": [
+      "physiology",
+      "energy-systems",
+      "time-motion",
+      "match-demands"
+    ],
+    "pmid": "3281210"
+  },
+  {
+    "id": "cox-1995-applied-physiology-ice-hockey",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Cox, Michael H.",
+      "Miles, Daniel S.",
+      "Verde, Tony J.",
+      "Rhodes, Edward C."
+    ],
+    "year": 1995,
+    "title": "Applied physiology of ice hockey",
+    "venue": "Sports Medicine",
+    "volume": "19",
+    "issue": "3",
+    "pages": "184-201",
+    "doi": "10.2165/00007256-199519030-00004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7784758/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Review arguing that elite players of the mid-1990s are physically bigger and fitter than their predecessors, so that widely referenced earlier ice hockey studies may have little relevance to the current game. It states that there is little information from well controlled studies on training schedules, specificity, recovery and detraining, and calls for properly designed experiments.",
+    "measured": [
+      {
+        "quantity": "change in elite players over time (qualitative statement)",
+        "value": "physically bigger, improved physiological fitness versus predecessors",
+        "population": "elite hockey players as of 1995, compared with players in earlier studies",
+        "sample": "review; no own sample",
+        "quote": "Today's elite hockey players are physically bigger and have improved levels of physiological fitness when compared with their predecessors."
+      }
+    ],
+    "correctionNote": "Citation as given is correct. The abstract contains no shift-length, heart-rate or VO2 numbers; none were recorded.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=7784758&rettype=abstract&retmode=text",
+      "https://link.springer.com/article/10.2165/00007256-199519030-00004",
+      "https://api.crossref.org/works/10.2165/00007256-199519030-00004"
+    ],
+    "topics": [
+      "physiology",
+      "fitness-testing",
+      "match-demands"
+    ],
+    "pmid": "7784758"
+  },
+  {
+    "id": "green-1976-time-motion-ice-hockey",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Green, H.",
+      "Bishop, P.",
+      "Houston, M.",
+      "McKillop, R.",
+      "Norman, R.",
+      "Stothart, P."
+    ],
+    "year": 1976,
+    "title": "Time-motion and physiological assessments of ice hockey performance",
+    "venue": "Journal of Applied Physiology",
+    "volume": "40",
+    "issue": "2",
+    "pages": "159-163",
+    "doi": "10.1152/jappl.1976.40.2.159",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1248994/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Time-motion and physiological study of 10 games: playing time per game was 20.7 to 28.0 min depending on position, in 14 to 21 shifts averaging 85.4 s, each with about 2.3 stoppages so that continuous playing time was 39.7 s. Telemetered heart rate was sustained at 170 to 174 beats/min, and blood lactate was highest in the first two periods and lower in the third.",
+    "measured": [
+      {
+        "quantity": "actual playing time per game",
+        "value": "20.7 to 28.0 min (depending on position)",
+        "population": "forwards and defensemen observed during games; the abstract does not state the league or playing level (published 1976)",
+        "sample": "10 contests (number of players not stated in abstract)",
+        "quote": "the actual playing time per game for forwards and defensemen ranged between 20.7 and 28.0 min"
+      },
+      {
+        "quantity": "number of shifts per game and playing time per shift",
+        "value": "14 to 21 shifts; average 85.4 s/shift",
+        "population": "forwards and defensemen observed during games; the abstract does not state the league or playing level (published 1976)",
+        "sample": "10 contests (number of players not stated in abstract)",
+        "quote": "The number of shifts ranged from 14 to 21 with an average playing time of 85.4 s/shift."
+      },
+      {
+        "quantity": "stoppages within a shift and continuous playing time",
+        "value": "average 2.3 stoppages per shift, averaging 27.1 s; continuous playing time 39.7 s",
+        "population": "forwards and defensemen observed during games; the abstract does not state the league or playing level (published 1976)",
+        "sample": "10 contests (number of players not stated in abstract)",
+        "quote": "an average of 2.3 play stoppages which averaged 27.1 s, producing a continuous playing time of 39.7 s"
+      },
+      {
+        "quantity": "heart rate during shifts (telemetry)",
+        "value": "sustained 170 to 174 beats/min over the three periods",
+        "population": "forwards and defensemen observed during games; the abstract does not state the league or playing level (published 1976)",
+        "sample": "10 contests (number of players not stated in abstract)",
+        "quote": "sustained rates of between 170 and 174 beats/min over the three periods of the game"
+      },
+      {
+        "quantity": "blood lactate by period",
+        "value": "mean 78.0 (period 1), 66.1 (period 2), 44.5 (period 3) mg/100 ml",
+        "population": "forwards and defensemen observed during games; the abstract does not state the league or playing level (published 1976)",
+        "sample": "10 contests (number of players not stated in abstract)",
+        "quote": "highest during the first and second periods (x = 78.0 and 66.1 mg/100 ml), then declined considerably during the third period (x = 44.5 mg/100 ml)"
+      },
+      {
+        "quantity": "blood glucose by period",
+        "value": "mean 139.3, 133.7, 114.1 mg/100 ml (periods 1, 2, 3)",
+        "population": "forwards and defensemen observed during games; the abstract does not state the league or playing level (published 1976)",
+        "sample": "10 contests (number of players not stated in abstract)",
+        "quote": "Blood glucose showed a similar tendency (x = 139.3, 133.7, 114.1 mg/100 ml)"
+      }
+    ],
+    "correctionNote": "Citation as given is correct (J Appl Physiol 1976;40(2):159-163). Playing level of the subjects is not stated in the abstract and was therefore not recorded.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1248994&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1152/jappl.1976.40.2.159"
+    ],
+    "topics": [
+      "time-motion",
+      "physiology",
+      "match-demands",
+      "energy-systems"
+    ],
+    "pmid": "1248994"
+  },
+  {
+    "id": "vigh-larsen-2024-physiology-ice-hockey-update",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Vigh-Larsen, Jeppe F.",
+      "Mohr, Magni"
+    ],
+    "year": 2024,
+    "title": "The physiology of ice hockey performance: An update",
+    "venue": "Scandinavian Journal of Medicine & Science in Sports",
+    "volume": "34",
+    "issue": "1",
+    "pages": "e14284",
+    "doi": "10.1111/sms.14284",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36517860/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Review stating that ice hockey is played in on-ice shifts of about 30-80 s giving about 15-25 min on-ice time per player, with nearly 50% of distance covered at high-intensity skating speeds and a more intense pattern in forwards than defensemen. Both aerobic and anaerobic energy systems are significantly challenged, muscle glycogen is markedly reduced, and high-intensity skating appears compromised in the final stages of a game.",
+    "measured": [
+      {
+        "quantity": "shift length and on-ice time per player",
+        "value": "shifts of ~30-80 s; about 15-25 min on-ice time per player",
+        "population": "ice hockey players in the match-play literature reviewed (review published online 2022; abstract does not restrict to one league)",
+        "sample": "review; no own sample",
+        "quote": "on-ice shifts of ~30-80 s interspersed with longer sequences of passive recovery, resulting in about 15-25 min on-ice time per player"
+      },
+      {
+        "quantity": "share of distance at high-intensity skating speeds",
+        "value": "nearly 50%",
+        "population": "ice hockey players in the match-play literature reviewed (review published online 2022; abstract does not restrict to one league)",
+        "sample": "review; no own sample",
+        "quote": "Nearly 50% of the distance is covered at high-intensity skating speeds"
+      },
+      {
+        "quantity": "energy systems (qualitative statement)",
+        "value": "aerobic and anaerobic systems both significantly challenged; heart rate rises toward maximum each shift",
+        "population": "ice hockey players in the match-play literature reviewed (review published online 2022; abstract does not restrict to one league)",
+        "sample": "review; no own sample",
+        "quote": "both aerobic and anaerobic energy systems are significantly challenged, with the heart rate increasing toward maximum levels during each shift"
+      }
+    ],
+    "correctionNote": "Exact title confirmed: 'The physiology of ice hockey performance: An update'. Two authors only (Vigh-Larsen JF, Mohr M). Published online 29 Dec 2022 (Epub); assigned to the January 2024 issue, vol. 34(1), article e14284. Cite as 2024 with the 2022 online date if needed.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36517860&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1111/sms.14284"
+    ],
+    "topics": [
+      "physiology",
+      "energy-systems",
+      "match-demands",
+      "time-motion"
+    ],
+    "pmid": "36517860"
+  },
+  {
+    "id": "lignell-2018-high-intensity-skating",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lignell, Erik",
+      "Fransson, Dan",
+      "Krustrup, Peter",
+      "Mohr, Magni"
+    ],
+    "year": 2018,
+    "title": "Analysis of High-Intensity Skating in Top-Class Ice Hockey Match-Play in Relation to Training Status and Muscle Damage",
+    "venue": "Journal of Strength and Conditioning Research",
+    "volume": "32",
+    "issue": "5",
+    "pages": "1303-1310",
+    "doi": "10.1519/JSC.0000000000001999",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28557852/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Match analysis of 36 NHL players in one game: total distance covered was 4,606 ± 219 m, of which 2,042 ± 97 m was high-intensity skating. Defensemen skated 29% more in total and were on the ice 47% longer, but forwards performed 54% more high-intensity skating per minute; sprint-skating speed was 5-8% higher in periods 1 and 2 than in period 3 and overtime.",
+    "measured": [
+      {
+        "quantity": "total distance covered in a game",
+        "value": "4,606 ± 219 m (range 2,260-6,749 m)",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "Total distance covered was 4,606 ± 219 m (2,260-6,749 m), of which high-intensity distance was 2042 ± 97 m (757-3,026 m)."
+      },
+      {
+        "quantity": "high-intensity skating distance in a game",
+        "value": "2,042 ± 97 m (range 757-3,026 m)",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "of which high-intensity distance was 2042 ± 97 m (757-3,026 m)"
+      },
+      {
+        "quantity": "high-intensity and sprint skating per minute",
+        "value": "119 ± 8 (high intensity) and 31 ± 3 (sprint) metres per minute; unit printed as 'm·min' in the PubMed abstract (superscript lost)",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "Players performed 119 ± 8 and 31 ± 3 m·min of high intensity and sprint skating, respectively, during a game."
+      },
+      {
+        "quantity": "sprint-skating speed across periods",
+        "value": "5-8% higher in periods 1 and 2 than in period 3 and overtime (p <= 0.05); absolute speeds and speed-zone thresholds are not given in the abstract",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "Sprint-skating speed was 5-8% higher (p ≤ 0.05) in periods 1 and 2 vs. period 3 and overtime."
+      },
+      {
+        "quantity": "position difference: total skating and time on ice",
+        "value": "defensemen 29% more total skating than forwards and 47% longer on the ice",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "Defensemen (D) covered 29% more (p ≤ 0.05) skating in total than forwards (F) and were on the ice 47% longer."
+      },
+      {
+        "quantity": "position difference: high-intensity skating per minute",
+        "value": "forwards 54% more than defensemen",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "F performed 54% more (p ≤ 0.05) high-intensity skating per minute than defensemen"
+      },
+      {
+        "quantity": "plasma creatine kinase 24 h post-game",
+        "value": "338 ± 45 U/L (range 78-757)",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "Plasma creatine kinase (CK) was 338 ± 45 (78-757) U·L 24-hour post-game."
+      },
+      {
+        "quantity": "correlation of submaximal Yo-Yo IR1 ice-hockey test heart-rate loading with match and lab measures",
+        "value": "r = -0.55 with frequency of high-intensity skating bouts; r = -0.85 with VO2max; r = 0.49 with post-game CK",
+        "population": "male ice hockey players from the National Hockey League",
+        "sample": "n = 36 players, match analysis of one game",
+        "quote": "correlated inversely (p ≤ 0.05) to the frequency of high-intensity skating bouts (r = -0.55)"
+      }
+    ],
+    "correctionNote": "Citation as given is correct (J Strength Cond Res 2018;32(5):1303-1310). Only the abstract was read: speed-zone definitions (km/h thresholds) are in the full text and were NOT recorded.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28557852&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1519/JSC.0000000000001999"
+    ],
+    "topics": [
+      "match-demands",
+      "time-motion",
+      "physiology",
+      "fitness-testing"
+    ],
+    "pmid": "28557852"
+  },
+  {
+    "id": "brocherie-2018-locomotor-activities-periods",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Brocherie, Franck",
+      "Girard, Olivier",
+      "Millet, Gregoire P."
+    ],
+    "year": 2018,
+    "title": "Updated analysis of changes in locomotor activities across periods in an international ice hockey game",
+    "venue": "Biology of Sport",
+    "volume": "35",
+    "issue": "3",
+    "pages": "261-267",
+    "doi": "10.5114/biolsport.2018.77826",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6224850/",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Video time-motion analysis of ten national-team players in one World Championship game: shifts averaged 85.72 ± 4.89 s (44.01 s effective play plus 41.71 s stoppage), repeated about 7.4 times per period, with 16.1 ± 3.6 min effective playing time and 4441 ± 972 m covered. High-intensity skating made up 17.6% of effective time, and forward sprints were 46.7% fewer in period 3 than in period 1, indicating fatigue late in the game.",
+    "measured": [
+      {
+        "quantity": "shift duration",
+        "value": "85.72 ± 4.89 s (44.01 ± 5.71 s effective playing time + 41.71 ± 4.07 s stoppage)",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "Shift duration averaged 85.72±4.89 s (44.01±5.71 s of effective playing time and 41.71±4.07 s of stoppage)"
+      },
+      {
+        "quantity": "shifts per period",
+        "value": "~7.4 ± 1.8 per period (22.3 ± 4.9 per game, Table 2)",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "Each player performed ~7.4±1.8 shifts per period of an average duration of 85.72±4.89 s"
+      },
+      {
+        "quantity": "effective playing time, total distance and mean velocity",
+        "value": "16.1 ± 3.6 min per game (5.4 ± 1.2 min per period); 4441 ± 972 m; 16.55 ± 3.62 km/h",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "Total and mean effective playing time was 16.1±3.6 min across the game and 5.4±1.2 min per period, mean total distance covered was 4441±972 m"
+      },
+      {
+        "quantity": "bench rest between shifts (values from Table 2; the quote is the accompanying text sentence)",
+        "value": "mean 4.5 ± 1.6 min (3.7 ± 0.5 min in period 1, 5.5 ± 2.0 min in period 3)",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "bench resting period (+35.6±34.0%, P<0.05, d = 1.26) also increased"
+      },
+      {
+        "quantity": "share of effective playing time in high- vs low-intensity activity",
+        "value": "high-intensity 17.6 ± 6.0%; low-intensity 82.4 ± 6.0%",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "High-intensity skating accounted for 17.6±6.0% of the total effective time"
+      },
+      {
+        "quantity": "locomotor category velocities used (analysis definitions, Table 1)",
+        "value": "gliding ~11 km/h; slow forward ~15 km/h; backward skating ~15 km/h; fast forward ~22 km/h; forward sprinting ~30 km/h; fast backward and sprinting ~18 km/h",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "forward sprinting | maximal effort with drastic forward lean | ~30 km·h-1"
+      },
+      {
+        "quantity": "change in number of sprints, period 3 vs period 1",
+        "value": "-46.7 ± 32.1% (P < 0.01, d = 1.12)",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "The number of sprints performed in period 3 was significantly lower than in period 1 (-46.7±32.1%, P<0.01, d = 1.12)."
+      },
+      {
+        "quantity": "change in effective time in high-intensity activities, period 3 vs period 1",
+        "value": "-16.8 ± 24.9% (P < 0.05); forward sprints -54.8 ± 20.7% (P < 0.01)",
+        "population": "elite male ice hockey players of one national team (field players, no goalkeepers; playing in the NHL or top European teams; age 24.4 ± 2.6 y)",
+        "sample": "n = 10 players, one official international game (World Championship), video time-motion analysis",
+        "quote": "lower effective time (-16.8±24.9%, P<0.05, d = 0.82) spent in high-intensity activities"
+      }
+    ],
+    "correctionNote": "Citation as given is correct. Open access; full text read. The authors themselves caution that results come from a single game.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30449944&rettype=abstract&retmode=text",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6224850&retmode=xml",
+      "https://api.crossref.org/works/10.5114/biolsport.2018.77826"
+    ],
+    "topics": [
+      "time-motion",
+      "match-demands",
+      "physiology"
+    ],
+    "pmid": "30449944"
+  },
+  {
+    "id": "douglas-2020-local-positioning-in-match-demands",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Douglas, Adam S.",
+      "Kennedy, Cory R."
+    ],
+    "year": 2020,
+    "title": "Tracking In-Match Movement Demands Using Local Positioning System in World-Class Men's Ice Hockey",
+    "venue": "Journal of Strength and Conditioning Research",
+    "volume": "34",
+    "issue": "3",
+    "pages": "639-646",
+    "doi": "10.1519/JSC.0000000000003414",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31855927/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Local positioning system tracking of 20 world-class male players over 5 international matches: forwards covered more distance at very fast and sprint speeds, defensemen more at very slow, slow and moderate speeds. Skating intensity was reduced in the third period for both positions, and power-play and penalty-kill situations placed position-specific demands.",
+    "measured": [
+      {
+        "quantity": "position difference in high-speed skating distance (direction and p-values only)",
+        "value": "forwards covered greater distance at very fast speed (p = 0.001) and sprint speed (p < 0.001); absolute distances and speed thresholds are not in the abstract",
+        "population": "world-class male ice hockey players (international matches)",
+        "sample": "n = 20 players, 5 international matches, local positioning system",
+        "quote": "Forwards were found to cover a greater distance at very fast speed (p = 0.001) and sprint speed (p < 0.001)."
+      },
+      {
+        "quantity": "third-period change in skating intensity (direction only)",
+        "value": "reduced for both defensemen and forwards",
+        "population": "world-class male ice hockey players (international matches)",
+        "sample": "n = 20 players, 5 international matches, local positioning system",
+        "quote": "the intensity of skating was reduced in the third period for both defensemen and forwards"
+      }
+    ],
+    "correctionNote": "Citation as given is correct. Published online ahead of print 18 Dec 2019; issue date March 2020 (34(3):639-646). Only the abstract was read; it reports p-values and directions but no distances or speeds.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31855927&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1519/JSC.0000000000003414",
+      "https://api.openalex.org/works/https://doi.org/10.1519/JSC.0000000000003414"
+    ],
+    "topics": [
+      "match-demands",
+      "time-motion"
+    ],
+    "pmid": "31855927"
+  },
+  {
+    "id": "burr-2008-fitness-tests-playing-potential",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Burr, Jaime F.",
+      "Jamnik, Roni K.",
+      "Baker, Joseph",
+      "Macpherson, Alison",
+      "Gledhill, Norman",
+      "McGuire, E. J."
+    ],
+    "year": 2008,
+    "title": "Relationship of physical fitness test results and hockey playing potential in elite-level ice hockey players",
+    "venue": "Journal of Strength and Conditioning Research",
+    "volume": "22",
+    "issue": "5",
+    "pages": "1535-1543",
+    "doi": "10.1519/JSC.0b013e318181ac20",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18714234/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "NHL Entry Draft combine fitness results of 853 players were compared with draft selection order. Regression models showed peak anaerobic power output and a body index (height, lean mass, muscular development) to be important for higher draft selection in all positions, standing long jump was a significant predictor for forwards and defense, and removing goalies increased predictive capacity.",
+    "measured": [
+      {
+        "quantity": "sample size",
+        "value": "853 players",
+        "population": "players tested at the National Hockey League Entry Draft combine",
+        "sample": "n = 853",
+        "quote": "compared with draft selection order on a total of 853 players"
+      },
+      {
+        "quantity": "predictors of draft order (qualitative result)",
+        "value": "peak anaerobic power output important in all positions; standing long jump significant for forwards and defense",
+        "population": "players tested at the National Hockey League Entry Draft combine",
+        "sample": "n = 853",
+        "quote": "Regression models revealed peak anaerobic power output to be important for higher draft round selection in all positions"
+      }
+    ],
+    "correctionNote": "Citation as given is correct. Full given names are as printed in Crossref metadata (first author 'Jaime F'; PubMed prints initials only: Burr JF, Jamnik RK, Baker J, Macpherson A, Gledhill N, McGuire EJ).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18714234&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1519/JSC.0b013e318181ac20"
+    ],
+    "topics": [
+      "fitness-testing",
+      "talent"
+    ],
+    "pmid": "18714234"
+  },
+  {
+    "id": "barnsley-1985-hockey-success-birthdate",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Barnsley, Roger H.",
+      "Thompson, Angus H.",
+      "Barnsley, Paula E."
+    ],
+    "year": 1985,
+    "title": "Hockey success and birthdate: The relative age effect",
+    "venue": "CAHPER Journal (Canadian Association for Health, Physical Education and Recreation Journal)",
+    "volume": "51",
+    "issue": "",
+    "pages": "23-28",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "The original article could not be opened (no DOI, not indexed in PubMed/Crossref). Its existence and bibliographic details are confirmed only from reference lists of later peer-reviewed articles; Deaner, Lowen & Cobley (2013, PLoS ONE) cite it for the statement that relative age effects in hockey have been documented in the academic literature since the mid-1980s.",
+    "measured": [],
+    "correctionNote": "Authors, year, title, journal, volume 51 and pages 23-28 agree across citing reference lists (title appears as '...The relative age effect' and abbreviated as '...The RAE' in PLoS ONE). The issue number is reported inconsistently by citing papers (some give 51(1), a search result reported issue 8), so it is left empty. No numbers from this paper may be cited until the original is read. Citing papers print initials only (Barnsley RH, Thompson AH, Barnsley PE); the full given names here are taken from a Crossref record of a 2020 book chapter by the same three authors ('Relative Age Effects', in Relative Age Effects in Sport, Routledge).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3584041&retmode=xml",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13630218,13414764,13279214&retmode=xml",
+      "https://api.crossref.org/works?rows=4&query.bibliographic=Barnsley%20Thompson%20Barnsley%20hockey%20success%20and%20birthdate%20relative%20age%20effect%201985"
+    ],
+    "topics": [
+      "relative-age",
+      "talent"
+    ]
+  },
+  {
+    "id": "deaner-2013-born-at-the-wrong-time",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Deaner, Robert O.",
+      "Lowen, Aaron",
+      "Cobley, Stephen"
+    ],
+    "year": 2013,
+    "title": "Born at the wrong time: selection bias in the NHL draft",
+    "venue": "PLoS ONE",
+    "volume": "8",
+    "issue": "2",
+    "pages": "e57753",
+    "doi": "10.1371/journal.pone.0057753",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3584041/",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Analysis of NHL drafts 1980-2006: compared with players born January-March, those born in the third and fourth quarters were drafted more than 40 slots later than their productivity warranted and were roughly twice as likely to reach career benchmarks such as 400 games or 200 points. The authors interpret this as selection bias against relatively younger players that did not decrease over time.",
+    "measured": [
+      {
+        "quantity": "draft-slot discrepancy for relatively younger players",
+        "value": "more than 40 slots later than productivity warranted (third- and fourth-quarter births vs first-quarter births)",
+        "population": "Canadian-born non-goaltender players selected in NHL drafts 1980-2006 (career productivity through the 2011-2012 season)",
+        "sample": "n = 2,736 draftees",
+        "quote": "those born in the third and fourth quarters were drafted more than 40 slots later than their productivity warranted"
+      },
+      {
+        "quantity": "likelihood of reaching career benchmarks",
+        "value": "roughly twice as likely (400 games played or 200 points) for third/fourth-quarter births vs first-quarter births",
+        "population": "Canadian-born non-goaltender players selected in NHL drafts 1980-2006 (career productivity through the 2011-2012 season)",
+        "sample": "n = 2,736 draftees",
+        "quote": "they were roughly twice as likely to reach career benchmarks, such as 400 games played or 200 points scored"
+      },
+      {
+        "quantity": "share of draftees by birth quarter",
+        "value": "36% born in the first quarter; 14.5% born in the fourth quarter",
+        "population": "Canadian-born non-goaltender players selected in NHL drafts 1980-2006 (career productivity through the 2011-2012 season)",
+        "sample": "n = 2,736 draftees",
+        "quote": "Overall, 36% of draftees came from the first quarter and 14.5% came from the fourth quarter."
+      },
+      {
+        "quantity": "percentage reaching 400 NHL games by birth quarter",
+        "value": "Q1 13%; Q2 18%; Q3 21%; Q4 25% (odds ratios vs Q1: 1.47, 1.78, 2.23)",
+        "population": "Canadian-born non-goaltender players selected in NHL drafts 1980-2006 (career productivity through the 2011-2012 season)",
+        "sample": "n = 2,736 draftees",
+        "quote": "13% of those born in the first quarter reached 400 games, whereas the values for the other quarters were, respectively, 18%, 21%, and 25%"
+      },
+      {
+        "quantity": "first-quarter births on elite Canadian junior teams (background statement citing earlier studies)",
+        "value": "nearly 40%",
+        "population": "players on elite junior teams in Canadian ice hockey (earlier literature, as summarised by the authors)",
+        "sample": "background statement, not this study's sample",
+        "quote": "nearly 40% of players on elite junior teams are born in the first quarter of the year"
+      }
+    ],
+    "correctionNote": "Citation as given is correct. Open access; full text read.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23460902&rettype=abstract&retmode=text",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3584041&retmode=xml",
+      "https://api.crossref.org/works/10.1371/journal.pone.0057753"
+    ],
+    "topics": [
+      "relative-age",
+      "talent"
+    ],
+    "pmid": "23460902"
+  },
+  {
+    "id": "soberlak-2003-developmental-activities",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Soberlak, Peter",
+      "Côté, Jean"
+    ],
+    "year": 2003,
+    "title": "The Developmental Activities of Elite Ice Hockey Players",
+    "venue": "Journal of Applied Sport Psychology",
+    "volume": "15",
+    "issue": "1",
+    "pages": "41-49",
+    "doi": "10.1080/10413200305401",
+    "url": "https://doi.org/10.1080/10413200305401",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Retrospective interview study of the sporting activities of four 20-year-old elite hockey players, framed by deliberate practice (Ericsson et al., 1993) and deliberate play (Côté, 1999), with data validated through interviews with three parents. The results were consistent with Côté's three stages of sport development: sampling, specializing and investment years.",
+    "measured": [
+      {
+        "quantity": "sample",
+        "value": "four 20-year-old elite hockey players; validation interviews with three parents of three different athletes",
+        "population": "elite ice hockey players aged 20",
+        "sample": "n = 4 players (+ 3 parents)",
+        "quote": "to analyze the development of four 20 year-old elite hockey players through an in-depth examination of their sporting activities"
+      },
+      {
+        "quantity": "age ranges of the three developmental stages",
+        "value": "sampling years age 6-12; specializing years age 13-15; investment years age 16+ (the indexed abstract copy renders the dashes as '6.12' and '13. 15')",
+        "population": "elite ice hockey players aged 20",
+        "sample": "n = 4 players",
+        "quote": "three stages of development in sport: the sampling (age 6.12), specializing (age 13. 15), and investment (age 16+) years"
+      }
+    ],
+    "correctionNote": "Citation as given is correct. The abstract was read in the OpenAlex index copy (publisher page returned HTTP 403 to automated access); that copy has typographic artefacts in the age ranges, quoted as indexed. No hours-of-practice figures appear in the abstract; none were recorded.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1080/10413200305401",
+      "https://api.openalex.org/works/https://doi.org/10.1080/10413200305401"
+    ],
+    "topics": [
+      "development",
+      "talent"
+    ]
+  },
+  {
+    "id": "panchuk-2006-gaze-behaviors-goaltenders",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Panchuk, Derek",
+      "Vickers, Joan N."
+    ],
+    "year": 2006,
+    "title": "Gaze behaviors of goaltenders under spatial-temporal constraints",
+    "venue": "Human Movement Science",
+    "volume": "25",
+    "issue": "6",
+    "pages": "733-752",
+    "doi": "10.1016/j.humov.2006.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17050024/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Coupled gaze and motor behaviour of elite goaltenders was recorded while they faced wrist shots from 5 m and 10 m on ice. Stopping the puck depended on the location, onset and duration of the final fixation/tracking gaze (quiet eye) before the saving action: on saves the quiet eye began earlier and lasted longer than on goals, and it was located on the puck/stick in about 70% of trials.",
+    "measured": [
+      {
+        "quantity": "relative quiet-eye onset, saves vs goals",
+        "value": "saves 8.6%; goals 18.86% (earlier on saves, p < .001)",
+        "population": "elite ice hockey goaltenders facing wrist shots from 5 m and 10 m on ice (per the first author's 2005 University of Calgary M.Sc. thesis of the same title: varsity goaltenders, mean age 23.4 years)",
+        "sample": "article abstract gives no n; the thesis of the same study reports N = 8 goaltenders, trials continued until 10 saves and 10 goals were recorded at each distance",
+        "quote": "The relative onset of quiet eye was significantly (p<.001) earlier (8.6%) and the duration was longer on saves"
+      },
+      {
+        "quantity": "quiet-eye duration, saves vs goals",
+        "value": "saves M = 80.5% (952.3 ms); goals M = 70.1% (826.1 ms)",
+        "population": "elite ice hockey goaltenders facing wrist shots from 5 m and 10 m on ice (per the first author's 2005 University of Calgary M.Sc. thesis of the same title: varsity goaltenders, mean age 23.4 years)",
+        "sample": "article abstract gives no n; the thesis of the same study reports N = 8 goaltenders, trials continued until 10 saves and 10 goals were recorded at each distance",
+        "quote": "the duration was longer on saves (M=80.5%; 952.3 ms) compared to goals (onset 18.86%; M=70.1%, 826.1 ms)"
+      },
+      {
+        "quantity": "quiet-eye location",
+        "value": "puck/stick 70.53% of all trials; ice in front of the release point 25.68%; shooter's body 2.1%",
+        "population": "elite ice hockey goaltenders facing wrist shots from 5 m and 10 m on ice (per the first author's 2005 University of Calgary M.Sc. thesis of the same title: varsity goaltenders, mean age 23.4 years)",
+        "sample": "article abstract gives no n; the thesis of the same study reports N = 8 goaltenders, trials continued until 10 saves and 10 goals were recorded at each distance",
+        "quote": "The quiet eye was located on the puck/stick during the preparation and execution of the shot in 70.53% of all trials"
+      },
+      {
+        "quantity": "shot distances",
+        "value": "5 m and 10 m (wrist shots on ice); distance changed phase durations but was not a factor in making saves",
+        "population": "elite ice hockey goaltenders facing wrist shots from 5 m and 10 m on ice (per the first author's 2005 University of Calgary M.Sc. thesis of the same title: varsity goaltenders, mean age 23.4 years)",
+        "sample": "article abstract gives no n; the thesis of the same study reports N = 8 goaltenders, trials continued until 10 saves and 10 goals were recorded at each distance",
+        "quote": "responding to wrist shots taken from 5 m and 10 m on ice"
+      },
+      {
+        "quantity": "sample size (from the thesis of the same study, not the article abstract)",
+        "value": "N = 8 goaltenders, mean age 23.4 years (range 22 to 26), all members of varsity hockey teams",
+        "population": "goaltenders 'representing the highest levels of hockey in the Calgary area'",
+        "sample": "N = 8",
+        "quote": "Eight (N=8) goaltenders participated in the study, all of which were members of Varsity hockey teams"
+      }
+    ],
+    "correctionNote": "Citation as given is correct. All gaze numbers are from the article abstract (PubMed). The article full text is paywalled; the sample size comes from the first author's open-access 2005 M.Sc. thesis with the same title (University of Calgary, doi:10.11575/PRISM/11803), on which the article is based - confirm against the article before printing 'n = 8' as the article's sample.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17050024&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1016/j.humov.2006.07.001",
+      "https://vuir.vu.edu.au/3062/",
+      "https://prism.ucalgary.ca/handle/1880/41862",
+      "https://ucalgary.scholaris.ca/bitstreams/8dee9d9d-9234-447a-ac74-b41e12bca108/download"
+    ],
+    "topics": [
+      "gaze",
+      "goaltending"
+    ],
+    "pmid": "17050024"
+  },
+  {
+    "id": "johnston-2018-hockey-plays-and-strategies",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Johnston, Mike",
+      "Walter, Ryan"
+    ],
+    "year": 2018,
+    "title": "Hockey Plays and Strategies (Second Edition)",
+    "venue": "Human Kinetics",
+    "volume": "",
+    "issue": "",
+    "pages": "248",
+    "doi": "",
+    "url": "https://us.humankinetics.com/products/hockey-plays-and-strategies-2nd-edition",
+    "abstractRead": true,
+    "accessLevel": "bibliographic-only",
+    "finding": "Publisher's page lists the second edition (ISBN 9781492562535, 248 pages) in three parts and 13 chapters: Part I Offensive Play (Breakouts; Neutral Zone Counters and Regroups; Offensive Zone Entries; Attack Zone; Power Plays), Part II Defensive Play (Forechecking; Neutral Zone Forechecking; Backchecking; Defensive Zone Entries; Defensive Zone Coverage; Penalty Kills), Part III Building Your Competitive Edge (Face-Offs; Pre-Scouting Your Opponent). The publisher describes it as plays, systems and strategies for the offensive, neutral and defensive zones.",
+    "measured": [],
+    "correctionNote": "Authors, title, edition and publisher confirmed. Dating: the publisher's page prints '©2019', while Open Library gives publish date 2018 and LC classification 'GV848.7.W35 2018'; i.e. released 2018 with a 2019 copyright year. Cite as '2nd ed., Human Kinetics, 2018 (©2019)'. Only the publisher's description and table of contents were read, not the book.",
+    "verifiedVia": [
+      "https://us.humankinetics.com/products/hockey-plays-and-strategies-2nd-edition",
+      "https://openlibrary.org/works/OL21629814W/editions.json?limit=50",
+      "https://openlibrary.org/books/OL29392621M.json"
+    ],
+    "topics": [
+      "tactics-book",
+      "coaching"
+    ],
+    "edition": "2nd edition",
+    "isbn": "9781492562535 (paperback); 9781492570363 (ebook edition listed by Open Library)",
+    "contents": [
+      "Part I. Offensive Play for Forwards and Defensemen",
+      "Chapter 1. Breakouts",
+      "Chapter 2. Neutral Zone Counters and Regroups",
+      "Chapter 3. Offensive Zone Entries",
+      "Chapter 4. Attack Zone",
+      "Chapter 5. Power Plays",
+      "Part II. Defensive Play for Forwards and Defensemen",
+      "Chapter 6. Forechecking",
+      "Chapter 7. Neutral Zone Forechecking",
+      "Chapter 8. Backchecking",
+      "Chapter 9. Defensive Zone Entries",
+      "Chapter 10. Defensive Zone Coverage",
+      "Chapter 11. Penalty Kills",
+      "Part III. Building Your Competitive Edge",
+      "Chapter 12. Face-Offs",
+      "Chapter 13. Pre-Scouting Your Opponent"
+    ]
+  },
+  {
+    "id": "percival-1951-hockey-handbook",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Percival, Lloyd"
+    ],
+    "year": 1951,
+    "title": "The Hockey Handbook",
+    "venue": "Copp Clark Co. (Toronto); A. S. Barnes (New York)",
+    "volume": "",
+    "issue": "",
+    "pages": "320",
+    "doi": "",
+    "url": "https://lccn.loc.gov/51014721",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Library of Congress catalogue record: Percival, Lloyd, The hockey handbook, Toronto: Copp Clark Co.; New York: A. S. Barnes [1951], 320 p., illustrated. Later catalogue records show a revised edition (New York: Barnes, 1961) and a 1997 'New format ed.' revised by Wayne Major, Larry Sadler and Robert Thom (Firefly Books).",
+    "measured": [],
+    "correctionNote": "Author, title and year confirmed. Publisher detail added: Copp Clark (Toronto) with A. S. Barnes (New York), 1951. Page count is 320 p. in the LC record and 322 p. in the Open Library record. The 1992 McClelland & Stewart 'Revised edition' is taken from Open Library edition metadata only. Book content was not read; no claims about its content or influence may be cited from this record.",
+    "verifiedVia": [
+      "https://lccn.loc.gov/51014721/marcxml",
+      "https://lccn.loc.gov/61009614/marcxml",
+      "https://lccn.loc.gov/98105406/marcxml",
+      "https://openlibrary.org/works/OL2058346W/editions.json?limit=50",
+      "https://openlibrary.org/books/OL40250797M.json"
+    ],
+    "topics": [
+      "history-book",
+      "coaching"
+    ],
+    "edition": "first edition 1951; Rev. ed. New York: Barnes, 1961 (322 p.); revised edition McClelland & Stewart, 1992 (ISBN 9781895246032); 'New format ed.' revised by Wayne Major, Larry Sadler and Robert Thom, Buffalo, N.Y.: Firefly Books, 1997 (xv, 368 p., ISBN 1552091279)",
+    "isbn": ""
+  },
+  {
+    "id": "tarasov-1969-road-to-olympus",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Tarasov, Anatoli Vladimirovich"
+    ],
+    "year": 1969,
+    "title": "Road to Olympus",
+    "venue": "Griffin House (Toronto)",
+    "volume": "",
+    "issue": "",
+    "pages": "173",
+    "doi": "",
+    "url": "https://lccn.loc.gov/77476361",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Library of Congress catalogue record: Tarasov, Anatolii Vladimirovich, Road to Olympus, by Anatoli Tarasov, Toronto: Griffin House, 1969, 173 p., illustrated, ISBN 0887600026. An Open Library record of the same edition adds the statement 'coach, Russian National Hockey Team' and '[Translated by George Watts]'.",
+    "measured": [],
+    "correctionNote": "Author, title and year confirmed; English-edition publisher is Griffin House, Toronto, 1969. Translator name and the 1972 pocket edition come from Open Library metadata only. Book content was not read.",
+    "verifiedVia": [
+      "https://lccn.loc.gov/77476361/marcxml",
+      "https://openlibrary.org/works/OL6754399W/editions.json",
+      "https://openlibrary.org/works/OL11455094W/editions.json",
+      "https://openlibrary.org/works/OL11455093W/editions.json"
+    ],
+    "topics": [
+      "history-book",
+      "coaching"
+    ],
+    "edition": "English edition, 1969 (translated by George Watts per Open Library record); a 1972 'Pocket book edition' (277 p.) is also listed in Open Library",
+    "isbn": "0887600026"
+  },
+  {
+    "id": "dryden-1983-the-game",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Dryden, Ken"
+    ],
+    "year": 1983,
+    "title": "The Game: A Thoughtful and Provocative Look at a Life in Hockey",
+    "venue": "Macmillan of Canada (Toronto); Times Books (New York)",
+    "volume": "",
+    "issue": "",
+    "pages": "viii, 248",
+    "doi": "",
+    "url": "https://lccn.loc.gov/82040359",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Library of Congress catalogue record: Dryden, Ken (1947-), The game: a thoughtful and provocative look at a life in hockey, New York: Times Books, c1983, viii, 248 p., ISBN 081291032X. Open Library lists the Canadian edition as Macmillan of Canada, Toronto, 1983 (ISBN 0771597207, 248 p.).",
+    "measured": [],
+    "correctionNote": "Author, title and year confirmed. Two 1983 publishers: Macmillan of Canada (Toronto) and Times Books (New York). The Canadian-edition details are from Open Library metadata; the US edition from the LC record. Book content was not read.",
+    "verifiedVia": [
+      "https://lccn.loc.gov/82040359/marcxml",
+      "https://openlibrary.org/works/OL2406616W/editions.json?limit=50"
+    ],
+    "topics": [
+      "history-book"
+    ],
+    "edition": "first edition 1983; later editions listed in Open Library include a 3rd ed. (Macmillan Canada, 1999), a 20th anniversary ed. (Wiley, 2003) and a 30th Anniversary Edition (Collins / Triumph Books, 2013)",
+    "isbn": "0771597207 (Macmillan of Canada, 1983); 081291032X (Times Books, 1983)"
+  },
+  {
+    "id": "topic-shift-length-lyng-2024-nhl-toi",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lyng, Jasmine",
+      "Morissette, Marc",
+      "Ogborn, Dan",
+      "Leiter, Jeff",
+      "MacDonald, Peter",
+      "Longstaffe, Robert"
+    ],
+    "year": 2024,
+    "title": "The impact of COVID-19 on national hockey league players' return to play",
+    "venue": "The Physician and Sportsmedicine",
+    "volume": "52",
+    "issue": "1",
+    "pages": "84-88",
+    "doi": "10.1080/00913847.2023.2177080",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36744406/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Peer-reviewed study that used the NHL's official online statistics for 73 players in the 2020-21 season. It reports average time on ice per game of about 15.7-15.8 min and average time on ice per shift of about 45.6-46.7 s, with no reduction in performance after return from COVID-19.",
+    "measured": [
+      {
+        "quantity": "average time on ice per game (TOI/G)",
+        "value": "15.7 ± 3.9 min (pre-COVID-19) and 15.8 ± 3.4 min (post-COVID-19)",
+        "population": "NHL players with a documented COVID-19 diagnosis in the abbreviated 2020-21 season; on-ice metrics taken from the NHL's online statistics website",
+        "sample": "n = 73 players (47 forwards, 18 defensemen, 8 goalies)",
+        "quote": "No differences were found in TOI/G between the pre- (15.7 ± 3.9 min) and post-COVID-19 (15.8 ± 3.4 min, p = 0.874)"
+      },
+      {
+        "quantity": "average time on ice per shift (TOI/shift)",
+        "value": "45.6 ± 5.3 s (pre-COVID-19) and 46.7 ± 4.6 s (post-COVID-19)",
+        "population": "NHL players with a documented COVID-19 diagnosis in the abbreviated 2020-21 season; on-ice metrics taken from the NHL's online statistics website",
+        "sample": "n = 73 players (47 forwards, 18 defensemen, 8 goalies)",
+        "quote": "TOI/shift did not change from pre- (45.6 ± 5.3 sec) to post-COVID-19 (46.7 ± 4.6 sec, p = 0.035)"
+      }
+    ],
+    "correctionNote": "Found as a peer-reviewed source for modern NHL shift length. Caveats: the sample is a selected subgroup (players with COVID-19 in one shortened season), not a league-wide average, and the abstract does not say whether the 8 goalies are included in the TOI means. Published online 9 Feb 2023; issue Feb 2024. No peer-reviewed league-wide NHL shift-length study was found. See also vigh-larsen-2024-physiology-ice-hockey-update (shifts ~30-80 s, 15-25 min on-ice) and lignell-2018-high-intensity-skating.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36744406&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1080/00913847.2023.2177080"
+    ],
+    "topics": [
+      "time-motion",
+      "match-demands"
+    ],
+    "pmid": "36744406"
+  },
+  {
+    "id": "topic-shift-length-nhlcom-2024-fyi-on-toi",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Condor, Bob"
+    ],
+    "year": 2024,
+    "title": "The FYI on TOI: Shorter Shifts Win",
+    "venue": "NHL.com (Seattle Kraken official site), 10 January 2024",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.nhl.com/kraken/news/kraken-time-on-ice",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Official NHL.com team-site article stating that the typical NHL shift roughly varies from 35 to 45 seconds of game-clock time, and giving examples of 2023-24 time-on-ice figures (e.g. Seattle defensemen Vince Dunn 23:12 and Adam Larsson 23:47 per game; forward Alex Wennberg 18:41).",
+    "measured": [
+      {
+        "quantity": "typical NHL shift length",
+        "value": "roughly 35 to 45 seconds of game-clock time",
+        "population": "NHL players, 2023-24 season (journalistic statement, no dataset given)",
+        "sample": "not a study; no sample",
+        "quote": "the typical NHL shift, which roughly varies from 35 to 45 seconds of game-clock time"
+      },
+      {
+        "quantity": "example time on ice per game",
+        "value": "Vince Dunn 23:12 (1,065 shifts to date); Adam Larsson 23:47; Alex Wennberg 18:41",
+        "population": "named Seattle Kraken players, 2023-24 season as of 10 January 2024",
+        "sample": "three named players",
+        "quote": "Dunn has played more shifts, 1,065, for an average of 23:12 per game"
+      }
+    ],
+    "correctionNote": "Official-site journalism, not a statistical report: use it only as an illustrative official statement, and prefer the peer-reviewed records for numbers. The NHL's own statistics pages (nhl.com/stats, time-on-ice report) were not opened, so no league-wide official average is recorded.",
+    "verifiedVia": [
+      "https://www.nhl.com/kraken/news/kraken-time-on-ice"
+    ],
+    "topics": [
+      "time-motion",
+      "match-demands"
+    ]
+  },
+  {
+    "id": "topic-motor-learning-schmidt-2019-motor-control-and-learning",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Schmidt, Richard A.",
+      "Lee, Timothy D.",
+      "Winstein, Carolee",
+      "Wulf, Gabriele",
+      "Zelaznik, Howard N."
+    ],
+    "year": 2019,
+    "title": "Motor Control and Learning: A Behavioral Emphasis (Sixth Edition)",
+    "venue": "Human Kinetics",
+    "volume": "",
+    "issue": "",
+    "pages": "552",
+    "doi": "",
+    "url": "https://us.humankinetics.com/products/motor-control-and-learning-6th-edition-with-web-resource",
+    "abstractRead": true,
+    "accessLevel": "bibliographic-only",
+    "finding": "Publisher's page: the sixth edition (ISBN 9781492547754, ©2019, 552 pages) is authored by Schmidt, Lee, Winstein, Wulf and Zelaznik and covers motor behaviour in three parts (Introduction to Motor Behavior, Motor Control, Motor Learning) with chapters on conditions of practice, augmented feedback, the learning process, and retention and transfer. The publisher states that Schmidt wrote the first edition in 1982 and the second in 1988.",
+    "measured": [],
+    "correctionNote": "The memory citation 'Schmidt & Lee' is incomplete for the current edition: the 6th edition has five authors (Schmidt, Lee, Winstein, Wulf, Zelaznik). Publisher prints ©2019; Open Library gives publish date 2018. Earlier editions: 1982 and 1988 (Schmidt alone), 3rd 1999, 4th 2005, 5th 2011 (Schmidt & Lee) per Open Library/LC metadata. Only the publisher description and table of contents were read.",
+    "verifiedVia": [
+      "https://us.humankinetics.com/products/motor-control-and-learning-6th-edition-with-web-resource",
+      "https://us.humankinetics.com/products/motor-control-and-learning-7th-edition",
+      "https://openlibrary.org/works/OL21031014W/editions.json?limit=50",
+      "https://openlibrary.org/works/OL450996W/editions.json?limit=50"
+    ],
+    "topics": [
+      "motor-learning",
+      "coaching"
+    ],
+    "edition": "6th edition (current published edition as of December 2026; a 7th edition by Schmidt, Lee, Glazebrook, Studenka and Zelaznik, ISBN 9781718215986, 664 p., is announced by the publisher for release on 25 February 2027)",
+    "isbn": "9781492547754",
+    "contents": [
+      "Part I. Introduction to Motor Behavior",
+      "Chapter 1. Evolution of a Field of Study",
+      "Chapter 2. Methodology for Studying Motor Performance",
+      "Chapter 3. Human Information Processing",
+      "Chapter 4. Attention and Performance",
+      "Part II. Motor Control",
+      "Chapter 5. Sensory and Perceptual Contributions to Motor Control",
+      "Chapter 6. Central Contributors to Motor Control",
+      "Chapter 7. Principles of Speed and Accuracy",
+      "Chapter 8. Coordination",
+      "Part III. Motor Learning",
+      "Chapter 9. Motor Learning Concepts and Research Methods",
+      "Chapter 10. Conditions of Practice",
+      "Chapter 11. Augmented Feedback",
+      "Chapter 12. The Learning Process",
+      "Chapter 13. Retention and Transfer"
+    ]
+  },
+  {
+    "id": "topic-motor-learning-shea-1979-contextual-interference",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Shea, John B.",
+      "Morgan, Robyn L."
+    ],
+    "year": 1979,
+    "title": "Contextual interference effects on the acquisition, retention, and transfer of a motor skill",
+    "venue": "Journal of Experimental Psychology: Human Learning and Memory",
+    "volume": "5",
+    "issue": "2",
+    "pages": "179-187",
+    "doi": "10.1037/0278-7393.5.2.179",
+    "url": "https://doi.org/10.1037/0278-7393.5.2.179",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Subjects learned three motor tasks under a blocked (low interference) or random (high interference) practice order; retention was measured after 10 minutes or 10 days and transfer to tasks of equal or greater complexity was tested. Retention and transfer were greater after random (high interference) acquisition than after blocked acquisition, most notably for the most complex transfer task.",
+    "measured": [
+      {
+        "quantity": "design: tasks and retention delays",
+        "value": "three motor tasks; blocked vs random practice order; retention after a 10-min or 10-day delay",
+        "population": "experimental subjects (number and characteristics not given in the abstract)",
+        "sample": "not stated in abstract",
+        "quote": "Subjects learned three motor tasks under a blocked (low interference) or random (high interference) sequence of presentation."
+      },
+      {
+        "quantity": "main result (direction only)",
+        "value": "retention and transfer greater after random (high interference) than blocked (low interference) acquisition",
+        "population": "experimental subjects (number not given in the abstract)",
+        "sample": "not stated in abstract",
+        "quote": "transfer was greater for high interference (random) acquisition groups than for low interference (blocked) acquisition groups"
+      }
+    ],
+    "correctionNote": "Exact venue: Journal of Experimental Psychology: Human Learning and Memory, 5(2), 179-187 (March 1979). Abstract read in the OpenAlex index copy; APA PsycNet was not opened.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1037/0278-7393.5.2.179",
+      "https://api.openalex.org/works/https://doi.org/10.1037/0278-7393.5.2.179"
+    ],
+    "topics": [
+      "motor-learning",
+      "coaching",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "topic-motor-learning-ericsson-1993-deliberate-practice",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Ericsson, K. Anders",
+      "Krampe, Ralf T.",
+      "Tesch-Römer, Clemens"
+    ],
+    "year": 1993,
+    "title": "The role of deliberate practice in the acquisition of expert performance",
+    "venue": "Psychological Review",
+    "volume": "100",
+    "issue": "3",
+    "pages": "363-406",
+    "doi": "10.1037/0033-295X.100.3.363",
+    "url": "https://doi.org/10.1037/0033-295X.100.3.363",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Theoretical framework explaining expert performance as the end result of prolonged efforts to improve performance through deliberate practice, begun in childhood, under motivational and external constraints. The abstract states that individual differences, even among elite performers, are closely related to assessed amounts of deliberate practice, and that many characteristics once believed to reflect innate talent result from intense practice extended for a minimum of 10 years.",
+    "measured": [
+      {
+        "quantity": "minimum duration of intense practice (statement in abstract)",
+        "value": "a minimum of 10 years",
+        "population": "expert performers in 'most domains of expertise' (the abstract names no sport; no hour count appears in the abstract)",
+        "sample": "theoretical article; abstract gives no sample",
+        "quote": "Many characteristics once believed to reflect innate talent are actually the result of intense practice extended for a minimum of 10 years."
+      }
+    ],
+    "correctionNote": "Citation confirmed: Psychological Review 100(3), 363-406, July 1993. The abstract does NOT contain a '10,000 hours' figure; do not attribute that number to this record. Abstract read in the OpenAlex index copy.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1037/0033-295x.100.3.363",
+      "https://api.openalex.org/works/https://doi.org/10.1037/0033-295x.100.3.363"
+    ],
+    "topics": [
+      "motor-learning",
+      "talent",
+      "development"
+    ]
+  },
+  {
+    "id": "topic-development-cote-1999-influence-of-family",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Côté, Jean"
+    ],
+    "year": 1999,
+    "title": "The Influence of the Family in the Development of Talent in Sport",
+    "venue": "The Sport Psychologist",
+    "volume": "13",
+    "issue": "4",
+    "pages": "395-417",
+    "doi": "10.1123/tsp.13.4.395",
+    "url": "https://doi.org/10.1123/tsp.13.4.395",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Qualitative study of four families of talented athletes (three families of elite rowers and one of an elite tennis player) using in-depth interviews with each athlete, parent and sibling (15 interviews), framed by Ericsson et al.'s (1993) constraints. It identified three phases of sport participation from early childhood to late adolescence: the sampling years, the specializing years and the investment years.",
+    "measured": [
+      {
+        "quantity": "sample",
+        "value": "four families (three of elite rowers, one of an elite tennis player); 15 individual interviews",
+        "population": "families of talented athletes (rowing, tennis)",
+        "sample": "4 families, 15 interviews",
+        "quote": "Four families, including three families of elite rowers and one family of an elite tennis player were examined."
+      },
+      {
+        "quantity": "phases of participation identified",
+        "value": "three: sampling years, specializing years, investment years (the abstract gives no age ranges)",
+        "population": "families of talented athletes (rowing, tennis)",
+        "sample": "4 families, 15 interviews",
+        "quote": "three phases of participation from early childhood to late adolescence: the sampling years, the specializing years, and the investment years"
+      }
+    ],
+    "correctionNote": "Citation confirmed (The Sport Psychologist 13(4), 395-417, December 1999). Note the sample is rowers and a tennis player, not hockey players. Abstract read in the OpenAlex index copy; the Human Kinetics journal page returned HTTP 403 to automated access.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1123/tsp.13.4.395",
+      "https://api.openalex.org/works/https://doi.org/10.1123/tsp.13.4.395"
+    ],
+    "topics": [
+      "development",
+      "talent"
+    ]
+  },
+  {
+    "id": "topic-gaze-vickers-1996-visual-control-far-target",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Vickers, Joan N."
+    ],
+    "year": 1996,
+    "title": "Visual control when aiming at a far target",
+    "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+    "volume": "22",
+    "issue": "2",
+    "pages": "342-354",
+    "doi": "10.1037/0096-1523.22.2.342",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8934848/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Gaze behaviour of elite basketball players was recorded during 10 accurate and 10 inaccurate free throws. Experts (mean free-throw accuracy 78%) differed from near experts (56%) in having a longer fixation on the target combined with an earlier fixation offset during the shooting action, which the author explains tentatively with a location-suppression hypothesis.",
+    "measured": [
+      {
+        "quantity": "free-throw accuracy of the two skill groups",
+        "value": "experts mean FT = 78%; near experts mean FT = 56%",
+        "population": "elite basketball athletes performing free throws to a regulation basket while wearing an eye tracker",
+        "sample": "group sizes not stated in abstract; 10 accurate and 10 inaccurate free throws per athlete",
+        "quote": "Experts (mean FT = 78%) differed significantly from near experts (mean FT = 56%) in having a longer fixation on the target"
+      }
+    ],
+    "correctionNote": "Citation confirmed (JEP:HPP 22(2), 342-354, April 1996). The abstract does not use the term 'quiet eye' and gives no fixation durations in milliseconds; none were recorded. The task is basketball free-throw shooting, not hockey.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=8934848&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1037/0096-1523.22.2.342"
+    ],
+    "topics": [
+      "gaze",
+      "motor-learning"
+    ],
+    "pmid": "8934848"
+  },
+  {
+    "id": "topic-motor-learning-fitts-1967-human-performance",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Fitts, Paul M.",
+      "Posner, Michael I."
+    ],
+    "year": 1967,
+    "title": "Human Performance",
+    "venue": "Brooks/Cole Pub. Co. (Belmont, Calif.)",
+    "volume": "",
+    "issue": "",
+    "pages": "x, 162",
+    "doi": "",
+    "url": "https://lccn.loc.gov/67011662",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Library of Congress catalogue record: Fitts, Paul Morris (1912-), Human performance [by] Paul M. Fitts [and] Michael I. Posner, Belmont, Calif.: Brooks/Cole Pub. Co. [1967], x, 162 p., illustrated.",
+    "measured": [],
+    "correctionNote": "Citation confirmed; publisher and place added. Book content was not read, so the three-stage model of skill learning usually attributed to it (cognitive, associative, autonomous) is NOT verified by this record.",
+    "verifiedVia": [
+      "https://lccn.loc.gov/67011662/marcxml",
+      "https://openlibrary.org/works/OL6554807W/editions.json"
+    ],
+    "topics": [
+      "motor-learning"
+    ],
+    "edition": "first edition 1967; reprint Westport, Conn.: Greenwood Press, 1979 (ISBN 0313212457) per Open Library",
+    "isbn": ""
+  },
+  {
+    "id": "topic-pedagogy-roediger-2006-test-enhanced-learning",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Roediger, Henry L.",
+      "Karpicke, Jeffrey D."
+    ],
+    "year": 2006,
+    "title": "Test-enhanced learning: taking memory tests improves long-term retention",
+    "venue": "Psychological Science",
+    "volume": "17",
+    "issue": "3",
+    "pages": "249-255",
+    "doi": "10.1111/j.1467-9280.2006.01693.x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "In two experiments students studied prose passages and then either took one or three immediate free-recall tests without feedback or restudied the material the same number of times. On a final test after 5 minutes repeated studying produced better recall, but on tests 2 days or 1 week later prior testing produced substantially greater retention than restudying, although restudying increased students' confidence.",
+    "measured": [
+      {
+        "quantity": "design: retention intervals",
+        "value": "final retention test after 5 min, 2 days or 1 week; one or three immediate free-recall tests vs equal number of restudy periods",
+        "population": "students studying prose passages (educationally relevant materials)",
+        "sample": "two experiments (participant numbers not given in abstract)",
+        "quote": "Students then took a final retention test 5 min, 2 days, or 1 week later."
+      },
+      {
+        "quantity": "main result (direction only; no percentages in abstract)",
+        "value": "restudy better at 5 min; testing substantially better on delayed tests",
+        "population": "students studying prose passages (educationally relevant materials)",
+        "sample": "two experiments (participant numbers not given in abstract)",
+        "quote": "on the delayed tests, prior testing produced substantially greater retention than studying"
+      }
+    ],
+    "correctionNote": "Full title confirmed: 'Test-enhanced learning: taking memory tests improves long-term retention' (Psychological Science 17(3), 249-255, March 2006). The abstract gives no recall percentages; none were recorded.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16507066&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1111/j.1467-9280.2006.01693.x"
+    ],
+    "topics": [
+      "pedagogy"
+    ],
+    "pmid": "16507066"
+  },
+  {
+    "id": "topic-pedagogy-cepeda-2006-distributed-practice",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Cepeda, Nicholas J.",
+      "Pashler, Harold",
+      "Vul, Edward",
+      "Wixted, John T.",
+      "Rohrer, Doug"
+    ],
+    "year": 2006,
+    "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+    "venue": "Psychological Bulletin",
+    "volume": "132",
+    "issue": "3",
+    "pages": "354-380",
+    "doi": "10.1037/0033-2909.132.3.354",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Meta-analysis of the distributed practice (spacing) effect covering 839 assessments in 317 experiments from 184 articles. The analyses suggest that interstudy interval and retention interval operate jointly: the interstudy interval producing maximal retention increased as the retention interval increased.",
+    "measured": [
+      {
+        "quantity": "size of the meta-analytic database",
+        "value": "839 assessments of distributed practice in 317 experiments located in 184 articles",
+        "population": "verbal recall learning experiments in the published literature",
+        "sample": "839 assessments / 317 experiments / 184 articles",
+        "quote": "This review found 839 assessments of distributed practice in 317 experiments located in 184 articles."
+      },
+      {
+        "quantity": "relation of optimal spacing to retention interval (direction only)",
+        "value": "optimal interstudy interval increases as retention interval increases",
+        "population": "verbal recall learning experiments in the published literature",
+        "sample": "839 assessments / 317 experiments / 184 articles",
+        "quote": "the ISI producing maximal retention increased as retention interval increased"
+      }
+    ],
+    "correctionNote": "Full title and five authors confirmed (Psychological Bulletin 132(3), 354-380, May 2006). The evidence concerns verbal recall tasks, not motor skills.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16719566&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1037/0033-2909.132.3.354"
+    ],
+    "topics": [
+      "pedagogy"
+    ],
+    "pmid": "16719566"
+  },
+  {
+    "id": "topic-pedagogy-dunlosky-2013-effective-learning-techniques",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Dunlosky, John",
+      "Rawson, Katherine A.",
+      "Marsh, Elizabeth J.",
+      "Nathan, Mitchell J.",
+      "Willingham, Daniel T."
+    ],
+    "year": 2013,
+    "title": "Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+    "venue": "Psychological Science in the Public Interest",
+    "volume": "14",
+    "issue": "1",
+    "pages": "4-58",
+    "doi": "10.1177/1529100612453266",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Monograph reviewing 10 learning techniques and rating their relative utility across learning conditions, student characteristics, materials and criterion tasks. Practice testing and distributed practice received high utility assessments; elaborative interrogation, self-explanation and interleaved practice moderate; summarization, highlighting, the keyword mnemonic, imagery use for text learning and rereading low.",
+    "measured": [
+      {
+        "quantity": "number of techniques reviewed",
+        "value": "10",
+        "population": "learning techniques evaluated across students of different ages and abilities (literature review)",
+        "sample": "review monograph; no own sample",
+        "quote": "we discuss 10 learning techniques in detail and offer recommendations about their relative utility"
+      },
+      {
+        "quantity": "techniques rated high utility",
+        "value": "practice testing and distributed practice",
+        "population": "learning techniques evaluated across students of different ages and abilities (literature review)",
+        "sample": "review monograph; no own sample",
+        "quote": "Practice testing and distributed practice received high utility assessments because they benefit learners of different ages and abilities"
+      },
+      {
+        "quantity": "techniques rated moderate utility",
+        "value": "elaborative interrogation, self-explanation, interleaved practice",
+        "population": "learning techniques evaluated across students of different ages and abilities (literature review)",
+        "sample": "review monograph; no own sample",
+        "quote": "Elaborative interrogation, self-explanation, and interleaved practice received moderate utility assessments."
+      },
+      {
+        "quantity": "techniques rated low utility",
+        "value": "summarization, highlighting, keyword mnemonic, imagery use for text learning, rereading",
+        "population": "learning techniques evaluated across students of different ages and abilities (literature review)",
+        "sample": "review monograph; no own sample",
+        "quote": "Five techniques received a low utility assessment: summarization, highlighting, the keyword mnemonic, imagery use for text learning, and rereading."
+      }
+    ],
+    "correctionNote": "Full title and five authors confirmed (Psychological Science in the Public Interest 14(1), 4-58, January 2013).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26173288&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1177/1529100612453266"
+    ],
+    "topics": [
+      "pedagogy"
+    ],
+    "pmid": "26173288"
+  },
+  {
+    "id": "topic-injury-tuominen-2015-mens-international",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Tuominen, Markku",
+      "Stuart, Michael J.",
+      "Aubry, Mark",
+      "Kannus, Pekka",
+      "Parkkari, Jari"
+    ],
+    "year": 2015,
+    "title": "Injuries in men's international ice hockey: a 7-year study of the International Ice Hockey Federation Adult World Championship Tournaments and Olympic Winter Games",
+    "venue": "British Journal of Sports Medicine",
+    "volume": "49",
+    "issue": "1",
+    "pages": "30-36",
+    "doi": "10.1136/bjsports-2014-093688",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25293341/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Seven-year analysis of all injuries at men's IIHF World Championship tournaments: 528 game injuries, an injury rate of 14.2 per 1000 player-games (52.1 per 1000 player-game hours), rising to 16.3 per 1000 player-games in A-pool tournaments and Olympic Winter Games. Body checking and stick and puck contact caused 60.7% of injuries, and arenas with flexible boards and glass reduced injury risk by 29%.",
+    "measured": [
+      {
+        "quantity": "game injury rate, all men's World Championship tournaments",
+        "value": "14.2 per 1000 player-games (52.1 per 1000 player-game hours)",
+        "population": "male players at IIHF World Championship tournaments (all pools) and Olympic Winter Games over a 7-year period; injuries diagnosed by team physicians",
+        "sample": "528 game injuries (plus 27 practice injuries)",
+        "quote": "528 injuries were recorded in games resulting in an injury rate of 14.2 per 1000 player-games (52.1/1000 player-game hours)"
+      },
+      {
+        "quantity": "game injury rate, WC A-pool tournaments and Olympic Winter Games",
+        "value": "16.3 per 1000 player-games (59.6 per 1000 player-game hours)",
+        "population": "male players at IIHF World Championship A-pool tournaments and Olympic Winter Games",
+        "sample": "528 game injuries (plus 27 practice injuries)",
+        "quote": "For WC A-pool Tournaments and Olympic Winter Games (OWG) the injury rate was 16.3/1000 player-games (59.6/1000 player-game hours)."
+      },
+      {
+        "quantity": "share of injuries caused by body checking, stick and puck contact",
+        "value": "60.7%",
+        "population": "male players at IIHF World Championship tournaments (all pools) and Olympic Winter Games over a 7-year period; injuries diagnosed by team physicians",
+        "sample": "528 game injuries (plus 27 practice injuries)",
+        "quote": "Body checking, and stick and puck contact caused 60.7% of the injuries."
+      },
+      {
+        "quantity": "effect of flexible boards and glass",
+        "value": "injury risk reduced by 29% (IRR 0.71, 95% CI 0.56 to 0.91)",
+        "population": "male players at IIHF World Championship tournaments (all pools) and Olympic Winter Games over a 7-year period; injuries diagnosed by team physicians",
+        "sample": "528 game injuries (plus 27 practice injuries)",
+        "quote": "Arenas with flexible boards and glass reduced the risk of injury by 29% (IRR 0.71, (95% CI 0.56 to 0.91))."
+      }
+    ],
+    "correctionNote": "Citation confirmed: Br J Sports Med 2015;49(1):30-36 (published online 7 Oct 2014). Companion papers by the same group (read as abstracts, not recorded separately): women's tournaments, Br J Sports Med 2016;50(22):1406-1412, IR 6.4 per 1000 player-games; World Junior championships, Br J Sports Med 2017;51(1):36-43, IR 11.0 per 1000 player-games; concussion, Br J Sports Med 2017;51(4):244-252, IR 1.1 per 1000 player-games.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25293341&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1136/bjsports-2014-093688",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25293341,26153516,27281776,28148512&rettype=abstract&retmode=text"
+    ],
+    "topics": [
+      "injury"
+    ],
+    "pmid": "25293341"
+  },
+  {
+    "id": "topic-injury-mckay-2014-nhl-six-seasons",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "McKay, Carly D.",
+      "Tufts, Raymond J.",
+      "Shaffer, Benjamin",
+      "Meeuwisse, Willem H."
+    ],
+    "year": 2014,
+    "title": "The epidemiology of professional ice hockey injuries: a prospective report of six NHL seasons",
+    "venue": "British Journal of Sports Medicine",
+    "volume": "48",
+    "issue": "1",
+    "pages": "57-62",
+    "doi": "10.1136/bjsports-2013-092860",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24334505/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Prospective surveillance of all NHL teams over six seasons: overall regular-season incidence density was 15.6 time-loss injuries per 1000 athlete exposures, or 49.4 injuries per 1000 player game-hours based on recorded time on ice, with injury rates declining over the period. Being a goalie, being injured in a road game and injury by body check predicted longer time loss.",
+    "measured": [
+      {
+        "quantity": "regular-season time-loss injury rate per athlete exposure",
+        "value": "15.6 injuries per 1000 athlete exposures (0.7 illnesses per 1000 AEs)",
+        "population": "players from all NHL teams, 2006-2007 through 2011-2012 seasons (time-loss injuries and illnesses, standardised electronic surveillance system)",
+        "sample": "all NHL teams, six seasons (player numbers not given in abstract)",
+        "quote": "the overall regular season incidence density was 15.6 injuries/1000 AEs and 0.7 illnesses/1000 AEs"
+      },
+      {
+        "quantity": "regular-season time-loss injury rate per player game-hour",
+        "value": "49.4 injuries per 1000 player game-hours (2.4 illnesses per 1000 player game-hours)",
+        "population": "players from all NHL teams, 2006-2007 through 2011-2012 seasons (time-loss injuries and illnesses, standardised electronic surveillance system)",
+        "sample": "all NHL teams, six seasons (player numbers not given in abstract)",
+        "quote": "the injury rates were roughly threefold higher at 49.4 injuries/1000 player game-hours and 2.4 illnesses/1000 player game-hours"
+      },
+      {
+        "quantity": "predictors of time loss greater than 10 days (odds ratios)",
+        "value": "goalie OR 1.68 (95% CI 1.18 to 2.38); road game OR 1.43 (1.25 to 1.63); body check mechanism OR 2.21 (1.86 to 2.62)",
+        "population": "players from all NHL teams, 2006-2007 through 2011-2012 seasons (time-loss injuries and illnesses, standardised electronic surveillance system)",
+        "sample": "all NHL teams, six seasons",
+        "quote": "the mechanism of injury being a body check (OR=2.21, 95% CI 1.86 to 2.62)"
+      }
+    ],
+    "correctionNote": "Found as a second epidemiology source (NHL level). Br J Sports Med 2014;48(1):57-62 (published online 10 Dec 2013). Note that the abstract's results refer to time loss 'greater than 10 days' while its conclusion says 'greater than five man games'; quote only one of them verbatim.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24334505&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1136/bjsports-2013-092860"
+    ],
+    "topics": [
+      "injury"
+    ],
+    "pmid": "24334505"
+  },
+  {
+    "id": "topic-ltad-hockey-canada-2013-ltpd-plan",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Hockey Canada"
+    ],
+    "year": 2013,
+    "title": "Hockey Canada Long Term Player Development Plan: Hockey for Life, Hockey for Excellence",
+    "venue": "Hockey Canada (Version 2 - 03/30/2013; 64-page PDF)",
+    "volume": "",
+    "issue": "",
+    "pages": "64",
+    "doi": "",
+    "url": "https://cdn.hockeycanada.ca/hockey-canada/Hockey-Programs/Coaching/LTPD/Downloads/LTPD_manual_may_2013_e.pdf",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Hockey Canada's official Long-Term Player Development manual, described as the hockey-specific response to Sport Canada's Long-Term Athlete Development model. It defines hockey as a late specialization sport, lays out the stage pathway (Discovery, FUNdamentals 1 and 2, Learn to Play, Learn to Train, Train to Train, Train to Compete, Train to Win, Excel, with Active for Life), and recommends that in the early FUNdamentals stages players spend 85% of their time on technical skills.",
+    "measured": [
+      {
+        "quantity": "number of LTPD stages (as printed; the document is internally inconsistent)",
+        "value": "'9 stages' (p. 10), but 'an eight-stage model' (p. 9)",
+        "population": "Canadian minor hockey players (programme document, not a study)",
+        "sample": "policy document; no sample",
+        "quote": "Hockey Canadaʼs Long Term Player Development model has 9 stages."
+      },
+      {
+        "quantity": "recommended share of time on technical skills in early FUNdamentals",
+        "value": "85% of time on the introduction and development of technical skills",
+        "population": "players in the early FUNdamentals stages (programme recommendation)",
+        "sample": "policy document; no sample",
+        "quote": "recommends in the early stages of FUNdamentals that players spend 85% of their time on the introduction and development of technical skills"
+      },
+      {
+        "quantity": "'10 years / 10,000 hours' statement (attributed by the document to Starkes and Ericsson, 2003)",
+        "value": "minimum of 10 years and 10,000 hours of deliberate training",
+        "population": "talented players reaching elite levels (claim as printed in the document, not verified against the cited source)",
+        "sample": "policy document; no sample",
+        "quote": "Research has concluded that is takes a minimum of 10 years and 10,000 hours of deliberate training for a talented player to reach elite levels"
+      },
+      {
+        "quantity": "age window for choosing a late specialization sport",
+        "value": "between the ages of 12 and 15",
+        "population": "players who acquired physical literacy before maturation (programme statement)",
+        "sample": "policy document; no sample",
+        "quote": "players can select a late specialization sport when they are between the ages of 12 and 15"
+      }
+    ],
+    "correctionNote": "Official title is 'Long Term PLAYER Development' (LTPD), not 'Athlete'. Version read: Version 2, dated 03/30/2013 (PDF file dated May 2013). The third quote reproduces the PDF's own typo ('that is takes' [sic]). The document contradicts itself on the number of stages (eight vs nine); do not state a stage count without that caveat. Hockey Canada's current web page for LTPD returned HTTP 403 to automated access, so whether a newer version exists was not checked.",
+    "verifiedVia": [
+      "https://cdn.hockeycanada.ca/hockey-canada/Hockey-Programs/Coaching/LTPD/Downloads/LTPD_manual_may_2013_e.pdf"
+    ],
+    "topics": [
+      "ltad",
+      "development",
+      "coaching"
+    ]
+  },
+  {
+    "id": "topic-ltad-usa-hockey-2015-adm-guide",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "USA Hockey"
+    ],
+    "year": 2015,
+    "title": "American Development Model (ADM) guide: A Brighter Future for All",
+    "venue": "USA Hockey (9-page PDF brochure; no printed publication date, PDF file created 23 December 2015)",
+    "volume": "",
+    "issue": "",
+    "pages": "9",
+    "doi": "",
+    "url": "https://portal.usahockey.com/cx/president/hockey-devlopment/adm_guide.pdf",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "USA Hockey's official overview of the American Development Model, described as a nationwide model for developing American hockey players that uses long-term athlete development (LTAD) principles, developed by Istvan Balyi and adapted to ice hockey by USA Hockey, as its framework. It lists eight LTAD stages from Active Start (6 and under) to Hockey for Life and points to www.admkids.com for details.",
+    "measured": [
+      {
+        "quantity": "LTAD stages listed",
+        "value": "8 stages: 1 Active Start (6 and under); 2 FUNdamentals (8 and under / 6 and under); 3 Learning to Train (12U / 10U); 4 Training to Train (15-16U / 13-14U); 5 Learning to Compete (18 and under); 6 Training to Compete (Junior, NCAA); 7 Training to Win (19+ Junior, NCAA, NHL); 8 Hockey for Life",
+        "population": "US youth to adult hockey players (programme document, not a study)",
+        "sample": "policy document; no sample",
+        "quote": "Active Start – early childhood"
+      },
+      {
+        "quantity": "basis of the model (statement)",
+        "value": "LTAD principles developed by Istvan Balyi, adapted to ice hockey by USA Hockey",
+        "population": "US hockey programme",
+        "sample": "policy document; no sample",
+        "quote": "Developed by internationally renowned coach educator Istvan Balyi, and adapted to ice hockey by USA Hockey"
+      }
+    ],
+    "correctionNote": "The PDF carries no printed title page date; year 2015 is taken from the PDF file's creation date and should be cited as 'n.d. (PDF dated 2015)'. Title wording is descriptive: the brochure's own headings are 'American Development Model (ADM)' and 'A Brighter Future for All'. The admkids.com LTAD page was not opened.",
+    "verifiedVia": [
+      "https://portal.usahockey.com/cx/president/hockey-devlopment/adm_guide.pdf"
+    ],
+    "topics": [
+      "ltad",
+      "development",
+      "coaching"
+    ]
+  }
+]

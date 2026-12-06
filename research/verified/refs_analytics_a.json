@@ -3,414 +3,770 @@
     "id": "macdonald-2012-expected-goals",
     "status": "verified",
     "type": "conference-paper",
-    "authors": ["Macdonald, Brian"],
+    "authors": [
+      "Macdonald, Brian"
+    ],
     "year": 2012,
     "title": "An Expected Goals Model for Evaluating NHL Teams and Players",
-    "venue": "Proceedings of the 2012 MIT Sloan Sports Analytics Conference",
-    "volume": "", "issue": "", "pages": "",
+    "venue": "MIT Sloan Sports Analytics Conference 2012, March 2-3, 2012, Boston, MA, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "doi": "",
-    "url": "https://www.semanticscholar.org/paper/An-Expected-Goals-Model-for-Evaluating-NHL-Teams-Macdonald/001dfd90cc14f6444f9c5745198137f4505a814b",
+    "url": "https://www.hockeyanalytics.com/Research_files/NHL-Expected-Goals-Brian-Macdonald.pdf",
     "abstractRead": true,
-    "accessLevel": "abstract",
-    "finding": "The abstract says the model predicts goals using faceoffs, hits and other statistics as predictor variables in addition to goals, shots, missed shots and blocked shots, and that these models outperform previous models in mean squared error of actual versus predicted goals. Expected goals per 60 minutes is then used as the dependent variable in adjusted plus-minus models, reported alongside versions based on goals, shots, Fenwick and Corsi.",
-    "measured": [],
-    "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and citation read through WebSearch extracts of the listed pages, not by opening them directly. No page numbers or DOI seen. The official Sloan page for this paper was not located.",
-    "verifiedVia": [
-      "https://www.semanticscholar.org/paper/An-Expected-Goals-Model-for-Evaluating-NHL-Teams-Macdonald/001dfd90cc14f6444f9c5745198137f4505a814b",
-      "https://www.researchgate.net/publication/236687040_An_Expected_Goals_Model_for_Evaluating_NHL_Teams_and_Players",
-      "https://arxiv.org/pdf/2511.07703"
+    "accessLevel": "full-text",
+    "finding": "A team-level regression predicts even-strength (5-on-5) goal-scoring rate in one half of a season (even games) from statistics in the other half (odd games); after variable selection the predictors kept were goals, shots, hits, hits against and faceoffs, fitted by ordinary least squares and by ridge regression. Both new models had lower mean squared error of actual versus predicted goals than goals, shots, Fenwick or Corsi alone. The ridge output is interpreted as expected goals and used, per 60 minutes, as the dependent variable in a ridge-regression adjusted plus-minus model for players.",
+    "measured": [
+      {
+        "quantity": "training and validation data",
+        "value": "training: 2007-08, 2008-09, 2009-10; validation: all of 2010-11; also 10-fold cross-validation",
+        "population": "NHL teams, 5-on-5 with both goalies on the ice, per-60-minute rates",
+        "sample": "four full NHL seasons, each team-season split into odd and even games",
+        "quote": "Data from 2007-08, 2008-09, and 2009-10 was used as the training data to estimate the parameters in the model"
+      },
+      {
+        "quantity": "predictor variables in the final model",
+        "value": "goals, shots, hits, hits against, faceoffs",
+        "population": "NHL teams, even strength",
+        "sample": "as above",
+        "quote": "The following predictor variables remained: goals, shots, hits, hits against, and faceoffs."
+      },
+      {
+        "quantity": "mean squared error of actual vs predicted goals on the 2010-11 validation season (bar labels of Figure 2, left panel, read in axis order)",
+        "value": "Goals 0.081, Shots 0.084, Fenwick 0.077, Corsi 0.078, Corsi with hits 0.074, OLS 0.059, Ridge 0.053",
+        "population": "NHL teams, even strength",
+        "sample": "2010-11 season held out for validation",
+        "quote": "The new models had a lower MSE, indicating the difference between actual goals and predicted goals is lower on average."
+      }
     ],
-    "topics": ["xg", "player-evaluation", "plus-minus", "regression"]
+    "correctionNote": "",
+    "accessNote": "The conference website has no page for this paper (the guessed URL returns 404 and the paper is not in the site's sitemap); verification is from the paper PDF, which carries the conference header on every page. No page numbers or DOI appear in what was read.",
+    "verifiedVia": [
+      "https://www.hockeyanalytics.com/Research_files/NHL-Expected-Goals-Brian-Macdonald.pdf",
+      "https://hockeyanalytics.com/2012/03/expected-goals/"
+    ],
+    "topics": [
+      "xg",
+      "player-evaluation",
+      "plus-minus",
+      "regression",
+      "regularization"
+    ]
   },
   {
     "id": "macdonald-2011-adjusted-plus-minus",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Macdonald, Brian"],
+    "authors": [
+      "Macdonald, Brian"
+    ],
     "year": 2011,
     "title": "A Regression-Based Adjusted Plus-Minus Statistic for NHL Players",
     "venue": "Journal of Quantitative Analysis in Sports",
-    "volume": "7", "issue": "3", "pages": "1-31 (article 4)",
+    "volume": "7",
+    "issue": "3",
+    "pages": "Article 4 (31 pp.)",
     "doi": "10.2202/1559-0410.1284",
     "url": "https://doi.org/10.2202/1559-0410.1284",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "The paper develops an adjusted plus-minus statistic for NHL players intended to be independent of both teammates and opponents, using shift-report data from NHL.com in a weighted least squares regression. Offensive and defensive components are given, with estimates in goals per 60 minutes and goals per season, for forwards and defensemen.",
+    "finding": "The paper develops an adjusted plus-minus statistic for NHL players that is independent of both teammates and opponents, using shift-report data from NHL.com in a weighted least squares regression to estimate a player's effect on his team's success in scoring and preventing goals at even strength. Offensive and defensive components are given, in goals per 60 minutes and goals per season, for forwards and defensemen.",
     "measured": [],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and bibliographic data read through WebSearch extracts of the listed pages (RePEc listing, publisher page, arXiv preprint 1006.4310), not by opening them directly. Published online 19 July 2011 per the search extract.",
+    "accessNote": "The publisher page (degruyterbrill.com) returned an empty bot-challenge response, so the article itself was not read. Title, author, volume, issue and DOI are from Crossref; abstract, page count (31) and article number (4, from the RePEc handle) are from the RePEc listing; neither gives a page range.",
     "verifiedVia": [
+      "https://api.crossref.org/works/10.2202/1559-0410.1284",
       "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:7:y:2011:i:3:n:4",
-      "https://ideas.repec.org/a/bpj/jqsprt/v7y2011i3n4.html",
-      "https://www.degruyterbrill.com/document/doi/10.2202/1559-0410.1284/html?lang=de",
-      "https://web3.arxiv.org/abs/1006.4310v2"
+      "https://arxiv.org/abs/1006.4310"
     ],
-    "topics": ["plus-minus", "player-evaluation", "regression"]
+    "topics": [
+      "plus-minus",
+      "player-evaluation",
+      "regression"
+    ]
   },
   {
     "id": "macdonald-2012-ridge-plus-minus",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Macdonald, Brian"],
+    "authors": [
+      "Macdonald, Brian"
+    ],
     "year": 2012,
     "title": "Adjusted Plus-Minus for NHL Players using Ridge Regression with Goals, Shots, Fenwick, and Corsi",
     "venue": "Journal of Quantitative Analysis in Sports",
-    "volume": "8", "issue": "3", "pages": "1-24 (article 8)",
+    "volume": "8",
+    "issue": "3",
+    "pages": "Article 8 (24 pp.)",
     "doi": "10.1515/1559-0410.1447",
     "url": "https://doi.org/10.1515/1559-0410.1447",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "The paper replaces ordinary least squares with ridge regression in adjusted plus-minus models for NHL players, because collinearity among teammates who often play together inflates error bounds. Besides goals it fits models on shots, Fenwick rating (shots plus missed shots) and Corsi rating (shots, missed shots and blocked shots), giving estimates meant to be independent of strength of teammates, strength of opponents and the zone in which a shift begins.",
-    "measured": [],
-    "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and bibliographic data read through WebSearch extracts of the listed pages (publisher page, RePEc listing, arXiv preprint 1201.0317), not by opening them directly.",
-    "verifiedVia": [
-      "https://www.degruyterbrill.com/document/doi/10.1515/1559-0410.1447/html",
-      "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:8:y:2012:i:3:n:8",
-      "https://arxiv.org/abs/1201.0317v2"
+    "finding": "Because ordinary least squares adjusted plus-minus estimates have large error bounds (teammates who often play together create collinearity, and hockey has little scoring), the paper uses ridge regression instead. It also builds models on shots, Fenwick rating (shots plus missed shots) and Corsi rating (shots, missed shots and blocked shots), which give smaller error bounds. Results are offensive and defensive contributions of forwards and defensemen at even strength, on the power play and short-handed, in goals per 60 minutes, independent of teammates, opponents and the zone in which a shift begins.",
+    "measured": [
+      {
+        "quantity": "ratio of shots to goals (stated reason for using shot-based models)",
+        "value": "roughly ten times as many shots as goals",
+        "population": "NHL play",
+        "sample": "not stated in the abstract",
+        "quote": "there are roughly ten times as many shots as goals, so there is much more data when using these statistics"
+      }
     ],
-    "topics": ["plus-minus", "player-evaluation", "regression", "regularization"]
+    "correctionNote": "",
+    "accessNote": "The publisher page (degruyterbrill.com) returned an empty bot-challenge response, so the article itself was not read. Title, author, volume, issue and DOI are from Crossref; abstract, page count (24) and article number (8, from the RePEc handle) are from the RePEc listing; neither gives a page range.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1515/1559-0410.1447",
+      "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:8:y:2012:i:3:n:8",
+      "https://arxiv.org/abs/1201.0317"
+    ],
+    "topics": [
+      "plus-minus",
+      "player-evaluation",
+      "regression",
+      "regularization"
+    ]
   },
   {
     "id": "schuckers-2013-thor",
     "status": "verified",
     "type": "conference-paper",
-    "authors": ["Schuckers, Michael", "Curro, James"],
+    "authors": [
+      "Schuckers, Michael",
+      "Curro, James"
+    ],
     "year": 2013,
     "title": "Total Hockey Rating (THoR): A comprehensive statistical rating of National Hockey League forwards and defensemen based upon all on-ice events",
-    "venue": "MIT Sloan Sports Analytics Conference 2013",
-    "volume": "", "issue": "", "pages": "",
+    "venue": "MIT Sloan Sports Analytics Conference 2013 (Research Paper Competition)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "doi": "",
     "url": "https://www.sloansportsconference.com/research-papers/total-hockey-rating",
-    "abstractRead": false,
-    "accessLevel": "bibliographic-only",
-    "finding": "The Sloan conference listing gives the title and authors: THoR is a statistical rating of NHL forwards and defensemen based upon all on-ice events. A 2016 Associated Press feature describes it as a two-way rating that accounts for every on-ice action event for every player and also for the score of the game and where shifts start.",
-    "measured": [],
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "THoR rates NHL forwards and defensemen from every even-strength on-ice event recorded in the NHL's RTSS play-by-play, valuing each event by the net probability that it leads to a goal in the following 20 seconds (NP20). Player effects are estimated by ridge regression, adjusting for teammates and opponents on the ice, home ice and zone starts, and are converted to wins above average for a season. Results are based on all events from the 2010-11 and 2011-12 NHL regular seasons.",
+    "measured": [
+      {
+        "quantity": "look-ahead window used to value an event",
+        "value": "20 seconds",
+        "population": "NHL RTSS on-ice events",
+        "sample": "2010-11 and 2011-12 NHL regular seasons",
+        "quote": "We refer to this as the net probability after 20 seconds or NP20."
+      },
+      {
+        "quantity": "number of recorded events per regular season",
+        "value": "approximately 300,000",
+        "population": "NHL RTSS events (faceoff, hit, giveaway, takeaway, blocked shot, missed shot, shot, goal, penalty)",
+        "sample": "per NHL regular season",
+        "quote": "There are approximately 300,000 of the events listed above recorded by the NHL's RTSS system for each regular season."
+      }
+    ],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; the Sloan listing and press coverage were read through WebSearch extracts only. Neither the abstract nor the paper text was read, so no method details or numbers are recorded.",
     "verifiedVia": [
       "https://www.sloansportsconference.com/research-papers/total-hockey-rating",
-      "https://www.si.com/nhl/2016/03/05/ap-hkn-hockey-analytics-facts-box"
+      "https://cdn.prod.website-files.com/68d6be744d7efccc2207f571/68d6be744d7efccc220807a6_SSAC13%20-%20Total%20Hockey%20Rating%20(THoR).pdf"
     ],
-    "topics": ["player-evaluation", "regression"]
+    "topics": [
+      "player-evaluation",
+      "regression",
+      "regularization"
+    ]
   },
   {
     "id": "tulsky-2013-zone-entries",
     "status": "verified",
     "type": "conference-paper",
-    "authors": ["Tulsky, Eric", "Detweiler, Geoffrey", "Spencer, Robert", "Sznajder, Corey"],
+    "authors": [
+      "Tulsky, Eric",
+      "Detweiler, Geoffrey",
+      "Spencer, Robert",
+      "Sznajder, Corey"
+    ],
     "year": 2013,
     "title": "Using Zone Entry Data To Separate Offensive, Neutral, And Defensive Zone Performance",
     "venue": "MIT Sloan Sports Analytics Conference 2013 (Research Paper Competition)",
-    "volume": "", "issue": "", "pages": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "doi": "",
-    "url": "http://hockeyanalytics.com/Research_files/Using%20Zone%20Entry%20Data%20To%20Separate%20Offensive,%20Neutral,%20And%20Defensive%20Zone%20Performance.pdf",
-    "abstractRead": false,
-    "accessLevel": "bibliographic-only",
-    "finding": "Existence, title, authors and venue are confirmed. Fragments of the paper surfaced by search show that its Table 1 is titled 'Shots and goals generated by carrying or dumping the puck in', that each table entry is based on at least 3000 5-on-5 entries, and that tracked entries were merged with the official play-by-play.",
-    "measured": [],
-    "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist, so the paper itself could not be opened. The requested shots-per-entry values for carry-ins versus dump-ins and the sample (which teams, how many games) were NOT confirmed from the paper text: only secondary summaries give figures, and they disagree on the teams. Do not cite numbers from this paper until the PDF has been read.",
-    "verifiedVia": [
-      "http://hockeyanalytics.com/Research_files/Using%20Zone%20Entry%20Data%20To%20Separate%20Offensive,%20Neutral,%20And%20Defensive%20Zone%20Performance.pdf"
+    "url": "https://hockeyanalytics.com/Research_files/Using%20Zone%20Entry%20Data%20To%20Separate%20Offensive,%20Neutral,%20And%20Defensive%20Zone%20Performance.pdf",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Hand-tracked zone entries from 330 games of the 2011-12 NHL season were merged with the official play-by-play; in every data set, 5-on-5 entries with possession (puck carried in) produced more than twice as many shots and goals per entry as dump-ins. Offensive and defensive zone scores (shots per entry) showed essentially no repeatable difference between players within a season, whereas neutral zone measures (entry differential, share of entries with possession) were repeatable, so the authors conclude that shot differential is driven almost entirely by neutral zone play.",
+    "measured": [
+      {
+        "quantity": "shots per 5-on-5 zone entry, puck carried in vs puck dumped in (Table 1; shots include those that miss the net)",
+        "value": "PHI for 0.55 vs 0.24; PHI against 0.58 vs 0.25; MIN for 0.58 vs 0.26; MIN against 0.60 vs 0.28; WSH for 0.56 vs 0.25; WSH against 0.54 vs 0.22; BUF for 0.53 vs 0.24; BUF against 0.59 vs 0.26; rest of league 0.62 vs 0.28 (range 0.53-0.62 carried in, 0.22-0.28 dumped in)",
+        "population": "NHL 5-on-5 zone entries, 2011-12 season",
+        "sample": "nine data sets, each table entry based on at least 3000 5-on-5 entries",
+        "quote": "every data set collected showed entries with possession being more than twice as effective as dump-ins at 5-on-5"
+      },
+      {
+        "quantity": "goals per 5-on-5 zone entry, puck carried in vs puck dumped in (Table 1)",
+        "value": "PHI for 0.039 vs 0.017; PHI against 0.037 vs 0.012; MIN for 0.031 vs 0.010; MIN against 0.027 vs 0.015; WSH for 0.035 vs 0.014; WSH against 0.037 vs 0.013; BUF for 0.032 vs 0.018; BUF against 0.038 vs 0.010; rest of league 0.035 vs 0.015 (range 0.027-0.039 carried in, 0.010-0.018 dumped in)",
+        "population": "NHL 5-on-5 zone entries, 2011-12 season",
+        "sample": "nine data sets, each table entry based on at least 3000 5-on-5 entries",
+        "quote": "Table 1. Shots and goals generated by carrying or dumping the puck in. Each table entry is based on at least 3000 5-on-5 entries."
+      },
+      {
+        "quantity": "sample of tracked games",
+        "value": "330 games: full season for Flyers and Wild, half-season for Capitals and Sabres, about 7-10 games for most other teams",
+        "population": "NHL games, 2011-12 season, zone entries recorded by hand by observers",
+        "sample": "330 games",
+        "quote": "330 games were tracked, covering a full season for the Flyers and Wild, a half-season for the Capitals and Sabres, and approximately 7-10 games for most other teams."
+      },
+      {
+        "quantity": "neutral zone performance score, teams with at least 40 tracked games",
+        "value": "Flyers 51.1%, Sabres 50.6%, Capitals 49.3%, Wild 45.7%",
+        "population": "NHL teams, 2011-12",
+        "sample": "four teams with at least 40 tracked games",
+        "quote": "The neutral zone scores for the teams with at least 40 tracked games were: Flyers 51.1%, Sabres 50.6%, Capitals 49.3%, and Wild 45.7%."
+      },
+      {
+        "quantity": "agreement between observers on a given entry",
+        "value": "more than 85% of the time",
+        "population": "games tracked by more than one observer",
+        "sample": "several games",
+        "quote": "indicating how often observers agreed on a given entry (more than 85% of the time)"
+      }
     ],
-    "topics": ["zone-entries", "player-evaluation"]
+    "correctionNote": "",
+    "accessNote": "The conference website has no page for this paper (not in its sitemap); the PDF read is the copy on hockeyanalytics.com, which carries the footer '2013 Research Paper Competition'. No page numbers or DOI.",
+    "verifiedVia": [
+      "https://hockeyanalytics.com/Research_files/Using%20Zone%20Entry%20Data%20To%20Separate%20Offensive,%20Neutral,%20And%20Defensive%20Zone%20Performance.pdf"
+    ],
+    "topics": [
+      "zone-entries",
+      "player-evaluation"
+    ]
   },
   {
     "id": "gramacy-2013-regularized-logistic",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Gramacy, Robert B.", "Jensen, Shane T.", "Taddy, Matt"],
+    "authors": [
+      "Gramacy, Robert B.",
+      "Jensen, Shane T.",
+      "Taddy, Matt"
+    ],
     "year": 2013,
     "title": "Estimating player contribution in hockey with regularized logistic regression",
     "venue": "Journal of Quantitative Analysis in Sports",
-    "volume": "9", "issue": "1", "pages": "97-111",
+    "volume": "9",
+    "issue": "1",
+    "pages": "97-111",
     "doi": "10.1515/jqas-2012-0001",
     "url": "https://doi.org/10.1515/jqas-2012-0001",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "The paper uses a regularized logistic regression to estimate each player's partial effect on goals, arguing that traditional plus-minus is only a marginal, noisy measure. Shrinkage of the player coefficients is the key methodological point, and the abstract reports that most players do not stand out as measurably strong or weak contributors.",
+    "finding": "The paper presents a regularized logistic regression for player contribution: what each player on the ice adds, beyond team performance and other factors, to the odds that a given goal was scored by his team. It argues that plus-minus measures only the marginal effect of players, ignores sample size and is very noisy, and treats prior shrinkage carefully because of the many players and imbalanced design. The abstract reports that most players do not stand out as measurably strong (positive or negative) contributors.",
     "measured": [],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and bibliographic data read through WebSearch extracts of the listed pages (RePEc listing, arXiv preprint 1209.5026), not by opening them directly.",
+    "accessNote": "The publisher page (degruyterbrill.com) returned an empty bot-challenge response, so the article itself was not read; bibliographic data and abstract are from Crossref and the RePEc listing. The arXiv preprint (1209.5026) lists the authors in the order Gramacy, Taddy, Jensen.",
     "verifiedVia": [
+      "https://api.crossref.org/works/10.1515/jqas-2012-0001",
       "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:9:y:2013:i:1:p:97-111:n:1",
-      "https://www.arxiv.org/abs/1209.5026",
-      "https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/shanejensen.pmlogit.2013.pdf"
+      "https://arxiv.org/abs/1209.5026"
     ],
-    "topics": ["player-evaluation", "plus-minus", "regression", "regularization"]
+    "topics": [
+      "player-evaluation",
+      "plus-minus",
+      "regression",
+      "regularization"
+    ]
   },
   {
     "id": "thomas-2013-competing-hazard",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Thomas, A. C.", "Ventura, Samuel L.", "Jensen, Shane T.", "Ma, Stephen"],
+    "authors": [
+      "Thomas, A. C.",
+      "Ventura, Samuel L.",
+      "Jensen, Shane T.",
+      "Ma, Stephen"
+    ],
     "year": 2013,
     "title": "Competing process hazard function models for player ratings in ice hockey",
     "venue": "The Annals of Applied Statistics",
-    "volume": "7", "issue": "3", "pages": "1497-1524",
+    "volume": "7",
+    "issue": "3",
+    "pages": "1497-1524",
     "doi": "10.1214/13-AOAS646",
     "url": "https://doi.org/10.1214/13-AOAS646",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "Each team's scoring is modelled as a semi-Markov process whose hazard depends on the players on the ice, which yields offensive and defensive ratings for each player. Bayesian hierarchical models provide shrinkage and penalized maximum likelihood picks out players who differ from average; the model is applied to five-on-five play over five NHL seasons.",
+    "finding": "Each team's scoring rate is modelled as its own semi-Markov process with hazard functions that depend on the players on the ice, giving offensive and defensive player ratings that account for quality of teammates and opponents and the game situation. Two shrinkage methods are used: full Bayesian hierarchical models that partially pool parameters by player position, and penalized maximum likelihood to select the players who stand out from average. The model is applied to all five-on-five situations in five NHL seasons.",
     "measured": [],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and bibliographic data read through WebSearch extracts of the listed pages (Project Euclid, arXiv preprint 1208.0799), not by opening them directly. Issue date September 2013.",
+    "accessNote": "The Project Euclid page was blocked by a bot challenge, so the article itself was not read; bibliographic data and abstract are from Crossref (issue dated September 2013) and the arXiv record 1208.0799.",
     "verifiedVia": [
-      "https://projecteuclid.org/euclid.aoas/1380804804",
-      "https://arxiv.org/abs/1208.0799",
-      "https://projecteuclid.org/journals/annals-of-applied-statistics/volume-7/issue-3/Competing-process-hazard-function-models-for-player-ratings-in-ice/10.1214/13-AOAS646.pdf"
+      "https://api.crossref.org/works/10.1214/13-AOAS646",
+      "https://arxiv.org/abs/1208.0799"
     ],
-    "topics": ["player-evaluation", "markov", "regularization"]
+    "topics": [
+      "player-evaluation",
+      "markov",
+      "regularization"
+    ]
   },
   {
     "id": "beaudoin-2010-pulling-goalie",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Beaudoin, David", "Swartz, Tim B."],
+    "authors": [
+      "Beaudoin, David",
+      "Swartz, Tim B."
+    ],
     "year": 2010,
     "title": "Strategies for Pulling the Goalie in Hockey",
     "venue": "The American Statistician",
-    "volume": "64", "issue": "3", "pages": "197-204",
+    "volume": "64",
+    "issue": "3",
+    "pages": "197-204",
     "doi": "10.1198/tast.2010.09147",
-    "url": "https://www.tandfonline.com/doi/abs/10.1198/tast.2010.09147",
+    "url": "https://doi.org/10.1198/tast.2010.09147",
     "abstractRead": true,
-    "accessLevel": "abstract",
-    "finding": "The article develops a simulator for NHL matches in order to assess strategies for pulling the goaltender; the simulator's parameters are estimated from an extensive dataset by constrained Bayesian estimation via Markov chain methods. The abstract states that some surprising strategies are obtained which do not appear to be used by NHL coaches; the authors say the focus is not on optimal strategies but on the effect of pulling the goalie under situations of interest.",
+    "accessLevel": "full-text",
+    "finding": "A simulator of NHL games, with scoring and penalty rates estimated from the 2007-2008 season, compares goalie-pulling strategies by average number of standings points. The simulations suggest NHL coaches are too conservative: the usual practice (pull with 1:00 left when down one, 1:30 when down two) is easily outperformed by more aggressive rules, and trailing teams should pull much earlier on a power play than at 5-on-5. The authors explicitly do not claim an optimal strategy; they compare a list of plausible strategies in chosen situations.",
     "measured": [
       {
-        "quantity": "pull time argued for when trailing by one goal (as summarised by co-author Swartz in his review 'Hockey Analytics', not read in the 2010 article itself)",
-        "value": "roughly three minutes remaining",
-        "population": "NHL matches (simulated)",
-        "sample": "not confirmed from the article",
-        "quote": "teams should pull their goalie with roughly three minutes remaining in a match when trailing by a single goal"
+        "quantity": "season gain from the rule 'pull the goalie when trailing as soon as there is less than 3 minutes left' vs current practice (Table 8)",
+        "value": "average points per game 1.0330 vs 1.0208; per 82-game season 84.7 vs 83.7 (about 1 point); an even more aggressive approach 1.0385 per game, 85.2 per season (about 1.5 points)",
+        "population": "simulated games between average road and home NHL teams",
+        "sample": "4 million simulated games; rates from the 2007-2008 NHL season",
+        "quote": "an average team can increase its expected number of points by 1 over the course of an 82-game season by simply pulling the goalie when trailing"
+      },
+      {
+        "quantity": "current practice of NHL coaches (the baseline 'current strategy')",
+        "value": "pull with 1 minute remaining when trailing by one goal; with 1:30 remaining when trailing by two",
+        "population": "NHL coaches, 2007-2008 season",
+        "sample": "analysis of pull times in the 2007-2008 NHL season",
+        "quote": "this move is typically done with 1 minute remaining if a team is trailing by one goal and with 1:30 remaining in the case of a two-goal deficit"
+      },
+      {
+        "quantity": "scenario A: road team trailing by 1 goal with 3 minutes left, 5-on-5 (Table 4), average points",
+        "value": "pull goalie until the score is tied 0.2527; same unless shorthanded 0.2512; current strategy plus pulling on power plays 0.2116; current strategy 0.2045",
+        "population": "simulated NHL games started from this situation",
+        "sample": "150 million simulated games per strategy; opponent uses the same strategy",
+        "quote": "The best strategy with respect to scenario A (see Table 4) is to be extremely aggressive by pulling the goalie until either the game ends"
+      },
+      {
+        "quantity": "scenario B: home team trailing by 2 goals with 6 minutes left, 5-on-5 (Table 5), average points",
+        "value": "best listed strategy 0.0798 (pull until tied unless shorthanded, or unless trailing by 1 at 5-on-5, when the goalie is pulled with less than 3 minutes left); current strategy 0.0512",
+        "population": "simulated NHL games started from this situation",
+        "sample": "150 million simulated games per strategy; opponent uses the same strategy",
+        "quote": "In scenario B (see Table 5), the current strategy can be improved upon in various ways."
+      },
+      {
+        "quantity": "observed mean time between goals, team with goalie pulled (6-on-5) vs 5-on-5",
+        "value": "6-on-5: a goal every 8.5 minutes; 5-on-5: 28.6 minutes (road teams) and 26.2 minutes (home teams)",
+        "population": "NHL games, 2007-2008 season",
+        "sample": "652.4 minutes played with a goalie pulled; 54,841.0 minutes at 5-on-5",
+        "quote": "teams playing 6-on-5 score a goal every 8.5 minutes, which is way below the sample means of 28.6 and 26.2 minutes when playing 5-on-5"
+      },
+      {
+        "quantity": "stated model assumptions",
+        "value": "times to goals, minor penalties and offsetting minors are Exponential (Poisson counts) with rates specific to each of 25 skater situations; only two-minute penalties; the two teams never have goalies pulled simultaneously; a team never pulls if that leaves it with fewer skaters than the opponent; shootout decided with p = 0.5; road scoring rates scaled by f = 0.95; the opponent uses the same strategy as the team of interest",
+        "population": "NHL game simulator",
+        "sample": "all games of the 2007-2008 NHL season (data file of over 28,000 rows)",
+        "quote": "We assume that the five random variables follow the Exponential distribution."
       }
     ],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; the abstract was read through WebSearch extracts of the listed pages, not by opening them directly. The article's own statement of its recommendations and its modelling assumptions (scoring-rate model, penalty handling, data season) were NOT read in the full text; the one recorded figure comes from Swartz's later review, as labelled.",
+    "accessNote": "The text read is the authors' copy of the article hosted on Tim Swartz's SFU page; its wording may differ slightly from the typeset journal version. The Taylor & Francis page was blocked by a bot challenge (HTTP 403); volume, issue, pages and DOI are from Crossref. The estimated scoring rates themselves are not published in the paper ('proprietary constraints').",
     "verifiedVia": [
-      "https://www.tandfonline.com/doi/abs/10.1198/tast.2010.09147",
       "https://www.sfu.ca/~tswartz/papers/goalie.pdf",
-      "https://www.sfu.ca/~tswartz/papers/statsref.pdf",
-      "https://www.semanticscholar.org/paper/Strategies-for-Pulling-the-Goalie-in-Hockey-Beaudoin-Swartz/323ececffef50b8b520c379b46f6a594fedceede"
+      "https://api.crossref.org/works/10.1198/tast.2010.09147"
     ],
-    "topics": ["pulling-goalie", "scoring-rates", "markov"]
+    "topics": [
+      "pulling-goalie",
+      "scoring-rates",
+      "poisson",
+      "markov"
+    ]
   },
   {
     "id": "morrison-1976-pull-goalie",
     "status": "verified",
     "type": "book-chapter",
-    "authors": ["Morrison, D. G."],
+    "authors": [
+      "Morrison, Donald G."
+    ],
     "year": 1976,
     "title": "On the optimal time to pull the goalie: A Poisson model applied to a common strategy used in ice hockey",
-    "venue": "Management Science in Sports (R. E. Machol, S. P. Ladany, D. G. Morrison, eds.), North-Holland/TIMS Studies in the Management Sciences, North-Holland",
-    "volume": "4", "issue": "", "pages": "137-144",
+    "venue": "Management Science in Sports (edited by Robert E. Machol and Shaul P. Ladany, under the general supervision of Donald G. Morrison), North-Holland/TIMS Studies in the Management Sciences, North-Holland Pub. Co.",
+    "volume": "4",
+    "issue": "",
+    "pages": "137-144",
     "doi": "",
-    "url": "https://catalogue.nla.gov.au/Record/647635",
+    "url": "https://openlibrary.org/works/OL19140699W",
     "abstractRead": false,
     "accessLevel": "bibliographic-only",
-    "finding": "Existence and citation are confirmed from the reference lists of later papers and from library records of the volume. Beaudoin and Swartz (2010) state that the paper contains a major flaw, pointed out by Morrison and Wheat (1986): it compares pulling the goalie at time t with never pulling the goalie.",
+    "finding": "The chapter exists as cited; it was not read. Beaudoin and Swartz (2010) call it the first paper on pulling the goaltender and state that it contains a major flaw, pointed out by Morrison and Wheat (1986): it compares pulling the goalie at time t with never pulling the goalie.",
     "measured": [],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; citation read through WebSearch extracts only. The chapter itself was not read, so none of its results are recorded. The url points to a library record of the book, not of the chapter. The series name is 'TIMS Studies in the Management Sciences' and the volume is a book titled 'Management Science in Sports'.",
+    "accessNote": "Chapter title, year and pages 137-144 come from the reference list of Beaudoin and Swartz (2010), which gives the author as 'Morrison, D.G.'. The volume (1976, xiii + 164 p., series volume 4) is confirmed by its Open Library record, which names Donald G. Morrison as general supervisor; the follow-up paper by Morrison and Wheat (Interfaces 16(6), 1986) is by Donald G. Morrison per Crossref. The given name is filled on that basis; no page listing the chapter itself with the full name was opened. No DOI for the chapter was found and its content is not recorded.",
     "verifiedVia": [
       "https://www.sfu.ca/~tswartz/papers/goalie.pdf",
-      "https://www.degruyter.com/document/doi/10.1515/jqas-2015-0003/html",
-      "https://catalogue.nla.gov.au/Record/647635",
-      "https://www.semanticscholar.org/paper/Management-science-in-sports:-R.E.-MACHOL,-S.P.-and-Wijngaard/4a1b22ec5a564f41dd1bc6b9e3c2cc7688cba542"
+      "https://openlibrary.org/works/OL19140699W/editions.json",
+      "https://openlibrary.org/search.json?title=Management+science+in+sports&author=Machol",
+      "https://api.crossref.org/works?query.bibliographic=Morrison+Wheat+Pulling+the+goalie+revisited+Interfaces+1986"
     ],
-    "topics": ["pulling-goalie", "poisson"]
+    "topics": [
+      "pulling-goalie",
+      "poisson"
+    ]
   },
   {
     "id": "asness-2018-pulling-goalie",
     "status": "verified",
     "type": "report",
-    "authors": ["Asness, Clifford S.", "Brown, Aaron"],
+    "authors": [
+      "Asness, Clifford S.",
+      "Brown, Aaron"
+    ],
     "year": 2018,
     "title": "Pulling the Goalie: Hockey and Investment Implications",
-    "venue": "SSRN working paper (AQR Capital Management), posted 1 March 2018",
-    "volume": "", "issue": "", "pages": "",
-    "doi": "",
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3132563",
+    "venue": "SSRN working paper (AQR Capital Management), draft of March 1, 2018",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.2139/ssrn.3132563",
+    "url": "https://ssrn.com/abstract=3132563",
     "abstractRead": true,
-    "accessLevel": "abstract",
-    "finding": "The abstract says the authors build a simple model for when a hockey coach should pull the goalie when trailing, and then use the results to draw lessons for portfolio and risk management. Their conclusion is that coaches generally do not pull the goalie soon enough.",
-    "measured": [],
-    "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; the SSRN abstract was read through WebSearch extracts only. The recommended pull times and the model assumptions were NOT confirmed from the paper text: secondary summaries give conflicting pull times for a one-goal deficit, so none are recorded. Do not cite pull times from this paper until the PDF has been read.",
-    "verifiedVia": [
-      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3132563",
-      "https://www.semanticscholar.org/paper/Pulling-the-Goalie:-Hockey-and-Investment-Asness-Brown/75cea024e4ca60e703a18e1a019203530f0b0033",
-      "https://www.ushr.com/assets/docs/2018/Pulling-the-Goalie-2018-05-31-19-29-28.pdf"
+    "accessLevel": "full-text",
+    "finding": "A dynamic-programming model with constant scoring probabilities per 10-second interval finds that a trailing team should pull its goalie far earlier than NHL practice: with 5:40 remaining when down one goal and 11:40 when down two. Pulling lowers expected goal difference but raises expected standings points, because a team already losing gives up little if the opponent scores again. The authors use the result as a lesson for portfolio and risk decisions.",
+    "measured": [
+      {
+        "quantity": "optimal pull time when trailing by one goal",
+        "value": "5:40 remaining",
+        "population": "model of two average NHL teams at full strength",
+        "sample": "scoring probabilities from the 2015-16 NHL season",
+        "quote": "The crossover point comes at 5:40 remaining. So, at 5:50 you should not pull the goalie, but at 5:40 you should."
+      },
+      {
+        "quantity": "optimal pull time when trailing by two goals",
+        "value": "11:40 remaining (goalie goes back in if the deficit is cut to one, until 5:40)",
+        "population": "model of two average NHL teams at full strength",
+        "sample": "scoring probabilities from the 2015-16 NHL season",
+        "quote": "When down two goals, it pays to pull the goalie with 11:40 to go, less than halfway through the third period."
+      },
+      {
+        "quantity": "optimal pull time when trailing by three, four, five or more goals",
+        "value": "three goals: 17:50 remaining; four goals: 35:50 remaining; five or more: any time",
+        "population": "model of two average NHL teams at full strength",
+        "sample": "scoring probabilities from the 2015-16 NHL season",
+        "quote": "When down three goals, you should pull at 17:50, just over two minutes into the third period; down four goals you should pull with 35:50 remaining"
+      },
+      {
+        "quantity": "probability of scoring per 10-second interval, both teams at full strength with goalies in",
+        "value": "0.65% per team (0.0391 goals per team per minute; 4,947 goals in 126,425 minutes)",
+        "population": "NHL, 2015-16 season",
+        "sample": "126,425 minutes played at that strength",
+        "quote": "broke it down into a 0.65% chance (.0391 divided by six) of scoring at even strength in each 10 second interval"
+      },
+      {
+        "quantity": "probability of scoring per 10-second interval with one goalie pulled (footnote marker omitted from the quote)",
+        "value": "1.18% for the team with the sixth attacker; 2.58% for the team that keeps its goalie",
+        "population": "NHL, 2015-16 season, both teams at full strength, one goalie pulled",
+        "sample": "2,206 minutes",
+        "quote": "we get a rate of 1.18% per 10 second interval for the team with the sixth attacker and 2.58% for the team that retains its goalie"
+      },
+      {
+        "quantity": "value of optimal pulling compared with never pulling",
+        "value": "0.02 more points per game on average; 1.76 points in an 82-game season",
+        "population": "model of evenly matched NHL teams over a full game",
+        "sample": "model output",
+        "quote": "A team that practices optimal goalie pulling gains an average of 0.02 more points per game."
+      },
+      {
+        "quantity": "stated model assumptions",
+        "value": "two average teams on scoring and defense; both sides at full strength; puck in neither offensive zone; no momentum in goal scoring; scoring probabilities constant; at most one goal per 10-second interval; tie at end of regulation worth 1.5 points, win 2, loss 0; solved backwards in 10-second steps",
+        "population": "the paper's model",
+        "sample": "five inputs: three scoring probabilities, goal differential, time remaining",
+        "quote": "we assume two average teams on scoring and defense, both sides playing at full strength, the puck in neither offensive zone and that there is no momentum in goal scoring"
+      }
     ],
-    "topics": ["pulling-goalie", "win-probability"]
+    "correctionNote": "",
+    "accessNote": "The SSRN page was blocked (HTTP 403). The text read is the draft dated March 1, 2018, in two identical PDF copies that carry the SSRN stamp (ushr.com and lesaffaires.com); the main text was read, the appendix was not. If SSRN now hosts a later revision, its numbers were not checked and may differ. DOI and the abstract are from Crossref, which lists the first author as 'Cliff S. Asness'; the paper's title page reads 'Clifford Asness'.",
+    "verifiedVia": [
+      "https://www.ushr.com/assets/docs/2018/Pulling-the-Goalie-2018-05-31-19-29-28.pdf",
+      "https://content.lesaffaires.com/LAF/lacom/goallie.pdf",
+      "https://api.crossref.org/works/10.2139/ssrn.3132563"
+    ],
+    "topics": [
+      "pulling-goalie",
+      "scoring-rates",
+      "win-probability"
+    ]
   },
   {
     "id": "mullet-1977-poisson-nhl",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Mullet, Gary M."],
+    "authors": [
+      "Mullet, Gary M."
+    ],
     "year": 1977,
-    "title": "Simeon Poisson and the National Hockey League",
+    "title": "Siméon Poisson and the National Hockey League",
     "venue": "The American Statistician",
-    "volume": "31", "issue": "1", "pages": "8-12",
-    "doi": "",
-    "url": "",
+    "volume": "31",
+    "issue": "1",
+    "pages": "8-12",
+    "doi": "10.1080/00031305.1977.10479184",
+    "url": "https://doi.org/10.1080/00031305.1977.10479184",
     "abstractRead": false,
     "accessLevel": "bibliographic-only",
-    "finding": "Existence and citation (The American Statistician 31(1):8-12, February 1977) are confirmed from the reference lists of several later papers. A later paper that cites it reports that Mullet, using 1973-74 season data, found goals for and against, home and away, followed a Poisson distribution for each of the sixteen NHL teams of that season.",
+    "finding": "Bibliographic record only: the article appeared in The American Statistician, volume 31, issue 1 (February 1977), pages 8-12. Neither abstract nor text was read, so no result is recorded.",
     "measured": [],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; no publisher or JSTOR page was reached, so DOI and stable URL are left empty. The article itself was not read; the finding is what citing papers say about it.",
+    "accessNote": "Verified from Crossref only; the Taylor & Francis and JSTOR pages were blocked by bot challenges. Crossref also holds a JSTOR record for the same article (DOI 10.2307/2682970) that spells the title 'Simeon Poisson and the National Hockey League', without the accent. The article's content is unconfirmed.",
     "verifiedVia": [
-      "https://arxiv.org/pdf/1701.05976",
-      "https://jsr.org/index.php/path/article/download/1078/870/5967",
-      "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/60330530"
+      "https://api.crossref.org/works/10.1080/00031305.1977.10479184",
+      "https://api.crossref.org/works?query.bibliographic=Mullet+Simeon+Poisson+and+the+National+Hockey+League+American+Statistician+1977"
     ],
-    "topics": ["poisson", "scoring-rates"]
+    "topics": [
+      "poisson",
+      "scoring-rates"
+    ]
   },
   {
     "id": "buttrey-2011-nhl-scoring-rates",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Buttrey, Samuel E.", "Washburn, Alan R.", "Price, Wilson L."],
+    "authors": [
+      "Buttrey, Samuel E.",
+      "Washburn, Alan R.",
+      "Price, Wilson L."
+    ],
     "year": 2011,
     "title": "Estimating NHL Scoring Rates",
     "venue": "Journal of Quantitative Analysis in Sports",
-    "volume": "7", "issue": "3", "pages": "article 24",
+    "volume": "7",
+    "issue": "3",
+    "pages": "Article 24 (18 pp.)",
     "doi": "10.2202/1559-0410.1334",
     "url": "https://doi.org/10.2202/1559-0410.1334",
     "abstractRead": true,
-    "accessLevel": "abstract",
-    "finding": "The paper proposes a model for the rates at which NHL teams score and yield goals, treating goals as a Poisson process whose rates depend on the two teams playing, fitted to the 1,230 games of the 2008-2009 season. Stated uses include handicapping and informing the decision of when to pull the goalie.",
-    "measured": [],
-    "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and bibliographic data read through WebSearch extracts of the listed pages, not by opening them directly. Page range not seen (article number only).",
-    "verifiedVia": [
-      "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:7:y:2011:i:3:n:24",
-      "https://ideas.repec.org/a/bpj/jqsprt/v7y2011i3n24.html",
-      "https://faculty.nps.edu/awashburn/docs/EstimatingNHLScoringRates.pdf"
+    "accessLevel": "full-text",
+    "finding": "Goals are modelled as a Poisson process whose log rate is a sum of an offence parameter for the scoring team, a defence parameter for the opponent, a manpower-situation parameter and a home-ice parameter, fitted as a generalized linear model to interval data from every game of the 2008-2009 NHL season. Tested on the final 308 games, predictions updated daily from the last twenty days of games did better than predictions from the whole season. The authors say the rates could be used for handicapping and, with Washburn's (1991) dynamic programming method, to find when a team should pull its goalie against a specific opponent.",
+    "measured": [
+      {
+        "quantity": "games in the data set",
+        "value": "1,230 regular-season games; final data set of 10,864 rows (intervals by manpower situation)",
+        "population": "NHL 2008-2009 regular season",
+        "sample": "all games",
+        "quote": "because each of thirty teams plays 82 games, there are 1,230 regular-season box scores, all in a consistent format"
+      },
+      {
+        "quantity": "correlation between actual and predicted team points over the final 308 games (Table 4), dynamic prediction",
+        "value": "20 days back: .688 (regular), .750 (conditional on manpower minutes); all season: .403 and .425",
+        "population": "NHL teams, 2008-2009",
+        "sample": "final 308 games of the season",
+        "quote": "By inspection of the table we have selected 20 days as the best number of days to use at the time the parameters are estimated."
+      }
     ],
-    "topics": ["scoring-rates", "poisson", "pulling-goalie"]
+    "correctionNote": "",
+    "accessNote": "The text read is the published article PDF (journal cover page, 'Volume 7, Issue 3, 2011, Article 24') hosted on co-author Washburn's NPS faculty page; the publisher page returned an empty bot-challenge response. The page count (18) is from the RePEc listing; no page range was seen for this article-numbered volume.",
+    "verifiedVia": [
+      "https://faculty.nps.edu/awashburn/docs/EstimatingNHLScoringRates.pdf",
+      "https://api.crossref.org/works/10.2202/1559-0410.1334",
+      "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:7:y:2011:i:3:n:24"
+    ],
+    "topics": [
+      "scoring-rates",
+      "poisson",
+      "pulling-goalie",
+      "regression"
+    ]
   },
   {
     "id": "schuckers-2011-digr",
     "status": "verified",
     "type": "conference-paper",
-    "authors": ["Schuckers, Michael E."],
+    "authors": [
+      "Schuckers, Michael E."
+    ],
     "year": 2011,
     "title": "DIGR: A Defense Independent Rating of NHL Goaltenders using Spatially Smoothed Save Percentage Maps",
-    "venue": "MIT Sloan Sports Analytics Conference 2011",
-    "volume": "", "issue": "", "pages": "",
+    "venue": "MIT Sloan Sports Analytics Conference 2011, March 4-5, 2011, Boston, MA, USA",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "doi": "",
     "url": "https://www.sloansportsconference.com/research-papers/digr-a-defense-independent-rating-of-nhl-goaltenders-using-spatially-smoothed-save-percentage-maps",
     "abstractRead": true,
-    "accessLevel": "abstract",
-    "finding": "Because save percentage depends heavily on the defense in front of a goalie and the difficulty of shots faced, the paper builds smoothed nonlinear spatial maps of each goalie's save performance and evaluates every goalie on the league-average distribution of shots. The abstract says the analysis uses 2009-10 NHL regular-season data for goalies who faced more than 600 shots.",
-    "measured": [],
+    "accessLevel": "full-text",
+    "finding": "Save percentage depends on the defense in front of a goalie and on the difficulty of the shots he faces. The paper builds smoothed nonlinear spatial maps of each goalie's probability of giving up a goal from across the playing surface and then evaluates every goalie on the same league-average distribution of shots, which makes goalies directly comparable. It is applied to the 2009-10 NHL regular season for each goalie who faced more than 600 shots.",
+    "measured": [
+      {
+        "quantity": "inclusion threshold for goalies",
+        "value": "more than 600 shots faced",
+        "population": "NHL goalies, 2009-10 regular season",
+        "sample": "all shots taken in the 2009-10 NHL regular season",
+        "quote": "calculate our new defense independent goalie rating (DIGR) for each goalie that face more than 600 shots"
+      }
+    ],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; the Sloan abstract was read through WebSearch extracts only, not by opening the page directly.",
+    "accessNote": "The conference page and the paper PDF were opened; abstract, introduction and the methodology section were read, the results tables were not transcribed.",
     "verifiedVia": [
       "https://www.sloansportsconference.com/research-papers/digr-a-defense-independent-rating-of-nhl-goaltenders-using-spatially-smoothed-save-percentage-maps",
-      "https://www.aip.org/inside-science/how-good-is-that-goalie"
+      "https://cdn.prod.website-files.com/68d6be744d7efccc2207f571/68d6be744d7efccc220807d0_SSAC11%20-%20DIGR.pdf"
     ],
-    "topics": ["goaltending", "shot-quality"]
+    "topics": [
+      "goaltending",
+      "shot-quality"
+    ]
   },
   {
     "id": "routley-2015-markov-game",
     "status": "verified",
     "type": "conference-paper",
-    "authors": ["Routley, Kurt", "Schulte, Oliver"],
+    "authors": [
+      "Routley, Kurt",
+      "Schulte, Oliver"
+    ],
     "year": 2015,
     "title": "A Markov Game Model for Valuing Player Actions in Ice Hockey",
-    "venue": "Proceedings of the Thirty-First Conference on Uncertainty in Artificial Intelligence (UAI 2015), Amsterdam, July 12-16, 2015, AUAI Press",
-    "volume": "", "issue": "", "pages": "782-791",
+    "venue": "Conference on Uncertainty in Artificial Intelligence (UAI 2015)",
+    "volume": "",
+    "issue": "",
+    "pages": "782-791",
     "doi": "",
-    "url": "https://mlanthology.org/uai/2015/routley2015uai-markov",
+    "url": "https://mlanthology.org/uai/2015/routley2015uai-markov/",
     "abstractRead": true,
-    "accessLevel": "abstract",
-    "finding": "The abstract argues that existing NHL advanced statistics ignore the context of an action and its long-term effects, and applies the Markov Game formalism to value player actions with context and lookahead. Dynamic programming learns Q-functions that quantify how actions affect goal scoring and penalties.",
-    "measured": [],
-    "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and bibliographic data read through WebSearch extracts of the listed pages, not by opening them directly. No DOI seen.",
-    "verifiedVia": [
-      "https://mlanthology.org/uai/2015/routley2015uai-markov",
-      "https://www.cs.sfu.ca/~oschulte/sports/cite.bib",
-      "https://researchr.org/publication/RoutleyS15/bibtex",
-      "https://proceedings.mlr.press/r13/university15g.html"
+    "accessLevel": "full-text",
+    "finding": "The paper argues that NHL advanced statistics ignore the context of an action and its long-term effects, and applies the Markov Game formalism: dynamic programming learns Q-functions that quantify the impact of actions on goal scoring and on penalties. The impact of an action varies widely with context, with possible positive and negative effects for the same action, and lookahead makes a substantial difference to impact scores. Players are ranked by the aggregate impact of their actions and compared with plus-minus, total points and salary.",
+    "measured": [
+      {
+        "quantity": "size of the data set and of the model",
+        "value": "over 2.8M events/actions and almost 600K play sequences; state space of over 1.3M states",
+        "population": "NHL play-by-play events, 2007 to 2014",
+        "sample": "complete 2007-2014 seasons, regular season and playoffs, plus the first 512 games of the 2014-2015 regular season",
+        "quote": "Learning is based on a massive dataset that contains over 2.8M events in the National Hockey League."
+      }
     ],
-    "topics": ["markov", "reinforcement-learning", "player-evaluation"]
+    "correctionNote": "",
+    "accessNote": "The proceedings PDF on auai.org was opened; abstract, introduction and data description were read, the remaining sections were not. Page numbers come from the ML Anthology record; no DOI was found.",
+    "verifiedVia": [
+      "https://mlanthology.org/uai/2015/routley2015uai-markov/",
+      "https://auai.org/uai2015/proceedings/papers/130.pdf"
+    ],
+    "topics": [
+      "markov",
+      "reinforcement-learning",
+      "player-evaluation"
+    ]
   },
   {
     "id": "liu-2018-deep-rl-hockey",
     "status": "verified",
     "type": "conference-paper",
-    "authors": ["Liu, Guiliang", "Schulte, Oliver"],
+    "authors": [
+      "Liu, Guiliang",
+      "Schulte, Oliver"
+    ],
     "year": 2018,
     "title": "Deep Reinforcement Learning in Ice Hockey for Context-Aware Player Evaluation",
-    "venue": "Proceedings of the Twenty-Seventh International Joint Conference on Artificial Intelligence (IJCAI-18), Main track",
-    "volume": "", "issue": "", "pages": "3442-3448",
+    "venue": "Proceedings of the Twenty-Seventh International Joint Conference on Artificial Intelligence (IJCAI 2018), Main track",
+    "volume": "",
+    "issue": "",
+    "pages": "3442-3448",
     "doi": "10.24963/ijcai.2018/478",
     "url": "https://www.ijcai.org/proceedings/2018/478",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "The paper applies deep reinforcement learning to play-by-play data from the 2015-16 NHL season, learning an action-value Q-function from about 3 million events. A Goal Impact Metric aggregates the impact of all of a player's actions and measures both offensive and defensive contribution to goal scoring.",
-    "measured": [],
+    "finding": "Deep reinforcement learning is used to learn an action-value Q-function from 3M NHL play-by-play events, with a possession-based LSTM that integrates continuous context signals and game history. The Q-function values players' actions in different game contexts, and a metric the abstract calls the Game Impact Metric (GIM) aggregates the values of a player's actions. The abstract reports that GIM is consistent throughout a season and correlates highly with standard success measures and future salary.",
+    "measured": [
+      {
+        "quantity": "size of the training data",
+        "value": "3M play-by-play events",
+        "population": "National Hockey League play-by-play events",
+        "sample": "season not stated in the abstract",
+        "quote": "learn an action-value Q function from 3M play-by-play events in the National Hockey League (NHL)"
+      }
+    ],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; abstract and bibliographic data read through WebSearch extracts of the listed pages (IJCAI proceedings, arXiv 1805.11088), not by opening them directly.",
+    "accessNote": "Only the IJCAI abstract page, Crossref and the arXiv record (1805.11088) were opened; the paper body was not read.",
     "verifiedVia": [
       "https://www.ijcai.org/proceedings/2018/478",
-      "https://www.ijcai.org/proceedings/2018/bibtex/478",
-      "https://www.arxiv.org/pdf/1805.11088"
+      "https://api.crossref.org/works/10.24963/ijcai.2018/478",
+      "https://arxiv.org/abs/1805.11088"
     ],
-    "topics": ["reinforcement-learning", "player-evaluation", "markov"]
+    "topics": [
+      "reinforcement-learning",
+      "player-evaluation",
+      "markov"
+    ]
   },
   {
     "id": "cochran-2009-pythagoras-nhl",
     "status": "verified",
     "type": "journal-article",
-    "authors": ["Cochran, James J.", "Blackstock, Rob"],
+    "authors": [
+      "Cochran, James J.",
+      "Blackstock, Rob"
+    ],
     "year": 2009,
     "title": "Pythagoras and the National Hockey League",
     "venue": "Journal of Quantitative Analysis in Sports",
-    "volume": "5", "issue": "2", "pages": "1-13 (article 11)",
+    "volume": "5",
+    "issue": "2",
+    "pages": "Article 11 (13 pp.)",
     "doi": "10.2202/1559-0410.1181",
     "url": "https://doi.org/10.2202/1559-0410.1181",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "The paper investigates, for the National Hockey League, the relationship Bill James found in Major League Baseball between a team's win/loss percentage and the runs it scores and allows over a season. A later paper that cites it says the authors estimated James's model and several variants by least squares.",
+    "finding": "The paper investigates for the NHL the relationship Bill James found between a Major League Baseball team's win/loss percentage and the runs it scores and allows over a season. The authors find the optimal form of James' model for the NHL using the absolute error criterion, show that far more complex forms add little predictive power, and report that the relationship between win/loss percentage and goals scored and allowed varies relatively little across recent seasons.",
     "measured": [],
     "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; only the opening of the abstract and the bibliographic data were read, through WebSearch extracts of the listed pages. The estimated exponent was not confirmed from the paper and is not recorded.",
+    "accessNote": "The fitted exponent is NOT confirmed: the publisher page returned an empty bot-challenge response, the former bepress copy is retired, and no open full text was found, so only the abstract was read and it gives no number. Bibliographic data are from Crossref and the Louisiana Tech research portal; page count (13) and article number (11, from the RePEc handle) are from the RePEc listing.",
     "verifiedVia": [
+      "https://api.crossref.org/works/10.2202/1559-0410.1181",
       "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:5:y:2009:i:2:n:11",
-      "https://www.degruyterbrill.com/document/doi/10.2202/1559-0410.1181/html",
-      "https://arxiv.org/pdf/1208.1725v4"
+      "https://latech.elsevierpure.com/en/publications/pythagoras-and-the-national-hockey-league/"
     ],
-    "topics": ["pythagorean", "regression"]
+    "topics": [
+      "pythagorean",
+      "regression"
+    ]
   },
   {
     "id": "pettigrew-2015-win-probability",
     "status": "verified",
     "type": "conference-paper",
-    "authors": ["Pettigrew, Stephen"],
+    "authors": [
+      "Pettigrew, Stephen"
+    ],
     "year": 2015,
     "title": "Assessing the offensive productivity of NHL players using in-game win probabilities",
-    "venue": "9th Annual MIT Sloan Sports Analytics Conference (2015)",
-    "volume": "", "issue": "", "pages": "",
+    "venue": "MIT Sloan Sports Analytics Conference 2015 (Research Paper Competition)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "doi": "",
     "url": "https://www.sloansportsconference.com/research-papers/assessing-the-offensive-productivity-of-nhl-players-using-in-game-win-probabilities",
     "abstractRead": true,
-    "accessLevel": "abstract",
-    "finding": "The paper builds an in-game win probability model for the NHL, described in the abstract as the first of its kind to incorporate power-play information, and uses it to define Added Goal Value (AGV), a statistic for player offensive productivity. The abstract says a player's AGV has a strong positive correlation between seasons, making it useful for predicting future offensive productivity.",
-    "measured": [],
-    "correctionNote": "",
-    "accessNote": "WebFetch was blocked by the session network allowlist; the Sloan abstract was read through WebSearch extracts only, not by opening the page directly.",
-    "verifiedVia": [
-      "https://www.sloansportsconference.com/research-papers/assessing-the-offensive-productivity-of-nhl-players-using-in-game-win-probabilities"
+    "accessLevel": "full-text",
+    "finding": "The paper introduces an in-game win probability metric for NHL games, described as the first to incorporate power-play information, and uses it to define Added Goal Value (AGV), which credits each goal with the change it makes to the team's probability of winning. AGV is strongly correlated from one season to the next, so it is useful for predicting future offensive productivity, and it separates players with identical goal-scoring rates by game context.",
+    "measured": [
+      {
+        "quantity": "correlation of a player's AGV between consecutive seasons (the Greek symbol before the value was lost in text extraction)",
+        "value": ".647; regression slope 0.63499 (se 0.01145)",
+        "population": "NHL players",
+        "sample": "each pair of consecutive seasons from 2005/06 to 2013/14",
+        "quote": "The line nearly approximates a 1 to 1 relationship (β: 0.63499; se: 0.01145)."
+      }
     ],
-    "topics": ["win-probability", "player-evaluation"]
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.sloansportsconference.com/research-papers/assessing-the-offensive-productivity-of-nhl-players-using-in-game-win-probabilities",
+      "https://cdn.prod.website-files.com/68d6be744d7efccc2207f571/68d6be744d7efccc22080628_1028_rppaper_pettigrew%20sloan%20submission.pdf"
+    ],
+    "topics": [
+      "win-probability",
+      "player-evaluation"
+    ]
   }
 ]

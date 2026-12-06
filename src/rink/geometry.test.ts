@@ -40,12 +40,20 @@ describe('NHL rink derived from the rulebook values', () => {
 });
 
 describe('IIHF rink', () => {
-  it('is 60 m long and wider than it is NHL-wide', () => {
+  it('is 60 m long, drawn at the widest permitted sheet, with a 15 m neutral zone', () => {
     expect(iihf.halfLength * 2).toBe(60);
+    expect(iihf.halfWidth * 2).toBe(30);
     expect(iihf.goalLineX).toBeCloseTo(26, 6);
+    expect((iihf.blueLineX - iihf.blueLineWidth / 2) * 2).toBeCloseTo(15, 6);
   });
-  it('has no goalkeeper restricted area in this model unless the rulebook defines one', () => {
-    expect(trapezoidPoints(iihf, 1) === null || trapezoidPoints(iihf, 1)!.length === 4).toBe(true);
+  it('has a goalkeeper restricted area too: 6.80 m on the goal line, 8.60 m at the boards', () => {
+    const t = trapezoidPoints(iihf, -1)!;
+    expect(t[3].y - t[0].y).toBeCloseTo(6.8, 6);
+    expect(t[2].y - t[1].y).toBeCloseTo(8.6, 6);
+  });
+  it('the crease sides come out at the length the NHL rule states (4 ft 6 in)', () => {
+    const depth = Math.sqrt(nhl.creaseRadius ** 2 - nhl.creaseHalfWidth ** 2);
+    expect(ft(depth)).toBeCloseTo(4.5, 1);
   });
 });
 
