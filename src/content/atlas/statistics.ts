@@ -4,8 +4,8 @@ import type { Concept } from '../schema.ts';
 export const concepts: Concept[] = [
   {
     id: 'goals-and-assists', name: 'Goals, assists and points', de: 'Tore und Vorlagen', department: 'analytics', cls: 'R',
-    rules: ['nhl.goal.definition', 'iihf.goal.definition'],
-    definition: 'A goal is scored when the puck is put between the posts, below the crossbar and entirely across the goal line by an attacker’s stick. Assists and points are the scorer’s bookkeeping built on that event; the Academy has not yet verified the rule text that governs the award of assists and prints no detail of it.',
+    rules: ['nhl.goal.definition', 'iihf.goal.definition', 'nhl.assists'],
+    definition: 'A goal is scored when the puck is put between the posts, below the crossbar and entirely across the goal line by an attacker’s stick. The NHL credits at most two assists, to the players who touched the puck before the scorer without a defender playing or controlling it in between (Rule 78.3).',
     relations: [
       { type: 'related-to', to: 'plus-minus' },
       { type: 'measured-by', to: 'rate-statistics' },

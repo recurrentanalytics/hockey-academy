@@ -315,4 +315,32 @@ export const concepts: Concept[] = [
       { type: 'related-to', to: 'rulebook-edition' },
     ],
   },
+  {
+    id: 'on-ice-officials', name: 'On-ice and off-ice officials', de: 'Schiedsrichter und Linienrichter', deCoined: true, department: 'studies', cls: 'R',
+    definition: 'The people who run a game. On the ice the NHL rules provide for Referees, who signal and call penalties, and Linespersons, who judge offside and icing; the rules imply a crew of two of each without a sentence that states the number. Off the ice the In-Arena Scorer, Game Timekeeper, Penalty Timekeeper, Real Time Scorers and Video Goal Judge keep the record and the clock.',
+    rules: ['nhl.officials.onIce', 'nhl.officials.offIce', 'nhl.signals', 'nhl.delayedPenalty', 'nhl.icing.hybrid'],
+    relations: [
+      { type: 'related-to', to: 'delayed-penalty' },
+      { type: 'related-to', to: 'game-structure' },
+    ],
+  },
+  {
+    id: 'delayed-penalty', name: 'Delayed penalty', de: 'angezeigte Strafe', deCoined: true, department: 'studies', cls: 'R',
+    definition: 'When the team without the puck commits a foul, the Referee raises an arm and lets play go on; the whistle blows when the offending team gains control of the puck.',
+    rules: ['nhl.delayedPenalty', 'nhl.signals'],
+    relations: [
+      { type: 'related-to', to: 'minor-penalty' },
+      { type: 'related-to', to: 'extra-attacker' },
+    ],
+  },
+  {
+    id: 'game-sheet', name: 'Game sheet', de: 'Spielberichtsbogen', deCoined: true, department: 'studies', cls: 'R',
+    definition: 'The official record of a game kept by the off-ice officials: goals with up to two assists each, penalties with their minutes, and the times at which they occurred. Shots, hits and time on ice are recorded by real-time scorers; the rules name the roles but do not define a shot on goal.',
+    rules: ['nhl.officials.offIce', 'nhl.assists'],
+    relations: [
+      { type: 'related-to', to: 'goals-and-assists' },
+      { type: 'related-to', to: 'shot-on-goal' },
+      { type: 'related-to', to: 'time-on-ice' },
+    ],
+  },
 ];
