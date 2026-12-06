@@ -26,7 +26,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'time-to-intercept', name: 'Time-to-intercept', de: 'Abfangzeit', department: 'tactics', cls: 'M',
+    id: 'time-to-intercept', name: 'Time-to-intercept', de: 'Abfangzeit', deCoined: true, department: 'tactics', cls: 'M',
     definition: 'In the Academy’s model, the earliest time at which a skater can bring his stick to a given point: a reaction time during which he keeps his velocity, then constant acceleration up to a top speed, less the reach of the stick. Every parameter is an assumption the student can change; the model knows nothing of skill, orientation, handedness, deception or fatigue.',
     relations: [
       { type: 'prerequisite-of', to: 'space-control' },
@@ -35,7 +35,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'space-control', name: 'Space control', de: 'Raumkontrolle', department: 'tactics', cls: 'M',
+    id: 'space-control', name: 'Space control', de: 'Raumkontrolle', deCoined: true, department: 'tactics', cls: 'M',
     sources: ['taki-2000-dominant-region'],
     definition: 'In the Academy’s model, the ownership of each point of the ice by the team whose fastest skater can reach it first, softened into a share by the margin between the two arrival times and averaged over a zone. It belongs to the family of ideas that began with the “dominant region” (the region a player can reach earlier than anyone else); it is a construction, not a measurement of play.',
     relations: [
@@ -55,7 +55,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'gap-control', name: 'Gap control', de: 'Abstandskontrolle (Gap-Kontrolle)', department: 'tactics', cls: 'C',
+    id: 'gap-control', name: 'Gap control', de: 'Abstandskontrolle (Gap-Kontrolle)', deCoined: true, department: 'tactics', cls: 'C',
     definition: 'A defender’s management of the distance (the gap) between himself and an oncoming puck carrier. Coaches teach a small gap to deny the carrier time and to confront him near the blue line, at the stated risk of being beaten wide by a faster skater.',
     relations: [
       { type: 'related-to', to: 'pressure' },
@@ -65,7 +65,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'angling', name: 'Angling', de: 'Abdrängen (Angling)', department: 'tactics', cls: 'C',
+    id: 'angling', name: 'Angling', de: 'Abdrängen (Angling)', deCoined: true, department: 'tactics', cls: 'C',
     definition: 'Approaching a puck carrier on a line that takes away one side of the ice — usually the middle — so that his remaining options lie towards the boards. The defender steers rather than chases, and the boards end the space he has left open.',
     relations: [
       { type: 'instance-of', to: 'pressure' },
@@ -125,7 +125,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'overload', name: 'Overload', de: 'Überladen (Overload)', department: 'tactics', cls: 'C',
+    id: 'overload', name: 'Overload', de: 'Überladen (Overload)', deCoined: true, department: 'tactics', cls: 'C',
     definition: 'A deliberate local numerical advantage: more attackers than defenders are brought into one region of the ice (typically one side of the offensive zone), accepting that another region is left empty.',
     relations: [
       { type: 'instance-of', to: 'numerical-advantage' },
@@ -135,7 +135,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'odd-man-rush', name: 'Odd-man rush', de: 'Überzahlangriff im Konter', department: 'tactics', cls: 'C',
+    id: 'odd-man-rush', name: 'Odd-man rush', de: 'Überzahlangriff im Konter', deCoined: true, department: 'tactics', cls: 'C',
     definition: 'An attack in transition in which the attackers outnumber the defenders who are back: 2-on-1, 3-on-2, 3-on-1. It is a numerical advantage that lasts only until a backchecker arrives.',
     relations: [
       { type: 'instance-of', to: 'numerical-advantage' },

@@ -37,18 +37,21 @@ Open means usable end to end. In preparation means announced with a description 
 
 | | Status |
 |---|---|
-| **HST 101** Rules and the Rink | open — 4 lessons, examination, research brief |
-| **HST 110** How Hockey Knowledge Is Established | open — 3 lessons, examination, research brief |
+| **HST 101** Rules and the Rink | open — 7 lessons, examination, research brief |
+| **HST 110** How Hockey Knowledge Is Established | open — 5 lessons, examination, research brief |
 | **GIA 101** Positions and Game Structure | open — 3 lessons, examination, research brief |
-| **HAD 101** First Statistics | open — 3 lessons, examination, research brief |
+| **HAD 101** First Statistics | open — 4 lessons, examination, research brief |
+| **HAD 201** Chance, Sample Size and Expected Goals | open — 5 lessons, examination, research brief |
+| **SSP 201** Biomechanics I: Ice, Puck and Blade | open — 5 lessons, examination, research brief |
+| **SKB 230** Goaltending I: The Geometry of the Save | open — 5 lessons, examination, research brief |
 | **TAC 301** Principles of Play: Space, Time, Support, Numbers | open — 3 lessons, examination, research brief |
 | **TAC 302** Forechecking | open — 3 lessons, examination, research brief |
-| 55 further courses across eight phases | in preparation (catalogue entries only) |
+| 53 further courses across eight phases | in preparation (catalogue entries only) |
 
 Each open course is taught in five modes: lecture (with recall questions inside the text), seminar (competing positions,
 then written argument), laboratory (an investigation in one of the rooms below), examination (cumulative, mixed formats,
-published rubrics) and research (an independent question). 78 tasks in ten formats; 98 Atlas concepts (49 with a verified German equivalent) with typed
-relations.
+published rubrics) and research (an independent question). 228 tasks in eleven formats (including classification by evidence class); 145 Atlas concepts with typed relations,
+each with a German equivalent — 98 established terms and 47 renderings of the Academy’s own, marked as such.
 
 ### Rooms
 
@@ -87,7 +90,7 @@ relations.
 - **Nothing is cited that was not verified.** `research/verified/*.json` holds every rule value and every reference with the
   page it was read on and a quotation; `research/PROTOCOL.md` describes the method. A work that was only confirmed
   bibliographically is marked so and may not carry an evidence claim. A test enforces this (`src/content/validate.ts`).
-  277 records: 162 rule and history facts (NHL 2026-27, IIHF 2026/27), 115 works. Six are recorded as *not found* and are
+  336 records: 193 rule and history facts (NHL 2026-27, IIHF 2026/27), 143 works. Six are recorded as *not found* and are
   therefore unused — among them the friction and drag coefficients of a puck, which the physics models treat as adjustable
   assumptions.
 - **Rink geometry is rulebook geometry.** Every dimension in `src/rink/rulebook.ts` is tied to a rule record; a test compares

@@ -218,7 +218,7 @@ export const lessons: Lesson[] = [
   {
     id: `${C}.5-rules-in-history`, courseId: C, mode: 'lecture', title: 'How the Rules Made the Game', minutes: 40,
     summary: 'Four NHL rule changes read as natural experiments — the forward pass of 1929-30, the centre red line of 1943-44, the package of 2005-06 and overtime from five skaters to three — and what each lets us conclude.',
-    concepts: ['rule-change-experiment', 'forward-pass', 'centre-line', 'overtime', 'strength-state', 'correlation-and-causation', 'rulebook-edition'],
+    concepts: ['rules-history', 'rule-change-experiment', 'forward-pass', 'centre-line', 'overtime', 'strength-state', 'correlation-and-causation', 'rulebook-edition'],
     blocks: [
       { type: 'prose', text: 'The lectures before this one described the laws as they stand in 2026-27. Each has a date. A rule change is the nearest thing hockey has to an experiment: the same league, largely the same players, and one condition altered on a known day. This lecture reads four NHL changes and asks, each time, how much the record lets us conclude. It reads the NHL because its list of rule changes is the dated record the Library holds.' },
       { type: 'claim', cls: 'I', text: 'An experimenter changes one thing and holds the rest still. A league holds nothing still, but when it changes a rule between two seasons, the comparison of before and after has some of an experiment’s force — more, the fewer other things changed at the same time. The Academy calls this reading of history the [[rule-change-experiment|rule change as natural experiment]]; it remains a comparison, exposed to everything in [[correlation-and-causation]].' },

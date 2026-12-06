@@ -40,7 +40,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'puck-flight', name: 'Puck flight', de: 'Puckflug', department: 'science', cls: 'M',
+    id: 'puck-flight', name: 'Puck flight', de: 'Puckflug', deCoined: true, department: 'science', cls: 'M',
     definition: 'The motion of a puck after it leaves the blade, under gravity and the forces of the air. Over rink distances the time of flight is close to distance divided by speed, and gravity displaces the puck far more than drag delays it: a shot at 30 m/s drops 0.55 m below its launch line over 10 m. A thesis model driven by measured launch conditions reproduced shot trajectories over 6 and 10 m to within 5 cm (abstract).',
     sources: ['manning-2020-puck-flight-thesis'],
     relations: [

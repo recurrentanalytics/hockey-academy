@@ -104,7 +104,7 @@ export const lessons: Lesson[] = [
   {
     id: `${C}.3-price-of-depth`, courseId: C, mode: 'lecture', title: 'The Price of Depth', minutes: 40,
     summary: 'Why goaltenders do not stand far out: the lateral path between two on-angle positions, the race against a pass with every assumption named, what measured goaltenders add, and the reaction budget.',
-    concepts: ['depth-tradeoff', 'goaltender-depth', 'reaction-budget', 'quiet-eye', 'face-off-spots'],
+    concepts: ['depth-tradeoff', 'lateral-movement', 'goaltender-depth', 'reaction-budget', 'quiet-eye', 'face-off-spots'],
     blocks: [
       { type: 'prose', text: 'Lecture 2 ended with what looks like a recommendation: step out. If the shadow is the goaltender multiplied by D/(D − g), a goaltender three metres from the goal line would hide the net from almost anywhere. Goaltenders do not stand there. The reason is that the puck does not stay where it is.' },
       { type: 'heading', text: 'Two positions on angle' },

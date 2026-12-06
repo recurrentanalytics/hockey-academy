@@ -81,6 +81,7 @@ export function validateContent(set: ContentSet): Issue[] {
   for (const c of set.concepts) {
     const w = `concept ${c.id}`;
     if (!c.definition?.trim()) bad(w, 'has no definition');
+    if (c.deCoined && !c.de?.trim()) bad(w, 'is marked deCoined but has no German rendering');
     checkClaim(w, c.cls, c.sources, c.rules);
     for (const r of c.relations) {
       if (!concepts.has(r.to)) bad(w, `relation points to unknown concept "${r.to}"`);

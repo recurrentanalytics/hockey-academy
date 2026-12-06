@@ -72,7 +72,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'goalkeeper-restricted-area', name: 'Goalkeeper’s restricted area (trapezoid)', department: 'studies', cls: 'R',
+    id: 'goalkeeper-restricted-area', name: 'Goalkeeper’s restricted area (trapezoid)', de: 'Trapez (Spielbereich des Torhüters)', department: 'studies', cls: 'R',
     definition: 'The trapezoid marked behind each goal between the goal line and the end boards. Behind the goal line the goalkeeper may play the puck only inside it; both the NHL and the IIHF books have it, with different dimensions.',
     rules: ['nhl.goalkeeperRestrictedArea', 'iihf.goalkeeperRestrictedArea', 'diff.creaseAndTrapezoid'],
     relations: [
@@ -116,7 +116,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'delayed-offside', name: 'Delayed offside (tag-up)', department: 'studies', cls: 'R',
+    id: 'delayed-offside', name: 'Delayed offside (tag-up)', de: 'Verzögertes Abseits', department: 'studies', cls: 'R',
     definition: 'The linesperson’s suspension of an off-side call when the attacking team has not yet touched the puck. The call is waved off if all attacking players clear the zone at the same instant by skate contact with the blue line, or if the defending team brings the puck out.',
     rules: ['nhl.offside.delayed', 'iihf.offside.delayed'],
     relations: [
@@ -148,8 +148,8 @@ export const concepts: Concept[] = [
   },
   {
     id: 'minor-penalty', name: 'Minor penalty', de: 'Kleine Strafe', department: 'studies', cls: 'R',
-    definition: 'A penalty of two minutes during which the offender is off the ice and no substitute is permitted, so that his team plays one skater short. A bench minor costs the same but is served by a designated player; a double minor lasts four minutes.',
-    rules: ['nhl.penalty.minor', 'iihf.penalty.minor', 'nhl.penalty.benchMinor', 'iihf.penalty.benchMinor', 'nhl.penalty.doubleMinor', 'iihf.penalty.doubleMinor'],
+    definition: 'A penalty of two minutes during which the offender is off the ice and no substitute is permitted, so that his team plays one skater short. A bench minor costs the same but is served by a designated player; a double minor lasts four minutes. If the short-handed team concedes a goal, the first of its minors ends (not majors, and not on a penalty shot).',
+    rules: ['nhl.penalty.minorEndsOnGoal', 'iihf.penalty.minorEndsOnGoal', 'nhl.penalty.minor', 'iihf.penalty.minor', 'nhl.penalty.benchMinor', 'iihf.penalty.benchMinor', 'nhl.penalty.doubleMinor', 'iihf.penalty.doubleMinor'],
     relations: [
       { type: 'prerequisite-of', to: 'strength-state' },
       { type: 'prerequisite-of', to: 'power-play' },
@@ -229,7 +229,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'international-ice', name: 'International ice', department: 'studies', cls: 'R',
+    id: 'international-ice', name: 'International ice', de: 'Internationale Eisfläche', deCoined: true, department: 'studies', cls: 'R',
     definition: 'The sheet of the IIHF book: 60 m long and, by Rule 1.2, anywhere from 26 m to 30 m wide. The familiar “60 by 30” is the widest sheet the rule permits, not the only one.',
     rules: ['iihf.rink.length', 'iihf.rink.width', 'diff.rinkSize'],
     relations: [
@@ -239,7 +239,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'rulebook-edition', name: 'Rulebook edition', department: 'studies', cls: 'F',
+    id: 'rulebook-edition', name: 'Rulebook edition', de: 'Regelbuchausgabe', deCoined: true, department: 'studies', cls: 'F',
     definition: 'A rule is a statement of one code in one edition. The NHL 2026-27 and IIHF 2026/27 books agree on much and differ on rink size, overtime, ejections and points, and both have changed over time; a careful reader also separates what a rule’s text states from what only its diagrams show.',
     rules: ['diff.rinkSize', 'diff.overtime', 'diff.matchPenaltyAndEjections', 'history.rules2005'],
     relations: [
@@ -249,7 +249,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'coachs-challenge', name: 'Coach’s challenge', department: 'studies', cls: 'R',
+    id: 'coachs-challenge', name: 'Coach’s challenge', de: 'Trainer-Challenge', deCoined: true, department: 'studies', cls: 'R',
     definition: 'A coach’s request for video review of a narrow set of decisions: goal or no-goal situations and the delay-of-game penalty for the puck over the glass. A failed challenge is penalised with a minor (NHL) or bench minor (IIHF).',
     rules: ['nhl.coachsChallenge', 'iihf.coachsChallenge'],
     relations: [
@@ -259,7 +259,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'leading-edge', name: 'Leading edge and plane', department: 'studies', cls: 'R',
+    id: 'leading-edge', name: 'Leading edge and plane', de: 'Vorderkante und Ebene', deCoined: true, department: 'studies', cls: 'R',
     definition: 'The edge of the blue line that the puck must completely cross to be in the attacking zone, and the vertical plane of that edge, which decides a player’s own side of the line (Rule 83.1, both codes): a skate that has not broken the plane keeps him on-side. The NHL book has no general sentence assigning a line to a zone; each law names its own test.',
     rules: ['nhl.offside.definition', 'nhl.offside.leadingEdge', 'iihf.offside.definition', 'history.offsidePlane2020'],
     relations: [
@@ -268,7 +268,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'forward-pass', name: 'Forward pass', department: 'studies', cls: 'F',
+    id: 'forward-pass', name: 'Forward pass', de: 'Vorwärtspass', department: 'studies', cls: 'F',
     definition: 'A pass toward the opponents’ goal. The NHL allowed it in stages: in the neutral zone from 1918-19, in the defending zone from 1927-28, into the attacking zone (receiver in the neutral zone) from 1928-29, and inside all three zones, though not across a blue line, from 1929-30 — a change followed within the season by the forerunner of the offside law.',
     rules: ['history.blueLines1918', 'history.forwardPass', 'history.forwardPass1928', 'history.offside1929'],
     relations: [
@@ -278,7 +278,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'coincidental-penalties', name: 'Coincidental penalties', department: 'studies', cls: 'R',
+    id: 'coincidental-penalties', name: 'Coincidental penalties', de: 'Gleichzeitige Strafen', department: 'studies', cls: 'R',
     definition: 'Penalties assessed to both teams at the same stoppage (Rule 19, both codes). Equal penalties are cancelled against each other with immediate substitution, so strength is unchanged; in the NHL a single minor to one player of each team, with no other penalties running, is served without substitution and gives four against four.',
     rules: ['nhl.penalty.coincidental', 'iihf.penalty.coincidental'],
     relations: [
@@ -287,7 +287,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'extra-attacker', name: 'Extra attacker', department: 'studies', cls: 'R',
+    id: 'extra-attacker', name: 'Extra attacker', de: 'Zusätzlicher Feldspieler', department: 'studies', cls: 'R',
     definition: 'A skater substituted for the goalkeeper, without the goalkeeper’s privileges (NHL Rule 5.3; IIHF, also in overtime). It raises a team to six skaters at the price of an empty goal; in NHL regular-season overtime a team that loses while its goalkeeper is off forfeits the point gained for the tie, unless he was pulled on a delayed penalty (Rule 84.2).',
     rules: ['nhl.goalkeeper.pulled', 'iihf.goalkeeper.pulled', 'nhl.overtime.extraAttacker'],
     relations: [
@@ -297,13 +297,22 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'rule-change-experiment', name: 'Rule change as natural experiment', department: 'studies', cls: 'I',
+    id: 'rule-change-experiment', name: 'Rule change as natural experiment', de: 'Regeländerung als natürliches Experiment', deCoined: true, department: 'studies', cls: 'I',
     definition: 'Reading a dated rule change as a before-and-after comparison. Its force as evidence depends on isolation: a single change, such as the NHL forward-pass rules of 1929-30, can be read; a package of simultaneous changes, such as the NHL’s 2005-06 rules, cannot be separated into its parts. It remains a comparison, not a controlled experiment.',
     rules: ['history.offside1929', 'history.rules2005'],
     relations: [
       { type: 'related-to', to: 'correlation-and-causation' },
       { type: 'related-to', to: 'rulebook-edition' },
       { type: 'related-to', to: 'source-criticism' },
+    ],
+  },
+  {
+    id: 'rules-history', name: 'History of the rules', de: 'Regelgeschichte', department: 'studies', cls: 'F',
+    definition: 'The dated sequence of changes by which the rulebooks reached their present form — for the NHL, among others, the blue lines of 1918-19, forward passing into the attacking zone from 1928-29, the centre red line of 1943-44 and its removal for two-line passes in 2005-06, the minor that ends on a goal from 1956-57 and three-on-three overtime from 2015-16. Each date is taught as a verified fact and kept apart from any reading of why the change was made or what it caused.',
+    rules: ['history.blueLines1918', 'history.forwardPass1928', 'history.centreRedLine', 'history.twoLinePassRemoved', 'history.minorEndsOnGoal1956', 'history.overtime3on3', 'history.rules2005'],
+    relations: [
+      { type: 'prerequisite-of', to: 'rule-change-experiment' },
+      { type: 'related-to', to: 'rulebook-edition' },
     ],
   },
 ];

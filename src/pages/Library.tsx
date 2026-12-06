@@ -140,8 +140,8 @@ function Glossary({ q }: { q: string }) {
   return (
     <>
       <div className="ins-tools"><div className="field q"><label className="label" htmlFor="gl-q">Search</label><input id="gl-q" type="search" value={q} onChange={(e) => navigate('library', { tab: 'glossary', q: e.target.value }, true)} placeholder="English or German term" /></div>
-        <p className="small muted" style={{ margin: 0 }}>{CONCEPTS.length} terms, {CONCEPTS.filter((c) => c.de).length} with an established German equivalent.</p></div>
-      {list.length ? <div className="ins-gloss">{letters.map((L) => <section key={L}><h3>{L}</h3>{list.filter((c) => c.name[0].toUpperCase() === L).map((c) => <div key={c.id}><a href={href('atlas', { concept: c.id })}>{c.name}</a>{c.de ? <i lang="de">{c.de}</i> : null}</div>)}</section>)}</div>
+        <p className="small muted" style={{ margin: 0 }}>{CONCEPTS.length} terms, {CONCEPTS.filter((c) => c.de && !c.deCoined).length} with an established German equivalent, {CONCEPTS.filter((c) => c.deCoined).length} with the Academy’s own rendering (marked *).</p></div>
+      {list.length ? <div className="ins-gloss">{letters.map((L) => <section key={L}><h3>{L}</h3>{list.filter((c) => c.name[0].toUpperCase() === L).map((c) => <div key={c.id}><a href={href('atlas', { concept: c.id })}>{c.name}</a>{c.de ? <i lang="de">{c.de}{c.deCoined ? ' *' : ''}</i> : null}</div>)}</section>)}</div>
         : <Empty title="No term">{CONCEPTS.length ? 'No term matches.' : 'The Atlas has no concepts yet.'}</Empty>}
     </>
   );

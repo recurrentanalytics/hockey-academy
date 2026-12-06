@@ -49,7 +49,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'shift', name: 'Shift', department: 'intelligence', cls: 'E',
+    id: 'shift', name: 'Shift', de: 'Einsatz (Shift)', deCoined: true, department: 'intelligence', cls: 'E',
     definition: 'One continuous spell on the ice by a player, from leaving the bench to returning to it. Its measured length depends on the definition and the sample: ten national-team players in one World Championship game averaged 85.7 s including 41.7 s of stoppages, while NHL statistics for a selected group of 73 players in 2020-21 gave about 46 s of time on ice per shift.',
     sources: ['brocherie-2018-locomotor-activities-periods', 'topic-shift-length-lyng-2024-nhl-toi'],
     relations: [
@@ -82,7 +82,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'game-structure', name: 'Game structure', department: 'intelligence', cls: 'R',
+    id: 'game-structure', name: 'Game structure', de: 'Spielstruktur', deCoined: true, department: 'intelligence', cls: 'R',
     definition: 'The division of a game by rule: three periods of twenty minutes of actual play separated by intermissions (18 minutes in the NHL, 15 under the IIHF), followed where necessary by overtime and a shootout. Within it play is a sequence of face-offs, continuous play and stoppages.',
     rules: ['nhl.game.periods', 'iihf.game.periods', 'nhl.game.intermission', 'iihf.game.intermission', 'diff.intermission'],
     relations: [
@@ -93,7 +93,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'strength-state', name: 'Strength state', department: 'intelligence', cls: 'R',
+    id: 'strength-state', name: 'Strength state', de: 'Mannschaftsstärke', deCoined: true, department: 'intelligence', cls: 'R',
     definition: 'The number of skaters each team has on the ice at a given moment: five against five, five against four, four against four, three against three and so on. Penalties served without a substitute, the overtime format and the removal of a goalkeeper change it.',
     rules: ['nhl.penalty.minor', 'iihf.penalty.minor', 'nhl.penalty.coincidental', 'nhl.overtime.regularSeason', 'nhl.goalkeeper.pulled'],
     relations: [
@@ -155,7 +155,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'point', name: 'Point', department: 'intelligence', cls: 'C',
+    id: 'point', name: 'Point', de: 'Point (Position an der blauen Linie)', deCoined: true, department: 'intelligence', cls: 'C',
     definition: 'Either of the two positions just inside the attacking blue line, towards the boards, that the attacking team’s defencemen conventionally occupy. From there they keep the puck in the zone and shoot or pass from distance.',
     relations: [
       { type: 'related-to', to: 'defenceman' },
@@ -165,7 +165,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'half-wall', name: 'Half-wall', department: 'intelligence', cls: 'C',
+    id: 'half-wall', name: 'Half-wall', de: 'Halbe Bande (Half-Wall)', deCoined: true, department: 'intelligence', cls: 'C',
     definition: 'The stretch of side boards roughly midway between the goal line and the blue line, about level with the end-zone face-off circle. It is the conventional outlet position of a winger on the breakout and a set-up position on the power play.',
     relations: [
       { type: 'related-to', to: 'winger' },
@@ -175,7 +175,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'net-front', name: 'Net-front', department: 'intelligence', cls: 'C',
+    id: 'net-front', name: 'Net-front', de: 'Vor dem Tor (Net-Front)', deCoined: true, department: 'intelligence', cls: 'C',
     definition: 'The ice immediately in front of the goal crease. Attackers stand there to screen the goaltender, deflect shots and reach rebounds; one defender is conventionally assigned to it at all times.',
     relations: [
       { type: 'related-to', to: 'goal-crease' },
@@ -184,7 +184,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'handedness', name: 'Handedness', department: 'intelligence', cls: 'C',
+    id: 'handedness', name: 'Handedness', de: 'Schusshand', department: 'intelligence', cls: 'C',
     definition: 'The side of the body on which a player holds the blade of the stick: a left shot or a right shot. It decides whether the blade is towards the boards or towards the middle on a given side of the ice, and so which passes arrive on the forehand.',
     relations: [
       { type: 'related-to', to: 'winger' },

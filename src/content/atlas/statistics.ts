@@ -32,7 +32,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'corsi', name: 'Corsi', department: 'analytics', cls: 'F',
+    id: 'corsi', name: 'Corsi', de: 'Corsi', department: 'analytics', cls: 'F',
     sources: ['macdonald-2012-ridge-plus-minus'],
     definition: 'The count of all shot attempts: shots on goal, missed shots and blocked shots. Usually quoted as a share, attempts for divided by attempts for and against.',
     relations: [
@@ -42,7 +42,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'fenwick', name: 'Fenwick', department: 'analytics', cls: 'F',
+    id: 'fenwick', name: 'Fenwick', de: 'Fenwick', department: 'analytics', cls: 'F',
     sources: ['macdonald-2012-ridge-plus-minus'],
     definition: 'The count of unblocked shot attempts: shots on goal and missed shots, leaving blocked shots out.',
     relations: [
@@ -51,7 +51,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'shooting-percentage', name: 'Shooting percentage', department: 'analytics', cls: 'M',
+    id: 'shooting-percentage', name: 'Shooting percentage', de: 'Trefferquote', department: 'analytics', cls: 'M',
     definition: 'Goals divided by shots on goal. Because goals are scarce, the percentage over a short stretch is dominated by chance: over n shots with scoring chance p its standard deviation is √(p(1−p)/n).',
     relations: [
       { type: 'related-to', to: 'save-percentage' },
@@ -70,7 +70,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'pdo', name: 'PDO', department: 'analytics', cls: 'C',
+    id: 'pdo', name: 'PDO', de: 'PDO', department: 'analytics', cls: 'C',
     definition: 'By analysts’ convention, a team’s shooting percentage plus its save percentage, on a scale where the league as a whole is exactly 100. Extreme values over short stretches are mostly chance and tend to move back towards 100.',
     relations: [
       { type: 'related-to', to: 'regression-to-the-mean' },
@@ -87,7 +87,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'rate-statistics', name: 'Rate statistics', department: 'analytics', cls: 'M',
+    id: 'rate-statistics', name: 'Rate statistics', de: 'Ratenstatistik (pro 60 Minuten)', deCoined: true, department: 'analytics', cls: 'M',
     definition: 'A count divided by the time in which it could occur, conventionally per 60 minutes of ice time: count ÷ minutes × 60. A rate removes the advantage of playing more and must be quoted with its minutes, because a rate over little ice time is mostly noise.',
     relations: [
       { type: 'related-to', to: 'time-on-ice' },
@@ -105,7 +105,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'expected-goals', name: 'Expected goals', department: 'analytics', cls: 'M',
+    id: 'expected-goals', name: 'Expected goals', de: 'Erwartete Tore (xG)', department: 'analytics', cls: 'M',
     sources: ['macdonald-2012-expected-goals'],
     definition: 'A model’s statement of how many goals a set of events should produce on average. The name covers two different constructions: a team-level prediction of goal rate from other statistics, and a probability attached to each shot and summed. Either is a model output, never a measurement.',
     relations: [
@@ -115,7 +115,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'score-effects', name: 'Score effects', department: 'analytics', cls: 'H',
+    id: 'score-effects', name: 'Score effects', de: 'Spielstandeffekte', deCoined: true, department: 'analytics', cls: 'H',
     definition: 'The hypothesis that the score changes how teams play — a leading team shooting less, a trailing team more — so that raw shot counts depend on game state. The Academy has read no source that quantifies it and teaches it without numbers.',
     relations: [
       { type: 'related-to', to: 'corsi' },
@@ -124,7 +124,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'zone-entry-data', name: 'Zone-entry data', department: 'analytics', cls: 'E',
+    id: 'zone-entry-data', name: 'Zone-entry data', de: 'Zoneneintrittsdaten', deCoined: true, department: 'analytics', cls: 'E',
     sources: ['tulsky-2013-zone-entries'],
     definition: 'Hand-recorded observations of how the puck crosses the attacking blue line — carried in with possession or dumped in — merged with the play-by-play to count what follows. The reference study tracked 330 games of the 2011-12 NHL season.',
     relations: [
@@ -134,7 +134,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'shot-share', name: 'Shot share', department: 'analytics', cls: 'M',
+    id: 'shot-share', name: 'Shot share', de: 'Schussanteil', deCoined: true, department: 'analytics', cls: 'M',
     definition: 'A team’s shot attempts divided by all shot attempts in its games, over stated minutes and a stated strength state; 50 % means both sides attempted equally often. Because there are about ten times as many shots as goals, it is measured more precisely than goal share over the same games. Whether it predicts future results better is a separate, empirical question, answered differently by the two sources the Library holds.',
     sources: ['macdonald-2012-ridge-plus-minus', 'topic-predictive-validity-jlikens-2011', 'topic-predictive-validity-found-2016'],
     relations: [
@@ -144,7 +144,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'goal-share', name: 'Goal share', department: 'analytics', cls: 'M',
+    id: 'goal-share', name: 'Goal share', de: 'Toranteil', deCoined: true, department: 'analytics', cls: 'M',
     definition: 'A team’s goals divided by all goals in its games, over stated minutes and a stated strength state. It describes results exactly, but because goals are rare it carries a large chance component in small samples.',
     relations: [
       { type: 'related-to', to: 'shot-share' },
@@ -153,7 +153,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'poisson-scoring', name: 'Poisson scoring', department: 'analytics', cls: 'M',
+    id: 'poisson-scoring', name: 'Poisson scoring', de: 'Poisson-Modell der Tore', deCoined: true, department: 'analytics', cls: 'M',
     definition: 'The model in which goals arrive at a constant average rate, each independently of the last, so that the number of goals in a stretch of play has a Poisson distribution whose variance equals its mean. One season’s model fitted on these lines was found by its authors to predict “adequately”; it is an approximation, not a law of the game.',
     sources: ['buttrey-2011-nhl-scoring-rates'],
     relations: [
@@ -162,7 +162,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'predictive-validity', name: 'Predictive validity', department: 'analytics', cls: 'I',
+    id: 'predictive-validity', name: 'Predictive validity', de: 'Prognostische Validität', department: 'analytics', cls: 'I',
     definition: 'How well a statistic observed in one set of games foretells outcomes in a different set. It is a separate property from describing the games it was counted in, and it has to be measured out of sample: compute the statistic in some games, compare it with results in others.',
     sources: ['macdonald-2012-expected-goals', 'topic-predictive-validity-weissbock-2014'],
     relations: [

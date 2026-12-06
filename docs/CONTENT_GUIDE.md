@@ -74,7 +74,7 @@ always class M when you discuss what they show.
 
 ## Atlas plan — concept ids and the file that owns them
 Write a `Concept` for every id your file owns (definition 1–3 sentences, `cls`, sources/rules where the class needs them,
-`de` only where an established German term exists and you are sure of it, 2–5 typed relations).
+`de` for the German equivalent — an established term where one exists and you are sure of it; otherwise the Academy’s own rendering with `deCoined: true`, 2–5 typed relations).
 You may relate to and link any id in this plan, including those owned by other files.
 
 - `atlas/rules.ts` (course `rules-and-rink`): rink, zones, blue-line, centre-line, goal-line, goal-crease,

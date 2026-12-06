@@ -118,7 +118,7 @@ function ConceptPanel({ c }: { c: Concept }) {
     <article className="ins-concept">
       <div className="kicker">{DEPARTMENTS.find((d) => d.id === c.department)?.name}</div>
       <h2>{c.name}</h2>
-      {c.de ? <p className="muted" style={{ margin: '4px 0 0' }}>German: <i lang="de">{c.de}</i></p> : null}
+      {c.de ? <p className="muted" style={{ margin: '4px 0 0' }}>German: <i lang="de">{c.de}</i>{c.deCoined ? ' (the Academy’s rendering; no established term known)' : null}</p> : null}
       <p className="def"><Inline text={c.definition} /></p>
       <div className="row"><EvidenceChip cls={c.cls} />
         {(c.rules ?? []).map((id) => { const f = ruleFact(id); return f ? <a key={id} className="small" href={href('library', { tab: 'rules', q: id })}>{ruleCite(f)}</a> : null; })}

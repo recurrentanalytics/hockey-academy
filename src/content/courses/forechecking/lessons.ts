@@ -14,7 +14,7 @@ export const lessons: Lesson[] = [
       'What a system is; the purpose of a forecheck and the roles in it; the 1-2-2 and the 2-1-2 compared on stated dimensions; the trap and the lock as relatives; the five breakout options and the game of counters; the dump-in as the forecheck’s supply line.',
     concepts: [
       'team-play-system', 'forecheck', 'forechecker-roles', 'forecheck-1-2-2', 'forecheck-2-1-2', 'neutral-zone-trap', 'left-wing-lock', 'pinch',
-      'breakout', 'breakout-up', 'breakout-over', 'breakout-wheel', 'breakout-reverse', 'rim', 'dump-and-chase', 'controlled-entry', 'backcheck',
+      'structure-tradeoff', 'breakout', 'breakout-up', 'breakout-over', 'breakout-wheel', 'breakout-reverse', 'rim', 'dump-and-chase', 'zone-entry', 'controlled-entry', 'backcheck',
     ],
     blocks: [
       { type: 'heading', text: 'What a system is' },

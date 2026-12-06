@@ -3,7 +3,7 @@ import type { Concept } from '../schema.ts';
 /** Atlas — how hockey knowledge is established (course `hockey-knowledge`, HST 110). */
 export const concepts: Concept[] = [
   {
-    id: 'evidence-classes', name: 'Evidence classes', department: 'studies', cls: 'M',
+    id: 'evidence-classes', name: 'Evidence classes', de: 'Evidenzklassen', department: 'studies', cls: 'M',
     definition: 'The nine labels the Academy prints on every claim — Regulation, Verified fact, Scientific evidence, Coaching convention, Statistical association, Causal explanation, Interpretation, Hypothesis, Model. Each says what supports the claim and therefore how it could be wrong. The scheme is the Academy’s own teaching construction, not a standard of the research literature.',
     relations: [
       { type: 'prerequisite-of', to: 'convention-vs-evidence' },
@@ -12,7 +12,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'convention-vs-evidence', name: 'Convention versus evidence', department: 'studies', cls: 'I',
+    id: 'convention-vs-evidence', name: 'Convention versus evidence', de: 'Konvention und Evidenz', deCoined: true, department: 'studies', cls: 'I',
     definition: 'The difference between what practitioners conventionally do or teach and what has been tested against an alternative. A convention may be right; its authority is practice, not proof, and a disagreement between a convention and a study is a research question rather than a verdict.',
     relations: [
       { type: 'related-to', to: 'evidence-classes' },
@@ -49,7 +49,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'measurement-vs-model', name: 'Measurement versus model', department: 'studies', cls: 'I',
+    id: 'measurement-vs-model', name: 'Measurement versus model', de: 'Messung und Modell', deCoined: true, department: 'studies', cls: 'I',
     definition: 'A measurement records what happened and carries error; a model computes what would happen under stated assumptions and carries those assumptions. A simulation result is exact about the model’s world and says nothing about the real one until its assumptions and inputs are checked.',
     relations: [
       { type: 'related-to', to: 'evidence-classes' },
@@ -113,7 +113,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'regulation-vs-convention', name: 'Regulation versus convention', department: 'studies', cls: 'I',
+    id: 'regulation-vs-convention', name: 'Regulation versus convention', de: 'Regel und Konvention', deCoined: true, department: 'studies', cls: 'I',
     definition: 'A regulation binds because a governing body has written it into a rule book, and an official enforces it; a convention is what coaches teach and name, and binds nobody. The practical test is to ask who could overrule the statement: only the body that publishes the book, or any coach on any night.',
     relations: [
       { type: 'related-to', to: 'convention-vs-evidence' },
@@ -140,7 +140,7 @@ export const concepts: Concept[] = [
     ],
   },
   {
-    id: 'video-coding', name: 'Video coding', department: 'studies', cls: 'I',
+    id: 'video-coding', name: 'Video coding', de: 'Videokodierung', deCoined: true, department: 'studies', cls: 'I',
     definition: 'Turning film into data by having an observer record defined events, each with a time and usually a player and a location. The counts are only as good as the scheme’s operational definitions and the consistency with which observers apply them; the zone-entry data of 2011-12 are an example.',
     sources: ['tulsky-2013-zone-entries'],
     relations: [

@@ -146,6 +146,8 @@ export interface Concept {
   name: string;
   /** German equivalent used in German-language hockey writing, where one is established */
   de?: string;
+  /** true when no established German term is known to the Academy and `de` is its own rendering */
+  deCoined?: boolean;
   department: DepartmentId;
   definition: string;
   cls: EvidenceClass;         // what kind of knowledge the definition is
