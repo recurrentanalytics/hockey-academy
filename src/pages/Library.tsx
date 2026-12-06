@@ -98,7 +98,11 @@ function Sources({ q, refId, uses }: { q: string; refId?: string; uses: Map<stri
 }
 
 function Rules({ q, uses }: { q: string; uses: Map<string, Use[]> }) {
-  const [view, setView] = useState<'table' | 'pairs' | 'diff' | 'history'>('table');
+  // A link to one fact (q = its id) opens the view that lists it: history facts are not in the rule table.
+  const [view, setView] = useState<'table' | 'pairs' | 'diff' | 'history'>(() => {
+    const f = RULE_FACTS.find((x) => x.id === q.trim());
+    return f?.kind === 'history' ? 'history' : f?.id.startsWith('diff.') ? 'diff' : 'table';
+  });
   const [league, setLeague] = useState(''); const [subject, setSubject] = useState('');
   const ok = RULE_FACTS.filter((f) => f.status === 'verified'), lost = RULE_FACTS.filter((f) => f.status !== 'verified');
   const regs = ok.filter((f) => /^(nhl|iihf)\./.test(f.id));
@@ -113,7 +117,7 @@ function Rules({ q, uses }: { q: string; uses: Map<string, Use[]> }) {
   );
   return (
     <>
-      <p className="small muted measure">{regs.length} rule values read in the rulebooks named beside each ({regs.filter((f) => f.league === 'NHL').length} NHL, {regs.filter((f) => f.league === 'IIHF').length} IIHF), {ok.filter((f) => f.id.startsWith('diff.')).length} recorded differences and {ok.filter((f) => f.kind === 'history').length} documented facts of history. A rule is always cited with league, edition and number.</p>
+      <p className="small muted measure">{regs.length} rule values read in the rulebooks named beside each ({regs.filter((f) => f.league === 'NHL').length} NHL, {regs.filter((f) => f.league === 'IIHF').length} IIHF), {ok.filter((f) => f.id.startsWith('diff.')).length} recorded differences and {ok.filter((f) => f.kind === 'history').length} documented facts of history and of how the game is organised. A rule is always cited with league, edition and number.</p>
       <div className="ins-tools">
         <div className="field"><span className="label">View</span><Segmented label="View" value={view} onChange={setView} options={[{ value: 'table', label: 'Table' }, { value: 'pairs', label: 'NHL / IIHF' }, { value: 'diff', label: 'Differences' }, { value: 'history', label: 'History' }]} /></div>
         <div className="field q"><label className="label" htmlFor="rule-q">Search</label><input id="rule-q" type="search" value={q} onChange={(e) => navigate('library', { tab: 'rules', q: e.target.value }, true)} placeholder="Subject, rule number, record id" /></div>

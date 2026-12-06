@@ -145,6 +145,9 @@ export function historyYear(f: { value?: unknown; unit?: string; subject: string
   return m ? Number(m[1]) : null;
 }
 
+/** Facts dated after the current year (a rule agreed until 2030, a season that ends next spring) are not history yet. */
+const THIS_YEAR = new Date().getFullYear();
+
 function Timeline() {
   const [show, setShow] = useState<'all' | 'leagues' | 'history'>('all');
   const ev: { year: number; text: string; href: string; kind: 'league' | 'history' }[] = [];
@@ -154,7 +157,7 @@ function Timeline() {
   }
   if (show !== 'leagues') for (const f of RULE_FACTS) {
     if (f.kind !== 'history' || f.status !== 'verified') continue;
-    const y = historyYear(f); if (y) ev.push({ year: y, text: f.statement, href: href('library', { tab: 'rules', q: f.id }), kind: 'history' });
+    const y = historyYear(f); if (y && y <= THIS_YEAR) ev.push({ year: y, text: f.statement, href: href('library', { tab: 'rules', q: f.id }), kind: 'history' });
   }
   ev.sort((a, b) => a.year - b.year || a.kind.localeCompare(b.kind) || a.text.localeCompare(b.text));
   const decades = [...new Set(ev.map((e) => Math.floor(e.year / 10) * 10))];
