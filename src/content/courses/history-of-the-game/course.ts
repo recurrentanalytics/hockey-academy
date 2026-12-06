@@ -1,0 +1,45 @@
+import type { Course } from '../../schema.ts';
+
+export const course: Course = {
+  id: 'history-of-the-game',
+  code: 'HST 120',
+  title: 'A History of the Game',
+  department: 'studies',
+  phase: 1,
+  status: 'open',
+  description: 'How ice hockey became the game you watch: the disputed origins and the first written rules, the clubs, leagues and the Stanley Cup, the rule changes that made the modern game, the spread to Europe and the meetings of East and West, and the modern professional leagues of men and women. Every date is a verified fact with its source; the legends are taught as legends, and the course asks throughout how a history of the game is documented.',
+  outcomes: [
+    'Place the principal stages in the development of the game in order and say what changed at each.',
+    'Explain how selected rule changes altered the way the game is played, and how far a dated change can show it.',
+    'Distinguish a documented historical fact from a founding legend, and say what evidence separates them.',
+    'Tell the story of one league, club or international rivalry from verified records, marking where the sources disagree.',
+  ],
+  prerequisites: ['rules-and-rink'],
+  lessons: [
+    'history-of-the-game.1-origins',
+    'history-of-the-game.2-leagues-and-cup',
+    'history-of-the-game.3-rules-make-the-game',
+    'history-of-the-game.4-the-world-game',
+    'history-of-the-game.5-the-modern-leagues',
+    'history-of-the-game.6-seminar-who-invented-hockey',
+    'history-of-the-game.7-lab-a-decade',
+  ],
+  examTaskIds: [
+    'history-of-the-game.first-rules',
+    'history-of-the-game.cup-nhl',
+    'history-of-the-game.order-stages',
+    'history-of-the-game.red-line',
+    'history-of-the-game.package-2005',
+    'history-of-the-game.birthplace-class',
+    'history-of-the-game.salming-first',
+    'history-of-the-game.goals-record',
+    'history-of-the-game.legend-test',
+    'history-of-the-game.rule-change-effect',
+    'history-of-the-game.decade-account',
+  ],
+  research: {
+    question: 'Which story about the history of hockey that you have heard is documented, and which is legend?',
+    brief: 'Take one story you have heard about hockey’s past — a first game, a record, a rivalry, the origin of a rule. Find what the Research Library holds on it, say what was written down at the time and by whom, and classify each part of the story as verified, claimed or unsupported. Name the source that would settle what remains open.',
+  },
+  crossLinks: ['rules-and-rink', 'hockey-world-today', 'hockey-knowledge'],
+};

@@ -21,26 +21,6 @@ interface Entry {
 
 const ENTRIES: Entry[] = [
   /* ───────── Phase 1 · Foundations ───────── */
-  {
-    id: 'hockey-world-today', code: 'HST 105', title: 'The Hockey World Today', department: 'studies', phase: 1,
-    description: 'How the game is organised now: the professional, junior, college and women’s leagues of North America and Europe, the international competitions, how a season is built from a regular season and playoffs, what the trophies are, and how clubs and franchises differ. The Almanac is its reference.',
-    outcomes: [
-      'Place a league in its country’s pyramid and say how a team enters or leaves it.',
-      'Describe how a season is decided in a franchise league and in a league with promotion and relegation.',
-      'Name the principal trophies and international competitions and say who contests them.',
-    ],
-    prerequisites: [], subjects: ['NHL and European league structures', 'Organizations'],
-  },
-  {
-    id: 'history-of-the-game', code: 'HST 120', title: 'A History of the Game', department: 'studies', phase: 1,
-    description: 'The development of ice hockey from its nineteenth-century codification to the modern professional and international game. The course follows the rule changes, institutions and competitions through which the sport took its present form, and asks how such a history is documented.',
-    outcomes: [
-      'Place the principal stages in the development of the game in order and say what changed at each.',
-      'Explain how selected rule changes altered the way the game is played.',
-      'Distinguish a documented historical fact from a founding legend, and say what evidence separates them.',
-    ],
-    prerequisites: ['rules-and-rink'], subjects: ['History and evolution'],
-  },
 
   /* ───────── Phase 2 · The Science of Skating and Skills ───────── */
   {
@@ -630,6 +610,8 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'principles-of-play': ['Offensive and defensive principles'],
   forechecking: ['Forechecking systems'],
   'watching-the-game': ['Game reading'],
+  'history-of-the-game': ['History and evolution'],
+  'hockey-world-today': ['NHL and European league structures', 'Organizations'],
 };
 
 /**
