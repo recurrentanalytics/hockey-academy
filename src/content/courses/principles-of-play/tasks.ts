@@ -1,4 +1,5 @@
 import type { Task } from '../../schema.ts';
+import { CLASS_CHOICES, classChoice } from '../../classes.ts';
 
 const TULSKY = 'tulsky-2013-zone-entries';
 
@@ -85,6 +86,143 @@ export const tasks: Task[] = [
     explanation: 'The result is a robust statistical association (class S) — each table entry rests on at least 3,000 entries. But players carry when they have space and dump when they do not, so the two groups of entries differ in situation as well as in choice. That is a selection problem, not a sample-size problem.',
   },
 
+  {
+    id: 'principles-of-play.tti-accelerating', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['time-to-intercept'],
+    prompt: 'A default skater (reaction 0.3 s, acceleration 4 m/s², top speed 8 m/s, reach 1.2 m) stands still, 6.2 m from a loose puck. How many seconds until his stick can reach it?',
+    numeric: { value: 1.88, tolerance: 0.03, unit: 's' },
+    explanation: 'He must skate 6.2 − 1.2 = 5 m, less than the 8 m he needs to reach top speed, so he accelerates all the way: √(2 · 5 / 4) = 1.58 s, plus 0.3 s reaction = 1.88 s. Dividing 5 m by the top speed (0.63 s) ignores both the reaction and the acceleration.',
+  },
+  {
+    id: 'principles-of-play.three-opponents', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['time-to-intercept', 'pressure'],
+    prompt: 'Three opponents could close on a stationary puck carrier. With the default skater (reach included), which leaves him the least time?',
+    choices: [
+      'One 4 m away, standing still',
+      'One 6 m away, already skating straight at him at 6 m/s',
+      'One 3 m away, skating directly away from him at 6 m/s',
+    ],
+    answer: 1,
+    explanation: 'The approaching one drifts 1.8 m during his reaction and covers the rest with a head start: 0.74 s. The standing one needs 0.3 + √(2 · 2.8 / 4) = 1.48 s. The nearest must first brake for 1.5 s and drift 4.5 m farther off: 3.81 s. Pressure is time, and time depends on velocity as much as on distance.',
+  },
+  {
+    id: 'principles-of-play.control-reading', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['space-control', 'time-and-space'],
+    prompt: 'The laboratory reports that dark controls 68 % of the sheet. What follows?',
+    choices: [
+      'Dark is more likely than white to score next.',
+      'Dark has the puck.',
+      'Under the model’s assumptions dark would arrive first at most of the ice — nothing yet about what that ice is worth.',
+      'Dark has more skaters on the ice.',
+    ],
+    answer: 2,
+    explanation: 'Control is a statement about arrival times under the model, with every square metre weighted equally: a corner counts like the slot. The map is drawn the same way whoever has the puck, it says nothing about manpower, and it has never been tested against scoring. In the lecture’s entry figure the attackers hold 55 % of the sheet and 11 % of the zone they are entering.',
+  },
+  {
+    id: 'principles-of-play.control-assumptions', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['space-control', 'time-to-intercept'],
+    prompt: 'Which of these are assumptions of the laboratory’s control map under its default settings? Select all that apply.',
+    choices: [
+      'All skaters share the same reaction time, acceleration, top speed and reach.',
+      'Turning towards the target costs no time.',
+      'Skaters do not get in one another’s way.',
+      'Ice near the goal counts for more than ice in the corners.',
+      'Each goaltender controls the ice around his crease.',
+    ],
+    answer: 0, answers: [0, 1, 2],
+    explanation: 'The first three are stated assumptions of the motion model (the velocity component across the line is simply discarded). The fourth is the opposite of the model: every cell counts the same, which is why control is not value. The fifth is false by default: goaltenders are left out unless you include them.',
+  },
+  {
+    id: 'principles-of-play.control-class', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['space-control', 'evidence-classes'],
+    prompt: 'Which evidence class does this statement belong to? “In the library scenario ‘Zone entry: carried in’, under the default settings, the attacking team controls 11 % of the zone it is about to enter.”',
+    choices: CLASS_CHOICES, answer: classChoice('M'),
+    explanation: 'It is an output of the Academy’s model on a coaching illustration, exactly computable and true of the model. No rule says it (not R), no game was measured (not E or S), and it is not a conjecture (not H).',
+  },
+  {
+    id: 'principles-of-play.gap-time', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['gap-control', 'pressure', 'time-to-intercept'],
+    prompt: 'A defender holds a gap of 4 m on a puck carrier; treat both as at rest relative to each other. With the default skater (reaction 0.3 s, acceleration 4 m/s², reach 1.2 m), how many seconds until his stick can reach the carrier?',
+    numeric: { value: 1.48, tolerance: 0.03, unit: 's' },
+    explanation: 'The stick must travel 4 − 1.2 = 2.8 m: t = 0.3 + √(2 · 2.8 / 4) = 0.3 + 1.18 = 1.48 s. Forgetting the reach gives 1.71 s; forgetting the reaction gives 1.18 s. That time is what the gap grants the carrier.',
+  },
+  {
+    id: 'principles-of-play.support-test', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['support', 'passing-lane'],
+    prompt: 'In the lane model’s sense, which team-mate supports the puck carrier?',
+    choices: [
+      'The nearest, 3 m away, with a defender’s stick between them',
+      'One 14 m away, with an open lane and no opponent able to reach his ice first',
+      'One calling for the puck at the far blue line, with two defenders standing in the lane',
+      'One skating beside the carrier, inside the reach of the same defender',
+    ],
+    answer: 1,
+    explanation: 'Support is a second option the puck can actually reach: a lane with a positive margin to a team-mate who is first to his own ice. Nearness is not the test, and a team-mate inside the same defender’s reach does not give that defender a second problem.',
+  },
+  {
+    id: 'principles-of-play.lane-margin', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['passing-lane', 'time-to-intercept'],
+    prompt: 'A standing default defender (reaction 0.3 s, acceleration 4 m/s², reach 1.2 m) is 3.5 m to the side of a passing lane, level with a point 12 m from the passer. The default pass reaches that point 0.93 s after the passer decides. What is the margin at that point, in seconds (positive = puck first)?',
+    numeric: { value: 0.44, tolerance: 0.03, unit: 's' },
+    explanation: 'The stick travels 3.5 − 1.2 = 2.3 m: t_D = 0.3 + √(2 · 2.3 / 4) = 1.37 s. Margin = 1.37 − 0.93 = +0.44 s at that point. The lane’s margin is the smallest such value along its whole length, which lies a little beyond this point.',
+  },
+  {
+    id: 'principles-of-play.lane-omissions', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['passing-lane', 'measurement-vs-model'],
+    prompt: 'Which of these does the laboratory’s lane model leave out? Select all that apply.',
+    choices: [
+      'A pass lifted over a defender’s stick',
+      'The slowing of the puck on the ice',
+      'The defender’s reaction time',
+      'A passer who disguises his intention',
+      'The reach of the defender’s stick',
+    ],
+    answer: 0, answers: [0, 3],
+    explanation: 'The model’s puck stays on the ice, and every defender reacts after the same fixed delay, so saucer passes and deception are outside it. Friction is in the model (an assumed constant deceleration of 1.2 m/s²), as are reaction time and reach: they are stated parameters.',
+  },
+  {
+    id: 'principles-of-play.local-numbers', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['numerical-advantage', 'odd-man-rush'],
+    prompt: 'True or false: while both teams have five skaters on the ice, neither can have a numerical advantage.',
+    choices: ['True', 'False'],
+    answer: 1,
+    explanation: 'False. What matters is local and in time: how many players of each side could reach the ice around the puck in the next second or two. A 2-on-1 rush happens at five against five.',
+  },
+  {
+    id: 'principles-of-play.two-on-one-delta', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['odd-man-rush', 'passing-lane', 'time-to-intercept'],
+    prompt: 'On a 2-on-1 the attackers are 10 m apart. The default pass reaches the receiver 0.82 s after the passer decides. A defender starts reacting at that moment (0.3 s) and then accelerates from rest at 4 m/s². How many metres can he move before the puck arrives?',
+    numeric: { value: 0.54, tolerance: 0.03, unit: 'm' },
+    explanation: 'He has 0.82 − 0.3 = 0.52 s of movement: ½ · 4 · 0.52² ≈ 0.54 m (0.53 m with unrounded times). The pass outruns any response, so the 2-on-1 is decided by where the defender already is — which is why the second attacker forces a choice.',
+  },
+  {
+    id: 'principles-of-play.trailer-pass', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['width-and-depth', 'time-to-intercept'],
+    prompt: 'On a rush, why is a pass back to a trailing team-mate hard for the retreating defender to reach, in the model?',
+    choices: [
+      'Because the trailer is always farther from the defender than the other attackers are.',
+      'Because the defender is moving away from that ice and must brake before he can start towards it.',
+      'Because the rules forbid a defender to play a puck behind the play.',
+      'Because a backward pass travels faster than a forward one.',
+    ],
+    answer: 1,
+    explanation: 'Depth works on direction: a defender retreating at u needs u/a to stop and drifts u²/2a meanwhile — one second and two metres at 4 m/s. Distance alone does not explain it, no rule is involved, and pass speed does not depend on direction. The same pass is exposed to a backchecker, who is skating towards that ice.',
+  },
+  {
+    id: 'principles-of-play.one-on-one-class', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['numerical-advantage', 'evidence-classes'], sources: ['usahockey-2019-defensive-team-play'],
+    prompt: 'Which evidence class does this statement from a federation coaching article belong to? “In a one-on-one, the defense will win as much as 70-80 percent of the time.”',
+    choices: CLASS_CHOICES, answer: classChoice('C'),
+    explanation: 'It has the form of a statistic but reports no sample: it is what coaches expect and teach. It would become S only if someone counted one-on-ones in a stated set of games. No rule says it (not R) and nothing was derived (not M).',
+  },
+  {
+    id: 'principles-of-play.completion-class', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['passing-lane', 'evidence-classes'],
+    prompt: 'Which evidence class does this statement belong to? “In tracked games, the completion rate of passes falls most steeply where the lane model’s margin is near zero.”',
+    choices: CLASS_CHOICES, answer: classChoice('H'),
+    explanation: 'It is a conjecture about real games that tracking data could test and nobody has tested for this model. It is not M: the model computes margins, not completion rates. It is not S or E: no data set has been examined for it. Plausibility does not change the class.',
+  },
+
   /* ---------------------------------------------------------- open (rubric) */
   {
     id: 'principles-of-play.explain-tti', format: 'conceptual-explanation', grading: 'rubric', kind: 'open', level: 2, minWords: 250,
@@ -96,7 +234,7 @@ export const tasks: Task[] = [
       { id: 'time-not-distance', criterion: 'Why time rather than distance', max: 2, full: 'Shows with an example that equal distances give very different arrival times depending on velocity.', partial: 'Asserts it without an example.' },
       { id: 'limits', criterion: 'Assumptions and omissions', max: 3, full: 'Parameters are assumptions, not measurements; lists skill, orientation, handedness, deception, fatigue, turning and static targets; draws the conclusion that outputs are model results (class M), not measurements.', partial: 'Lists some omissions without drawing the conclusion.' },
     ],
-    examinerNotes: 'Strong answers reproduce the control.ts logic: drift for τ at current velocity; D = distance − reach; if D ≤ 0 arrival at τ; u = speed along the line; accelerate at a to vmax then cruise; if u < 0 brake (|u|/a, u²/2a further) then from rest. Defaults 0.3 s, 4 m/s², 8 m/s, 1.2 m are assumptions. Worked values: standing 10 m → 2.40 s; towards at 6 m/s → 1.24 s; away at 6 m/s → 4.69 s. Control: logistic share with σ = 0.45 s (equal arrival 50 %). Lineage: taki-2000-dominant-region (time-based Voronoi; abstract read). Scale references allowed: topic-skating-acceleration-marino-1983 (2.96 m/s² mean over 6 m, n = 69), topic-skating-top-speed-nhl-edge (24.82 mph). Do not credit claims about findings of Fernández & Bornn, Spearman, Ritchie et al. or Inayatali & Chan: those records are bibliographic-only. The cross-line velocity component is discarded; targets are static.',
+    examinerNotes: 'Strong answers reproduce the control.ts logic: drift for τ at current velocity; D = distance − reach; if D ≤ 0 arrival at τ; u = speed along the line; accelerate at a to vmax then cruise; if u < 0 brake (|u|/a, u²/2a further) then from rest. Defaults 0.3 s, 4 m/s², 8 m/s, 1.2 m are assumptions. Worked values: standing 10 m → 2.40 s; towards at 6 m/s → 1.24 s; away at 6 m/s → 4.69 s. Control: logistic share with σ = 0.45 s (equal arrival 50 %). Lineage: taki-2000-dominant-region (time-based Voronoi; abstract read). Scale references allowed: topic-skating-acceleration-marino-1983 (2.96 m/s² mean over 6 m, n = 69), topic-skating-top-speed-nhl-edge (24.82 mph). Lineage beyond Taki may be credited as read: fernandez-2018-wide-open-spaces (full text: pitch control as probability of control, bivariate-normal influence, one Spanish match) and topic-space-control-ritchie-2022 (full text, arXiv: soft Spearman-inspired rink control, first arrival only as the limit; reach 6.5 ft; 2022 Olympic women’s elimination games). Inayatali & Chan 2024 and Mäenpää 2024 at abstract level only. Do not credit any finding attributed to Spearman 2018: that record is bibliographic-only. The cross-line velocity component is discarded; targets are static.',
   },
   {
     id: 'principles-of-play.read-2on1', format: 'diagram-interpretation', grading: 'rubric', kind: 'open', level: 3, minWords: 300,
@@ -146,6 +284,6 @@ export const tasks: Task[] = [
       { id: 'threats', criterion: 'Threats to validity', max: 4, full: 'Selection (passes attempted are those judged open), unmodelled skill and deception, moving targets, tracking error, and score or strength-state effects.', partial: 'Lists threats without their consequence.' },
       { id: 'sources', criterion: 'Use of sources and refutation criteria', max: 3, full: 'Cites only library records, respects their access levels, and states in advance what result would count against the model.', partial: 'Cites correctly but gives no refutation criterion.' },
     ],
-    examinerNotes: 'Usable records: topic-space-control-radke-2023 (abstract: passing metrics from tracking of 1,221 NHL games, 2021-22; forwards tend to complete fewer passes with smaller passing lanes; defencemen pass to forwards more than to partners; weak correlation with assists) and taki-2000-dominant-region (abstract: dominant region). Bibliographic-only records (radke-2021-passing-pressure, topic-space-control-radke-2022, fernandez-2018-wide-open-spaces, spearman-2018-beyond-expected-goals, topic-space-control-ritchie-2022, topic-space-control-inayatali-2024) may be named as existing work but no finding may be reported from them; the only tracking sample rate on record (12 per second for players, 60 for the puck) sits in a bibliographic-only record and should not be presented as verified by reading. Key point a strong answer must make: attempted passes are a selected sample — players attempt the passes they judge open — so completion given attempt understates how closed the unattempted lanes are. Franks et al. (franks-2016-meta-analytics, abstract) may be used for criteria of a good metric: stability, discrimination, independence.',
+    examinerNotes: 'Usable records: topic-space-control-radke-2023 (abstract: passing metrics from tracking of 1,221 NHL games, 2021-22; forwards tend to complete fewer passes with smaller passing lanes; defencemen pass to forwards more than to partners; weak correlation with assists) and taki-2000-dominant-region (abstract: dominant region). Further records and their access: radke-2021-passing-pressure (full text: lane, effectiveness and pressure metrics from puck tracking at 60 Hz and player tracking at 12 Hz; two games of the 2020 Stanley Cup Final; authors stress the two-game limit), topic-space-control-ritchie-2022 (full text, arXiv), fernandez-2018-wide-open-spaces (full text, soccer), topic-space-control-radke-2022 (abstract: 198 games; about 59 % of completed 1-bank passes had an indirect lane at least as open as the direct one), topic-space-control-inayatali-2024 and topic-space-control-maenpaa-2024 (abstract: AUC 0.84 vs 0.81–0.83, 250 Liiga matches). spearman-2018-beyond-expected-goals is bibliographic-only: it may be named, no finding reported. Key point a strong answer must make: attempted passes are a selected sample — players attempt the passes they judge open — so completion given attempt understates how closed the unattempted lanes are. Franks et al. (franks-2016-meta-analytics, abstract) may be used for criteria of a good metric: stability, discrimination, independence.',
   },
 ];

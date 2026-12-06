@@ -29,6 +29,8 @@ export const course: Course = {
     'principles-of-play.offside-skates',
     'principles-of-play.rush-figure',
     'principles-of-play.tulsky-table',
+    'principles-of-play.lane-margin',
+    'principles-of-play.one-on-one-class',
     'principles-of-play.explain-tti',
     'principles-of-play.read-2on1',
     'principles-of-play.carry-or-dump',
