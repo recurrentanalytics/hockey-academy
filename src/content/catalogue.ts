@@ -44,17 +44,6 @@ const ENTRIES: Entry[] = [
     prerequisites: ['hockey-knowledge'], subjects: ['Puckhandling', 'Stick mechanics', 'Passing and receiving'],
   },
   {
-    id: 'shooting-mechanics', code: 'SKB 211', title: 'Shooting Mechanics', department: 'skills', phase: 2,
-    description: 'The wrist shot, the snap shot and the slap shot as three solutions to the same problem: transferring energy to the puck quickly and accurately. The course studies the sequence of body, stick and puck in each, and the flight of the puck afterwards.',
-    outcomes: [
-      'Describe the sequence of events in each of the principal shot types.',
-      'Explain the role of stick flex in storing and returning energy.',
-      'Relate release time, puck speed and accuracy as competing demands on a shot.',
-      'Report what a published study of shooting measured without overstating it.',
-    ],
-    prerequisites: ['stick-and-puck'], subjects: ['Shooting mechanics', 'Stick mechanics'],
-  },
-  {
     id: 'equipment-and-materials', code: 'SKB 220', title: 'Equipment and Material Science', department: 'skills', phase: 2,
     description: 'The materials of the game: ice, steel, composite shafts, rubber and protective foams. The course studies how the properties of each material shape what players can do and what the rules permit.',
     outcomes: [
@@ -570,6 +559,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'international-hockey': ['International hockey cultures', 'International competitions', 'Comparative traditions', 'Organizations'],
   'womens-hockey': ['Women’s hockey'],
   'skating-edges': ['Edge control', 'Turning and transitions', 'Balance and body positioning', 'Acceleration and deceleration'],
+  'shooting-mechanics': ['Shooting mechanics', 'Stick mechanics'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
 };
 

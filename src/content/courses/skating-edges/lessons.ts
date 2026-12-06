@@ -62,6 +62,7 @@ export const lessons: Lesson[] = [
     concepts: ['skate-edge', 'skating-stride', 'support-phases'],
     blocks: [
       { type: 'claim', cls: 'C', text: 'Skating backwards, a player pushes with a C-shaped motion of one skate after the other while the body faces the play — the C-cut. Defenders skate backwards much of the time, and the moment of turning from backwards to forwards (or the reverse), the pivot, decides whether they can follow an attacker.' },
+      { type: 'claim', cls: 'E', sources: ['montgomery-2004-task-analysis'], text: 'How much backwards? A task analysis of NHL players in nine games at Montreal found defencemen skating backwards 19.2% of the time, centres 4.8% and wingers 5.7%.' },
       { type: 'claim', cls: 'E', sources: ['wu-2020-forward-backward-skating-kinematics'], text: 'Wu and colleagues filmed seven male collegiate players skating forwards and backwards at full effort. At weight acceptance the joint angles did not differ; at propulsion forward skating had greater hip, knee and ankle extension and more forward lean of the trunk. In the backward C-cut the foot stays on the ice, so the leg is not fully extended at push-off.' },
       { type: 'task', taskId: `${C}.c-cut` },
       { type: 'claim', cls: 'S', sources: ['grabara-2024-balance-mobility-ice-speed-agility'], text: 'Backward sprint times were among the measures that went with better dynamic balance in the Y-Balance study above — an association, in young elite men.' },

@@ -83,4 +83,21 @@ export const concepts: Concept[] = [
     definition: 'Force multiplied by the time for which it acts; it equals the change of momentum of the body acted on (in German, “Impuls” is the momentum itself). In a collision the impulse is fixed by the masses and the closing speed, and the mean force is that impulse divided by the duration of contact — which is why anything that lengthens the contact lowers the force.',
     relations: [{ type: 'related-to', to: 'stick-flex' }],
   },
+  {
+    id: 'shot-types', name: 'Wrist, snap and slap shot', de: 'Handgelenk-, Snap- und Schlagschuss', department: 'skills', cls: 'C',
+    definition: 'The three principal shots as coaching describes them: the wrist shot swept from the blade without backswing, the snap shot with a short backswing that strikes the ice just behind the puck, the slap shot with a full backswing that bends the shaft against the ice before the blade meets the puck. Release time rises and puck speed rises in that order; laboratory studies found slap shots faster than wrist shots.',
+    relations: [
+      { type: 'related-to', to: 'shot-speed' },
+      { type: 'related-to', to: 'stick-flex' },
+    ],
+  },
+  {
+    id: 'blade-contact-time', name: 'Blade–puck contact time', de: 'Kontaktzeit Schaufel–Puck', deCoined: true, department: 'science', cls: 'E',
+    definition: 'How long the blade stays on the puck during a shot. In one study of nine men’s slap shots it was 38 ± 9 ms for four elite players and 27 ± 5 ms for five recreational ones, whose pucks were slower although the puck’s acceleration was about the same.',
+    sources: ['villasenor-2006-recoil-stick-slap-shot'],
+    relations: [
+      { type: 'related-to', to: 'impulse' },
+      { type: 'related-to', to: 'shot-speed' },
+    ],
+  },
 ];
