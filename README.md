@@ -74,8 +74,8 @@ relations.
 - Competency levels 4 and 5 require an Examiner’s grade, so they cannot be reached by self-assessment (by design).
 - Real game data: the Workbench imports CSV shot files, but no data set is bundled; the terms of the candidate sources are
   in `research/founder-decisions-research.md`.
-- Motion between keyframes eases in and out for each step; skaters therefore pause at every keyframe. Continuous paths are a
-  later refinement.
+- Skaters move on smooth curves through the keyframes (stopping only where the drawing makes them stand or turn back).
+  The curves are interpolation, not a model of skating: no acceleration limits, no edges, no crossovers.
 - German glossary equivalents exist only where an established term was verified.
 - Women’s and para ice hockey are in the catalogue but have no open course yet.
 

@@ -63,7 +63,37 @@ export function frameTimes(s: Scenario): number[] {
 }
 export const totalDuration = (s: Scenario) => frameTimes(s).at(-1) ?? 0;
 
-const ease = (u: number) => u * u * (3 - 2 * u); // smoothstep: players start and stop, they do not teleport
+/**
+ * Velocity of an entity as it passes keyframe k (m/s), for continuous motion through the keyframes.
+ * At rest at the first and last keyframe, and wherever it stands still or turns back (it stops to turn).
+ * Otherwise the central difference of the two neighbouring segments, limited so the path cannot overshoot
+ * a keyframe (at most twice the slower neighbour's mean speed, the Fritsch–Carlson bound with margin).
+ */
+export function keyVelocity(s: Scenario, id: string, k: number, times: number[] = frameTimes(s)): Pt {
+  const n = s.frames.length;
+  if (k <= 0 || k >= n - 1) return { x: 0, y: 0 };
+  const at = (i: number) => s.frames[i].pos[id];
+  const p0 = at(k - 1), p1 = at(k), p2 = at(k + 1);
+  if (!p0 || !p1 || !p2) return { x: 0, y: 0 };
+  const d0 = { x: p1.x - p0.x, y: p1.y - p0.y }, d1 = { x: p2.x - p1.x, y: p2.y - p1.y };
+  const l0 = Math.hypot(d0.x, d0.y), l1 = Math.hypot(d1.x, d1.y);
+  if (l0 < 0.05 || l1 < 0.05) return { x: 0, y: 0 };
+  if ((d0.x * d1.x + d0.y * d1.y) / (l0 * l1) < 0.2) return { x: 0, y: 0 }; // sharp turn or reversal: stop and go
+  const dt0 = times[k] - times[k - 1], dt1 = times[k + 1] - times[k];
+  const v = { x: (p2.x - p0.x) / (dt0 + dt1), y: (p2.y - p0.y) / (dt0 + dt1) };
+  const cap = 2 * Math.min(l0 / dt0, l1 / dt1), m = Math.hypot(v.x, v.y);
+  return m > cap ? { x: (v.x * cap) / m, y: (v.y * cap) / m } : v;
+}
+
+/** Cubic Hermite between two keyframes with velocities va, vb over `span` seconds, at progress u. */
+function hermite(pa: Pt, pb: Pt, va: Pt, vb: Pt, span: number, u: number): Pt {
+  const u2 = u * u, u3 = u2 * u;
+  const h00 = 2 * u3 - 3 * u2 + 1, h10 = u3 - 2 * u2 + u, h01 = -2 * u3 + 3 * u2, h11 = u3 - u2;
+  return {
+    x: h00 * pa.x + h10 * span * va.x + h01 * pb.x + h11 * span * vb.x,
+    y: h00 * pa.y + h10 * span * va.y + h01 * pb.y + h11 * span * vb.y,
+  };
+}
 
 export interface Sample {
   t: number;
@@ -83,12 +113,18 @@ export function sample(s: Scenario, t: number): Sample {
   const a = s.frames[i], b = s.frames[Math.min(i + 1, s.frames.length - 1)];
   const span = i < times.length - 1 ? times[i + 1] - times[i] : 1;
   const raw = i < times.length - 1 ? (T - times[i]) / span : 0;
-  const u = ease(raw);
   const pos: Record<string, Pt> = {};
+  const j = Math.min(i + 1, s.frames.length - 1);
   for (const e of s.entities) {
     const pa = a.pos[e.id] ?? b.pos[e.id], pb = b.pos[e.id] ?? pa;
     if (!pa) continue;
-    pos[e.id] = { x: pa.x + (pb.x - pa.x) * u, y: pa.y + (pb.y - pa.y) * u };
+    if (e.kind !== 'player' || !a.pos[e.id] || !b.pos[e.id] || j === i) {
+      // props and pieces that appear or vanish: start and stop within the step
+      const u = raw * raw * (3 - 2 * raw);
+      pos[e.id] = { x: pa.x + (pb.x - pa.x) * u, y: pa.y + (pb.y - pa.y) * u };
+    } else {
+      pos[e.id] = hermite(pa, pb!, keyVelocity(s, e.id, i, times), keyVelocity(s, e.id, j, times), span, raw);
+    }
   }
   // the puck: with its carrier, or in flight between carriers (linear in time: a pass does not ease)
   const puck = s.entities.find((e) => e.kind === 'puck');

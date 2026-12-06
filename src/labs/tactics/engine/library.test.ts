@@ -48,11 +48,15 @@ describe('scenario library', () => {
 
 describe('the model reads the library the way the texts say', () => {
   const at = (id: string, frame: number) => analyse(LIBRARY.find((s) => s.id === id)!, frame);
-  it('1-2-2: F1 closes the pass behind the net; the wall stays the open outlet', () => {
+  it('1-2-2: F1 closes the pass behind the net, F2 contests the wall, the centre is the outlet conceded', () => {
     const a = at('forecheck-1-2-2', 1);
     const lane = (to: string) => a.outlets.find((o) => o.to === to)!;
-    expect(lane('B.LW').verdict).not.toBe('closed');
-    expect(lane('B.RD').margin).toBeLessThan(lane('B.LW').margin);
+    expect(lane('B.RD').verdict).toBe('closed');
+    expect(lane('B.RD').interceptor).toBe('A.F1');
+    expect(lane('B.LW').interceptor).toBe('A.F2');
+    expect(Math.abs(lane('B.LW').margin)).toBeLessThan(0.3); // contested: within a fraction of a second either way
+    expect(lane('B.C').verdict).toBe('open');
+    expect(Math.max(...a.outlets.map((o) => o.margin))).toBe(lane('B.C').margin);
   });
   it('2-1-2: more pressure on the carrier than the 1-2-2, and the middle is the outlet it concedes', () => {
     const tight = at('forecheck-2-1-2', 1), loose = at('forecheck-1-2-2', 1);

@@ -137,8 +137,9 @@ export default function ThreeLab() {
           </Panel>
           <ModelNote>
             Distance between two keyframes divided by the time between them: what the drawing <i>demands</i> of each skater. It is a check on
-            whether a diagram is physically plausible, not a measurement of play. Between keyframes the motion eases in and out, so the vectors on the ice show
-            the interpolation, not a skater’s real stride.
+            whether a diagram is physically plausible, not a measurement of play. Between keyframes each skater follows a smooth
+            curve through the keyframes, at rest only at the start, at the end, and where the drawing has a skater stand or turn back; the vectors on
+            the ice show that curve, not a skater’s real stride.
           </ModelNote>
           <Panel title="Compare">
             <div className="stack" style={{ gap: 'var(--s-2)' }}>
