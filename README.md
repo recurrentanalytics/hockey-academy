@@ -46,16 +46,17 @@ Open means usable end to end. In preparation means announced with a description 
 | **GIA 101** Positions and Game Structure | open — 3 lessons, examination, research brief |
 | **HAD 101** First Statistics | open — 4 lessons, examination, research brief |
 | **HAD 201** Chance, Sample Size and Expected Goals | open — 5 lessons, examination, research brief |
+| **SKB 201** Skating Mechanics I: Stride, Glide and Acceleration | open — 4 lectures, seminar, a sprint fitted in the Biomechanics Lab, examination |
 | **SSP 201** Biomechanics I: Ice, Puck and Blade | open — 5 lessons, examination, research brief |
 | **SKB 230** Goaltending I: The Geometry of the Save | open — 5 lessons, examination, research brief |
 | **TAC 301** Principles of Play: Space, Time, Support, Numbers | open — 3 lessons, examination, research brief |
 | **TAC 302** Forechecking | open — 3 lessons, examination, research brief |
-| 50 further courses across eight phases, placed on a learning path of four levels (Spectator, Connoisseur, Analyst, Researcher) | in preparation (catalogue entries only) |
+| 49 further courses across eight phases, placed on a learning path of four levels (Spectator, Connoisseur, Analyst, Researcher) | in preparation (catalogue entries only) |
 
 Each open course is taught in five modes: lecture (with recall questions inside the text), seminar (competing positions,
 then written argument), laboratory (an investigation in one of the rooms below), examination (cumulative, mixed formats,
-published rubrics) and research (an independent question). 271 tasks in eleven formats (including classification by evidence class); 160 Atlas concepts with typed relations,
-each with a German equivalent — 108 established terms and 52 renderings of the Academy’s own, marked as such.
+published rubrics) and research (an independent question). 282 tasks in eleven formats (including classification by evidence class); 165 Atlas concepts with typed relations,
+each with a German equivalent — 111 established terms and 54 renderings of the Academy’s own, marked as such.
 
 ### Rooms
 

@@ -34,19 +34,6 @@ const ENTRIES: Entry[] = [
     prerequisites: ['hockey-knowledge'], subjects: ['Biomechanics'],
   },
   {
-    id: 'skating-stride', code: 'SKB 201', title: 'Skating Mechanics I: Stride, Glide and Acceleration', department: 'skills', phase: 2,
-    description: 'How a skater generates speed: the push-off, the glide, the recovery, and the particular mechanics of the start. The course treats the stride as a physical problem of producing force against a surface chosen for its low friction.',
-    outcomes: [
-      'Explain why a skater must push to the side to travel forwards.',
-      'Describe the phases of the forward stride and what each contributes.',
-      'Compare the mechanics of the first strides of a start with those of skating at speed.',
-      'Name the principal joint actions and muscle groups of the stride, and say what a kinematic or kinetic study of skating measured, on whom, and what it can show.',
-    ],
-    prerequisites: ['rules-and-rink', 'biomechanics-of-movement'],
-    subjects: ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
-    crossLinks: ['biomechanics-of-movement'],
-  },
-  {
     id: 'skating-edges', code: 'SKB 202', title: 'Skating Mechanics II: Edges, Turns, Transitions and Stops', department: 'skills', phase: 2,
     description: 'The blade as a tool with two edges: how a skater leans, turns, pivots between forwards and backwards skating, and stops. The course relates balance and body position to the forces a turn requires.',
     outcomes: [
@@ -612,6 +599,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'watching-the-game': ['Game reading'],
   'history-of-the-game': ['History and evolution'],
   'hockey-world-today': ['NHL and European league structures', 'Organizations'],
+  'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
 };
 
 /**

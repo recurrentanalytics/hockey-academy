@@ -10,7 +10,7 @@ import { layout, neighbourhood, overview, sideOf } from './graph.ts';
 import { emptyPlan, reviewPlan, supervisorPrompt } from './research.ts';
 import { inlineTokens, plainText } from './inlineTokens.ts';
 
-const FOUNDATION_PHASE: Record<string, number> = { 'rules-and-rink': 1, 'hockey-knowledge': 1, 'positions-and-structure': 1, 'first-statistics': 1, 'principles-of-play': 3, forechecking: 3, 'watching-the-game': 1, 'history-of-the-game': 1, 'hockey-world-today': 1 };
+const FOUNDATION_PHASE: Record<string, number> = { 'rules-and-rink': 1, 'hockey-knowledge': 1, 'positions-and-structure': 1, 'first-statistics': 1, 'principles-of-play': 3, forechecking: 3, 'watching-the-game': 1, 'history-of-the-game': 1, 'hockey-world-today': 1, 'skating-stride': 2 };
 const stub = (id: string): Course => ({ id, code: id, title: id, department: 'studies', phase: FOUNDATION_PHASE[id], status: 'in-preparation', description: '', outcomes: [], prerequisites: [], lessons: [], examTaskIds: [] });
 
 describe('catalogue', () => {
