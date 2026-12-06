@@ -34,8 +34,8 @@ describe('scenario library', () => {
       }
     }
   });
-  it('the carried entry is onside: the puck crosses the blue line before any attacker', () => {
-    const s = LIBRARY.find((x) => x.id === 'entry-carry')!;
+  it.each(['entry-carry', 'rule-offside'])('%s is onside: the puck crosses the blue line before any attacker', (id) => {
+    const s = LIBRARY.find((x) => x.id === id)!;
     const g = getRink('NHL');
     const line = g.blueLineX + g.blueLineWidth / 2; // attacking-zone edge of the line
     for (const f of s.frames) {
@@ -43,6 +43,27 @@ describe('scenario library', () => {
       const attackersIn = s.entities.filter((e) => e.team === 'A' && f.pos[e.id].x > line && e.id !== f.carrier);
       if (!puckIn) expect(attackersIn.map((e) => e.id), `${f.id}`).toEqual([]);
     }
+  });
+});
+
+describe('the rule scenarios show what the rule text decides', () => {
+  const g = getRink('NHL');
+  const edge = g.blueLineX + g.blueLineWidth / 2;
+  it('delayed offside: a wing precedes the puck, then all attackers are out of the zone together', () => {
+    const s = LIBRARY.find((x) => x.id === 'rule-offside-delayed')!;
+    const A = s.entities.filter((e) => e.team === 'A');
+    expect(s.frames[0].pos.puck.x).toBeLessThan(edge);
+    expect(A.some((e) => s.frames[0].pos[e.id].x > edge)).toBe(true);
+    expect(s.frames[1].pos.puck.x).toBeGreaterThan(g.goalLineX - 2);
+    expect(A.every((e) => s.frames[2].pos[e.id].x < edge)).toBe(true);
+  });
+  it('icing: shot from the own half beyond the goal line; the defender reaches the dots first', () => {
+    const s = LIBRARY.find((x) => x.id === 'rule-icing')!;
+    const [f1, , f3] = s.frames;
+    expect(f1.pos[f1.carrier!].x).toBeLessThan(0);
+    expect(f3.pos.puck.x).toBeGreaterThan(g.goalLineX);
+    expect(f3.pos['B.D1'].x).toBeGreaterThanOrEqual(g.endSpot.x);
+    expect(f3.pos['A.F1'].x).toBeLessThan(g.endSpot.x);
   });
 });
 

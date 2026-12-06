@@ -541,6 +541,90 @@ const SPECS: Spec[] = [
         at: { 'B.LW': [-3, 10], 'B.C': [-5, 1], 'B.RW': [-4, -8], 'A.D2': [-9, 7.4], 'A.D1': [-10, -2.4], 'A.F3': [-4, 2.2], 'A.F2': [2, -5], 'A.F1': [9, 5] } },
     ],
   },
+  // Rules in motion: the law of Rule 83 (offside) and Rule 81 (icing) acted out. The positions are an illustration;
+  // what the officials decide is the rule text as the Rules & the Rink course cites it.
+  {
+    id: 'rule-offside', title: 'Offside: waiting at the line', family: 'Rules', attackA: 1, view: 'right',
+    summary: 'An on-side entry acted out: the wing reaches the blue line before the puck and holds it, the puck crosses on the centre’s stick, and only then does the wing step in (Rule 83.1).',
+    principles: [
+      'The skates decide: a player is off-side when both skates are completely over the leading edge before the puck has completely crossed it.',
+      'A skate touching the line, or not yet through the plane of its leading edge, keeps a player on-side.',
+      'The puck goes in first; the attackers follow.',
+    ],
+    vulnerabilities: [
+      'A wing who arrives with speed and cannot stop at the line.',
+      'Waiting at the line gives the defence time to set up.',
+    ],
+    questions: [
+      'In frame 2, move the wing one metre further in and replay: what does the linesperson decide when the puck crosses?',
+      'Why does the whole width of the paint work for the attack here?',
+    ],
+    A: ['C', 'LW', 'RW'], B: ['LD', 'RD', 'G'],
+    frames: [
+      { title: 'Approach', note: 'The centre carries the puck through the neutral zone; both wings are ahead of him.', puck: 'A.C',
+        at: { 'A.C': [-1, -1], 'A.LW': [2, -10], 'A.RW': [1, 9], 'B.LD': [11, 5], 'B.RD': [11, -5], 'B.G': [26.2, 0] } },
+      { title: 'Wait at the line', note: 'The wing reaches the blue line before the puck and stops on it. While a skate touches the line, or has not broken the plane of its leading edge, he is on-side (Rule 83.1).', puck: 'A.C', dur: 1.6,
+        at: { 'A.C': [5.2, -1.6], 'A.LW': [7.75, -10.4], 'A.RW': [4.6, 8.4], 'B.LD': [12.4, 4.2], 'B.RD': [12.2, -6] } },
+      { title: 'The puck crosses', note: 'The puck completely crosses the leading edge on the centre’s stick. The carrier may be first over the line; the wing is still on it. Everyone is on-side.', puck: 'A.C', dur: 1,
+        at: { 'A.C': [8.8, -1.4], 'A.RW': [6.6, 8], 'B.LD': [13.6, 3.6], 'B.RD': [13.4, -6.4] } },
+      { title: 'Now follow', note: 'With the puck in the zone the attackers may follow it: a pass to the wing, who steps in on-side.', puck: 'A.LW', dur: 1.4,
+        at: { 'A.LW': [12.6, -9.6], 'A.C': [12, -1], 'A.RW': [12, 7.4], 'B.LD': [16.4, 2.6], 'B.RD': [16, -6.2] } },
+    ],
+  },
+  {
+    id: 'rule-offside-delayed', title: 'Offside: delayed, then tag up', family: 'Rules', attackA: 1, view: 'right',
+    summary: 'A delayed off-side acted out: the puck is shot in while a wing is already in the zone, the defending team can play it, the linesperson’s arm goes up, and the attackers clear the zone together to wipe the call out (Rule 83.3).',
+    principles: [
+      'An attacker ahead of the puck does not stop play at once if the defending team can bring the puck out.',
+      'The call is waved off when all attackers clear the zone at the same instant; touching the line with a skate counts.',
+      'Entering is judged by the plane of the line, clearing by skate contact.',
+    ],
+    vulnerabilities: [
+      'While the arm is up, the attackers lose time getting back to the line.',
+      'One attacker who stays in the zone keeps the off-side alive for everyone.',
+    ],
+    questions: [
+      'In frame 3, leave the wing one metre inside the zone and replay: is the off-side waved off?',
+      'What ends a delayed off-side apart from the attackers clearing the zone?',
+    ],
+    A: ['C', 'LW', 'RW'], B: ['LD', 'RD', 'G'],
+    frames: [
+      { title: 'Too early', note: 'The wing is already over the line, both skates past its leading edge, when the centre shoots the puck in.', puck: 'A.C',
+        at: { 'A.C': [4, -1.5], 'A.LW': [10, -9.6], 'A.RW': [3, 8.6], 'B.LD': [13, 4.5], 'B.RD': [14, -5.2], 'B.G': [26.2, 0] } },
+      { title: 'Arm up', note: 'The puck is in and the wing preceded it, but the defending team can play the puck: the linesperson raises an arm and play goes on — a delayed off-side (Rule 83.3).', puck: [26, -9], dur: 1.4,
+        at: { 'A.C': [6.4, -1.6], 'A.LW': [11, -9.2], 'A.RW': [5.4, 8], 'B.RD': [21, -7.4], 'B.LD': [19, 2.5] } },
+      { title: 'Tag up', note: 'All three attackers are out of the zone at the same instant, the wing with a skate on the line. The linesperson waves the off-side off; they may come back in.', puck: [26, -9], dur: 1.4,
+        at: { 'A.LW': [7.8, -9.8], 'A.C': [6.2, -2.2], 'A.RW': [5.6, 7.4], 'B.RD': [24.8, -7.8], 'B.LD': [21.6, 1] } },
+      { title: 'Re-enter', note: 'Now the chase is legal: the attackers go in after the puck the defending team has picked up.', puck: 'B.RD', dur: 1.6,
+        at: { 'A.LW': [16, -9.2], 'A.C': [13, -2], 'A.RW': [14, 6.4], 'B.RD': [25.6, -7.4], 'B.LD': [23.4, 3] } },
+    ],
+  },
+  {
+    id: 'rule-icing', title: 'Icing: the race to the dots', family: 'Rules', attackA: 1, view: 'full',
+    summary: 'An icing acted out at even strength (only the players in the race are drawn): the puck is shot from behind the centre red line beyond the opposing goal line, and the race is judged when the first skate reaches the end-zone face-off dots (Rule 81).',
+    principles: [
+      'Icing needs a shot from the team’s own half, beyond the opposing goal line, at equal or superior strength.',
+      'The race is judged no later than when the first player reaches the end-zone face-off dots: who would touch the puck first decides.',
+      'A race too close to call is icing.',
+    ],
+    vulnerabilities: [
+      'A team that ices the puck may not change its players before the face-off (Rule 81).',
+      'The other team chooses the end-zone dot for that face-off.',
+    ],
+    questions: [
+      'Move the dark forward ahead of the white defenceman in frame 3: what happens now?',
+      'Move the shooter in frame 1 across the centre red line and replay: is it still icing?',
+    ],
+    A: ['D1', 'F1'], B: ['F1', 'D1', 'G'],
+    frames: [
+      { title: 'From his own half', note: 'Under pressure, the dark defenceman shoots the puck down the ice from his own half, behind the centre red line.', puck: 'A.D1',
+        at: { 'A.D1': [-12, 3], 'A.F1': [-2, -7], 'B.F1': [-9.6, 1.4], 'B.D1': [2.5, -3.5], 'B.G': [26.2, 0] } },
+      { title: 'The race', note: 'The puck will cross the goal line. A dark forward and a white defenceman race for it.', puck: [15, -4], dur: 1.3,
+        at: { 'A.D1': [-10.6, 3], 'A.F1': [8, -7.4], 'B.F1': [-8, 1.2], 'B.D1': [12, -5.2], 'B.G': [26, 0.2] } },
+      { title: 'Judged at the dots', note: 'The puck is beyond the goal line. The white defenceman’s skate reaches the end-zone face-off dots first and he would touch the puck first: icing, play stops (Rule 81). Had the dark forward been ahead, play would go on.', puck: [28.6, -5], dur: 1.2,
+        at: { 'A.D1': [-7, 2.6], 'A.F1': [18.4, -7.6], 'B.F1': [-4.6, 0.6], 'B.D1': [21.1, -5.4], 'B.G': [26, -0.6] } },
+    ],
+  },
 ];
 
 export const LIBRARY: Scenario[] = SPECS.map(build);

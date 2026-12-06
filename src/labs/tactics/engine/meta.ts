@@ -19,9 +19,11 @@ const BY_FAMILY: Record<string, string[]> = {
   Rush: ['odd-man-rush', 'gap-control', 'numerical-advantage'],
   'Zone entry': ['controlled-entry', 'dump-and-chase', 'offside'],
   Transition: ['transition', 'backcheck', 'gap-control'],
+  Rules: ['blue-line', 'centre-line'],
 };
 const BY_ID: Record<string, string[]> = {
   'forecheck-1-2-2': ['forecheck-1-2-2'], 'forecheck-2-1-2': ['forecheck-2-1-2'],
+  'rule-offside': ['offside', 'leading-edge'], 'rule-offside-delayed': ['offside', 'delayed-offside'], 'rule-icing': ['icing', 'hybrid-icing'],
   'breakout-up': ['breakout-up'], 'breakout-wheel': ['breakout-wheel'], 'breakout-reverse': ['breakout-reverse'],
 };
 /** every concept id this module can file evidence under (checked against the Atlas by a test) */
