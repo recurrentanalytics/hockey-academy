@@ -10,9 +10,10 @@ import { SPECS, type Sourced, type Standard } from '../../../rink/rulebook.ts';
 import { ruleCite, ruleFact } from '../../library.ts';
 import { useSettings } from '../../../app/settings.ts';
 import { href } from '../../../app/router.ts';
-import { frameTimes, velocities, type Scenario } from '../../../labs/tactics/engine/model.ts';
-import { controlField, DEFAULT_SKATER } from '../../../labs/tactics/engine/control.ts';
-import { assessOutlets, DEFAULT_PASS } from '../../../labs/tactics/engine/lanes.ts';
+import type { Scenario } from '../../../labs/tactics/engine/model.ts';
+import { analyse } from '../../../labs/tactics/engine/analyse.ts';
+import { Board } from '../../../labs/tactics/ui/Board.tsx';
+import '../../../labs/tactics/ui/board.css';
 
 interface Box { x0: number; x1: number; y0: number; y1: number }
 interface Kit { fs: number; v: boolean; S: (p: Pt, dx: number, dy: number) => Pt }
@@ -313,32 +314,19 @@ function ScenarioFigure({ spec, avail }: { spec: Extract<FigureSpec, { kind: 'sc
   const s = lib?.find((x) => x.id === spec.scenarioId);
   const fi = s ? Math.max(0, Math.min(s.frames.length - 1, spec.frame ?? 0)) : 0;
   const overlay = spec.overlay ?? 'none';
-  const model = useMemo(() => {
-    if (!s || overlay === 'none') return null;
-    const f = s.frames[fi], vel = velocities(s, frameTimes(s)[fi] ?? 0);
-    const movers = s.entities.filter((e) => e.kind === 'player' && e.team && f.pos[e.id]).map((e) => ({ id: e.id, team: e.team!, p: f.pos[e.id], v: vel[e.id] ?? { x: 0, y: 0 } }));
-    if (overlay === 'control') { const b = viewBounds(getRink(s.standard), s.view, 0); return { field: controlField(getRink(s.standard), movers, DEFAULT_SKATER, { xMin: b.x0, xMax: b.x1 }) }; }
-    const carrier = movers.find((m) => m.id === f.carrier);
-    const goalies = s.entities.filter((e) => e.goalie && e.team === carrier?.team).map((e) => e.id);
-    return { lanes: carrier ? assessOutlets(carrier, movers, DEFAULT_SKATER, DEFAULT_PASS, goalies) : [] };
-  }, [s, fi, overlay]);
+  // the same board and the same model reading as the Tactical Rink Laboratory, so a figure and the lab never disagree
+  const model = useMemo(() => (s && overlay !== 'none' ? analyse(s, fi) : null), [s, fi, overlay]);
   if (lib === undefined) return <div className="cr-pending">Loading the figure…</div>;
   if (!s) return <div className="cr-pending">Figure in preparation.</div>;
-  const f = s.frames[fi], v = s.view === 'full' && avail < 560, r = 0.95;
-  const puck = f.carrier && f.pos[f.carrier] ? { x: f.pos[f.carrier].x + 0.75, y: f.pos[f.carrier].y + 0.75 } : f.pos[s.entities.find((e) => e.kind === 'puck')?.id ?? 'puck'];
-  const half = (model?.field?.cell ?? 0) / 2;
+  const f = s.frames[fi], v = s.view !== 'full' && avail < 560;
   return (<>
-    <div className="cr-sheet" style={{ maxWidth: v ? 330 : s.view === 'full' ? 900 : 640 }}>
-      <Rink standard={s.standard} view={s.view} vertical={v} ariaLabel={`${s.title}: ${f.title}`}
-        underlay={model?.field ? model.field.cells.map((c, i) => <rect key={i} className={c.a >= 0.5 ? 'cr-ctl-a' : 'cr-ctl-b'} x={c.x - half} y={c.y - half} width={half * 2} height={half * 2} opacity={Math.abs(c.a - 0.5) * 1.1} />) : undefined}>
-        {model?.lanes?.map((l) => <path key={l.to} className={`cr-lane ${l.verdict}`} d={`M${l.from.x},${l.from.y} L${l.target.x},${l.target.y}`} strokeWidth={3} vectorEffect="non-scaling-stroke" />)}
-        {f.marks.filter((m) => m.kind !== 'zone').map((m) => <Arrow key={m.id} a={m.from} b={m.to} via={m.via} cls={m.kind === 'pass' ? 'pass' : m.kind === 'shot' ? 'shot' : 'skate'} />)}
-        {s.entities.filter((e) => e.kind === 'player' && f.pos[e.id]).map((e) => <Tok key={e.id} p={f.pos[e.id]} team={e.team ?? 'A'} label={e.role} r={r} />)}
-        {puck ? <Puck p={puck} /> : null}
-      </Rink>
+    <div className="cr-sheet" style={{ maxWidth: v ? 360 : s.view === 'full' ? 900 : 640 }}>
+      <Board scenario={s} frame={fi} vertical={v} analysis={model} show={{ control: overlay === 'control', lanes: overlay === 'lanes', marks: true, labels: true }} />
     </div>
-    <p className="cr-legend">{s.title} — {f.title || `frame ${fi + 1}`} ({fi + 1} of {s.frames.length}). Dashed: skating; blue: pass; red: shot.{' '}
-      {model?.lanes ? 'Lanes: solid open, dashed tight, dotted closed. ' : ''}<a href={href('lab-tactics', { scenario: s.id, overlay: overlay === 'none' ? undefined : overlay })}>Open in the Tactical Lab</a></p>
+    <p className="cr-legend">{s.title} — {f.title || `frame ${fi + 1}`} ({fi + 1} of {s.frames.length}). Solid line: skating; wavy: with the puck; dashed: pass; double red: shot.{' '}
+      {overlay === 'lanes' ? 'Lanes from the puck carrier: green open, amber tight, red dotted closed, with the margin in seconds. ' : ''}
+      {overlay === 'control' ? 'Shading: the team that could get a skater to that ice first (dark team in its own colour, white team in red). ' : ''}
+      <a href={href('lab-tactics', { scenario: s.id, overlay: overlay === 'none' ? undefined : overlay })}>Open in the Tactical Lab</a></p>
     {overlay !== 'none' ? <p className="cr-legend faint"><span className="mono">M · Model</span> The {overlay === 'control' ? 'space-control shading' : 'passing-lane verdicts'} come from the Academy’s geometric time-to-intercept model with its default skater and pass assumptions; they are not measurements.</p> : null}
   </>);
 }

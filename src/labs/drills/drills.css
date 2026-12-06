@@ -1,0 +1,8 @@
+/* Drill Designer (prefix dr-) */
+.dr-bar { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-4); align-items: flex-end; margin-bottom: var(--s-3); }
+.dr-select { min-width: min(100%, 17rem); }
+.dr-select select { width: 100%; }
+.dr-lab { grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); }
+@media (max-width: 1100px) { .dr-lab { grid-template-columns: minmax(0, 1fr); } }
+.dr-side input[type='text'], .dr-side textarea, .dr-side select { width: 100%; }
+.dr-two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-2) var(--s-3); }

@@ -82,7 +82,7 @@ export function useEditor(initial: Scenario): Editor {
 
   const setFrame = useCallback((i: number) => {
     setPlaying(false); setT(null);
-    setFrameRaw(Math.max(0, Math.min(i, cur.current.frames.length - 1)));
+    setFrameRaw(Math.max(0, i)); // clamped to the scenario at render: the scenario may have just grown
   }, []);
   const stepFrame = useCallback((d: number) => {
     setPlaying(false);

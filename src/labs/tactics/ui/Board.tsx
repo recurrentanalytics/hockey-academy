@@ -244,11 +244,27 @@ export function Board({
       {pucks.map((e) => (pos[e.id] ? <Piece key={e.id} e={e} p={pos[e.id]} selected={selected === e.id} carrier={false} label={false} /> : null))}
       {show.lanes && analysis?.carrier ? (
         <g className="tb-lanes tb-lane-labels">
-          {analysis.outlets.map((o) => {
-            // the label sits on the lane, clear of the receiver and of the carrier
-            const u = Math.max(0.3, Math.min(0.7, 1 - 2.6 / Math.max(o.length, 0.1)));
-            return <RinkLabel key={o.to} x={o.from.x + (o.target.x - o.from.x) * u} y={o.from.y + (o.target.y - o.from.y) * u} size={0.9}>{`${o.margin >= 0 ? '+' : '−'}${Math.abs(o.margin).toFixed(1)} s`}</RinkLabel>;
-          })}
+          {(() => {
+            // each label sits on its lane where it is clearest of the pieces and of the labels already placed
+            // a label is about 3.6 m wide and 1.1 m high on the ice; 1 or more means clear
+            const pieces = players.filter((e) => pos[e.id]).map((e) => pos[e.id]);
+            const labels: { x: number; y: number }[] = [];
+            return analysis.outlets.map((o) => {
+              let best = { x: o.from.x, y: o.from.y }, clear = -1;
+              for (const u of [0.5, 0.4, 0.6, 0.3, 0.7, 0.22, 0.78, 0.15, 0.85]) {
+                const x = o.from.x + (o.target.x - o.from.x) * u, y = o.from.y + (o.target.y - o.from.y) * u;
+                const d = Math.min(
+                  ...pieces.map((p) => Math.hypot((p.x - x) / 2.6, (p.y - y) / 1.4)),
+                  ...labels.map((p) => Math.hypot((p.x - x) / 3.8, (p.y - y) / 1.2)),
+                );
+                if (d > clear + 0.02) { clear = d; best = { x, y }; }
+                if (d > 1.15) break;
+              }
+              labels.push(best);
+              const shown = Math.abs(o.margin) < 0.05 ? '±0.0' : `${o.margin > 0 ? '+' : '−'}${Math.abs(o.margin).toFixed(1)}`;
+              return <RinkLabel key={o.to} x={best.x} y={best.y} size={0.9}>{`${shown} s`}</RinkLabel>;
+            });
+          })()}
         </g>
       ) : null}
       {preview ? <MarkShape m={preview} preview /> : null}

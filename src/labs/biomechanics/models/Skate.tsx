@@ -92,10 +92,10 @@ function View({ p, set, ctx }: ModelProps) {
         <Chart title="Usable blade angle against glide speed" x={[0, 12]} y={[0, 90]} xLabel="glide speed, m/s" yLabel="blade angle α, °" ariaLabel="Blade angle against glide speed" caption="At a standstill the blade can be square to the direction of travel; the faster the glide, the more nearly it must point along it.">
           {({ x, y }) => (<><path className="series" d={linePath(sample((v) => pushOff(v, vp).alphaDeg, 0, 12).map((q) => ({ x: x(q.x), y: y(q.y) })))} /><circle className="dot" cx={x(vg)} cy={y(po.alphaDeg)} r={4} /></>)}
         </Chart>
-        <Chart title="Forward force and power against glide speed" x={[0, 12]} y={[0, niceMax(F)]} xLabel="glide speed, m/s" yLabel="N · W" ariaLabel="Forward force falling and forward power saturating as glide speed rises"
+        <Chart title="Forward force and power against glide speed" x={[0, 12]} y={[0, niceMax(Math.max(F, F * vp))]} xLabel="glide speed, m/s" yLabel="N · W" ariaLabel="Forward force falling and forward power saturating as glide speed rises"
           caption={<><Legend items={[{ kind: 'line', label: 'forward force F·sin α, N' }, { kind: 'inkdash', label: 'forward power, W' }]} /> Power tends to F·v_push = {nf(F * vp, 0)} W: the leg, not the glide, sets the ceiling.</>}>
           {({ x, y }) => (<>
-            <path className="series ink dash thin" d={linePath(sample((v) => Math.min(pushPower(F, v, vp), niceMax(F)), 0, 12).map((q) => ({ x: x(q.x), y: y(q.y) })))} />
+            <path className="series ink dash thin" d={linePath(sample((v) => pushPower(F, v, vp), 0, 12).map((q) => ({ x: x(q.x), y: y(q.y) })))} />
             <path className="series" d={linePath(sample((v) => forwardForce(F, pushOff(v, vp).alphaDeg), 0, 12).map((q) => ({ x: x(q.x), y: y(q.y) })))} />
             <circle className="dot" cx={x(vg)} cy={y(F * po.forwardFraction)} r={4} />
           </>)}
@@ -119,7 +119,7 @@ function View({ p, set, ctx }: ModelProps) {
     figure = <div className="bm-two">
       <LeanFigure title="Lean against the braking force" leanDeg={b.leanDeg} weightN={m * G} horizLabel="braking force from the ice" />
       <Chart title="Stopping distance against speed" x={[0, 12]} y={[0, niceMax(braking(12, a).distance)]} xLabel="speed before braking, m/s" yLabel="stopping distance, m" aspect={0.8} ariaLabel="Stopping distance against speed at the chosen deceleration"
-        caption={`Distance grows with the square of speed. Horizontal rule: goal line to blue line, ${nf(g.goalLineX - g.blueLineX, 1)} m.`}>
+        caption={`Distance grows with the square of speed.${g.goalLineX - g.blueLineX < niceMax(braking(12, a).distance) ? ` Horizontal rule: goal line to blue line, ${nf(g.goalLineX - g.blueLineX, 1)} m.` : ''}`}>
         {({ x, y }) => (<>
           {g.goalLineX - g.blueLineX < niceMax(braking(12, a).distance) ? <line className="ref" x1={x(0)} x2={x(12)} y1={y(g.goalLineX - g.blueLineX)} y2={y(g.goalLineX - g.blueLineX)} /> : null}
           <path className="series" d={linePath(sample((q) => braking(q, a).distance, 0, 12).map((q) => ({ x: x(q.x), y: y(q.y) })))} />

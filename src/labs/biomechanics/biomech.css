@@ -65,11 +65,12 @@
 .bm-fig { margin: 0; display: grid; gap: 6px; min-width: 0; }
 .bm-fig-title { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); flex-wrap: wrap; }
 .bm-fig figcaption { font-family: var(--font-display); font-stretch: 94%; font-size: .8rem; color: var(--ink-2); line-height: 1.45; }
-.bm-fig svg text { font-family: var(--font-mono); font-size: 11px; fill: var(--ink-2); }
-.bm-fig svg text.strong { fill: var(--ink); font-weight: 500; }
-.bm-fig svg text.acc { fill: var(--blue); font-weight: 500; }
-.bm-fig svg text.faint { fill: var(--ink-3); }
-.bm-fig svg text.big { font-family: var(--font-display); font-size: 13px; font-weight: 700; fill: var(--ink); }
+/* not inside the rink drawing, whose text is sized in metres */
+.bm-fig svg:not(.rink) text { font-family: var(--font-mono); font-size: 11px; fill: var(--ink-2); }
+.bm-fig svg:not(.rink) text.strong { fill: var(--ink); font-weight: 500; }
+.bm-fig svg:not(.rink) text.acc { fill: var(--blue); font-weight: 500; }
+.bm-fig svg:not(.rink) text.faint { fill: var(--ink-3); }
+.bm-fig svg:not(.rink) text.big { font-family: var(--font-display); font-size: 13px; font-weight: 700; fill: var(--ink); }
 .bm-fig .chart text { font-size: 11px; }
 .bm-fig .chart .title { font-size: 11px; }
 .bm-fig .ink { stroke: var(--ink); fill: none; }
@@ -97,7 +98,6 @@
 .bm-fig .chart .area.strong { fill: var(--blue); opacity: .55; }
 .bm-fig .chart text.strong { fill: var(--ink); }
 .bm-fig .chart text.acc { fill: var(--blue); }
-.bm-fig .rink text { font-size: inherit; }
 .bm-fig .rink .o-acc { stroke: var(--blue); fill: none; }
 .bm-fig .rink .o-ink { stroke: var(--ink); fill: none; }
 .bm-fig .rink .o-fill { fill: var(--blue); opacity: .13; stroke: none; }
@@ -107,7 +107,7 @@
 .bm-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: var(--s-5); align-items: start; }
 .bm-drag { cursor: grab; touch-action: none; }
 
-.bm-legend { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
+.bm-legend { margin-right: 10px; display: inline-flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
 .bm-legend > span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .bm-legend i { display: inline-block; width: 18px; height: 0; border-top: 2px solid var(--blue); }
 .bm-legend i[data-kind='dash'] { border-top-style: dashed; }

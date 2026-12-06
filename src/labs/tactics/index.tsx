@@ -11,10 +11,11 @@ import { submitArtefact } from '../../learning/ledger.ts';
 import type { Standard } from '../../rink/rulebook.ts';
 import type { ViewPreset } from '../../three/stage.ts';
 import { analyse, DEFAULT_SETTINGS, type Analysis, type ModelSettings } from './engine/analyse.ts';
-import { FAMILIES, LIBRARY, libraryScenario } from './engine/library.ts';
+import { LIBRARY, libraryScenario } from './engine/library.ts';
 import { adaptScenario, blankScenario, sample, totalDuration, uid, type Scenario } from './engine/model.ts';
 import { conceptsFor, parseScenario, roleOf } from './engine/meta.ts';
 import { Board, type BoardShow } from './ui/Board.tsx';
+import { CAMERAS, ScenarioSelect } from './ui/ScenarioSelect.tsx';
 import { Stage3D } from './ui/Stage3D.tsx';
 import { Timeline } from './ui/Timeline.tsx';
 import { PieceInspector, Toolbar } from './ui/Tools.tsx';
@@ -24,28 +25,6 @@ import './ui/board.css';
 import './tactics.css';
 
 type Tab = 'brief' | 'model' | 'notes';
-export const CAMERAS: { value: ViewPreset; label: string }[] = [
-  { value: 'broadcast', label: 'Broadcast' }, { value: 'perspective', label: 'Corner' }, { value: 'top', label: 'Overhead' },
-  { value: 'end-right', label: 'Behind the net' }, { value: 'side', label: 'Bench' },
-];
-
-export function ScenarioSelect({ value, mine, onChange, label = 'Scenario' }: { value: string; mine: Scenario[]; onChange: (id: string) => void; label?: string }) {
-  return (
-    <label className="field tl-select">
-      <span className="label">{label}</span>
-      <select value={value} onChange={(e) => onChange(e.target.value)}>
-        {!libraryScenario(value) && !mine.some((m) => m.id === value) ? <option value={value}>Unsaved scenario</option> : null}
-        {FAMILIES.map((fam) => (
-          <optgroup key={fam} label={fam}>
-            {LIBRARY.filter((s) => s.family === fam).map((s) => <option key={s.id} value={s.id}>{s.title}</option>)}
-          </optgroup>
-        ))}
-        {mine.length ? <optgroup label="My scenarios">{mine.map((s) => <option key={s.id} value={s.id}>{s.title}</option>)}</optgroup> : null}
-      </select>
-    </label>
-  );
-}
-
 function Reading({ s, a }: { s: Scenario; a: Analysis }) {
   const sh = a.control.shareA;
   const pct = (v: number) => `${Math.round(v * 100)}%`;

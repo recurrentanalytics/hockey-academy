@@ -1,0 +1,14 @@
+/* Exhibition (prefix ex-): a wall, a plate, a museum label */
+.ex { position: fixed; inset: 0; background: var(--ice); color: var(--ink); display: grid; grid-template-rows: minmax(0, 1fr) auto; padding: clamp(14px, 3.2vw, 64px); gap: clamp(10px, 2vw, 36px); }
+.ex-frame { min-height: 0; display: flex; align-items: center; justify-content: center; }
+.ex-frame > svg { width: auto; height: auto; max-width: 100%; max-height: 100%; aspect-ratio: auto; }
+.ex-label { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--s-5); border-top: 1px solid var(--line-strong); padding-top: clamp(10px, 1.4vw, 26px); }
+.ex-label h1 { font-size: clamp(1.5rem, 3vw, 3.6rem); line-height: 1; margin: .15em 0 .2em; }
+.ex-label p { margin: 0; max-width: 62ch; font-size: clamp(.92rem, 1.25vw, 1.5rem); line-height: 1.4; color: var(--ink-2); }
+.ex-label .kicker { font-size: clamp(.66rem, .8vw, 1rem); }
+.ex-foot { font-size: clamp(.62rem, .72vw, .95rem); color: var(--ink-3); text-align: right; white-space: pre-wrap; max-width: 60ch; }
+.ex-controls { position: fixed; top: clamp(10px, 1.6vw, 28px); right: clamp(10px, 1.6vw, 28px); display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; transition: opacity .6s var(--ease, ease); }
+.ex[data-quiet='true'] .ex-controls { opacity: 0; }
+.ex[data-quiet='true'] { cursor: none; }
+.ex-controls:focus-within { opacity: 1 !important; }
+@media (max-width: 700px) { .ex-label { flex-direction: column; align-items: flex-start; } .ex-foot { text-align: left; } }
