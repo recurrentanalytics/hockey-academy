@@ -1,0 +1,45 @@
+import type { Course } from '../../schema.ts';
+
+export const course: Course = {
+  id: 'skating-edges',
+  code: 'SKB 202',
+  title: 'Skating Mechanics II: Edges, Turns, Transitions and Stops',
+  department: 'skills',
+  phase: 2,
+  status: 'open',
+  description: 'The blade as a tool with two edges: how a skater leans into a turn, why a wide, low stance is hard to push over, how skating backwards differs from skating forwards, and what it takes to stop. The mechanics come from the Biomechanics Lab’s models; the measurements come from a small literature — and for crossovers, tight turns, pivots and the forces of a hockey stop the Library found no study at all. The course teaches what can be derived, what was measured, and where the coaching descriptions stand alone.',
+  outcomes: [
+    'Explain how lean, speed and turning radius are related in a turn on an edge, and compute the lean, the sideways force and the fastest speed for a given circle.',
+    'Describe the mechanics of a stop and of the change from forwards to backwards skating, and say which parts of each are measured, modelled or only described.',
+    'Analyse a body position for its balance and its readiness to move in each direction, using the base-of-support model.',
+    'Name the gaps in the research on edge skills and design a measurement that would fill one.',
+  ],
+  prerequisites: ['skating-stride'],
+  lessons: [
+    'skating-edges.1-the-edge',
+    'skating-edges.2-turns',
+    'skating-edges.3-balance',
+    'skating-edges.4-backwards-and-transitions',
+    'skating-edges.5-stops',
+    'skating-edges.6-seminar-teaching-without-data',
+    'skating-edges.7-lab-a-corner',
+  ],
+  examTaskIds: [
+    'skating-edges.hollow-reading',
+    'skating-edges.max-speed',
+    'skating-edges.outside-skate',
+    'skating-edges.tip-force',
+    'skating-edges.c-cut',
+    'skating-edges.stop-distance',
+    'skating-edges.crossover-class',
+    'skating-edges.balance-class',
+    'skating-edges.explain-turn',
+    'skating-edges.what-we-know',
+    'skating-edges.corner-report',
+  ],
+  research: {
+    question: 'How hard does a hockey player brake in a hockey stop?',
+    brief: 'The Library holds no measurement of the deceleration or the forces of a hockey stop. Design one that a student could carry out: with a phone filming from the side at a known frame rate, marks on the boards at known distances, and a skater stopping from a measured speed. Say what you would compute (speed before, stopping distance and time, mean deceleration), what errors the method has, and what the Biomechanics Lab’s braking model would then predict for the lean.',
+  },
+  crossLinks: ['skating-stride', 'biomechanics-of-movement', 'watching-the-game'],
+};

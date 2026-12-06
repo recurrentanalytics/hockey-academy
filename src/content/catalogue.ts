@@ -34,17 +34,6 @@ const ENTRIES: Entry[] = [
     prerequisites: ['hockey-knowledge'], subjects: ['Biomechanics'],
   },
   {
-    id: 'skating-edges', code: 'SKB 202', title: 'Skating Mechanics II: Edges, Turns, Transitions and Stops', department: 'skills', phase: 2,
-    description: 'The blade as a tool with two edges: how a skater leans, turns, pivots between forwards and backwards skating, and stops. The course relates balance and body position to the forces a turn requires.',
-    outcomes: [
-      'Explain how lean, speed and turning radius are related in a turn on an edge.',
-      'Describe the mechanics of a stop and of a pivot from forwards to backwards skating.',
-      'Analyse a body position for its balance and its readiness to move in each direction.',
-    ],
-    prerequisites: ['skating-stride'],
-    subjects: ['Edge control', 'Turning and transitions', 'Balance and body positioning', 'Acceleration and deceleration'],
-  },
-  {
     id: 'stick-and-puck', code: 'SKB 210', title: 'The Stick and the Puck: Handling, Passing and Receiving', department: 'skills', phase: 2,
     description: 'The stick as a lever and a spring, and the puck as an object that slides, rolls and rebounds. The course studies how a player controls, moves, passes and receives the puck, and what the stick contributes to each.',
     outcomes: [
@@ -580,6 +569,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'hockey-world-today': ['NHL and European league structures', 'Organizations'],
   'international-hockey': ['International hockey cultures', 'International competitions', 'Comparative traditions', 'Organizations'],
   'womens-hockey': ['Women’s hockey'],
+  'skating-edges': ['Edge control', 'Turning and transitions', 'Balance and body positioning', 'Acceleration and deceleration'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
 };
 

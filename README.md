@@ -64,16 +64,17 @@ Open means usable end to end. In preparation means announced with a description 
 | **HAD 101** First Statistics | open — 4 lessons, examination, research brief |
 | **HAD 201** Chance, Sample Size and Expected Goals | open — 5 lessons, examination, research brief |
 | **SKB 201** Skating Mechanics I: Stride, Glide and Acceleration | open — 4 lectures, seminar, a sprint fitted in the Biomechanics Lab, examination |
+| **SKB 202** Skating Mechanics II: Edges, Turns, Transitions and Stops | open — 5 lectures, seminar, a corner modelled in the Biomechanics Lab, examination |
 | **SSP 201** Biomechanics I: Ice, Puck and Blade | open — 5 lessons, examination, research brief |
 | **SKB 230** Goaltending I: The Geometry of the Save | open — 5 lessons, examination, research brief |
 | **TAC 301** Principles of Play: Space, Time, Support, Numbers | open — 3 lessons, examination, research brief |
 | **TAC 302** Forechecking | open — 3 lessons, examination, research brief |
-| 47 further courses across eight phases, placed on a learning path of four levels (Spectator, Connoisseur, Analyst, Researcher) | in preparation (catalogue entries only) |
+| 46 further courses across eight phases, placed on a learning path of four levels (Spectator, Connoisseur, Analyst, Researcher) | in preparation (catalogue entries only) |
 
 Each open course is taught in five modes: lecture (with recall questions inside the text), seminar (competing positions,
 then written argument), laboratory (an investigation in one of the rooms below), examination (cumulative, mixed formats,
-published rubrics) and research (an independent question). 305 tasks in eleven formats (including classification by evidence class); 173 Atlas concepts with typed relations,
-each with a German equivalent — 115 established terms and 58 renderings of the Academy’s own, marked as such.
+published rubrics) and research (an independent question). 316 tasks in eleven formats (including classification by evidence class); 178 Atlas concepts with typed relations,
+each with a German equivalent — 119 established terms and 59 renderings of the Academy’s own, marked as such.
 
 ### Rooms
 

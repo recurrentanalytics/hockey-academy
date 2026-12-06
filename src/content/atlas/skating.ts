@@ -1,6 +1,6 @@
 import type { Concept } from '../schema.ts';
 
-/** Atlas — the forward stride and the start (course `skating-stride`, SKB 201). */
+/** Atlas — the forward stride and the start (course `skating-stride`, SKB 201); edges, turns, balance and stops (`skating-edges`, SKB 202). */
 export const concepts: Concept[] = [
   {
     id: 'push-off', name: 'Push-off', de: 'Abstoß', department: 'skills', cls: 'M',
@@ -43,6 +43,46 @@ export const concepts: Concept[] = [
     relations: [
       { type: 'related-to', to: 'skating-speed' },
       { type: 'related-to', to: 'push-off' },
+    ],
+  },
+  {
+    id: 'skate-edge', name: 'Inside and outside edge', de: 'Innen- und Außenkante', department: 'skills', cls: 'C',
+    definition: 'The two edges of a hollow-ground blade: the inside edge toward the other foot, the outside edge away from it. Coaching describes every skill by the edge it uses — the stride’s push from the inside edge, a crossover on the outside edge of the inside skate, a stop on the inside edge of the outside skate. The descriptions come from practice; few have been measured.',
+    relations: [
+      { type: 'related-to', to: 'push-off' },
+      { type: 'related-to', to: 'lean-angle' },
+    ],
+  },
+  {
+    id: 'change-of-direction', name: 'Change of direction', de: 'Richtungswechsel', department: 'skills', cls: 'E',
+    definition: 'A rapid turn away from the line of travel. In the one force study in the Library — eight players, force transducers in the blade holders, 90° turns — the outside skate applied far more force than the inside skate, whatever the skate model.',
+    sources: ['fortier-2014-change-of-direction-skate-forces'],
+    relations: [
+      { type: 'related-to', to: 'lean-angle' },
+      { type: 'related-to', to: 'skate-edge' },
+    ],
+  },
+  {
+    id: 'crossover', name: 'Crossover', de: 'Übersetzen', department: 'skills', cls: 'C',
+    definition: 'Skating through a curve by repeatedly crossing the outside skate over the inside one, so that both legs keep pushing while the skater turns. A coaching description: the Library’s search found no kinematic or kinetic study of crossovers.',
+    relations: [
+      { type: 'related-to', to: 'skate-edge' },
+      { type: 'related-to', to: 'skating-stride' },
+    ],
+  },
+  {
+    id: 'hockey-stop', name: 'Hockey stop', de: 'Hockeystopp', deCoined: true, department: 'skills', cls: 'C',
+    definition: 'Stopping by turning both blades across the direction of travel and scraping them sideways while leaning back. By the braking model a constant deceleration a stops a skater from speed v in v²/(2a) with a lean of atan(a/g); no measured deceleration or force of a hockey stop was found.',
+    relations: [
+      { type: 'related-to', to: 'skate-edge' },
+      { type: 'related-to', to: 'measurement-vs-model' },
+    ],
+  },
+  {
+    id: 'base-of-support', name: 'Base of support', de: 'Unterstützungsfläche', department: 'skills', cls: 'M',
+    definition: 'The region between the contacts of a body with the ground — for a skater, the line between the two blades. A rigid body is balanced while the vertical through its centre of mass falls inside it; a sideways push at centre-of-mass height h tips it at m·g·(margin)/h, so a wider stance and a lower centre of mass both resist a push.',
+    relations: [
+      { type: 'related-to', to: 'skate-edge' },
     ],
   },
 ];
