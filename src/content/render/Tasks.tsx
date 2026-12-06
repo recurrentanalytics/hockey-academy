@@ -73,7 +73,7 @@ export function OpenTaskCard({ task }: { task: OpenTask }) {
   return (
     <div className="cr-task">
       <div className="cr-task-head"><span className="kicker">Written work · {FORMAT_LABEL[task.format]} · Level {task.level}</span>
-        {done ? <Tag>{fmt.pct(done.score)} · {done.grader === 'self' ? 'self-assessed' : 'Examiner'} · {fmt.date(done.date)}</Tag> : null}</div>
+        {done ? <Tag>{fmt.pct(done.score)} · {done.grader === 'self' ? 'self-assessed' : done.via === 'pasted' ? 'Examiner, pasted reply' : 'Examiner'} · {fmt.date(done.date)}</Tag> : null}</div>
       <p className="cr-prompt"><Inline text={task.prompt} /></p>
       {task.figure ? <FigureView figure={task.figure} /> : null}
       <div className="row">

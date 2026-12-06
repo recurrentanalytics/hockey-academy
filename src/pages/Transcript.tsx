@@ -10,7 +10,7 @@ import { plainText } from '../content/render/inline.ts';
 import { RULES, competencyFor, levelHistogram, type ConceptCompetency } from '../learning/competency.ts';
 import { useLedger } from '../learning/ledger.ts';
 import { courseStanding, useProgress } from '../learning/progress.ts';
-import { FORMAT_LABEL, GRADER_LABEL, LEVEL_LABEL, type Evidence, type Level } from '../learning/types.ts';
+import { FORMAT_LABEL, GRADER_LABEL, graderLabel, LEVEL_LABEL, type Evidence, type Level } from '../learning/types.ts';
 import { destination } from '../app/destinations.ts';
 import { downloadText } from '../records/store.ts';
 import { LAB_COLLECTION } from './study/logic.ts';
@@ -53,7 +53,7 @@ export default function Page() {
     <div className="page st-transcript">
       <PageHeader code="12 · Academic Transcript" title="Academic Transcript" lede="Competency levels are never asserted; each is derived from the evidence on file. Hatched meters rest on self-assessed work." />
       <div className="spread">
-        <p className="small muted">{settings.studentName ? `${settings.studentName} · ` : ''}Issued {fmt.date(new Date().toISOString())} · {ledger.length} pieces of evidence · {cat.concepts.length} concepts in the Atlas</p>
+        <p className="small muted">{settings.studentName ? `${settings.studentName} · ` : ''}Issued {fmt.date(new Date().toISOString())} · {ledger.length} {ledger.length === 1 ? "piece" : "pieces"} of evidence · {cat.concepts.length} concepts in the Atlas</p>
         <div className="row st-noprint"><Button small variant="ghost" onClick={exportJson}>Export as JSON</Button><Button small variant="ghost" onClick={() => window.print()}>Print</Button></div>
       </div>
 
@@ -113,7 +113,7 @@ function Ledger({ ledger, fixedConcept }: { ledger: Evidence[]; fixedConcept?: s
           <tr>
             <td className="mono" style={{ whiteSpace: 'nowrap' }}>{fmt.date(e.date)}</td><td>{e.kind}{e.examId ? <div className="small faint">examination</div> : null}</td><td>{e.format ? FORMAT_LABEL[e.format] : '—'}</td>
             <td>{e.concepts.map((id, i) => <span key={id}>{i ? ', ' : ''}{id === fixedConcept ? (cat.concept(id)?.name ?? id) : <a href={href('transcript', { concept: id })}>{cat.concept(id)?.name ?? id}</a>}</span>)}</td>
-            <td className="n">{fmt.pct(e.score)}</td><td>{GRADER_LABEL[e.grader]}</td>
+            <td className="n">{fmt.pct(e.score)}</td><td>{graderLabel(e)}</td>
             <td>{e.artefact ? (lab ? <a href={href(lab)}>{e.artefact.label}</a> : e.artefact.label) : null}{e.artefact && e.rubric ? ' · ' : ''}{e.rubric ? <button type="button" className="btn quiet sm st-noprint" aria-expanded={openId === e.id} onClick={() => setOpenId(openId === e.id ? '' : e.id)}>Written answer</button> : !e.artefact ? '—' : null}</td>
           </tr>
           {openId === e.id ? (
@@ -149,7 +149,7 @@ function ConceptDetail({ id, ledger }: { id: string; ledger: Evidence[] }) {
         <thead><tr><th>Level</th><th>Carried by</th></tr></thead>
         <tbody>{([1, 2, 3, 4, 5] as Level[]).map((l) => (
           <tr key={l}><td style={{ whiteSpace: 'nowrap' }}><span className="mono">{l}</span> {LEVEL_LABEL[l]}</td>
-            <td>{k.basis[l]?.length ? k.basis[l]!.map((eid) => { const e = byId.get(eid); return e ? <div key={eid} className="small">{fmt.date(e.date)} · {e.kind}{e.format ? ` · ${FORMAT_LABEL[e.format]}` : ''} · {fmt.pct(e.score)} · {GRADER_LABEL[e.grader]}</div> : null; }) : <span className="faint">not yet reached</span>}</td></tr>
+            <td>{k.basis[l]?.length ? k.basis[l]!.map((eid) => { const e = byId.get(eid); return e ? <div key={eid} className="small">{fmt.date(e.date)} · {e.kind}{e.format ? ` · ${FORMAT_LABEL[e.format]}` : ''} · {fmt.pct(e.score)} · {graderLabel(e)}</div> : null; }) : <span className="faint">not yet reached</span>}</td></tr>
         ))}</tbody>
       </table></div>
       {tasks.length ? <><h2 className="st-noprint">Written work on this concept</h2><ul className="small st-noprint">{tasks.map((t) => <li key={t.id}><a href={href('examinations', { tab: 'written', task: t.id })}>{FORMAT_LABEL[t.format]} (level {t.level})</a> — {plainText(t.prompt).slice(0, 120)}…</li>)}</ul></> : null}

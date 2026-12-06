@@ -18,7 +18,7 @@ export function recordRecall(taskId: string, concepts: string[], correct: boolea
 
 /** Rubric-graded written work. `grader` is 'self' unless an AI Examiner graded it. */
 export function recordGraded(p: {
-  taskId: string; concepts: string[]; format: ExamFormat; kind: EvidenceKind; rubric: RubricScore[]; grader: Grader;
+  taskId: string; concepts: string[]; format: ExamFormat; kind: EvidenceKind; rubric: RubricScore[]; grader: Grader; via?: Evidence['via'];
   response: string; courseId?: string; examId?: string; note?: string; artefact?: Evidence['artefact'];
 }) {
   const max = p.rubric.reduce((s, r) => s + r.max, 0) || 1;

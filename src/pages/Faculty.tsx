@@ -87,7 +87,7 @@ function Regrade({ e, task }: { e: Evidence; task: OpenTask }) {
   async function file() {
     try {
       const g = parseExaminerReply(task, reply);
-      const saved = await recordGraded({ taskId: task.id, concepts: task.concepts, format: task.format, kind: kindForFormat(task.format, 'rubric'), rubric: g.rubric, grader: 'ai-examiner', response: e.response ?? '', courseId: e.courseId,
+      const saved = await recordGraded({ taskId: task.id, concepts: task.concepts, format: task.format, kind: kindForFormat(task.format, 'rubric'), rubric: g.rubric, grader: 'ai-examiner', via: 'pasted', response: e.response ?? '', courseId: e.courseId,
         note: `${g.overall} [Graded by an external model through the copy-and-paste transport; replaces self-assessed evidence ${e.id}.]`.trim() });
       await records().save('faculty-log', { id: newId('fl'), date: new Date().toISOString(), role: 'examiner', transport: 'copy-and-paste', taskId: task.id, evidenceId: saved.id, replaces: e.id });
       setState(`Filed: ${fmt.pct(saved.score)}.`);

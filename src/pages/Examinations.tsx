@@ -13,7 +13,7 @@ import { recordGraded, recordRecall, useLedger } from '../learning/ledger.ts';
 import { useProgress } from '../learning/progress.ts';
 import { RULES } from '../learning/competency.ts';
 import { GRADE_LABEL, buildQueue, forecast, isoDay, newCard, review, type Grade, type ReviewState } from '../learning/srs.ts';
-import { EXAM_FORMATS, FORMAT_LABEL, GRADER_LABEL, LEVEL_LABEL, type Level } from '../learning/types.ts';
+import { EXAM_FORMATS, FORMAT_LABEL, GRADER_LABEL, graderLabel, LEVEL_LABEL, type Level } from '../learning/types.ts';
 import { records, useCollection, type Doc } from '../records/store.ts';
 import { WritingDesk } from './study/WritingDesk.tsx';
 import { advanceQueue, allowedGrades, defaultGrade, evidenceKindFor, examIdFor, examItems, lessonsNotWorked, levelChanges, newAllowance, recallPool, sittings, summariseSitting } from './study/logic.ts';
@@ -129,7 +129,7 @@ function Written({ taskId }: { taskId?: string }) {
               <td className="mono">{cat.courseOfTask(x.id)?.code}</td>
               <td><a href={href('examinations', { tab: 'written', task: x.id })}>{plainText(x.prompt).slice(0, 150)}{plainText(x.prompt).length > 150 ? '…' : ''}</a>{x.lab ? <> <Tag>Laboratory</Tag></> : null}</td>
               <td>{FORMAT_LABEL[x.format]}</td><td className="n">{x.level}</td>
-              <td>{ev ? `${fmt.pct(ev.score)} · ${GRADER_LABEL[ev.grader]} · ${fmt.date(ev.date)}` : draft ? 'Draft' : '—'}</td>
+              <td>{ev ? `${fmt.pct(ev.score)} · ${graderLabel(ev)} · ${fmt.date(ev.date)}` : draft ? 'Draft' : '—'}</td>
             </tr>
           );
         })}</tbody>

@@ -62,3 +62,13 @@ describe('competency levels are derived from evidence', () => {
     expect(levelHistogram(m.values())).toEqual([1, 1, 0, 0, 0, 0]);
   });
 });
+
+describe('grader label', () => {
+  it('says when an Examiner reply was pasted in by hand', async () => {
+    const { graderLabel } = await import('./types.ts');
+    expect(graderLabel({ grader: 'ai-examiner', via: 'pasted' })).toBe('Examiner, pasted reply');
+    expect(graderLabel({ grader: 'ai-examiner', via: 'adapter' })).toBe('AI Examiner');
+    expect(graderLabel({ grader: 'ai-examiner' })).toBe('AI Examiner');
+    expect(graderLabel({ grader: 'self', via: 'pasted' })).toBe('Self-assessed');
+  });
+});

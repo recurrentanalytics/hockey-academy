@@ -11,7 +11,7 @@ import { destination } from '../../app/destinations.ts';
 import { faculty } from '../../faculty/adapter.ts';
 import { EXAMINER_SYSTEM, examinerPrompt, parseExaminerReply } from '../../faculty/examiner.ts';
 import { recordGraded, useLedger } from '../../learning/ledger.ts';
-import { FORMAT_LABEL, GRADER_LABEL, LEVEL_LABEL, type Evidence, type Grader, type RubricScore } from '../../learning/types.ts';
+import { FORMAT_LABEL, graderLabel, LEVEL_LABEL, type Evidence, type Grader, type RubricScore } from '../../learning/types.ts';
 import { records, useCollection, type Doc } from '../../records/store.ts';
 import { LAB_COLLECTION, evidenceKindFor } from './logic.ts';
 
@@ -43,8 +43,8 @@ export function WritingDesk({ task, examId, courseId, draftId = `draft-${task.id
   }, [text, artefact, phase]); // eslint-disable-line
 
   const prompt = examinerPrompt(task, text, (task.sources ?? []).map(reference).filter((r) => !!r), (task.rules ?? []).map(ruleFact).filter((f) => !!f));
-  const file = async (rubric: RubricScore[], grader: Grader, note: string) => {
-    const e = await recordGraded({ taskId: task.id, concepts: task.concepts, format: task.format, kind: evidenceKindFor(task), rubric, grader, response: text, courseId, examId, note, artefact });
+  const file = async (rubric: RubricScore[], grader: Grader, note: string, via?: 'adapter' | 'pasted') => {
+    const e = await recordGraded({ taskId: task.id, concepts: task.concepts, format: task.format, kind: evidenceKindFor(task), rubric, grader, via, response: text, courseId, examId, note, artefact });
     await records().remove('notes', draftId);
     setResult(e); setPhase('done'); onRecorded?.(e);
   };
@@ -54,13 +54,13 @@ export function WritingDesk({ task, examId, courseId, draftId = `draft-${task.id
     setBusy(true);
     try {
       const g = parseExaminerReply(task, await live.complete(prompt, { system: EXAMINER_SYSTEM }));
-      await file(g.rubric, 'ai-examiner', g.overall);
+      await file(g.rubric, 'ai-examiner', g.overall, 'adapter');
     } catch (err) { setError(`The Examiner could not grade this answer (${(err as Error).message}). Use one of the paths below.`); setPhase('grade'); }
     setBusy(false);
   };
   const fileSelf = () => file(task.rubric.map((c) => ({ criterion: c.criterion, max: c.max, points: Math.max(0, Math.min(c.max, points[c.id] ?? 0)) })), 'self', 'Self-assessed against the published rubric.');
   const filePasted = async () => {
-    try { const g = parseExaminerReply(task, reply); await file(g.rubric, 'ai-examiner', `${g.overall} (Examiner reply transported by hand.)`.trim()); }
+    try { const g = parseExaminerReply(task, reply); await file(g.rubric, 'ai-examiner', `${g.overall} (Examiner reply transported by hand.)`.trim(), 'pasted'); }
     catch (err) { setError((err as Error).message); }
   };
 
@@ -129,7 +129,7 @@ export function WritingDesk({ task, examId, courseId, draftId = `draft-${task.id
           )}
         </>) : result ? (
           <div className="st-stack">
-            <p className="st-prompt"><b>{fmt.pct(result.score)}</b> · {GRADER_LABEL[result.grader]} · filed in the evidence ledger as {result.kind}.</p>
+            <p className="st-prompt"><b>{fmt.pct(result.score)}</b> · {graderLabel(result)} · filed in the evidence ledger as {result.kind}.</p>
             {result.note ? <p className="measure">{result.note}</p> : null}
             <Panel title="Examiner notes"><Paragraphs text={task.examinerNotes} className="small" /></Panel>
             <Panel title="Your answer"><Paragraphs text={result.response ?? ''} className="small" /></Panel>
@@ -139,7 +139,7 @@ export function WritingDesk({ task, examId, courseId, draftId = `draft-${task.id
       </div>
       <div className="st-stack">
         {rubric}
-        {earlier.length ? <p className="small muted">Earlier submissions: {earlier.map((e) => `${fmt.date(e.date)} ${fmt.pct(e.score)} (${GRADER_LABEL[e.grader]})`).join(' · ')}</p> : null}
+        {earlier.length ? <p className="small muted">Earlier submissions: {earlier.map((e) => `${fmt.date(e.date)} ${fmt.pct(e.score)} (${graderLabel(e)})`).join(' · ')}</p> : null}
       </div>
     </div>
   );

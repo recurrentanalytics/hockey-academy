@@ -29,6 +29,10 @@ export const GRADER_LABEL: Record<Grader, string> = {
   self: 'Self-assessed',
 };
 
+/** The grader of a piece of evidence, saying when an Examiner's reply was pasted in by hand. */
+export const graderLabel = (e: { grader: Grader; via?: 'adapter' | 'pasted' }) =>
+  e.grader === 'ai-examiner' && e.via === 'pasted' ? 'Examiner, pasted reply' : GRADER_LABEL[e.grader];
+
 export interface RubricScore { criterion: string; points: number; max: number; comment?: string }
 
 export interface Evidence {
@@ -38,6 +42,8 @@ export interface Evidence {
   concepts: string[];
   score: number;              // 0..1
   grader: Grader;
+  /** how an Examiner's grade arrived: through a connected adapter, or a reply the student pasted in by hand */
+  via?: 'adapter' | 'pasted';
   taskId?: string;
   format?: ExamFormat;
   courseId?: string;

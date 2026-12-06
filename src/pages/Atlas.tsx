@@ -8,7 +8,7 @@ import { destination } from '../app/destinations.ts';
 import { href, navigate, useRoute } from '../app/router.ts';
 import { useLedger } from '../learning/ledger.ts';
 import { competencyFor, competencyMap } from '../learning/competency.ts';
-import { FORMAT_LABEL, GRADER_LABEL, LEVEL_LABEL, type ExamFormat, type Level } from '../learning/types.ts';
+import { FORMAT_LABEL, graderLabel, LEVEL_LABEL, type ExamFormat, type Level } from '../learning/types.ts';
 import { Empty, EvidenceChip, LevelMeter, PageHeader, Segmented, Select, fmt } from '../ui/index.tsx';
 import { Inline } from './institute/Inline.tsx';
 import { plainText } from './institute/inlineTokens.ts';
@@ -136,7 +136,7 @@ function ConceptPanel({ c }: { c: Concept }) {
 
       <h4>Your competency</h4>
       <p style={{ margin: 0 }}><LevelMeter level={comp.level} self={comp.selfAssessed} /> &nbsp;<strong>{LEVEL_LABEL[comp.level]}</strong>{comp.selfAssessed ? <span className="faint small"> · rests on self-assessed work</span> : null}</p>
-      {basis.length ? <ul className="small" style={{ marginTop: 6 }}>{basis.map(({ lvl, ev }) => <li key={lvl}>Level {lvl}: {ev.length} {ev[0]?.kind === 'recall' ? 'recall items' : ev[0]?.kind ?? 'items'} · {ev[0] ? GRADER_LABEL[ev[0].grader] : ''}{ev.length ? ` · ${fmt.date(ev[ev.length - 1]!.date)}` : ''}</li>)}</ul> : null}
+      {basis.length ? <ul className="small" style={{ marginTop: 6 }}>{basis.map(({ lvl, ev }) => <li key={lvl}>Level {lvl}: {ev.length} {ev[0]?.kind === 'recall' ? 'recall items' : ev[0]?.kind ?? 'items'} · {ev[0] ? graderLabel(ev[0]) : ''}{ev.length ? ` · ${fmt.date(ev[ev.length - 1]!.date)}` : ''}</li>)}</ul> : null}
       <p className="small muted" style={{ marginTop: 6 }}>Recall: {comp.recall.items} answered{comp.recall.accuracy !== null ? `, recent accuracy ${fmt.pct(comp.recall.accuracy)}` : ''}. <strong>Next:</strong> {comp.next}</p>
       <a className="small" href={href('transcript', { concept: c.id })}>Evidence on the transcript</a>
     </article>
