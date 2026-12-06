@@ -488,16 +488,6 @@ const ENTRIES: Entry[] = [
     subjects: ['NHL and European league structures', 'Sport economics', 'Organizations'],
   },
   {
-    id: 'womens-hockey', code: 'HST 710', title: 'Women’s Hockey', department: 'studies', phase: 7,
-    description: 'The history, institutions and present structure of the women’s game, from its early organized play to Olympic competition and professional leagues. The course studies the rules particular to women’s competition and the research conducted on women players.',
-    outcomes: [
-      'Outline the development of women’s hockey and its principal competitions.',
-      'Identify where the rules of women’s competition differ and discuss the reasons given.',
-      'Assess how much of the scientific literature on hockey was conducted on women, and what follows.',
-    ],
-    prerequisites: ['history-of-the-game'], subjects: ['Women’s hockey'],
-  },
-  {
     id: 'para-ice-hockey', code: 'HST 711', title: 'Para Ice Hockey', department: 'studies', phase: 7,
     description: 'The game played on sledges: its origins, its rules and equipment, its classification system and its place in the Paralympic movement. The course studies how the principles of play carry over when the means of movement change.',
     outcomes: [
@@ -589,6 +579,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'history-of-the-game': ['History and evolution'],
   'hockey-world-today': ['NHL and European league structures', 'Organizations'],
   'international-hockey': ['International hockey cultures', 'International competitions', 'Comparative traditions', 'Organizations'],
+  'womens-hockey': ['Women’s hockey'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
 };
 
