@@ -1,0 +1,45 @@
+import type { Course } from '../../schema.ts';
+
+export const course: Course = {
+  id: 'chance-and-expected-goals',
+  code: 'HAD 201',
+  title: 'Chance, Sample Size and Expected Goals',
+  department: 'analytics',
+  phase: 2,
+  status: 'open',
+  description: 'How much of a result is luck, how shot-quality models are built and judged, and how to reason about a decision under uncertainty. The course derives the standard error of a share, split-half reliability and regression to the mean; builds an expected-goals model as a logistic regression and separates calibration from discrimination; and solves the pull of the goaltender as a race of Poisson processes, reproducing three published answers from their own inputs in the Analytics Workbench. Every empirical statement carries its source, its sample and its access level.',
+  outcomes: [
+    'Compute the standard error of a share and the reliability of a statistic, and regress an observed value toward the mean.',
+    'Report what the Library’s sources show about shot-based and goal-based prediction, with their samples and limits.',
+    'Compute a goal probability from a logistic model, and distinguish calibration from discrimination.',
+    'Explain how an omitted feature produces systematic error in an expected-goals model.',
+    'Derive the race and threshold rules for pulling the goaltender, and explain why published pull times differ.',
+    'Separate the form of an answer (mathematics) from its size (measured inputs) in an analytic recommendation.',
+  ],
+  prerequisites: ['first-statistics'],
+  lessons: [
+    'chance-and-expected-goals.1-signal-and-noise',
+    'chance-and-expected-goals.2-expected-goals',
+    'chance-and-expected-goals.3-pulling-the-goaltender',
+    'chance-and-expected-goals.4-seminar',
+    'chance-and-expected-goals.5-lab',
+  ],
+  examTaskIds: [
+    'chance-and-expected-goals.se-400',
+    'chance-and-expected-goals.regress-58',
+    'chance-and-expected-goals.predict-class',
+    'chance-and-expected-goals.logit-z',
+    'chance-and-expected-goals.omitted-pass',
+    'chance-and-expected-goals.race-share',
+    'chance-and-expected-goals.now-or-never',
+    'chance-and-expected-goals.explain-regression',
+    'chance-and-expected-goals.critique',
+    'chance-and-expected-goals.oral',
+  ],
+  research: {
+    question: 'Does shot-attempt share over a few dozen games still predict future goal share better than goal share does?',
+    brief: 'Replicate the 2011 twenty-game comparison on recent seasons you have downloaded under their terms: several sample sizes, many random splits, intervals for every correlation, and a refutation criterion fixed in advance. A pilot in the Workbench’s Data tab is reported as a pilot.',
+    taskId: 'chance-and-expected-goals.research-stability',
+  },
+  crossLinks: ['goaltending-geometry'],
+};
