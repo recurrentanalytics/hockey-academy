@@ -157,4 +157,31 @@ export const concepts: Concept[] = [
       { type: 'related-to', to: 'operational-definition' },
     ],
   },
+  {
+    id: 'systematic-observation', name: 'Systematic observation', de: 'systematische Beobachtung', department: 'intelligence', cls: 'I',
+    definition: 'Watching by a fixed procedure: defined categories, a stated unit of observation (a shift, a possession, a stoppage) and a record made the same way every time, so that another observer could repeat it. Brewer and Jones describe a five-stage process for establishing such an instrument, from observer training to inter- and intra-observer checks.',
+    sources: ['brewer-2002-systematic-observation', 'hughes-2004-notational-analysis-of-sport'],
+    relations: [
+      { type: 'prerequisite-of', to: 'video-coding' },
+      { type: 'related-to', to: 'operational-definition' },
+      { type: 'measured-by', to: 'inter-observer-reliability' },
+    ],
+  },
+  {
+    id: 'performance-indicator', name: 'Performance indicator', de: 'Leistungsindikator', department: 'intelligence', cls: 'I',
+    definition: 'A defined count or rate chosen to describe part of a performance, such as shots or entries per period. Hughes and Bartlett sort indicators into general match, tactical, technical and biomechanical ones and insist that a value means little until it is compared — with an opponent, a norm or a total.',
+    sources: ['hughes-2002-performance-indicators'],
+    relations: [
+      { type: 'related-to', to: 'operational-definition' },
+      { type: 'related-to', to: 'rate-statistics' },
+    ],
+  },
+  {
+    id: 'observation-and-inference', name: 'Observation and inference', de: 'Beobachtung und Schlussfolgerung', deCoined: true, department: 'intelligence', cls: 'I',
+    definition: 'The difference between what was seen (“the defenceman stepped up at the blue line”) and what is concluded from it (“he was too aggressive”). An account of play keeps the two apart, so that a reader can check the observation even when disagreeing with the inference.',
+    relations: [
+      { type: 'related-to', to: 'convention-vs-evidence' },
+      { type: 'related-to', to: 'systematic-observation' },
+    ],
+  },
 ];

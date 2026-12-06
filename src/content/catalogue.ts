@@ -41,16 +41,6 @@ const ENTRIES: Entry[] = [
     ],
     prerequisites: ['rules-and-rink'], subjects: ['History and evolution'],
   },
-  {
-    id: 'watching-the-game', code: 'GIA 110', title: 'Watching the Game: A Method of Observation', department: 'intelligence', phase: 1,
-    description: 'A disciplined way of watching hockey for a student who does not play it: what to look at away from the puck, how to segment a game into situations, and how to write down what was seen. The course separates observation from interpretation before any tactical vocabulary is introduced.',
-    outcomes: [
-      'Segment a passage of play into situations by zone, possession and manpower.',
-      'Record an observation in terms that another observer could check.',
-      'Separate what was observed from what was inferred in a written account of a shift.',
-    ],
-    prerequisites: ['positions-and-structure'], subjects: ['Game reading'],
-  },
 
   /* ───────── Phase 2 · The Science of Skating and Skills ───────── */
   {
@@ -639,6 +629,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'first-statistics': ['Descriptive statistics'],
   'principles-of-play': ['Offensive and defensive principles'],
   forechecking: ['Forechecking systems'],
+  'watching-the-game': ['Game reading'],
 };
 
 /**
