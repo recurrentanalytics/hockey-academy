@@ -10,7 +10,7 @@ import { SPECS, type Sourced, type Standard } from '../../../rink/rulebook.ts';
 import { ruleCite, ruleFact } from '../../library.ts';
 import { useSettings } from '../../../app/settings.ts';
 import { href } from '../../../app/router.ts';
-import type { Scenario } from '../../../labs/tactics/engine/model.ts';
+import { frameTimes, sample, type Scenario } from '../../../labs/tactics/engine/model.ts';
 import { analyse } from '../../../labs/tactics/engine/analyse.ts';
 import { Board } from '../../../labs/tactics/ui/Board.tsx';
 import '../../../labs/tactics/ui/board.css';
@@ -309,20 +309,72 @@ function useLibrary(): Lib {
   }, []);
   return lib;
 }
+/**
+ * Step-by-step playback of a scenario: the skaters move from one keyframe to the next, and the board stops
+ * at each so its note can be read. `t` is null while standing at a keyframe.
+ */
+function usePlayback(s: Scenario | undefined, start: number) {
+  const [frame, setFrame] = useState(start);
+  const [t, setT] = useState<number | null>(null);
+  const [target, setTarget] = useState<number | null>(null); // keyframe the motion runs to; null = still
+  const tRef = useRef<number | null>(null); tRef.current = t;
+  useEffect(() => { setFrame(start); setT(null); setTarget(null); }, [s, start]);
+  useEffect(() => {
+    if (!s || target === null) return;
+    const ts = frameTimes(s), goal = ts[target];
+    if (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches) { setFrame(target); setT(null); setTarget(null); return; }
+    let raf = 0, last = performance.now();
+    const tick = (now: number) => {
+      const dt = Math.min(0.1, (now - last) / 1000); last = now;
+      const cur = tRef.current ?? ts[frame];
+      const next = cur + dt;
+      if (next >= goal) { setFrame(target); setT(null); setTarget(null); return; }
+      tRef.current = next; setT(next);
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [s, target]); // eslint-disable-line react-hooks/exhaustive-deps
+  const n = s?.frames.length ?? 0;
+  return {
+    frame, moving: target !== null, sample: s && t !== null ? sample(s, t) : null,
+    step: () => { if (frame < n - 1) setTarget(frame + 1); },
+    playAll: () => { if (frame >= n - 1) { setFrame(0); setT(null); } setTarget(n - 1); },
+    back: () => { setTarget(null); setT(null); setFrame((f) => Math.max(0, f - 1)); },
+    stop: () => { setTarget(null); setT(null); },
+    reset: () => { setTarget(null); setT(null); setFrame(0); },
+  };
+}
+
 function ScenarioFigure({ spec, avail }: { spec: Extract<FigureSpec, { kind: 'scenario' }>; avail: number }) {
   const lib = useLibrary();
   const s = lib?.find((x) => x.id === spec.scenarioId);
-  const fi = s ? Math.max(0, Math.min(s.frames.length - 1, spec.frame ?? 0)) : 0;
+  const start = s ? Math.max(0, Math.min(s.frames.length - 1, spec.frame ?? 0)) : 0;
+  const pb = usePlayback(s, start);
+  const fi = pb.frame;
   const overlay = spec.overlay ?? 'none';
   // the same board and the same model reading as the Tactical Rink Laboratory, so a figure and the lab never disagree
   const model = useMemo(() => (s && overlay !== 'none' ? analyse(s, fi) : null), [s, fi, overlay]);
   if (lib === undefined) return <div className="cr-pending">Loading the figure…</div>;
   if (!s) return <div className="cr-pending">Figure in preparation.</div>;
-  const f = s.frames[fi], v = s.view !== 'full' && avail < 560;
+  const f = s.frames[fi], v = s.view !== 'full' && avail < 560, many = s.frames.length > 1;
   return (<>
     <div className="cr-sheet" style={{ maxWidth: v ? 360 : s.view === 'full' ? 900 : 640 }}>
-      <Board scenario={s} frame={fi} vertical={v} analysis={model} show={{ control: overlay === 'control', lanes: overlay === 'lanes', marks: true, labels: true }} />
+      <Board scenario={s} frame={fi} sample={pb.sample} vertical={v} analysis={pb.moving ? null : model} show={{ control: overlay === 'control', lanes: overlay === 'lanes', marks: !pb.moving, labels: true }} />
     </div>
+    {many ? (
+      <div className="cr-play" role="group" aria-label="Play the scenario">
+        <button type="button" onClick={pb.back} disabled={pb.moving || fi === 0} aria-label="Previous step">‹</button>
+        {pb.moving
+          ? <button type="button" onClick={pb.stop} aria-label="Stop">⏸</button>
+          : fi < s.frames.length - 1
+            ? <button type="button" className="cr-play-main" onClick={pb.step}>Next step ›</button>
+            : <button type="button" className="cr-play-main" onClick={pb.reset}>From the start</button>}
+        <button type="button" onClick={pb.playAll} disabled={pb.moving} aria-label="Play to the end">▶ Play all</button>
+        <span className="cr-play-dots" aria-hidden="true">{s.frames.map((_, k) => <i key={k} data-on={k === fi || undefined} />)}</span>
+      </div>
+    ) : null}
+    {many && f.note && !pb.moving ? <p className="cr-play-note"><b>{f.title || `Step ${fi + 1}`}.</b> {f.note}</p> : null}
     <p className="cr-legend">{s.title} — {f.title || `frame ${fi + 1}`} ({fi + 1} of {s.frames.length}). Solid line: skating; wavy: with the puck; dashed: pass; double red: shot.{' '}
       {overlay === 'lanes' ? 'Lanes from the puck carrier: green open, amber tight, red dotted closed, with the margin in seconds. ' : ''}
       {overlay === 'control' ? 'Shading: the team that could get a skater to that ice first (dark team in its own colour, white team in red). ' : ''}
