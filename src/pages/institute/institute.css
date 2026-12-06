@@ -161,3 +161,7 @@
 .path-strand li[data-status='in-preparation'] { border-left-style: dashed; border-left-color: var(--line-strong); }
 .path-strand li[data-status='in-preparation'] a { color: var(--ink-2); }
 .path-strand li[data-state='examined'] { border-left-color: var(--blue); }
+
+.gl-counters { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 10px; }
+.gl-counter { display: flex; justify-content: space-between; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 10px; }
+.gl-n { min-width: 2ch; text-align: center; font-size: 1.1rem; }
