@@ -105,7 +105,9 @@ function Rules({ q, uses }: { q: string; uses: Map<string, Use[]> }) {
   });
   const [league, setLeague] = useState(''); const [subject, setSubject] = useState('');
   const ok = RULE_FACTS.filter((f) => f.status === 'verified'), lost = RULE_FACTS.filter((f) => f.status !== 'verified');
-  const regs = ok.filter((f) => /^(nhl|iihf)\./.test(f.id));
+  // every rule read in a rulebook — NHL and IIHF, and the other books cited (women's play, national federations, PWHL)
+  const regs = ok.filter((f) => f.kind === 'regulation' && !f.id.startsWith('diff.'));
+  const leagues = [...new Set(regs.map((f) => f.league))];
   const w = q.toLowerCase().trim();
   const match = (f: RuleFact) => !w || `${f.id} ${f.subject} ${f.statement} ${f.rule} ${f.quote ?? ''}`.toLowerCase().includes(w);
   const rows = regs.filter((f) => (!league || f.league === league) && (!subject || ruleSubject(f) === subject) && match(f));
@@ -117,11 +119,11 @@ function Rules({ q, uses }: { q: string; uses: Map<string, Use[]> }) {
   );
   return (
     <>
-      <p className="small muted measure">{regs.length} rule values read in the rulebooks named beside each ({regs.filter((f) => f.league === 'NHL').length} NHL, {regs.filter((f) => f.league === 'IIHF').length} IIHF), {ok.filter((f) => f.id.startsWith('diff.')).length} recorded differences and {ok.filter((f) => f.kind === 'history').length} documented facts of history and of how the game is organised. A rule is always cited with league, edition and number.</p>
+      <p className="small muted measure">{regs.length} rule values read in the rulebooks named beside each ({leagues.map((l) => `${regs.filter((f) => f.league === l).length} ${l}`).join(', ')}), {ok.filter((f) => f.id.startsWith('diff.')).length} recorded differences and {ok.filter((f) => f.kind === 'history').length} documented facts of history and of how the game is organised. A rule is always cited with league, edition and number.</p>
       <div className="ins-tools">
         <div className="field"><span className="label">View</span><Segmented label="View" value={view} onChange={setView} options={[{ value: 'table', label: 'Table' }, { value: 'pairs', label: 'NHL / IIHF' }, { value: 'diff', label: 'Differences' }, { value: 'history', label: 'History' }]} /></div>
         <div className="field q"><label className="label" htmlFor="rule-q">Search</label><input id="rule-q" type="search" value={q} onChange={(e) => navigate('library', { tab: 'rules', q: e.target.value }, true)} placeholder="Subject, rule number, record id" /></div>
-        {view === 'table' ? <Select label="League" value={league} onChange={setLeague} options={opt(['NHL', 'IIHF'], 'Both')} /> : null}
+        {view === 'table' ? <Select label="League" value={league} onChange={setLeague} options={opt(leagues, 'All')} /> : null}
         {view === 'table' || view === 'pairs' ? <Select label="Subject" value={subject} onChange={setSubject} options={opt([...new Set(regs.map(ruleSubject))], 'All')} /> : null}
       </div>
       {view === 'table' ? (

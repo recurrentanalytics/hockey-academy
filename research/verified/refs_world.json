@@ -1,0 +1,648 @@
+[
+  {
+    "id": "wennberg-2004-collision-rink-size",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Wennberg, Richard"
+    ],
+    "year": 2004,
+    "title": "Collision Frequency in Elite Hockey on North American versus International Size Rinks",
+    "venue": "Canadian Journal of Neurological Sciences",
+    "volume": "31",
+    "issue": "3",
+    "pages": "373-377",
+    "doi": "10.1017/s0317167100003474",
+    "url": "https://doi.org/10.1017/s0317167100003474",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Video analysis of 22 elite games (11 on North American size rinks: 2001 and 2002 Stanley Cup finals; 11 on international size ice: World Junior championships and 2002 Olympics) found significantly more collisions of all types on the smaller North American ice. The author notes the groups differed in other respects too, so replication with closer matched groups is needed before definitive conclusions.",
+    "measured": [
+      {
+        "quantity": "games analysed",
+        "value": "22 (11 small ice, 11 big ice)",
+        "population": "elite men: NHL Stanley Cup finals 2001-2002; World Junior championships; 2002 Winter Olympics",
+        "sample": "22 games",
+        "quote": "Twenty-two games were analyzed, 11 played on the small ice and 11 on the big ice."
+      },
+      {
+        "quantity": "collision frequency, small vs international ice",
+        "value": "significantly more on North American ice (P 0.01 to 0.00001)",
+        "population": "same",
+        "sample": "22 games",
+        "quote": "Significantly more collisions of all types (in all categories and subdivisions within categories) were found to occur on the smaller North American ice surface"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read via Europe PMC (PMID 15376483); bibliographic data confirmed at Crossref. Full text not read. Confounding acknowledged by the author: different competitions on each surface.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15376483&resultType=core&format=json",
+      "https://api.crossref.org/works/10.1017/s0317167100003474"
+    ],
+    "topics": [
+      "rink-size",
+      "international-vs-nhl",
+      "collisions",
+      "concussion"
+    ]
+  },
+  {
+    "id": "lavoie-2003-entry-draft-discrimination",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lavoie, Marc"
+    ],
+    "year": 2003,
+    "title": "The Entry Draft in the National Hockey League: Discrimination, Style of Play, and Team Location",
+    "venue": "American Journal of Economics and Sociology",
+    "volume": "62",
+    "issue": "2",
+    "pages": "383-405",
+    "doi": "10.1111/1536-7150.00218",
+    "url": "https://doi.org/10.1111/1536-7150.00218",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "At the NHL entry draft, the future offensive performance of French Canadian and European players was underestimated, and adding measures of robustness and defensive play made no difference. American-based teams appeared to discriminate against French Canadians and English-Canadian teams against Europeans; Quebec teams did not favour French Canadians.",
+    "measured": [
+      {
+        "quantity": "draft valuation by origin",
+        "value": "future offensive output of French Canadian and European players underestimated",
+        "population": "NHL draftees (period not stated in abstract)",
+        "sample": "not stated in abstract",
+        "quote": "At the time of the draft, the future offensive performance of French Canadian (and European) players is underestimated."
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read on EconPapers (RePEc) and identical in the Crossref record. Data period not given in abstract (Christie & Lavoie 2015 say earlier studies used 1993-1994 data).",
+    "verifiedVia": [
+      "https://econpapers.repec.org/RePEc:bla:ajecsc:v:62:y:2003:i:2:p:383-405",
+      "https://api.crossref.org/works/10.1111/1536-7150.00218"
+    ],
+    "topics": [
+      "nationality",
+      "nhl-draft",
+      "discrimination",
+      "style-of-play"
+    ]
+  },
+  {
+    "id": "christie-2015-entry-discrimination-khl-effect",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Christie, Tom",
+      "Lavoie, Marc"
+    ],
+    "year": 2015,
+    "title": "Entry Discrimination in the NHL: Evolution and the KHL Effect",
+    "venue": "Eastern Economic Journal",
+    "volume": "41",
+    "issue": "2",
+    "pages": "214-229",
+    "doi": "10.1057/eej.2014.9",
+    "url": "https://doi.org/10.1057/eej.2014.9",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Updating draft-discrimination studies last made with 1993-1994 data using 2009-2010 data, the authors find no entry discrimination against American players, that discrimination against French Canadians seems to have disappeared, and weaker apparent discrimination against non-Russian Europeans. A strong 'KHL effect' discourages NHL teams from drafting young Russians as early as they should.",
+    "measured": [
+      {
+        "quantity": "entry discrimination by origin, 2009-2010",
+        "value": "none vs Americans; disappeared vs French Canadians; reduced vs non-Russian Europeans; strong KHL effect vs Russians",
+        "population": "NHL draftees",
+        "sample": "2009 to 2010 data (size not stated in abstract)",
+        "quote": "There is still apparent entry discrimination against non-Russian European hockey players, but less so than before."
+      }
+    ],
+    "correctionNote": "Crossref gives online publication 24 Feb 2014; print volume 41(2), 2015. Year recorded as 2015 (volume year).",
+    "accessNote": "Abstract read on IDEAS/RePEc (HAL post-print record); bibliographic data at Crossref.",
+    "verifiedVia": [
+      "https://ideas.repec.org/p/hal/journl/hal-01343737.html",
+      "https://api.crossref.org/works/10.1057/eej.2014.9"
+    ],
+    "topics": [
+      "nationality",
+      "nhl-draft",
+      "discrimination",
+      "khl"
+    ]
+  },
+  {
+    "id": "bruner-2011-birthplace-birthdate-world-juniors",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Bruner, Mark W.",
+      "Macdonald, Dany J.",
+      "Pickett, William",
+      "Côté, Jean"
+    ],
+    "year": 2011,
+    "title": "Examination of birthplace and birthdate in world junior ice hockey players",
+    "venue": "Journal of Sports Sciences",
+    "volume": "29",
+    "issue": "12",
+    "pages": "1337-1344",
+    "doi": "10.1080/02640414.2011.597419",
+    "url": "https://doi.org/10.1080/02640414.2011.597419",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Among 566 World Junior (U20) players from Canada, the USA, Sweden and Finland, the relative age effect was consistent across all four countries; players were also less likely to come from major cities, and there was no interaction between relative age and birthplace in any country.",
+    "measured": [
+      {
+        "quantity": "sample by country",
+        "value": "566 players: Canada 153, USA 136, Sweden 140, Finland 137",
+        "population": "IIHF World U20 Championship players 2001-2009",
+        "sample": "566",
+        "quote": "The sample included 566 World Junior (WJR) ice hockey players from four countries (Canada, n = 153; USA, n = 136; Sweden, n = 140; Finland, n = 137)."
+      },
+      {
+        "quantity": "relative age effect across countries",
+        "value": "consistent RAE in all four countries",
+        "population": "same",
+        "sample": "566",
+        "quote": "Findings revealed a consistent RAE across the four countries for World Junior participation from 2000 to 2009."
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read via Europe PMC (PMID 21800970); bibliographic data at Crossref. The abstract gives the competition years as 2001-2009 in one sentence and 2000-2009 in another; both recorded as printed.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1080/02640414.2011.597419&resultType=core&format=json",
+      "https://api.crossref.org/works/10.1080/02640414.2011.597419"
+    ],
+    "topics": [
+      "relative-age-effect",
+      "birthplace",
+      "cross-national",
+      "world-juniors"
+    ]
+  },
+  {
+    "id": "lemoyne-2025-rae-pathways-four-nations",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lemoyne, Jean",
+      "Bespomoshchnov, Vladislav A.",
+      "Saarinen, Mika"
+    ],
+    "year": 2025,
+    "title": "Relative age effects and player pathways in international ice hockey: a longitudinal multi-cohort analysis",
+    "venue": "Frontiers in Psychology",
+    "volume": "16",
+    "issue": "",
+    "pages": "1583349",
+    "doi": "10.3389/fpsyg.2025.1583349",
+    "url": "https://doi.org/10.3389/fpsyg.2025.1583349",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "In 4,306 male players (born 1992-2002) invited to national development and selection camps in Canada, Finland, Czechia and Slovakia between 2009 and 2019, relative age effects were present in all four nations; early-born players were over-represented early, while late-born players began to emerge at the transition to U20, with some nation-specific differences.",
+    "measured": [
+      {
+        "quantity": "sample",
+        "value": "4,306 male players born 1992-2002",
+        "population": "national development/selection camp invitees, Canada, Finland, Czechia, Slovakia, 2009-2019",
+        "sample": "4306",
+        "quote": "Data were drawn from 4,306 players (100% males born between 1992 and 2002), who were invited to national development and selection camps between 2009 and 2019."
+      },
+      {
+        "quantity": "registered players over 18 (context, from IIHF 2025)",
+        "value": "Canada 132,169; Czechia 6,622; Finland 23,028; Slovakia 3,332",
+        "population": "national registrations cited by the authors",
+        "sample": "",
+        "quote": "registered players over 18 years of age [ n Canada = 132,169; n Czechia = 6,622; n Finland = 23,028; n Slovakia = 3,332]"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Open access; abstract and parts of the full text read on frontiersin.org; bibliographic data at Crossref and Europe PMC (PMID 40799332). The nation-specific differences were not extracted in detail. Different from lemoyne-2023-rae-reversal already in refs_transfer.json.",
+    "verifiedVia": [
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1583349/full",
+      "https://api.crossref.org/works/10.3389/fpsyg.2025.1583349"
+    ],
+    "topics": [
+      "relative-age-effect",
+      "cross-national",
+      "talent-pathways",
+      "national-teams"
+    ]
+  },
+  {
+    "id": "geithner-2006-women-positional-differences",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Geithner, Christina A",
+      "Lee, Amanda M",
+      "Bracko, Michael R"
+    ],
+    "year": 2006,
+    "title": "Physical and performance differences among forwards, defensemen, and goalies in elite women's ice hockey",
+    "venue": "Journal of Strength and Conditioning Research",
+    "volume": "20",
+    "issue": "3",
+    "pages": "500-5",
+    "doi": "10.1519/17375.1",
+    "url": "https://doi.org/10.1519/17375.1",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "In 112 University of Alberta women players, forwards, defenders and goalies differed in some anthropometric, fitness and skating measures: defenders had the most robust build, forwards were leaner with greater anaerobic power, and forwards and defenders were more agile than goalies. The authors conclude performance demands are position specific.",
+    "measured": [
+      {
+        "quantity": "sample size",
+        "value": "112 players; age 21.4 +/- 2.9 years",
+        "population": "University of Alberta women's ice hockey players",
+        "sample": "112",
+        "quote": "Subjects were 112 University of Alberta women players (21.4 +/- 2.9 years of age)."
+      }
+    ],
+    "correctionNote": "Abstract states positional differences had 'not' previously been examined 'in elite women's ice hockey'.",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/16977704/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16977704"
+    ],
+    "topics": [
+      "women",
+      "physiology",
+      "anthropometrics",
+      "positional-differences"
+    ]
+  },
+  {
+    "id": "ransdell-2013-elite-female-off-ice-fitness",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Ransdell, Lynda B",
+      "Murray, Teena M",
+      "Gao, Yong"
+    ],
+    "year": 2013,
+    "title": "Off-ice fitness of elite female ice hockey players by team success, age, and player position",
+    "venue": "Journal of Strength and Conditioning Research",
+    "volume": "27",
+    "issue": "4",
+    "pages": "875-84",
+    "doi": "10.1519/JSC.0b013e3182651fd2",
+    "url": "https://doi.org/10.1519/JSC.0b013e3182651fd2",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Off-ice fitness of 204 elite female players from 13 countries at a 2011 IIHF high-performance camp: players from the most successful countries (Canada, USA) weighed more but had less body fat, more lower-body power and upper-body strength and higher aerobic capacity; no significant differences by position. The authors call it the first worldwide sample of elite female players.",
+    "measured": [
+      {
+        "quantity": "sample",
+        "value": "204 players from 13 countries",
+        "population": "elite female ice hockey players, IIHF high-performance camp, Bratislava, July 2011",
+        "sample": "204",
+        "quote": "off-ice fitness profiles of 204 elite female ice hockey players from 13 countries"
+      }
+    ],
+    "correctionNote": "PubMed issue date April 2013 (J Strength Cond Res 27(4):875-84); e-published earlier.",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/22739329/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22739329"
+    ],
+    "topics": [
+      "women",
+      "physiology",
+      "fitness-testing",
+      "anthropometrics",
+      "international"
+    ]
+  },
+  {
+    "id": "tuominen-2016-injuries-womens-international",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Tuominen, Markku",
+      "Stuart, Michael J",
+      "Aubry, Mark",
+      "Kannus, Pekka",
+      "Tokola, Kari",
+      "Parkkari, Jari"
+    ],
+    "year": 2016,
+    "title": "Injuries in women's international ice hockey: an 8-year study of the World Championship tournaments and Olympic Winter Games",
+    "venue": "British Journal of Sports Medicine",
+    "volume": "50",
+    "issue": "22",
+    "pages": "1406-1412",
+    "doi": "10.1136/bjsports-2015-094647",
+    "url": "https://doi.org/10.1136/bjsports-2015-094647",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Over 8 years of IIHF women's World Championships, U18 Women's World Championships and Olympic tournaments, 168 injuries were recorded in 637 games (6.4 per 1000 player-games); concussion was the most common head injury, and the injury risk was about half that in the men's championships. The authors recommend continuing full facial protection in all future female tournaments.",
+    "measured": [
+      {
+        "quantity": "injury rate",
+        "value": "6.4 per 1000 player-games; 22.0/1000 player-game hours",
+        "population": "women's World Championship, U18 and Olympic tournaments, 8 years",
+        "sample": "168 injuries in 637 games",
+        "quote": "168 injuries were recorded in 637 games over an 8-year period resulting in an injury rate (IR) of 6.4 per 1000 player-games"
+      },
+      {
+        "quantity": "concussion share of head injuries",
+        "value": "74.3%; IR 1.0/1000 player-games",
+        "population": "same",
+        "sample": "same",
+        "quote": "A concussion (74.3%; IR 1.0/1000 player-games) was the most common head injury."
+      },
+      {
+        "quantity": "risk relative to men",
+        "value": "about half",
+        "population": "same",
+        "sample": "same",
+        "quote": "The risk of injury to female ice hockey players at World Championship and Olympic tournaments was about half of that observed in the men's Championships."
+      }
+    ],
+    "correctionNote": "Epub 7 July 2015; issue BJSM 50(22), Nov 2016. Quotes from the PubMed abstract.",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/26153516/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26153516"
+    ],
+    "topics": [
+      "women",
+      "injury-epidemiology",
+      "concussion",
+      "face-protection",
+      "international"
+    ]
+  },
+  {
+    "id": "douglas-2019-world-class-women-on-ice-demands",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Douglas, Adam",
+      "Rotondi, Michael A",
+      "Baker, Joseph",
+      "Jamnik, Veronica K",
+      "Macpherson, Alison K"
+    ],
+    "year": 2019,
+    "title": "On-Ice Physical Demands of World-Class Women's Ice Hockey: From Training to Competition",
+    "venue": "International Journal of Sports Physiology and Performance",
+    "volume": "14",
+    "issue": "9",
+    "pages": "1227-1232",
+    "doi": "10.1123/ijspp.2018-0571",
+    "url": "https://doi.org/10.1123/ijspp.2018-0571",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Wearable-technology loads of 25 world-class women players over one season (61 training sessions, 44 matches) showed competition had greater load and intensity than training, and defenders had lower outputs than forwards.",
+    "measured": [
+      {
+        "quantity": "sessions recorded",
+        "value": "105 (61 training, 44 matches)",
+        "population": "world-class women's ice hockey players, one season",
+        "sample": "25 players",
+        "quote": "A total of 105 on-ice sessions were recorded, which consisted of 61 training sessions and 44 matches."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/30859859/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30859859"
+    ],
+    "topics": [
+      "women",
+      "on-ice-performance",
+      "workload",
+      "wearables",
+      "positional-differences"
+    ]
+  },
+  {
+    "id": "brook-2017-ncaa-women-concussion",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Brook, Emily M",
+      "Kroshus, Emily",
+      "Hu, Caroline H",
+      "Gedman, Marissa",
+      "Collins, Jamie E",
+      "Matzkin, Elizabeth G"
+    ],
+    "year": 2017,
+    "title": "Incidence of Sports-Related Concussion Among NCAA Women's Ice Hockey Athletes",
+    "venue": "Orthopaedic Journal of Sports Medicine",
+    "volume": "5",
+    "issue": "7",
+    "pages": "2325967117714445",
+    "doi": "10.1177/2325967117714445",
+    "url": "https://doi.org/10.1177/2325967117714445",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Anonymous survey of 459 NCAA women's ice hockey players: 13.3% reported a diagnosed concussion in the 2014-15 season (1.18 per 1000 athlete-exposures), nearly half reported at least one in their career, and many reported playing on with symptoms or not disclosing them.",
+    "measured": [
+      {
+        "quantity": "concussion incidence rate",
+        "value": "1.18 (95% CI 0.92-1.51) per 1000 athlete-exposures; 0.58 per 1000 hours of ice time",
+        "population": "NCAA women's ice hockey athletes, 2014-15 season (self-report survey)",
+        "sample": "459",
+        "quote": "The incidence rate was 1.18 (95% CI, 0.92-1.51) per 1000 athlete-exposures to a game or practice"
+      },
+      {
+        "quantity": "career diagnosed concussion",
+        "value": "47.7% (n = 219)",
+        "population": "same",
+        "sample": "459",
+        "quote": "About half (n = 219, 47.7%) of respondents reported at least 1 diagnosed concussion over the duration of their entire organized ice hockey career."
+      }
+    ],
+    "correctionNote": "Open access (PMC5528947); only the abstract was read. A conflict-of-interest note says one author is a research consultant for the NCAA.",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/28812036/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28812036",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5528947/"
+    ],
+    "topics": [
+      "women",
+      "concussion",
+      "injury-epidemiology",
+      "college"
+    ]
+  },
+  {
+    "id": "bloom-2021-professional-women-concussion",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Bloom, David A",
+      "Whitney, Darryl C",
+      "Gonzalez-Lomas, Guillem",
+      "Carter, Cordelia W"
+    ],
+    "year": 2021,
+    "title": "The Incidence of Concussion and Symptom Non-Reporting Among Professional Women's Ice Hockey Players",
+    "venue": "Bulletin of the Hospital for Joint Diseases (2013)",
+    "volume": "79",
+    "issue": "3",
+    "pages": "158-162",
+    "doi": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34605752/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Survey of 54 National Women's Hockey League players at the end of 2018-19: 57% reported at least one physician-diagnosed concussion in their career, and of those with symptoms 69% had played on at least once. The background states female players have concussion rates similar to males despite rules that do not allow body checking.",
+    "measured": [
+      {
+        "quantity": "career diagnosed concussion",
+        "value": "31 of 54 (57%)",
+        "population": "National Women's Hockey League players, end of 2018-19 season",
+        "sample": "54",
+        "quote": "Thirtyone (57%) respondents reported at least one concussion diagnosed during their playing career"
+      },
+      {
+        "quantity": "background claim on checking",
+        "value": "rates similar to male players despite no body checking",
+        "population": "female ice hockey players (background statement, not a result)",
+        "sample": "",
+        "quote": "Female ice hockey players have rates of sports-related concussion that are similar to male participants at various levels of play, despite differences in the rules that do not allow for body checking"
+      }
+    ],
+    "correctionNote": "No DOI listed in PubMed; URL is the PubMed record. 'Thirtyone' is spelled so in the PubMed abstract. The quote in the second 'measured' entry is from the Background, i.e. the authors' summary of earlier literature, not this study's data.",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/34605752/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34605752"
+    ],
+    "topics": [
+      "women",
+      "concussion",
+      "professional",
+      "body-checking"
+    ]
+  },
+  {
+    "id": "costello-2014-where-are-female-participants",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Costello, Joseph T",
+      "Bieuzen, Francois",
+      "Bleakley, Chris M"
+    ],
+    "year": 2014,
+    "title": "Where are all the female participants in Sports and Exercise Medicine research?",
+    "venue": "European Journal of Sport Science",
+    "volume": "14",
+    "issue": "8",
+    "pages": "847-51",
+    "doi": "10.1080/17461391.2014.911354",
+    "url": "https://doi.org/10.1080/17461391.2014.911354",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Across 1382 original articles in Medicine and Science in Sports and Exercise, British Journal of Sports Medicine and American Journal of Sports Medicine over three years, 39% of participants were female and 61% male; the average female share per article was 35-37%, and females were significantly under-represented in all three journals. Not specific to hockey.",
+    "measured": [
+      {
+        "quantity": "share of female participants",
+        "value": "39% (2,366,968 of 6,076,580)",
+        "population": "participants in original research in three Sports and Exercise Medicine journals over three years",
+        "sample": "1382 articles",
+        "quote": "A total of 2,366,968 (39%) participants were female and 3,709,612 (61%) were male."
+      },
+      {
+        "quantity": "average female share per article",
+        "value": "35% to 37%",
+        "population": "same",
+        "sample": "1382 articles",
+        "quote": "The average percentage of female participants per article across the journals ranged from 35% to 37%."
+      }
+    ],
+    "correctionNote": "Brief's citation (Costello et al. 2014, title as given) confirmed: Eur J Sport Sci 14(8):847-51, Epub 25 Apr 2014.",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/24766579/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24766579"
+    ],
+    "topics": [
+      "women",
+      "research-representation",
+      "sports-medicine",
+      "meta-research"
+    ]
+  },
+  {
+    "id": "paul-2023-male-vs-female-athletes-research",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Paul, Ryan W",
+      "Sonnier, John Hayden",
+      "Johnson, Emma E",
+      "Hall, Anya T",
+      "Osman, Alim",
+      "Connors, Gregory M",
+      "Freedman, Kevin B",
+      "Bishop, Meghan E"
+    ],
+    "year": 2023,
+    "title": "Inequalities in the Evaluation of Male Versus Female Athletes in Sports Medicine Research: A Systematic Review",
+    "venue": "The American Journal of Sports Medicine",
+    "volume": "51",
+    "issue": "12",
+    "pages": "3335-3342",
+    "doi": "10.1177/03635465221131281",
+    "url": "https://doi.org/10.1177/03635465221131281",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "In 669 studies (2017-2021) in six top sports medicine journals, 70.7% isolated male athletes, 8.8% isolated female athletes and 20.5% included both; male athletes were more commonly researched in several sports, hockey among them. The abstract gives no hockey-specific numbers.",
+    "measured": [
+      {
+        "quantity": "studies isolating female athletes",
+        "value": "8.8% (vs 70.7% male only, 20.5% both)",
+        "population": "non-review studies 2017-2021 in 6 top sports medicine journals",
+        "sample": "669 studies",
+        "quote": "Most studies isolated male athletes (70.7%), while 8.8% isolated female athletes and 20.5% included male and female athletes."
+      },
+      {
+        "quantity": "hockey",
+        "value": "male athletes more commonly researched (no figure in abstract)",
+        "population": "same",
+        "sample": "669 studies",
+        "quote": "male athletes were more commonly researched in baseball, soccer, American football, basketball, rugby, hockey, and Australian football."
+      }
+    ],
+    "correctionNote": "Epub 1 Dec 2022; issue Oct 2023. The abstract says 'hockey' without specifying ice or field hockey; full text (with any hockey-specific counts) not read.",
+    "verifiedVia": [
+      "https://pubmed.ncbi.nlm.nih.gov/36453705/",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36453705"
+    ],
+    "topics": [
+      "women",
+      "research-representation",
+      "sports-medicine",
+      "meta-research",
+      "hockey"
+    ]
+  },
+  {
+    "id": "women-hockey-research-share",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "(study quantifying the share of ice hockey research done on women/female players)",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No peer-reviewed study or review was found that states what share of ice hockey research has been done on women or female players. The nearest evidence: Paul et al. 2023 (sports medicine journals 2017-2021) lists hockey among sports where male athletes were more commonly studied, without a figure in the abstract; Costello et al. 2014 gives 39% female participants across Sports and Exercise Medicine research generally. No percentage for hockey is recorded.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=ice+hockey+AND+(bibliometric+OR+audit+OR+%22systematic+review%22)+AND+(female+OR+women)+AND+(representation+OR+underrepresent*)",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=hockey%5Btiab%5D+AND+female%5Bti%5D+AND+(scoping%5Bti%5D+OR+systematic%5Bti%5D)",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=ice+hockey+research+female+players+gap"
+    ],
+    "topics": [
+      "women",
+      "research-representation",
+      "meta-research",
+      "hockey"
+    ]
+  }
+]
