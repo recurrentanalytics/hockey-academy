@@ -1,4 +1,5 @@
 import type { Task } from '../../schema.ts';
+import { CLASS_CHOICES, classChoice } from '../../classes.ts';
 
 export const tasks: Task[] = [
   /* ---------- automatically graded ---------- */
@@ -75,6 +76,104 @@ export const tasks: Task[] = [
     choices: ['1:00', '3:00', '5:40', '11:40'],
     answer: 2,
     explanation: '5:40 when down one and 11:40 when down two — outputs of a model with constant scoring probabilities, average teams and no momentum. About one minute is the usual practice described by Beaudoin and Swartz, not a model result.',
+  },
+
+  /* ---------- ported from the sibling build's ANA 101, re-checked against this Library ---------- */
+  {
+    id: 'first-statistics.poisson-sd', format: 'statistical-interpretation', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['poisson-scoring'],
+    prompt: 'A team’s goals in a game are modelled as Poisson with a mean of 2.35. What is the standard deviation of its goals in one game?',
+    numeric: { value: 1.53, tolerance: 0.02, unit: 'goals' },
+    explanation: 'For a Poisson distribution the variance equals the mean, so the standard deviation is √2.35 ≈ 1.53 — about two-thirds of the mean itself, which is why one game’s score says little about the teams. A model result, true under a constant rate and independent goals.',
+  },
+  {
+    id: 'first-statistics.fenwick-count', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['fenwick', 'corsi', 'shot-attempt'],
+    prompt: 'In one period a team has 11 shots on goal (one of them a goal), 5 missed shots and 6 attempts blocked by the opponent. What is its Fenwick count for the period?',
+    numeric: { value: 16, tolerance: 0, unit: 'attempts' },
+    explanation: 'Fenwick counts unblocked attempts: shots on goal plus missed shots, 11 + 5 = 16. Corsi would add the 6 blocked attempts, 22. The goal is not added again: it is already one of the shots on goal.',
+  },
+  {
+    id: 'first-statistics.share-of-attempts', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['shot-share', 'corsi'],
+    prompt: 'At 5-on-5 a team attempts 58 shots (on goal, missed and blocked together) and its opponent attempts 46. What is the team’s shot share, in per cent?',
+    numeric: { value: 55.8, tolerance: 0.1, unit: '%' },
+    explanation: 'Share = for ÷ (for + against) = 58 ÷ 104 ≈ 55.8 %. Dividing by the opponent’s count (58 ÷ 46) gives a ratio, not a share.',
+  },
+  {
+    id: 'first-statistics.pdo-compute', format: 'statistical-interpretation', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['pdo', 'shooting-percentage', 'save-percentage'],
+    prompt: 'Over a stretch of games at 5-on-5 a team scores 9 goals on 110 shots on goal and allows 7 goals on 100 shots on goal. What is its PDO?',
+    numeric: { value: 101.2, tolerance: 0.1 },
+    explanation: 'Shooting percentage 9 ÷ 110 ≈ 8.18 %; save percentage 1 − 7 ÷ 100 = 93.0 %; PDO ≈ 101.2. The two percentages have different denominators: the team’s own shots for the first, the opponent’s for the second.',
+  },
+  {
+    id: 'first-statistics.pdo-class', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['pdo', 'evidence-classes'],
+    prompt: 'Which evidence class does this statement belong to? “Because every shot on goal is either a goal or a save, the shooting percentage of one team and the save percentage of its opponent on the same shots sum to exactly 100, so the PDO of a whole league is 100.”',
+    choices: CLASS_CHOICES, answer: classChoice('M'),
+    explanation: 'It follows from the definitions by arithmetic, with no data needed: a derived result. Not E or S, since no study or data set is involved; not R, since the rule book defines neither percentage.',
+  },
+  {
+    id: 'first-statistics.why-attempts', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['goal-share', 'shot-share', 'shot-attempt'], sources: ['macdonald-2012-ridge-plus-minus'],
+    prompt: 'Which statement gives the lecture’s argument for looking at shot share as well as goal share?',
+    choices: [
+      'Shot attempts are far more numerous than goals, so a share built on them carries less chance variation after the same number of games.',
+      'Shot attempts matter more to winning than goals do.',
+      'The rule book awards standings points partly on shot attempts.',
+      'Goals are recorded less accurately than shot attempts.',
+    ],
+    answer: 0,
+    explanation: 'The argument is about precision: about ten times as many events, about √10 times less relative noise. It is not a claim that attempts matter more than goals, and it does not settle whether shot share predicts results better — that is an empirical question.',
+  },
+  {
+    id: 'first-statistics.on-ice-rate', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['rate-statistics'],
+    prompt: 'With a certain defender on the ice at 5-on-5, his team attempts 18 shots in 14 minutes of play. What is the on-ice rate of shot attempts per sixty minutes?',
+    numeric: { value: 77.1, tolerance: 0.2, unit: 'per 60' },
+    explanation: '18 ÷ 14 × 60 ≈ 77.1. The rate allows comparison with a player who played more or fewer minutes, but 14 minutes is a small denominator: report it with the rate.',
+  },
+  {
+    id: 'first-statistics.strength-mix', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['rate-statistics', 'strength-state'],
+    prompt: 'Two forwards have the same number of shot attempts per sixty minutes over all their ice time. One plays two minutes of power play a game and the other none. What follows?',
+    choices: [
+      'Nothing about their play at 5-on-5 can be concluded until the rates are separated by strength state.',
+      'They are equally effective at generating attempts.',
+      'The forward with power-play time is the better player, since coaches give that time to better players.',
+      'The forward without power-play time must have the higher 5-on-5 rate by exactly the power-play share of minutes.',
+    ],
+    answer: 0,
+    explanation: 'Rates differ between strength states, so an all-situations rate mixes performance with usage. The second forward probably has the higher 5-on-5 rate, but by how much depends on the power-play rate, which is not given. The third option infers ability from a coach’s decision.',
+  },
+  {
+    id: 'first-statistics.class-trailing-share', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['score-effects', 'evidence-classes'], sources: ['topic-score-effects-jlikens-2011'],
+    prompt: 'Which evidence class does this statement belong to? “Over three NHL seasons, teams that were trailing took 55.2 % of even-strength shot attempts.”',
+    choices: CLASS_CHOICES, answer: classChoice('S'),
+    explanation: 'A pattern counted in stated data, read in full at its source: S. The causal version — that the score itself makes the same team shoot more — would be H in the Library, because the pattern alone does not separate a change in play from the kinds of teams that tend to trail.',
+  },
+  {
+    id: 'first-statistics.define-attempt', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['operational-definition', 'shot-attempt'],
+    prompt: 'You are writing an operational definition of “shot attempt” for a tagging project. Which of the following must it settle? Tick every one.',
+    choices: [
+      'Which events qualify: for example, whether a puck thrown at the net from the corner counts, and how a blocked attempt is recognised.',
+      'At which strength states attempts are counted.',
+      'Who records the events and from what source, so that a second observer could repeat the count.',
+      'Which team won the game.',
+    ],
+    answer: 0, answers: [0, 1, 2],
+    explanation: 'An operational definition must let two observers working apart produce the same count: it fixes the qualifying events, the conditions under which they are counted and the procedure. The result of the game is an outcome, not part of the definition.',
+  },
+  {
+    id: 'first-statistics.goal-share-predicts', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['predictive-validity', 'goal-share'],
+    prompt: 'True or false: because goal share records exactly what happened, a team’s goal share over its first twenty games must be the best available predictor of its goal share over the next twenty.',
+    choices: ['True', 'False'],
+    answer: 1,
+    explanation: 'False. Describing and predicting are different tasks. Twenty games contain few goals, so much of the figure is chance that will not repeat. Whether another statistic predicts better is an empirical matter; the statement treats the answer as following from the definition.',
   },
 
   /* ---------- rubric-graded ---------- */

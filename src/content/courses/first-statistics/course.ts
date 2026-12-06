@@ -10,7 +10,9 @@ export const course: Course = {
   description:
     'What hockey counts and what the counts can bear. Goals, shots and shot attempts; Corsi and Fenwick exactly defined; shares, percentages and rates; plus-minus and its confounds; why percentages regress; what “expected goals” has meant; zone entries; and the pulled goaltender as a decision problem. Every real number comes with its source and sample; every worked example is labelled as constructed.',
   outcomes: [
+    'Explain why goals, being rare, are a noisy record of play, using the Poisson model and saying what the cited tests of it did and did not establish.',
     'Compute shots on goal, Fenwick, Corsi, shares, percentages and per-60 rates from an event table.',
+    'Attach to every number its minutes, strength state, score context, definition and question, and separate the described score effect from the causal claim.',
     'Explain what plus-minus confounds and why regression adjustments were proposed.',
     'Show from sample size why shooting percentage, save percentage and their sum regress towards the average.',
     'Describe accurately what a cited model did — its unit, inputs, test and assumptions — and refuse claims it does not support.',
@@ -19,6 +21,7 @@ export const course: Course = {
   prerequisites: ['hockey-knowledge'],
   lessons: [
     'first-statistics.1-counting-and-its-limits',
+    'first-statistics.2-rates-and-context',
     'first-statistics.2-seminar-what-shots-measure',
     'first-statistics.3-lab-workbench',
   ],
@@ -26,6 +29,8 @@ export const course: Course = {
     'first-statistics.blocked-shot',
     'first-statistics.event-count',
     'first-statistics.per60',
+    'first-statistics.poisson-sd',
+    'first-statistics.class-trailing-share',
     'first-statistics.macdonald-what',
     'first-statistics.entry-figure',
     'first-statistics.explain-plus-minus',

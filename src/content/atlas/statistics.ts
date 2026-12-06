@@ -152,4 +152,23 @@ export const concepts: Concept[] = [
       { type: 'related-to', to: 'regression-to-the-mean' },
     ],
   },
+  {
+    id: 'poisson-scoring', name: 'Poisson scoring', department: 'analytics', cls: 'M',
+    definition: 'The model in which goals arrive at a constant average rate, each independently of the last, so that the number of goals in a stretch of play has a Poisson distribution whose variance equals its mean. One season’s model fitted on these lines was found by its authors to predict “adequately”; it is an approximation, not a law of the game.',
+    sources: ['buttrey-2011-nhl-scoring-rates'],
+    relations: [
+      { type: 'prerequisite-of', to: 'goal-share' },
+      { type: 'related-to', to: 'sample-size' },
+    ],
+  },
+  {
+    id: 'predictive-validity', name: 'Predictive validity', department: 'analytics', cls: 'I',
+    definition: 'How well a statistic observed in one set of games foretells outcomes in a different set. It is a separate property from describing the games it was counted in, and it has to be measured out of sample: compute the statistic in some games, compare it with results in others.',
+    sources: ['macdonald-2012-expected-goals', 'topic-predictive-validity-weissbock-2014'],
+    relations: [
+      { type: 'related-to', to: 'shot-share' },
+      { type: 'related-to', to: 'expected-goals' },
+      { type: 'related-to', to: 'reproducibility' },
+    ],
+  },
 ];

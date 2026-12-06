@@ -640,7 +640,7 @@
     "url": "https://doi.org/10.1080/00031305.1977.10479184",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "Bibliographic record only: the article appeared in The American Statistician, volume 31, issue 1 (February 1977), pages 8-12. Neither abstract nor text was read, so no result is recorded.",
+    "finding": "Per the abstract (read in OpenAlex's reconstruction, not on the publisher's page): separate Poisson distributions were evaluated with several hypothesis tests for the goals for and against of each of the 16 NHL teams of 1973-74, home and away; after examining the independence of goals for and against, these were used to explain the order of finish, with results the author calls 'quite surprising'. The abstract does not say whether the Poisson fits were accepted, so the paper is not cited as showing that goals follow a Poisson distribution.",
     "measured": [
       {
         "quantity": "Abstract readable",

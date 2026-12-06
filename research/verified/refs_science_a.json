@@ -285,7 +285,7 @@
     "url": "https://doi.org/10.1007/BF02844158",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "The article exists as cited (Crossref and OpenAlex: Sports Engineering 6(1), 31-39, March 2003). Its abstract and text could not be read: the Springer page is behind a bot challenge and Crossref, OpenAlex and Semantic Scholar hold no abstract. The puck velocities by group were therefore read in the first author's McGill master's thesis of the same title (record wu-2002-slap-wrist-shots-thesis) and, for the male slap shot, in the group's 2001 ISBS paper (record topic-puck-speed-pearsall-2001-isbs). No number is recorded here because the journal article itself was not read.",
+    "finding": "Per the abstract (read via Springer's citation-export service): shot mechanics of 20 male and 20 female subjects, ten skilled and ten unskilled in each group, were recorded with a force plate, high-speed film of stick movement and bending, and a radar gun for peak puck velocity. Puck velocity depended on skill level and body strength but not on stick type, and skilled players generated more vertical force and stick bend, partly by adjusting their hand positions. The abstract gives no velocities; numbers are taken from the first author's thesis of the same title (record wu-2002-slap-wrist-shots-thesis).",
     "measured": [
       {
         "quantity": "Abstract readable",
@@ -769,7 +769,7 @@
     "url": "https://doi.org/10.1063/1.2169444",
     "abstractRead": true,
     "accessLevel": "full-text",
-    "finding": "The article's summary states that in 1859 Michael Faraday postulated that a thin film of liquid covers the surface of ice even at temperatures well below freezing, and that the dynamics of ice surfaces, neglected for nearly a century, has grown into an active research topic. Only this summary was read, not the article text.",
+    "finding": "A Physics Today feature (December 2005) on the history of explanations for the slipperiness of ice. Pressure melting cannot explain skating at low temperatures: a skater's pressure of a few hundred atmospheres lowers the melting point by only a few degrees (Joly's 466 atm and −3.5 °C). Bowden and Hughes (1939) proposed frictional heating; Faraday (1859) postulated a thin liquid film on ice well below freezing, and atomic-force measurements put the upper limit of the liquid-like layer at 12 nm at −24 °C to 70 nm at −0.7 °C. The article concludes that each mechanism plays a role that depends on temperature, and gives −9 °C as the optimum for hockey and −5.5 °C for figure skating.",
     "measured": [
       {
         "quantity": "Pressure-melting refutation (cannot explain skating at low temperatures)",
@@ -1392,7 +1392,7 @@
     "url": "https://doi.org/10.1007/BF02844205",
     "abstractRead": true,
     "accessLevel": "abstract",
-    "finding": "The article exists as cited by Crossref and OpenAlex (Sports Engineering 10(2), 75-85, June 2007). Its abstract and text could not be read (Springer bot challenge; no abstract in Crossref or OpenAlex), so it is not known from this check whether it reports puck drag or lift coefficients. See topic-puck-flight-schwiewagner-2006 for the conference version whose abstract was read.",
+    "finding": "Per the abstract (read as fragments through a page summariser, flagged in the access note): a simulation of pucks leaving the rink found that raising the protective wall from 117 cm to 380 cm lowers the relative frequency of shots able to hit a spectator by 80 %, while the maximum velocity of such shots falls only from 28.4 to 25.2 m/s, and that a wall of 10.8 m stops all outgoing shots; the international minimum height of board plus glass is given as 197 cm. Whether the article reports puck drag or lift coefficients is not known from the abstract.",
     "measured": [
       {
         "quantity": "Abstract readable",
