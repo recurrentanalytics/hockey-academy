@@ -620,19 +620,49 @@
         "population": "players on elite junior teams in Canadian ice hockey (earlier literature, as summarised by the authors)",
         "sample": "background statement, not this study's sample",
         "quote": "nearly 40% of players on elite junior teams are born in the first quarter of the year"
+      },
+      {
+        "quantity": "Roughly 45% never played an NHL game",
+        "value": "confirmed at source: Materials and Methods",
+        "population": "Canadian-born non-goaltender NHL draftees 1980-2006",
+        "sample": "n = 2,736 (Table 1 total for >=1 game is 53%, i.e. 47% never played)",
+        "quote": "Because roughly 45% of draftees never play in a single NHL game, productivity measures have a non-normal distribution."
+      },
+      {
+        "quantity": "200-point shares by birth quarter",
+        "value": "confirmed at source: Results, 'Selection bias' subsection; Fig. 3, Table 1",
+        "population": "as above",
+        "sample": "n = 2,736",
+        "quote": "the percentages from each quarter reaching 200 points were 8%, 13%, 15%, and 17% (OR: 1.71, 2.02, 2.36)"
+      },
+      {
+        "quantity": ">=1 NHL game shares",
+        "value": "confirmed at source: Results, 'Selection bias'",
+        "population": "as above",
+        "sample": "n = 2,736",
+        "quote": "the percentages were 48%, 53%, 55%, and 65% (OR: 1.22, 1.32, 2"
+      },
+      {
+        "quantity": "2,736 Canadian-born skaters 1980-2006; 36% Q1 and 14.5% Q4",
+        "value": "confirmed at source: Introduction; Results first paragraph; Table 1 counts 985 (Q1) and 396 (Q4) of 2736",
+        "population": "Canadian-born non-goaltender draftees",
+        "sample": "n = 2,736;",
+        "quote": "our sample size of draftees was 44 times larger (n = 2,736 Canadian-born non-goaltenders) / Overall, 36% of draftees came from the first quarter and 14.5% came from the fourth quarter."
       }
     ],
     "correctionNote": "Citation as given is correct. Open access; full text read.",
     "verifiedVia": [
       "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23460902&rettype=abstract&retmode=text",
       "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3584041&retmode=xml",
-      "https://api.crossref.org/works/10.1371/journal.pone.0057753"
+      "https://api.crossref.org/works/10.1371/journal.pone.0057753",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3584041/fullTextXML"
     ],
     "topics": [
       "relative-age",
       "talent"
     ],
-    "pmid": "23460902"
+    "pmid": "23460902",
+    "accessNote": "Re-checked at source on 2026-12-06. see its entry below)."
   },
   {
     "id": "soberlak-2003-developmental-activities",
@@ -733,6 +763,25 @@
         "population": "goaltenders 'representing the highest levels of hockey in the Calgary area'",
         "sample": "N = 8",
         "quote": "Eight (N=8) goaltenders participated in the study, all of which were members of Varsity hockey teams"
+      },
+      {
+        "quantity": "952.3 ms saves vs 826.1 ms goals",
+        "value": "confirmed at source: abstract (Human Movement Science 25:733-752)",
+        "population": "elite goaltenders, wrist shots from 5 m and 10 m on ice",
+        "sample": "abstract gives no n",
+        "quote": "the duration was longer on saves (M=80.5%; 952.3 ms) compared to goals (onset 18.86%; M=70.1%, 826.1 ms)"
+      },
+      {
+        "quantity": "70.53% of trials on puck/stick",
+        "value": "confirmed at source: abstract",
+        "population": "as above",
+        "sample": "all trials; count not stated",
+        "quote": "The quiet eye was located on the puck/stick during the preparation and execution of the shot in 70.53% of all trials"
+      },
+      {
+        "quantity": "Distance not a factor in saves",
+        "value": "confirmed at source: abstract",
+        "quote": "the goalies faced shots that were significantly different in phase durations due to distance (5 versus 10 m), but this was not a factor in making saves"
       }
     ],
     "correctionNote": "Citation as given is correct. All gaze numbers are from the article abstract (PubMed). The article full text is paywalled; the sample size comes from the first author's open-access 2005 M.Sc. thesis with the same title (University of Calgary, doi:10.11575/PRISM/11803), on which the article is based - confirm against the article before printing 'n = 8' as the article's sample.",
@@ -741,13 +790,15 @@
       "https://api.crossref.org/works/10.1016/j.humov.2006.07.001",
       "https://vuir.vu.edu.au/3062/",
       "https://prism.ucalgary.ca/handle/1880/41862",
-      "https://ucalgary.scholaris.ca/bitstreams/8dee9d9d-9234-447a-ac74-b41e12bca108/download"
+      "https://ucalgary.scholaris.ca/bitstreams/8dee9d9d-9234-447a-ac74-b41e12bca108/download",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17050024%20AND%20SRC:MED&format=json&resultType=core"
     ],
     "topics": [
       "gaze",
       "goaltending"
     ],
-    "pmid": "17050024"
+    "pmid": "17050024",
+    "accessNote": "Re-checked at source on 2026-12-06."
   },
   {
     "id": "johnston-2018-hockey-plays-and-strategies",
@@ -818,7 +869,14 @@
     "abstractRead": false,
     "accessLevel": "bibliographic-only",
     "finding": "Library of Congress catalogue record: Percival, Lloyd, The hockey handbook, Toronto: Copp Clark Co.; New York: A. S. Barnes [1951], 320 p., illustrated. Later catalogue records show a revised edition (New York: Barnes, 1961) and a 1997 'New format ed.' revised by Wayne Major, Larry Sadler and Robert Thom (Firefly Books).",
-    "measured": [],
+    "measured": [
+      {
+        "quantity": "Page count 320 vs 322",
+        "value": "confirmed at source: LC MARC 300 field vs Open Library edition (source record marc_scms ADAM), both with LCCN 51014721",
+        "sample": "Unresolved conflict; LC (cataloguing agency) says 320; 322 matches the 1961 revised edition records (LCCN 61009614)",
+        "quote": "LC 300: '320 p. $b illus. $c 23 cm.' / Open Library: 'pagination': '322 p.'"
+      }
+    ],
     "correctionNote": "Author, title and year confirmed. Publisher detail added: Copp Clark (Toronto) with A. S. Barnes (New York), 1951. Page count is 320 p. in the LC record and 322 p. in the Open Library record. The 1992 McClelland & Stewart 'Revised edition' is taken from Open Library edition metadata only. Book content was not read; no claims about its content or influence may be cited from this record.",
     "verifiedVia": [
       "https://lccn.loc.gov/51014721/marcxml",
@@ -832,7 +890,8 @@
       "coaching"
     ],
     "edition": "first edition 1951; Rev. ed. New York: Barnes, 1961 (322 p.); revised edition McClelland & Stewart, 1992 (ISBN 9781895246032); 'New format ed.' revised by Wayne Major, Larry Sadler and Robert Thom, Buffalo, N.Y.: Firefly Books, 1997 (xv, 368 p., ISBN 1552091279)",
-    "isbn": ""
+    "isbn": "",
+    "accessNote": "Re-checked at source on 2026-12-06. Keep 320 (LC) and note 322 (Open Library)."
   },
   {
     "id": "tarasov-1969-road-to-olympus",

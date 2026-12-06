@@ -283,15 +283,34 @@
     "pages": "31-39",
     "doi": "10.1007/BF02844158",
     "url": "https://doi.org/10.1007/BF02844158",
-    "abstractRead": false,
-    "accessLevel": "bibliographic-only",
+    "abstractRead": true,
+    "accessLevel": "abstract",
     "finding": "The article exists as cited (Crossref and OpenAlex: Sports Engineering 6(1), 31-39, March 2003). Its abstract and text could not be read: the Springer page is behind a bot challenge and Crossref, OpenAlex and Semantic Scholar hold no abstract. The puck velocities by group were therefore read in the first author's McGill master's thesis of the same title (record wu-2002-slap-wrist-shots-thesis) and, for the male slap shot, in the group's 2001 ISBS paper (record topic-puck-speed-pearsall-2001-isbs). No number is recorded here because the journal article itself was not read.",
-    "measured": [],
+    "measured": [
+      {
+        "quantity": "Abstract readable",
+        "value": "confirmed at source: Springer citation export (RIS, AB field) for the article; Springer article page itself is behind a JS bot challenge",
+        "quote": "Shot mechanics were evaluated by simultaneously recording ground reaction forces from a force plate, stick movement and bending from high speed filming and peak puck velocity from a radar gun."
+      },
+      {
+        "quantity": "Sample: 20 male + 20 female, 10 skilled/10 unskilled per gender",
+        "value": "confirmed at source: abstract",
+        "population": "ice hockey players",
+        "sample": "n = 40",
+        "quote": "Twenty male and twenty female subjects were tested. Ten of each gender group were considered skilled and ten unskilled."
+      },
+      {
+        "quantity": "Results: slap faster; velocity depends on skill and strength, not stick type; skilled players more vertical force/bend via hand position",
+        "value": "confirmed at source: abstract (also '1) the slap shot was much faster than the wrist shot corresponding to greater vertical loading force, stick bending, and greater width of the hand placement')",
+        "quote": "the puck velocity was influenced by skill level and body strength but not stick type; and, 3) that skilled players were able to generate more vertical force and bend of the stick, in part, by adjusting their hand positions"
+      }
+    ],
     "correctionNote": "Citation as given is correct. Group puck velocities are NOT recorded in this record: they were read only in the thesis of the same title, not in the journal article. Cite the thesis for the numbers, or check them against the article's tables first.",
     "verifiedVia": [
       "https://api.crossref.org/works/10.1007/bf02844158",
       "https://api.openalex.org/works/https://doi.org/10.1007/bf02844158",
-      "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/bf02844158?fields=title,abstract,authors,year,venue,journal,externalIds,openAccessPdf,tldr"
+      "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/bf02844158?fields=title,abstract,authors,year,venue,journal,externalIds,openAccessPdf,tldr",
+      "https://citation-needed.springer.com/v2/references/10.1007/BF02844158?format=refman&flavour=citation"
     ],
     "topics": [
       "shooting",
@@ -299,7 +318,8 @@
       "wrist-shot",
       "stick",
       "puck"
-    ]
+    ],
+    "accessNote": "Re-checked at source on 2026-12-06. Not found at source: Numeric puck velocities in the article (abstract has no velocity numbers; full text not read); Stick bend as spring storing ½·k·x² energy / recoil (not in abstract (abstract mentions stick bending and angular deflection measured, no energy model)). Abstract now readable via Springer's citation-export service; Numbers still only from the thesis."
   },
   {
     "id": "wu-2002-slap-wrist-shots-thesis",
@@ -403,6 +423,19 @@
         "population": "elite players (varsity and professional) in previous studies summarised in the thesis' Appendix A",
         "sample": "several earlier studies, not this study's own data",
         "quote": "The range of the standing slap shot for elite players (varsity & professional players) is from 25.6 to 46.4 m/s"
+      },
+      {
+        "quantity": "Peak puck velocity measured by radar gun",
+        "value": "confirmed at source: section 4.6 'Sports Radar Gun', printed p. 34 (PDF p. 35); also abstract: 'A sports radar gun was used to record the peak puck velocity of each trial.'",
+        "population": "all 40 subjects",
+        "sample": "n = 40; gun located behind the target area; range 1 to 65 ± 0.3 m/s; calibrated at 55 MPH (24.6 m/s)",
+        "quote": "A Sports Radar Gun (Model SR 3300) was used to record the peak velocity of thepuck for each trial."
+      },
+      {
+        "quantity": "Target about 3 m away",
+        "value": "confirmed at source: Methods (procedure), printed p. 32 (PDF p. 33); also limitation 7 'The target(net) was only 3 m away.' printed p. 28 (PDF p. 29)",
+        "population": "stationary shots on 0.004 m polyethylene sheet",
+        "quote": "the puck went into the targetarea (0.60 xO.6Û m) approximately 3 m from shot to goal"
       }
     ],
     "correctionNote": "Supporting record added by the verifier: the thesis behind Wu et al. 2003. Numbers were read from the thesis text and checked against the scanned page image (Table 6 and text, thesis p. 41-42). Quotes are from the scanned page; the repository's OCR text layer renders 'm/s' as 'mis'.",
@@ -410,7 +443,8 @@
       "https://doi.org/10.82308/19047",
       "https://mcgill.scholaris.ca/server/api/pid/find?id=20.500.14905/127210",
       "https://mcgill.scholaris.ca/server/api/core/bitstreams/363ea6d6-5b92-465a-973d-f49c22b258c4/content",
-      "https://mcgill.scholaris.ca/server/api/core/bitstreams/8b58c85f-274f-438d-a864-20e9d995ccf9/content"
+      "https://mcgill.scholaris.ca/server/api/core/bitstreams/8b58c85f-274f-438d-a864-20e9d995ccf9/content",
+      "https://mcgill.scholaris.ca/handle/20.500.14905/127210"
     ],
     "topics": [
       "shooting",
@@ -418,7 +452,8 @@
       "wrist-shot",
       "stick",
       "puck"
-    ]
+    ],
+    "accessNote": "Re-checked at source on 2026-12-06. Scanned thesis, OCR text (typos are OCR). 67-page PDF."
   },
   {
     "id": "michaud-paquette-2011-wrist-shot-accuracy",
@@ -733,17 +768,74 @@
     "doi": "10.1063/1.2169444",
     "url": "https://doi.org/10.1063/1.2169444",
     "abstractRead": true,
-    "accessLevel": "abstract",
+    "accessLevel": "full-text",
     "finding": "The article's summary states that in 1859 Michael Faraday postulated that a thin film of liquid covers the surface of ice even at temperatures well below freezing, and that the dynamics of ice surfaces, neglected for nearly a century, has grown into an active research topic. Only this summary was read, not the article text.",
-    "measured": [],
+    "measured": [
+      {
+        "quantity": "Pressure-melting refutation (cannot explain skating at low temperatures)",
+        "value": "confirmed at source: Figure 1 caption; section 'Pressure melting'. Also: 'pressure melting remained the dominant explanation of the slipperiness of ice for nearly a century' and Colbeck 'argued against the pressure-melting explanation'",
+        "quote": "exerts pressures on the order of a few hundred atmospheres on the ice surface, enough to reduce the melting temperature by only a few degrees."
+      },
+      {
+        "quantity": "Joly 466 atm / -3.5 C",
+        "value": "confirmed at source: section 'Pressure melting' (Joly, 1886)",
+        "quote": "He calculated a pressure of 466 atmospheres and a corresponding melting point of −3.5 °C"
+      },
+      {
+        "quantity": "-9 C hockey and -5.5 C figure skating",
+        "value": "confirmed at source: section 'Pressure melting'",
+        "population": "stated as general optima; no source or sample given",
+        "quote": "The optimum temperature for figure skating is −5.5 °C and for hockey, −9 °C"
+      },
+      {
+        "quantity": "Bowden and Hughes (1939), frictional heating",
+        "value": "confirmed at source: section on frictional heating; ref. 2",
+        "quote": "Frank P. Bowden and T. P. Hughes suggested the frictional heating alternative to pressure melting in a 1939 article."
+      },
+      {
+        "quantity": "Jungfraujoch experiments",
+        "value": "confirmed at source: same section",
+        "quote": "Bowden and Hughes carried out an extensive set of experiments in a cave dug out of the ice above the research station in Jungfraujoch, Switzerland, at an altitude of 3346 meters."
+      },
+      {
+        "quantity": "Colbeck",
+        "value": "confirmed at source: same section; also thermocouple on a skate blade showing temperature rise with velocity",
+        "quote": "Geophysicist Samuel Colbeck made a series of contributions to the debate in a series of papers published between 1988 and 1997."
+      },
+      {
+        "quantity": "AFM liquid-like layer 12-70 nm",
+        "value": "confirmed at source: premelting section (Döppenschmidt and Butt, Mainz, 1998; ref. 15)",
+        "population": "ice surface, laboratory AFM",
+        "quote": "The upper limit in thickness of the liquid-like layer varied from 12 nm at −24 °C to 70 nm at −0.7 °C."
+      },
+      {
+        "quantity": "'each mechanism plays a role'",
+        "value": "confirmed at source: premelting section",
+        "quote": "Each mechanism plays a role that depends on the temperature"
+      },
+      {
+        "quantity": "'few degrees'",
+        "value": "confirmed at source: Figure 1 caption",
+        "quote": "enough to reduce the melting temperature by only a few degrees"
+      },
+      {
+        "quantity": "(extra, matched_check) friction coefficient on ice",
+        "value": "confirmed at source: closing section on other solids",
+        "population": "ice on ice",
+        "sample": "no conditions beyond sliding velocity",
+        "quote": "The friction coefficient of ice sliding on ice, in comparison, varies between 0.1 and 1.5, depending on sliding velocity."
+      }
+    ],
     "correctionNote": "Citation as given is correct (issue dated 1 December 2005).",
     "verifiedVia": [
-      "https://api.crossref.org/works/10.1063/1.2169444"
+      "https://api.crossref.org/works/10.1063/1.2169444",
+      "https://physicstoday.aip.org/features/why-is-ice-slippery"
     ],
     "topics": [
       "physics",
       "ice-friction"
-    ]
+    ],
+    "accessNote": "Re-checked at source on 2026-12-06. Read on the Physics Today page (dated DEC 01, 2005; 'Volume 58, Number 12'; DOI 10.1063/1.2169444). Note the deck says Faraday 'postulated' in 1859 while the body describes his discourse of 7 June 1850."
   },
   {
     "id": "federolf-2008-ice-friction-flared-blades",
@@ -1298,20 +1390,54 @@
     "pages": "75-85",
     "doi": "10.1007/BF02844205",
     "url": "https://doi.org/10.1007/BF02844205",
-    "abstractRead": false,
-    "accessLevel": "bibliographic-only",
+    "abstractRead": true,
+    "accessLevel": "abstract",
     "finding": "The article exists as cited by Crossref and OpenAlex (Sports Engineering 10(2), 75-85, June 2007). Its abstract and text could not be read (Springer bot challenge; no abstract in Crossref or OpenAlex), so it is not known from this check whether it reports puck drag or lift coefficients. See topic-puck-flight-schwiewagner-2006 for the conference version whose abstract was read.",
-    "measured": [],
+    "measured": [
+      {
+        "quantity": "Abstract readable",
+        "value": "confirmed at source: RIS export gives only the first paragraph; the full abstract was read on the Springer page under heading 'Abstract' through WebFetch (its summariser returns short quotes only)",
+        "quote": "The boards of ice hockey rinks are equipped with protective glass to prevent the spectators from being hit by the puck."
+      },
+      {
+        "quantity": "197 cm minimum board + glass (international rules)",
+        "value": "confirmed at source: abstract",
+        "quote": "According to international rules, the minimum height of the board with protective glass is 197 cm."
+      },
+      {
+        "quantity": "80% fewer potentially dangerous shots (117 cm -> 380 cm)",
+        "value": "confirmed at source: abstract (raising from 117 cm board without glass to 380 cm total band height)",
+        "population": "simulated puck flights from take-off conditions of top-level players",
+        "sample": "not stated in abstract",
+        "quote": "will lower the relative frequency of shots with a potential to hit a spectator by 80%"
+      },
+      {
+        "quantity": "Max velocity 28.4 -> 25.2 m/s",
+        "value": "confirmed at source: abstract",
+        "population": "simulated dangerous shots",
+        "sample": "not stated",
+        "quote": "The maximum velocity of such dangerous shots was only slightly decreased from 28.4 m s−1 to 25.2 m s−1"
+      },
+      {
+        "quantity": "10.8 m wall stops all shots",
+        "value": "confirmed at source: abstract",
+        "population": "simulation",
+        "quote": "The simulation model suggests that a safety wall height of 10.8 m leads to a 100% reduction in all outgoing shots"
+      }
+    ],
     "correctionNote": "Bibliographic verification only. No aerodynamic number may be cited from this paper until its text has been read.",
     "verifiedVia": [
       "https://api.crossref.org/works/10.1007/bf02844205",
-      "https://api.openalex.org/works/https://doi.org/10.1007/bf02844205"
+      "https://api.openalex.org/works/https://doi.org/10.1007/bf02844205",
+      "https://citation-needed.springer.com/v2/references/10.1007/BF02844205?format=refman&flavour=citation",
+      "https://link.springer.com/article/10.1007/BF02844205 (via WebFetch, after the idp.springer.com cookie redirect)"
     ],
     "topics": [
       "puck",
       "aerodynamics",
       "physics"
-    ]
+    ],
+    "accessNote": "Re-checked at source on 2026-12-06. Not found at source: Puck aerodynamic coefficients / wind tunnel (13-30 m/s, 0-80 deg) / drag vs gravity (not in the abstract; full text not read). Quotes 2-4 came via WebFetch's summariser asked for verbatim fragments; they are consistent with each other and with a web-search snippet, but were not seen as raw HTML. Related conference version (2006, Engineering of Sport 6, pp. 151-156, TUM portal) reports different numbers (37% lower, 22.6 -> 15.9 m/s, 6.37 m) - do not mix."
   },
   {
     "id": "topic-puck-flight-schwiewagner-2006",

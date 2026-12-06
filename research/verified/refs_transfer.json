@@ -557,12 +557,27 @@
         "population": "NHL players at the 90th percentile",
         "sample": "subset of n = 812",
         "quote": "Q1 players displayed weaker performances on multiple performance indicators: Pts per 60 (t = −2.70, p = 0.007)"
+      },
+      {
+        "quantity": "N = 7,399 junior/minor pro, 15 leagues in 7 countries, 2021-22; Q1 33% Q4 16%",
+        "value": "confirmed at source: Table 3; Abstract '15 of the best international junior and minor professional leagues (N = 7 399) and the NHL (N = 812)'; Methods '15 leagues ... distributed in 7 countries'",
+        "population": "junior and minor pro players 2021-2022",
+        "sample": "N = 7,399",
+        "quote": "Q1 2 441 (33%) ... Q4 1 163 (16%)"
+      },
+      {
+        "quantity": "NHL N = 812; Q1 31% Q4 20%",
+        "value": "confirmed at source: Table 3",
+        "population": "NHL 2021-2022",
+        "sample": "N = 812",
+        "quote": "Q1 ... 248 (31%) ... Q4 ... 162 (20%)"
       }
     ],
     "correctionNote": "",
-    "accessNote": "Open-access full text read on PMC. The paper gives two different chi-square statistics for the junior/minor-pro sample: χ2(3) = 528.21 in Table 3 and χ2(df) = 130.04(42) in the text.",
+    "accessNote": "Open-access full text read on PMC. The paper gives two different chi-square statistics for the junior/minor-pro sample: χ2(3) = 528.21 in Table 3 and χ2(df) = 130.04(42) in the text. Re-checked at source on 2026-12-06. Re-confirmed at source.",
     "verifiedVia": [
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203842/"
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203842/",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10203842/fullTextXML"
     ],
     "topics": [
       "relative-age-effect",
@@ -958,12 +973,20 @@
         "population": "participants striking a suspended 50th percentile Hybrid III headform (University of Ottawa lab)",
         "sample": "n = 15",
         "quote": "Mean effective impact mass for the extended elbow, tucked-in elbow, and shoulder check conditions were 4.8, 3.0, and 12.9 kg, respectively."
+      },
+      {
+        "quantity": "15 participants; 12.9 / 4.8 / 3.0 kg (lesson phy101-03)",
+        "value": "confirmed at source: abstract (Rousseau & Hoshizaki, Sports Biomechanics 14(1):57-67)",
+        "population": "participants striking a suspended 50th percentile Hybrid III headform",
+        "sample": "n = 15 ('Fifteen participants were instructed to strike ... at least three times')",
+        "quote": "Mean effective impact mass for the extended elbow, tucked-in elbow, and shoulder check conditions were 4.8, 3.0, and 12.9 kg, respectively."
       }
     ],
     "correctionNote": "",
-    "accessNote": "Abstract read via NCBI E-utilities (PubMed web page returned a browser-check interstitial). Author given names taken from the candidate record; PubMed shows initials 'Rousseau P, Hoshizaki TB'. Full text not read.",
+    "accessNote": "Abstract read via NCBI E-utilities (PubMed web page returned a browser-check interstitial). Author given names taken from the candidate record; PubMed shows initials 'Rousseau P, Hoshizaki TB'. Full text not read. Re-checked at source on 2026-12-06. The same phy101-03 claim also cites the 9-player shoulder-check figures, which are in my aguiar-2024-shoulder-check-stiffness.",
     "verifiedVia": [
-      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25895554,37398950,35894976,27776004,25859198&rettype=abstract&retmode=text"
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25895554,37398950,35894976,27776004,25859198&rettype=abstract&retmode=text",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25895554%20AND%20SRC:MED&format=json&resultType=core"
     ],
     "topics": [
       "bodychecking",

@@ -177,13 +177,21 @@
         "population": "soccer game scenes",
         "sample": "",
         "quote": "A dominant region is defined as a region in where the person can arrive earlier than any other persons"
+      },
+      {
+        "quantity": "'almost correspond with those by some professionals'",
+        "value": "confirmed at source: abstract (last sentence), OpenAlex",
+        "population": "actual soccer game scenes",
+        "sample": "not stated",
+        "quote": "These evaluation results almost correspond with those by some professionals."
       }
     ],
     "correctionNote": "Citation correct. OpenAlex lists publication year 2002 (an indexing date); the conference is CGI 2000, so 2000 is kept.",
-    "accessNote": "Abstract read as deposited in Crossref/OpenAlex; the paper body was not read.",
+    "accessNote": "Abstract read as deposited in Crossref/OpenAlex; the paper body was not read. Re-checked at source on 2026-12-06. IEEE Xplore not opened.",
     "verifiedVia": [
       "https://api.crossref.org/works?query.bibliographic=Taki+Hasegawa+Visualization+of+dominant+region+in+team+games+and+its+application+to+teamwork+analysis",
-      "https://api.openalex.org/works/https://doi.org/10.1109/CGI.2000.852338"
+      "https://api.openalex.org/works/https://doi.org/10.1109/CGI.2000.852338",
+      "https://api.openalex.org/works/doi:10.1109/cgi.2000.852338"
     ],
     "topics": [
       "space-control",
@@ -559,10 +567,25 @@
         "population": "NHL, 2012-2013 season",
         "sample": "517 games",
         "quote": "they did not improve our classification rates at all"
+      },
+      {
+        "quantity": "'does not aid the prediction'",
+        "value": "confirmed at source: Abstract, p. 1",
+        "quote": "Our results also show the statistics of PDO (which shows, in the short term, the teams playing better or worse than the expected variance) does not aid the prediction."
+      },
+      {
+        "quantity": "PDO definition (sum of Sh% and Sv%)",
+        "value": "confirmed at source: section on PDO, PDF pp. 4-5 (sentence starts p. 4, ends p. 5); Table 1 (p. 3): 'Luck, the addition of the teams Sv% and Sh%, over time it regresses to 100%.'",
+        "quote": "PDO is calculated by the addition of a team’s season Sh% and Sv%. Over time, this will regress to 100%"
+      },
+      {
+        "quantity": "PDO read as 'luck'",
+        "value": "confirmed at source: PDF p. 4; also 'within 25 games PDO will be at 100% ± 2% [9]'",
+        "quote": "It is not an acronym; rather it is a statistic of luck"
       }
     ],
     "correctionNote": "Citation correct. Added: CEUR-WS Vol-1969, paper-06, pages 39-48. The CEUR page title calls it the \"2nd Workshop\" while the page body says \"Proceedings of the 1st Workshop ...\"; the ordinal is therefore omitted. The volume was put online on CEUR-WS in 2017.",
-    "accessNote": "One part-season of data; the paper itself notes the gap between the best classifiers was very small.",
+    "accessNote": "One part-season of data; the paper itself notes the gap between the best classifiers was very small. Re-checked at source on 2026-12-06. Not found at source: '100 by construction' (the paper says PDO regresses to 100% over time; it does not say 100 by construction).",
     "verifiedVia": [
       "https://ceur-ws.org/Vol-1969/",
       "https://ceur-ws.org/Vol-1969/paper-06.pdf"
@@ -773,13 +796,20 @@
         "population": "",
         "sample": "",
         "quote": "I just liked his moustache"
+      },
+      {
+        "quantity": "Date",
+        "value": "confirmed at source: Die by the Blade post date; McKenzie's book Hockey Confidential 'comes out October 14'",
+        "sample": "TSN column's own date not seen",
+        "quote": "Posted on October 6, 2014 by Andy Boron"
       }
     ],
     "correctionNote": "Journalism, not peer-reviewed. The folklore says Ferrari heard Jim Corsi on the radio; McKenzie reports it was Regier.",
-    "accessNote": "TSN ARTICLE NOT READ: both TSN URLs return HTTP 404 and web.archive.org was unreachable. Title and exact date come from the URL slug and earlier search excerpts. Both quotes are verified against the Die by the Blade article, which reproduces McKenzie's text; the book Hockey Confidential was not read.",
+    "accessNote": "TSN ARTICLE NOT READ: both TSN URLs return HTTP 404 and web.archive.org was unreachable. Title and exact date come from the URL slug and earlier search excerpts. Both quotes are verified against the Die by the Blade article, which reproduces McKenzie's text; the book Hockey Confidential was not read. Re-checked at source on 2026-12-06. Not found at source: Tim Barnes as 'Vic Ferrari' (not in the McKenzie excerpt quoted by Die by the Blade; TSN page 404; Wayback blocked (429); web searches found nothing); Corsi never claimed credit (not found; the excerpt instead says Ferrari 'pretended it was (Corsi) I heard on the radio' and that Corsi was the one who counted shots + missed + blocked for goalie workload). keep out.",
     "verifiedVia": [
       "https://www.diebytheblade.com/corsi-number-named-after-darcy-regier-bob-mckenzie/",
-      "https://ca.sports.yahoo.com/news/nhl-takes-next-step-in-analytics-evolution-210924146-nhl.html"
+      "https://ca.sports.yahoo.com/news/nhl-takes-next-step-in-analytics-evolution-210924146-nhl.html",
+      "https://www.tsn.ca/mckenzie-the-real-story-of-how-corsi-got-its-name-1.100011 (HTTP 404)"
     ],
     "topics": [
       "corsi"
@@ -984,10 +1014,15 @@
         "population": "",
         "sample": "",
         "quote": "we model the rink control for each team and the scoring probability of the offensive team"
+      },
+      {
+        "quantity": "Relation to Taki",
+        "value": "confirmed at source: section 'A. Motion Modelling'",
+        "quote": "This results in players having a maximum speed, along with a much more realistic movement in comparison to previous models [Voronoi, 1908, Taki and Hasegawa, 2000]."
       }
     ],
     "correctionNote": "Venue is ACM MMSports 2022 (pages 65-73, published online 10 October 2022 per Crossref), not LINHAC. The arXiv version is titled \"Pass Evaluation in Women's Olympic Hockey\" and gives the third author as Phil Shreeves.",
-    "accessNote": "Full text read in the arXiv version (arXiv:2205.13678v2, 7 pages); the ACM version of record was not opened, and bibliographic data are from Crossref.",
+    "accessNote": "Full text read in the arXiv version (arXiv:2205.13678v2, 7 pages); the ACM version of record was not opened, and bibliographic data are from Crossref. Re-checked at source on 2026-12-06. Not found at source: Passing-lane margin ('smallest lead of puck over nearest stick') (not in the arXiv text; the words 'lane' and 'margin' do not occur. Passing model uses pick-up probabilities ordered by arrival and a reach s = 6.5 ft); Rink control by first arrival (section 'B. Rink Control', eq. (3), arXiv p. 3). Rink control is a soft, time-difference-weighted measure (Spearman-inspired); first-arrival assignment is only its β→∞ limit; Taki is cited as an earlier movement model.",
     "verifiedVia": [
       "https://arxiv.org/abs/2205.13678",
       "https://arxiv.org/pdf/2205.13678",
@@ -1088,12 +1123,27 @@
         "population": "Liiga 2022/2023",
         "sample": "250 matches",
         "quote": "The AUC score for the integrated probabilities from OPSO was 0.84."
+      },
+      {
+        "quantity": "Degree: MSc?",
+        "value": "confirmed at source: OAI-PMH Dublin Core record, dc:type; dc:subject 'Tietotekniikan DI-ohjelma - Master's Programme in Information Technology'; Tampere University, Faculty of Information Technology and Communication Sciences, 2024",
+        "sample": "Master's thesis (technology); the words 'Master of Science' were not seen (PDF and HTML page behind an Anubis bot check)",
+        "quote": "fi= Diplomityö | en=Master’s thesis (technology)"
+      },
+      {
+        "quantity": "Logistic regression among classifiers",
+        "value": "confirmed at source: abstract (OAI dc:description and OpenAlex)",
+        "population": "Liiga 2022/23",
+        "sample": "250 matches",
+        "quote": "Three machine-learning methods were used to estimate the probability of scoring: exponential distribution, logistic regression, and a multilayer perceptron."
       }
     ],
     "correctionNote": "Thesis, not peer-reviewed. The degree level (master's) is not stated in the record read.",
-    "accessNote": "Abstract read as deposited in OpenAlex. The repository page answers with a bot challenge (Anubis), which was not circumvented; the thesis PDF was not read.",
+    "accessNote": "Abstract read as deposited in OpenAlex. The repository page answers with a bot challenge (Anubis), which was not circumvented; the thesis PDF was not read. Re-checked at source on 2026-12-06. Not found at source: Nearest-skater-first assignment (abstract; first-arrival assignment not stated). Author: Mäenpää, Tuomas.",
     "verifiedVia": [
-      "https://api.openalex.org/works?per-page=3&search=Off-puck%20scoring%20opportunities%3A%20Detection%20and%20visualization%20of%20ice-hockey%20scoring%20opportunities%20from%20position%20data"
+      "https://api.openalex.org/works?per-page=3&search=Off-puck%20scoring%20opportunities%3A%20Detection%20and%20visualization%20of%20ice-hockey%20scoring%20opportunities%20from%20position%20data",
+      "https://trepo.tuni.fi/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:trepo.tuni.fi:10024/155146",
+      "https://api.openalex.org/works?search=Off-puck%20scoring%20opportunities%20ice-hockey%20position%20data"
     ],
     "topics": [
       "space-control",
@@ -1317,10 +1367,16 @@
         "population": "",
         "sample": "",
         "quote": "adjusted measures are superior for predictivity at all sample sizes"
+      },
+      {
+        "quantity": "'close' measures worse until roughly sixty games",
+        "value": "confirmed at source: chronological section, repeatability plots; for predicting 5v5 goals: 'except after around sixty games when it is somewhat better than raw'; for winning %: 'except after around twenty or thirty games'",
+        "population": "NHL 5v5, 2007-2014 excluding 2012-13",
+        "quote": "the “close” measures are worse even than raw, let alone adjusted measures, except after around sixty games when they are not appreciably worse"
       }
     ],
     "correctionNote": "R² values are now taken from the tables on the page. The post uses 14 adjustment coefficients (168 with time bins).",
-    "accessNote": "Blog post, not peer-reviewed. It refers to an earlier article on another site (SensStats) with the original score-adjusted Fenwick formula, which was not read. The predictivity-by-sample-size result is shown as charts; no numbers were transcribed from them.",
+    "accessNote": "Blog post, not peer-reviewed. It refers to an earlier article on another site (SensStats) with the original score-adjusted Fenwick formula, which was not read. The predictivity-by-sample-size result is shown as charts; no numbers were transcribed from them. Re-checked at source on 2026-12-06. Supported, but the cut-off differs by outcome (60 games for repeatability and goals; 20-30 games for win %).",
     "verifiedVia": [
       "https://hockey-graphs.com/2014/11/13/adjusted-possession-measures/"
     ],
@@ -2009,12 +2065,19 @@
         "population": "NHL playoff series",
         "sample": "not given in abstract",
         "quote": ""
+      },
+      {
+        "quantity": "Does it say 'much higher'?",
+        "value": "confirmed at source: thesis abstract (OpenAlex); uOttawa repository page rejected the request",
+        "population": "NHL",
+        "quote": "performance metrics (used by Internet hockey analysts; they are shown to have a much higher correlation with success over the long term)"
       }
     ],
     "correctionNote": "The 59.8% figure belongs to this thesis; the 2013 workshop paper by the same author reports 59.38% (see weissbock-2013-performance-metrics).",
-    "accessNote": "Abstract read as deposited in OpenAlex. The repository API answered \"Request Rejected\" and was not circumvented; the thesis itself was not read.",
+    "accessNote": "Abstract read as deposited in OpenAlex. The repository API answered \"Request Rejected\" and was not circumvented; the thesis itself was not read. Re-checked at source on 2026-12-06. Yes, 'much higher correlation with success over the long term' is the abstract's wording.",
     "verifiedVia": [
-      "https://api.openalex.org/works/https://doi.org/10.20381/ruor-6351"
+      "https://api.openalex.org/works/https://doi.org/10.20381/ruor-6351",
+      "https://api.openalex.org/works/doi:10.20381/ruor-6351"
     ],
     "topics": [
       "predictive-validity",

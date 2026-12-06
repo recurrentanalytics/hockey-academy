@@ -38,10 +38,15 @@
         "population": "NHL teams, even strength",
         "sample": "2010-11 season held out for validation",
         "quote": "The new models had a lower MSE, indicating the difference between actual goals and predicted goals is lower on average."
+      },
+      {
+        "quantity": "Missed and blocked shots among predictors?",
+        "value": "confirmed at source: Abstract; section 2 lists them among candidate statistics",
+        "quote": "we use variables like faceoffs, hits, and other statistics as predictor variables in addition to goals, shots, missed shots, and blocked shots, to predict goals."
       }
     ],
     "correctionNote": "",
-    "accessNote": "The conference website has no page for this paper (the guessed URL returns 404 and the paper is not in the site's sitemap); verification is from the paper PDF, which carries the conference header on every page. No page numbers or DOI appear in what was read.",
+    "accessNote": "The conference website has no page for this paper (the guessed URL returns 404 and the paper is not in the site's sitemap); verification is from the paper PDF, which carries the conference header on every page. No page numbers or DOI appear in what was read. Re-checked at source on 2026-12-06. Not found at source: ...but in the final model? (section 2, p. 2-3). Partly: missed/blocked shots were candidate predictors, not in the final model.",
     "verifiedVia": [
       "https://www.hockeyanalytics.com/Research_files/NHL-Expected-Goals-Brian-Macdonald.pdf",
       "https://hockeyanalytics.com/2012/03/expected-goals/"
@@ -229,10 +234,66 @@
         "population": "games tracked by more than one observer",
         "sample": "several games",
         "quote": "indicating how often observers agreed on a given entry (more than 85% of the time)"
+      },
+      {
+        "quantity": "Odd-man rushes < 3% of 5-on-5 entries; 0.78 vs 0.57 shots",
+        "value": "confirmed at source: section 6 'Strategic Considerations', p. 5",
+        "population": "NHL 2011-12, tracked 5-on-5 zone entries",
+        "sample": "330 tracked games (odd-man rushes flagged by observers; count of rushes not stated)",
+        "quote": "representing less than 3% of all 5-on-5 zone entries) and because the difference between an odd-man rush and a standard carry-in is significant but not overwhelming (0.78 shots versus 0.57)"
+      },
+      {
+        "quantity": "Table 3 (Capitals games): net overall value successful carry +0.50, failed carry -0.08, dump-chase +0.12",
+        "value": "confirmed at source: Table 3, p. 6 (also: carry attempt 0.42, dump-change -0.10; text: 'the net +0.12 shots obtained on a dump-and-chase play')",
+        "population": "Washington Capitals games, 2011-12 ('unsuccessful entry attempts were also recorded in the Capitals games')",
+        "sample": "Capitals half-season of tracked games; entry counts not stated",
+        "quote": "Successful carry 0.55 52.7% 0.29 0.37 -0.06 0.50 / Failed carry 0.00 55.6% 0.31 0.40 -0.08 -0.08 / Dump-chase 0.24 60.9% 0.31 0.39 -0.11 0.12"
+      },
+      {
+        "quantity": "14% of carry-in attempts resulted in a turnover",
+        "value": "confirmed at source: section 6, p. 6",
+        "population": "Capitals games (failed attempts recorded only there)",
+        "sample": "not stated",
+        "quote": "only 14% of all carry-in attempts resulted in a turnover"
+      },
+      {
+        "quantity": "34% break-even probability",
+        "value": "confirmed at source: section 6, p. 6, Figure 5 (also 26% for a 9%/7% team, 44% for the 7% team)",
+        "population": "model from Table 3 values",
+        "sample": "assumes typical 0.57 shots per successful carry",
+        "quote": "one needs to be only 34% confident of success to make an attempted carry-in preferable to a dump-in given equal shooting percentages"
+      },
+      {
+        "quantity": "Nearly two-thirds of coder disagreements were omissions",
+        "value": "confirmed at source: section 2, p. 2, Figure 1 (agreement 'more than 85% of the time')",
+        "population": "games tracked by multiple observers",
+        "sample": "'Several games' (three observer pairs GD/RS, CS/RS, CS/GD in Figure 1)",
+        "quote": "what the most common discrepancies were (nearly two-thirds were when one observer omitted an entry that another recorded)"
+      },
+      {
+        "quantity": "'still not sufficient data'",
+        "value": "confirmed at source: section 6, p. 6",
+        "quote": "this is still not sufficient data to say conclusively that teams should be trying harder to carry the puck in at every opportunity"
+      },
+      {
+        "quantity": "'essentially completely random'",
+        "value": "confirmed at source: section 4, p. 4 (after Table 2, split-half test)",
+        "population": "Flyers and Wild players",
+        "sample": "odd vs even games of one season",
+        "quote": "Offensive zone scores appear to be essentially completely random."
+      },
+      {
+        "quantity": "Fields recorded: time, player, method incl. 'other' entries",
+        "value": "confirmed at source: section 2, p. 1 (bullet list). Wording is 'miscellaneous other entries', not 'other'.",
+        "quote": "The time on the clock / The player who sent the puck into the zone / The method of entry (e.g. carrying the puck in with possession, dumping it into the zone and trying to recover it, or miscellaneous other entries such as shots on goal from the neutral zone)"
+      },
+      {
+        "quantity": "Paper is six pages",
+        "value": "confirmed at source: pdfinfo: 6 pages (A4); printed footer on each page '2013 Research Paper Competition / Presented by:'"
       }
     ],
     "correctionNote": "",
-    "accessNote": "The conference website has no page for this paper (not in its sitemap); the PDF read is the copy on hockeyanalytics.com, which carries the footer '2013 Research Paper Competition'. No page numbers or DOI.",
+    "accessNote": "The conference website has no page for this paper (not in its sitemap); the PDF read is the copy on hockeyanalytics.com, which carries the footer '2013 Research Paper Competition'. No page numbers or DOI. Re-checked at source on 2026-12-06. Not found at source: 'MIT Sloan' appears in its text (Not in the extractable text (pdftotext: no 'Sloan'). It appears only in the page-1 header image, rendered and read: '7th ANNUAL MIT SLOAN SPORTS ANALYTICS CONFERENCE, MARCH 1-2, 2013 BOSTON CONVENTION AND [EXHIBITION CENTER], presented by ESPN'; footer logos 42 Analytics and SAP. So the Sloan attribution is printed in the PDF, as a graphic.). PDF metadata title is a template ('template for UP 2008 proceedings'), created 15 Feb 2013.",
     "verifiedVia": [
       "https://hockeyanalytics.com/Research_files/Using%20Zone%20Entry%20Data%20To%20Separate%20Offensive,%20Neutral,%20And%20Defensive%20Zone%20Performance.pdf"
     ],
@@ -259,15 +320,25 @@
     "doi": "10.1515/jqas-2012-0001",
     "url": "https://doi.org/10.1515/jqas-2012-0001",
     "abstractRead": true,
-    "accessLevel": "abstract",
+    "accessLevel": "full-text",
     "finding": "The paper presents a regularized logistic regression for player contribution: what each player on the ice adds, beyond team performance and other factors, to the odds that a given goal was scored by his team. It argues that plus-minus measures only the marginal effect of players, ignores sample size and is very noisy, and treats prior shrinkage carefully because of the many players and imbalanced design. The abstract reports that most players do not stand out as measurably strong (positive or negative) contributors.",
-    "measured": [],
+    "measured": [
+      {
+        "quantity": "18,154 goals, 1,467 players, 2007-08 to 2010-11",
+        "value": "confirmed at source: section 2.1 'Data', arXiv PDF p. 4",
+        "population": "NHL even-strength goals (no PP/SH/OT goals)",
+        "sample": "4 regular seasons",
+        "quote": "every even strength goal during the four regular seasons of 2007–2008 through 2010–2011. There were np = 1467 players involved in ng = 18154 goals."
+      }
+    ],
     "correctionNote": "",
-    "accessNote": "The publisher page (degruyterbrill.com) returned an empty bot-challenge response, so the article itself was not read; bibliographic data and abstract are from Crossref and the RePEc listing. The arXiv preprint (1209.5026) lists the authors in the order Gramacy, Taddy, Jensen.",
+    "accessNote": "The publisher page (degruyterbrill.com) returned an empty bot-challenge response, so the article itself was not read; bibliographic data and abstract are from Crossref and the RePEc listing. The arXiv preprint (1209.5026) lists the authors in the order Gramacy, Taddy, Jensen. Re-checked at source on 2026-12-06. Read in the arXiv preprint (v last updated 2013-01-12), not the JQAS version; accessLevel full-text of preprint.",
     "verifiedVia": [
       "https://api.crossref.org/works/10.1515/jqas-2012-0001",
       "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:9:y:2013:i:1:p:97-111:n:1",
-      "https://arxiv.org/abs/1209.5026"
+      "https://arxiv.org/abs/1209.5026",
+      "https://arxiv.org/pdf/1209.5026",
+      "https://export.arxiv.org/api/query?id_list=1209.5026"
     ],
     "topics": [
       "player-evaluation",
@@ -371,10 +442,28 @@
         "population": "NHL game simulator",
         "sample": "all games of the 2007-2008 NHL season (data file of over 28,000 rows)",
         "quote": "We assume that the five random variables follow the Exponential distribution."
+      },
+      {
+        "quantity": "Table 8: 85.2 vs 84.7 ANP per season",
+        "value": "confirmed at source: Table 8 (author preprint p. 26)",
+        "population": "simulated average road vs home teams",
+        "sample": "4 million simulated games",
+        "quote": "Current strategy 1.0208 83.7 / Pull goalie when trailing as soon as there is less than 3 minutes left 1.0330 84.7 / An even more aggressive approach 1.0385 85.2"
+      },
+      {
+        "quantity": "Start points 3 and 6 minutes",
+        "value": "confirmed at source: Table 7, strategy 1 (scenario: road team down 3 with 12:22 left, 5-on-3), preprint p. 24; Table 8 row uses 'less than 3 minutes left'",
+        "population": "simulation",
+        "quote": "If playing 5-on-5, pull goalie with 3 minutes left if trailing by 1 goal and with 6 minutes left if trailing by 2 goals."
+      },
+      {
+        "quantity": "(context) gain over season",
+        "value": "confirmed at source: text before Table 8",
+        "quote": "an average team can increase its expected number of points by 1 over the course of an 82-game season by simply pulling the goalie when trailing by any number of goals with less than 3 minutes left"
       }
     ],
     "correctionNote": "",
-    "accessNote": "The text read is the authors' copy of the article hosted on Tim Swartz's SFU page; its wording may differ slightly from the typeset journal version. The Taylor & Francis page was blocked by a bot challenge (HTTP 403); volume, issue, pages and DOI are from Crossref. The estimated scoring rates themselves are not published in the paper ('proprietary constraints').",
+    "accessNote": "The text read is the authors' copy of the article hosted on Tim Swartz's SFU page; its wording may differ slightly from the typeset journal version. The Taylor & Francis page was blocked by a bot challenge (HTTP 403); volume, issue, pages and DOI are from Crossref. The estimated scoring rates themselves are not published in the paper ('proprietary constraints'). Re-checked at source on 2026-12-06. Author preprint, not the published TAS version; the 3/6-minute values are inside one strategy in Table 7, and the <3-min rule is beaten by the 'even more aggressive approach' in Table 8, as matched_check says.",
     "verifiedVia": [
       "https://www.sfu.ca/~tswartz/papers/goalie.pdf",
       "https://api.crossref.org/works/10.1198/tast.2010.09147"
@@ -404,14 +493,23 @@
     "abstractRead": false,
     "accessLevel": "bibliographic-only",
     "finding": "The chapter exists as cited; it was not read. Beaudoin and Swartz (2010) call it the first paper on pulling the goaltender and state that it contains a major flaw, pointed out by Morrison and Wheat (1986): it compares pulling the goalie at time t with never pulling the goalie.",
-    "measured": [],
+    "measured": [
+      {
+        "quantity": "Authors",
+        "value": "confirmed at source: Beaudoin & Swartz ref list; Washburn gives 'Morrison, D. G. 1976'. LC record 245: 'edited by Robert E. Machol and Shaul P. Ladany ; under the general supervision of Donald G. Morrison.'",
+        "sample": "Chapter by-line itself not seen; single author 'D. G. Morrison' in both citing works",
+        "quote": "Morrison, D.G. (1976). “On the optimal time to pull the goalie: A Poisson model applied to a common strategy used in ice hockey”"
+      }
+    ],
     "correctionNote": "",
-    "accessNote": "Chapter title, year and pages 137-144 come from the reference list of Beaudoin and Swartz (2010), which gives the author as 'Morrison, D.G.'. The volume (1976, xiii + 164 p., series volume 4) is confirmed by its Open Library record, which names Donald G. Morrison as general supervisor; the follow-up paper by Morrison and Wheat (Interfaces 16(6), 1986) is by Donald G. Morrison per Crossref. The given name is filled on that basis; no page listing the chapter itself with the full name was opened. No DOI for the chapter was found and its content is not recorded.",
+    "accessNote": "Chapter title, year and pages 137-144 come from the reference list of Beaudoin and Swartz (2010), which gives the author as 'Morrison, D.G.'. The volume (1976, xiii + 164 p., series volume 4) is confirmed by its Open Library record, which names Donald G. Morrison as general supervisor; the follow-up paper by Morrison and Wheat (Interfaces 16(6), 1986) is by Donald G. Morrison per Crossref. The given name is filled on that basis; no page listing the chapter itself with the full name was opened. No DOI for the chapter was found and its content is not recorded. Re-checked at source on 2026-12-06. Not found at source: Abstract readable (no abstract found anywhere (chapter in a 1976 book; no DOI)); Pages (reference lists of Beaudoin & Swartz preprint (SFU PDF) and Washburn, Interfaces 21(2) 1991, p. 64 (scanned, read at low resolution)). LC record: North-Holland/TIMS studies in the management sciences; v. 4; 'Special issue of the journal Management science.'; ISBN 0720405076.",
     "verifiedVia": [
       "https://www.sfu.ca/~tswartz/papers/goalie.pdf",
       "https://openlibrary.org/works/OL19140699W/editions.json",
       "https://openlibrary.org/search.json?title=Management+science+in+sports&author=Machol",
-      "https://api.crossref.org/works?query.bibliographic=Morrison+Wheat+Pulling+the+goalie+revisited+Interfaces+1986"
+      "https://api.crossref.org/works?query.bibliographic=Morrison+Wheat+Pulling+the+goalie+revisited+Interfaces+1986",
+      "https://lccn.loc.gov/76021720/marcxml",
+      "https://calhoun.nps.edu/server/api/core/items/7831aa3c-e323-463b-af74-091873988410/bundles (Washburn 1991 PDF, scanned; reference page read as image)"
     ],
     "topics": [
       "pulling-goalie",
@@ -486,10 +584,34 @@
         "population": "the paper's model",
         "sample": "five inputs: three scoring probabilities, goal differential, time remaining",
         "quote": "we assume two average teams on scoring and defense, both sides playing at full strength, the puck in neither offensive zone and that there is no momentum in goal scoring"
+      },
+      {
+        "quantity": "Doubling all probabilities -> optimal pull ~2.5 min",
+        "value": "confirmed at source: PDF p. 7 (comparative statics; footnote 21); footnote marker 21 after \"doubling,\" omitted from the quote",
+        "population": "model, evenly matched teams",
+        "sample": "model output",
+        "quote": "If the league suddenly became much higher scoring, with all probabilities doubling, then the optimal time to pull shortens to about two and a half minutes remaining"
+      },
+      {
+        "quantity": "Max advantage just over 0.08 points at 4:20",
+        "value": "confirmed at source: PDF p. 5, text on Figure 1 (down one goal; 'not the optimal time to pull')",
+        "population": "model",
+        "sample": "model output",
+        "quote": "The maximum advantage from optimal pulling comes at 4:20 and is just over 0.08 points"
+      },
+      {
+        "quantity": "customary NHL pull at about a minute",
+        "value": "confirmed at source: PDF p. 7",
+        "quote": "coaches should pull the goalie at the 5+ minute mark, not the 1+ minute mark common in the NHL"
+      },
+      {
+        "quantity": "halving -> pull with more than ten minutes",
+        "value": "confirmed at source: PDF p. 7",
+        "quote": "by say halving all scoring probabilities ... then a team trailing by one would pull the goalie with more than ten minutes left"
       }
     ],
     "correctionNote": "",
-    "accessNote": "The SSRN page was blocked (HTTP 403). The text read is the draft dated March 1, 2018, in two identical PDF copies that carry the SSRN stamp (ushr.com and lesaffaires.com); the main text was read, the appendix was not. If SSRN now hosts a later revision, its numbers were not checked and may differ. DOI and the abstract are from Crossref, which lists the first author as 'Cliff S. Asness'; the paper's title page reads 'Clifford Asness'.",
+    "accessNote": "The SSRN page was blocked (HTTP 403). The text read is the draft dated March 1, 2018, in two identical PDF copies that carry the SSRN stamp (ushr.com and lesaffaires.com); the main text was read, the appendix was not. If SSRN now hosts a later revision, its numbers were not checked and may differ. DOI and the abstract are from Crossref, which lists the first author as 'Cliff S. Asness'; the paper's title page reads 'Clifford Asness'. Re-checked at source on 2026-12-06. 13-page draft (PDF CreationDate 1 Mar 2018).",
     "verifiedVia": [
       "https://www.ushr.com/assets/docs/2018/Pulling-the-Goalie-2018-05-31-19-29-28.pdf",
       "https://content.lesaffaires.com/LAF/lacom/goallie.pdf",
@@ -516,15 +638,29 @@
     "pages": "8-12",
     "doi": "10.1080/00031305.1977.10479184",
     "url": "https://doi.org/10.1080/00031305.1977.10479184",
-    "abstractRead": false,
-    "accessLevel": "bibliographic-only",
+    "abstractRead": true,
+    "accessLevel": "abstract",
     "finding": "Bibliographic record only: the article appeared in The American Statistician, volume 31, issue 1 (February 1977), pages 8-12. Neither abstract nor text was read, so no result is recorded.",
-    "measured": [],
+    "measured": [
+      {
+        "quantity": "Abstract readable",
+        "value": "confirmed at source: OpenAlex abstract (reconstructed from inverted index); T&F/JSTOR not opened",
+        "population": "NHL, 1973-74",
+        "sample": "16 teams, one season",
+        "quote": "Separate Poisson distributions were evaluated via several hypotheses tests for each of the 16 teams in the National Hockey League using 1973-74 goals for and goals against both home and away."
+      },
+      {
+        "quantity": "Order of finish explained; 'quite surprising'",
+        "value": "confirmed at source: abstract",
+        "quote": "After examining independence of goals for and goals against, they in turn were used to explain order of finish for the 16 teams. The results were quite surprising."
+      }
+    ],
     "correctionNote": "",
-    "accessNote": "Verified from Crossref only; the Taylor & Francis and JSTOR pages were blocked by bot challenges. Crossref also holds a JSTOR record for the same article (DOI 10.2307/2682970) that spells the title 'Simeon Poisson and the National Hockey League', without the accent. The article's content is unconfirmed.",
+    "accessNote": "Verified from Crossref only; the Taylor & Francis and JSTOR pages were blocked by bot challenges. Crossref also holds a JSTOR record for the same article (DOI 10.2307/2682970) that spells the title 'Simeon Poisson and the National Hockey League', without the accent. The article's content is unconfirmed. Re-checked at source on 2026-12-06. Not found at source: Poisson fit accepted / predictive adequacy (abstract does not say whether the fits were accepted). Abstract via aggregator (OpenAlex) only; publisher page not opened.",
     "verifiedVia": [
       "https://api.crossref.org/works/10.1080/00031305.1977.10479184",
-      "https://api.crossref.org/works?query.bibliographic=Mullet+Simeon+Poisson+and+the+National+Hockey+League+American+Statistician+1977"
+      "https://api.crossref.org/works?query.bibliographic=Mullet+Simeon+Poisson+and+the+National+Hockey+League+American+Statistician+1977",
+      "https://api.openalex.org/works/doi:10.1080/00031305.1977.10479184"
     ],
     "topics": [
       "poisson",
@@ -565,14 +701,22 @@
         "population": "NHL teams, 2008-2009",
         "sample": "final 308 games of the season",
         "quote": "By inspection of the table we have selected 20 days as the best number of days to use at the time the parameters are estimated."
+      },
+      {
+        "quantity": "'seems to perform adequately in prediction'",
+        "value": "confirmed at source: Abstract (PDF p. 2; same text on EconPapers)",
+        "population": "NHL 2008-09",
+        "sample": "all games of the season",
+        "quote": "The model seems to perform adequately in prediction and should be useful for handicapping and for informing the decision as to when to pull the goalie."
       }
     ],
     "correctionNote": "",
-    "accessNote": "The text read is the published article PDF (journal cover page, 'Volume 7, Issue 3, 2011, Article 24') hosted on co-author Washburn's NPS faculty page; the publisher page returned an empty bot-challenge response. The page count (18) is from the RePEc listing; no page range was seen for this article-numbered volume.",
+    "accessNote": "The text read is the published article PDF (journal cover page, 'Volume 7, Issue 3, 2011, Article 24') hosted on co-author Washburn's NPS faculty page; the publisher page returned an empty bot-challenge response. The page count (18) is from the RePEc listing; no page range was seen for this article-numbered volume. Re-checked at source on 2026-12-06. Not found at source: Pages '1-18' vs 'Article 24' (Cover page). Bepress PDF hosted on Washburn's NPS faculty page.",
     "verifiedVia": [
       "https://faculty.nps.edu/awashburn/docs/EstimatingNHLScoringRates.pdf",
       "https://api.crossref.org/works/10.2202/1559-0410.1334",
-      "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:7:y:2011:i:3:n:24"
+      "https://econpapers.repec.org/RePEc:bpj:jqsprt:v:7:y:2011:i:3:n:24",
+      "https://econpapers.repec.org/article/bpjjqsprt/v_3a7_3ay_3a2011_3ai_3a3_3an_3a24.htm"
     ],
     "topics": [
       "scoring-rates",
