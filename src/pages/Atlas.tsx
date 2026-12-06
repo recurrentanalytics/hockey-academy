@@ -20,10 +20,11 @@ const short = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1)}…
 
 function Graph({ id, depth }: { id: string; depth: 1 | 2 }) {
   const nb = useMemo(() => neighbourhood(CONCEPTS, id, depth), [id, depth]);
-  const L = useMemo(() => layout(nb, { vGap: 64, rowGap: 20 }), [nb]);
+  const L = useMemo(() => layout(nb, { vGap: 88, rowGap: 20 }), [nb]);
   const at = new Map(L.nodes.map((n) => [n.id, n]));
   const centre = conceptById(id)!;
   const box = useRef<HTMLDivElement>(null);
+  const placed: { x: number; y: number; w: number }[] = [];
   // on a narrow screen the drawing scrolls sideways: start with the chosen concept in the middle
   useEffect(() => { const el = box.current; if (el) el.scrollLeft = (-L.x0 / L.width) * el.scrollWidth - el.clientWidth / 2; }, [L]);
   return (
@@ -44,11 +45,18 @@ function Graph({ id, depth }: { id: string; depth: 1 | 2 }) {
           const p0 = borderPoint(a, b, L.w, L.h), q0 = borderPoint(b, a, L.w + 4, L.h + 4);
           const p = { x: p0.x + ox, y: p0.y + oy }, q = { x: q0.x + ox, y: q0.y + oy };
           const outer = a.depth === 2 || b.depth === 2;
-          const vertical = Math.abs(q.y - p.y) > Math.abs(q.x - p.x) * 0.6;
-          const far = a.depth > b.depth ? a : b; // label sits nearer the outer node so labels of a fan do not collide
-          const t = vertical ? (far === b ? 0.7 : 0.3) : 0.5;
-          const lx = p.x + (q.x - p.x) * t, ly = p.y + (q.y - p.y) * t;
+          const far = a.depth > b.depth ? a : b; // labels start near the outer node, where the edges of a fan are apart
           const label = RELATION_LABEL[e.type][0];
+          const lw = label.length * 5.8 + 6;
+          // slide along the edge to the first place clear of the labels already drawn
+          let lx = 0, ly = 0;
+          const sideways = Math.abs(q.y - p.y) < Math.abs(q.x - p.x) * 0.3; // a short edge to a side column: only the middle has room
+          for (const s of sideways ? [0.5, 0.4, 0.6] : [0.72, 0.6, 0.84, 0.5, 0.4, 0.3, 0.92]) {
+            const t = far === b ? s : 1 - s;
+            lx = p.x + (q.x - p.x) * t; ly = p.y + (q.y - p.y) * t;
+            if (!placed.some((r) => Math.abs(r.x - lx) < (r.w + lw) / 2 + 2 && Math.abs(r.y - ly) < 16)) break;
+          }
+          placed.push({ x: lx, y: ly, w: lw });
           return (
             <g key={i}>
               <line className={`edge ${outer ? 'd2' : ''}`} data-type={e.type} x1={p.x} y1={p.y} x2={q.x} y2={q.y} markerEnd="url(#ins-arrow)" />

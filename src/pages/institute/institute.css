@@ -21,6 +21,8 @@
 .ins-list .t a { color: var(--ink); text-decoration: none; } .ins-list .t a:hover { text-decoration: underline; }
 .ins-list .d { grid-column: 1 / -1; font-size: .88rem; color: var(--ink-2); line-height: 1.4; }
 .ins-list .r { font-family: var(--font-mono); font-size: .74rem; color: var(--ink-2); white-space: nowrap; text-align: right; }
+/* a right-hand link (an action) moves under the title on a narrow screen instead of squeezing it */
+@media (max-width: 640px) { .ins-list .r:has(a) { grid-column: 1 / -1; grid-row: 2; text-align: left; white-space: normal; } }
 .ins-code { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .04em; color: var(--ink-3); white-space: nowrap; margin-right: 10px; }
 .ins-bar { height: 4px; background: var(--line); position: relative; grid-column: 1 / -1; }
 .ins-bar i { position: absolute; inset: 0 auto 0 0; background: var(--ink); }
