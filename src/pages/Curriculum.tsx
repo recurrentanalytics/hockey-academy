@@ -35,7 +35,7 @@ function LearningPath() {
   return (
     <section aria-label="Learning path" className="path">
       <h2 className="rule-top">Learning path</h2>
-      <p className="small muted measure">Four levels, each through three strands: {(Object.keys(STRAND_LABEL) as Strand[]).map((k, i) => <span key={k}>{i ? '; ' : ''}<b>{STRAND_LABEL[k]}</b> — {STRAND_AIM[k].toLowerCase()}</span>)}. Within a level the order is a suggestion; a course never comes before one it requires.</p>
+      <p className="small muted measure">Four levels, each through three strands: {(Object.keys(STRAND_LABEL) as Strand[]).map((k, i) => <span key={k}>{i ? '; ' : ''}<b>{STRAND_LABEL[k]}</b> — {STRAND_AIM[k].replace(/\.$/, '').toLowerCase()}</span>)}. Within a level the order is a suggestion; a course never comes before one it requires.</p>
       {next.open ? <p className="path-next"><span className="label">Next step</span> <a href={href('curriculum', { course: next.open.id })}>{next.open.code} {next.open.title}</a>{next.firstGap ? <span className="small faint"> · earlier on the path, still in preparation: {next.firstGap.code} {next.firstGap.title}</span> : null}</p> : null}
       <div className="path-levels">
         {LEVELS.map((l) => (
