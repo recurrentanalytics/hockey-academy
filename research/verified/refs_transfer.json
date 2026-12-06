@@ -1,0 +1,1417 @@
+[
+  {
+    "id": "aguiar-2024-shoulder-check-stiffness",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Aguiar, Olivia M. G.",
+      "Radivojevic, Olga",
+      "Potvin, Brigitte M.",
+      "Vakili, Omid",
+      "Robinovitch, Stephen N."
+    ],
+    "year": 2024,
+    "title": "Effective stiffness, damping and mass of the body during laboratory simulations of shoulder checks in ice hockey",
+    "venue": "Sports Biomechanics",
+    "volume": "23",
+    "issue": "10",
+    "pages": "1566-1577",
+    "doi": "10.1080/14763141.2021.1951828",
+    "url": "https://doi.org/10.1080/14763141.2021.1951828",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "In laboratory experiments with nine men's ice hockey players delivering shoulder checks (lateral contact at the deltoid region), the shoulder's effective stiffness and damping were measured; 'The damping coefficient and stiffness increased with increasing force', and the effective mass averaged 47% of total body mass.",
+    "measured": [
+      {
+        "quantity": "participants",
+        "value": "9 men, aged 19-26",
+        "population": "men's ice hockey players",
+        "sample": "n = 9",
+        "quote": "We conducted experiments with nine men's ice hockey players (aged 19-26)"
+      },
+      {
+        "quantity": "effective shoulder stiffness and damping coefficient",
+        "value": "12.8 kN/m and 377 N-s/m at 550 N",
+        "population": "men's ice hockey players, laboratory shoulder checks",
+        "sample": "n = 9",
+        "quote": "The effective stiffness and damping coefficient of the shoulder averaged 12.8 kN/m and 377 N-s/m at 550 N"
+      },
+      {
+        "quantity": "effective mass",
+        "value": "47% of total body mass (average)",
+        "population": "men's ice hockey players, laboratory shoulder checks",
+        "sample": "n = 9",
+        "quote": "the effective mass averaged 47% of total body mass"
+      },
+      {
+        "quantity": "damping coefficient above 350 N",
+        "value": "no significant difference above 350 N",
+        "population": "as above",
+        "sample": "n = 9",
+        "quote": "no significant difference in the damping coefficient above 350 N"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "PubMed page returned a cookie/browser-verification wall; abstract and bibliographic data read via the Europe PMC REST record for PMID 34319214. Full text not read.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34319214&resultType=core&format=json"
+    ],
+    "topics": [
+      "bodychecking",
+      "impact-force",
+      "biomechanics"
+    ]
+  },
+  {
+    "id": "arcticicehockey-undated-pdo-regression",
+    "status": "corrected",
+    "type": "web",
+    "authors": [
+      "Desjardins, Gabriel"
+    ],
+    "year": 2019,
+    "title": "Advanced Metrics: PDO and regression to the mean",
+    "venue": "Arctic Ice Hockey (blog)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.arcticicehockey.com/pdo-regression-to-the-mean-or-why-you-should-ignore-shooting-1550520512/",
+    "abstractRead": false,
+    "accessLevel": "full-text",
+    "finding": "Blog post examining the relationship between a team's past and future PDO (shooting percentage + save percentage), using a chart of how much future PDO regresses to the mean relative to PDO through a given number of shots for and against. It states that PDO through the first 1000 shots regresses 87% to the mean over the rest of the season.",
+    "measured": [
+      {
+        "quantity": "regression of team PDO to the mean after 1000 shots",
+        "value": "87% over the rest of the season",
+        "population": "teams (league and seasons not stated in the text)",
+        "sample": "not stated",
+        "quote": "PDO through the first 1000 shots regresses 87% to the mean over the rest of the season"
+      },
+      {
+        "quantity": "worked example",
+        "value": "1030 PDO through 1000 shots -> expected 1004 for the rest of the season",
+        "population": "illustrative",
+        "sample": "not stated",
+        "quote": "a team with a 1030 PDO through 1000 shots expects a PDO of 1004 for the rest of the season"
+      }
+    ],
+    "correctionNote": "Page opened. Its displayed title is 'Advanced Metrics: PDO and regression to the mean' (the URL slug reads 'pdo-regression-to-the-mean-or-why-you-should-ignore-shooting'); author shown as 'gabrieldesjardins'; dated 'Posted on February 18, 2019', updated August 13, 2023. The 2019 date may be a site-migration date (the post's own text names no season; linked posts on the page date from 2011), so the original publication year is not established; 2019 is the date the page shows.",
+    "accessNote": "Read via WebFetch (text extraction). The chart is an image; its data source, league and seasons are not stated in the text. Blog, not peer-reviewed.",
+    "verifiedVia": [
+      "https://www.arcticicehockey.com/pdo-regression-to-the-mean-or-why-you-should-ignore-shooting-1550520512/"
+    ],
+    "topics": [
+      "analytics",
+      "pdo",
+      "regression-to-the-mean",
+      "shooting-percentage"
+    ]
+  },
+  {
+    "id": "barnsley-2024-forty-years",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Barnsley, Roger H."
+    ],
+    "year": 2024,
+    "title": "40-years of relative age effects: life is not fair!",
+    "venue": "Frontiers in Sports and Active Living",
+    "volume": "6",
+    "issue": "",
+    "pages": "1516173",
+    "doi": "10.3389/fspor.2024.1516173",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11841377/",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "A retrospective on nearly 40 years of relative age effect research by the author of the original hockey studies. It restates the 1983 Major Junior A (WHL and OHL) birth-quarter distribution of 1,048 players and reports an informal comparison with 2023 data in which the RAEs are described as essentially identical; across the original studies about 40% of elite young adult players were born in the first quarter versus 10% in the last.",
+    "measured": [
+      {
+        "quantity": "birth-quarter distribution, Major Junior A 1983",
+        "value": "Q1 435 (41.5%); Q2 315 (30.0%); Q3 196 (18.7%); Q4 102 (9.7%)",
+        "population": "WHL and OHL Major Junior A players, 1983 rosters",
+        "sample": "n = 1,048",
+        "quote": "Q1 (January–March) 435, 41.5%; Q2 (April–June) 315, 30.0%; Q3 (July–September) 196, 18.7%; and Q4 (October–December) 102, 9.7%"
+      },
+      {
+        "quantity": "NHL players born January-June, 1982/83",
+        "value": "61.8%",
+        "population": "NHL players, 1982/83 team rosters",
+        "sample": "n = 715",
+        "quote": "61.8% of the players were born in the months of January through June"
+      },
+      {
+        "quantity": "first vs last birth quarter among elite young adult players",
+        "value": "about 40% vs 10%",
+        "population": "elite young adult players in the two original studies",
+        "sample": "not stated in the abstract",
+        "quote": "about 40% of elite young adult players were born in the first quarter of the age cohort ... compared to just 10% in the last quarter"
+      },
+      {
+        "quantity": "minor hockey players in follow-up data",
+        "value": "7,313",
+        "population": "Edmonton minor hockey, 1983-84 season",
+        "sample": "n = 7,313",
+        "quote": "all 7,313 players registered for the 1983–84 hockey season"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Open-access full text on PMC. PMC lists the citation as 2025;6:1516173 (online 2025, assigned to volume 6, the 2024 volume; DOI carries 2024). 2023 replication described as 'an informal analysis' with 'simple visual and descriptive comparisons'; no 2023 sample size or percentages quoted in the parts read.",
+    "verifiedVia": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11841377/"
+    ],
+    "topics": [
+      "relative-age-effect",
+      "development"
+    ]
+  },
+  {
+    "id": "bell-2008-goaltender-movement",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Bell, Gordon J.",
+      "Snydmiller, Gary D.",
+      "Game, Alex B."
+    ],
+    "year": 2008,
+    "title": "An investigation of the type and frequency of movement patterns of National Hockey League goaltenders",
+    "venue": "International Journal of Sports Physiology and Performance",
+    "volume": "3",
+    "issue": "1",
+    "pages": "80-87",
+    "doi": "10.1123/ijspp.3.1.80",
+    "url": "https://doi.org/10.1123/ijspp.3.1.80",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Twenty-four NHL goaltenders were observed in games across two seasons (2003-04 and 2005-06) to count movement types per game. Vertical movement, lateral movement, moving into the full butterfly, anterior-posterior movement in front of the crease and skating out to play the puck were the most frequent; goaltenders played the puck less in the third period and more often after rule changes between the two seasons.",
+    "measured": [
+      {
+        "quantity": "vertical movements per game",
+        "value": "43.7 ± 10.3",
+        "population": "NHL goaltenders in games, 2003-04 and 2005-06",
+        "sample": "n = 24",
+        "quote": "vertical movement (43.7 +/- 10.3)"
+      },
+      {
+        "quantity": "lateral movements per game",
+        "value": "39.7 ± 12.7",
+        "population": "as above",
+        "sample": "n = 24",
+        "quote": "moving laterally (39.7 +/- 12.7)"
+      },
+      {
+        "quantity": "moves into full butterfly per game",
+        "value": "32.1 (no SD given)",
+        "population": "as above",
+        "sample": "n = 24",
+        "quote": "moving into full-butterfly position (32.1)"
+      },
+      {
+        "quantity": "anterior-posterior movements in front of crease per game",
+        "value": "31.5 ± 11.5",
+        "population": "as above",
+        "sample": "n = 24",
+        "quote": "anterior-posterior movement in front of goal crease (31.5 +/- 11.5)"
+      },
+      {
+        "quantity": "skating out of goal area to play the puck per game",
+        "value": "19.7 ± 6.3",
+        "population": "as above",
+        "sample": "n = 24",
+        "quote": "skating out of the goal area to play the puck (19.7 +/- 6.3)"
+      },
+      {
+        "quantity": "half butterfly on a single leg pad per game",
+        "value": "left 5.2 ± 1.9, right 6.4 ± 2.1",
+        "population": "as above",
+        "sample": "n = 24",
+        "quote": "using a half butterfly on a single leg pad (left = 5.2 +/- 1.9, right = 6.4 +/- 2.1)"
+      },
+      {
+        "quantity": "goaltender characteristics",
+        "value": "30 ± 4 y; 85.4 ± 4.4 kg; 184.0 ± 3.8 cm; 6.6 ± 4.0 y",
+        "population": "as above",
+        "sample": "n = 24",
+        "quote": "were 30 +/- 4 y, 85.4 +/- 4.4 kg, 184.0 +/- 3.8 cm, 6.6 +/- 4.0 y, respectively"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "PubMed page blocked by a cookie/browser-verification wall; abstract read via the Europe PMC REST record for PMID 19193955. Number of games observed not given in the parts of the abstract read. Full text (Human Kinetics) not read.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19193955&resultType=core&format=json"
+    ],
+    "topics": [
+      "goaltending",
+      "movement-demands",
+      "butterfly"
+    ]
+  },
+  {
+    "id": "cns-2017-pdo-luck",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Meyer, Justin"
+    ],
+    "year": 2017,
+    "title": "How an advanced hockey stat measures luck in the NHL",
+    "venue": "Capital News Service (cnsmaryland.org)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://cnsmaryland.org/2017/02/03/how-an-advanced-hockey-stat-measures-luck-in-the-nhl",
+    "abstractRead": false,
+    "accessLevel": "full-text",
+    "finding": "News article (3 February 2017) describing PDO as a stat 'found by adding a team's shooting percentage and save percentage together'. It states the statistic was started by Brian King, an Edmonton Oilers fan who frequented the blog Irreverent Oiler Fans in the mid-2000s, and quotes Ben Wendorf (hockey-graphs.com) that teams generally do not sustain levels much more than two points above league average.",
+    "measured": [
+      {
+        "quantity": "sustainable PDO range (expert opinion)",
+        "value": "98 to 102 percent seen as reasonably sustainable; league average about 100",
+        "population": "NHL teams (journalistic statement)",
+        "sample": "not applicable",
+        "quote": "Generally speaking, we don't see teams sustain levels much higher than two percent points above league average."
+      }
+    ],
+    "correctionNote": "Byline (Justin Meyer) now read; candidate had no author.",
+    "accessNote": "Page opened via WebFetch (text extraction). Student-newsroom journalism, secondary source. The '98 to 102' range appears in the article's paraphrase of Wendorf; the verbatim quote is the 'two percent points' sentence.",
+    "verifiedVia": [
+      "https://cnsmaryland.org/2017/02/03/how-an-advanced-hockey-stat-measures-luck-in-the-nhl"
+    ],
+    "topics": [
+      "analytics",
+      "history",
+      "pdo"
+    ]
+  },
+  {
+    "id": "demers-2015-probabilistic-svm",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Demers, Simon"
+    ],
+    "year": 2015,
+    "title": "Riding a probabilistic support vector machine to the Stanley Cup",
+    "venue": "Journal of Quantitative Analysis in Sports",
+    "volume": "11",
+    "issue": "4",
+    "pages": "205-218",
+    "doi": "10.1515/jqas-2014-0093",
+    "url": "https://doi.org/10.1515/jqas-2014-0093",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The predictive performance of several observable team metrics is compared on 105 best-of-seven NHL playoff series from 2008 to 2014; the SVM proved superior to the RVM. The abstract reports 'renewed support for traditional box score statistics', especially goal differential as Pythagorean expectations, and concludes that chance or other intangible factors play a significant role in playoff outcomes.",
+    "measured": [
+      {
+        "quantity": "playoff series analysed",
+        "value": "105 best-of-seven series, 2008-2014",
+        "population": "NHL playoffs",
+        "sample": "n = 105 series",
+        "quote": "105 best-of-seven national hockey league (NHL) playoff series that took place between 2008 and 2014 inclusively"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read from the Crossref record; pages 205-218 from Semantic Scholar (Crossref lists none). Publisher page (degruyterbrill.com) returned HTTP 405. Abstract names no specific shot-based metrics and gives no accuracy figures.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1515/jqas-2014-0093",
+      "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1515/jqas-2014-0093?fields=title,authors,venue,year,journal,abstract,publicationDate"
+    ],
+    "topics": [
+      "analytics",
+      "prediction",
+      "predictive-value",
+      "goals",
+      "playoffs"
+    ]
+  },
+  {
+    "id": "fumarco-2017-rae-reversal-nhl",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Fumarco, Luca",
+      "Gibbs, Benjamin G.",
+      "Jarvis, Jonathan A.",
+      "Rossi, Giambattista"
+    ],
+    "year": 2017,
+    "title": "The relative age effect reversal among the National Hockey League elite",
+    "venue": "PLOS ONE",
+    "volume": "12",
+    "issue": "8",
+    "pages": "e0182827",
+    "doi": "10.1371/journal.pone.0182827",
+    "url": "https://doi.org/10.1371/journal.pone.0182827",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Using roster data on North American NHL players from 2008-2009 to 2015-2016, the authors find that players born in the last quarter of the year score more and command higher salaries than those born in the first quarter, and the reversal is about three to four times greater among elite players than at the lower end of the performance distribution.",
+    "measured": [
+      {
+        "quantity": "scoring difference, 90th percentile",
+        "value": "about 9 more points per season, last vs first birth quarter",
+        "population": "North American NHL players, 2008-09 to 2015-16",
+        "sample": "not stated in abstract",
+        "quote": "those born in the last quarter of the year score about 9 more points per season"
+      },
+      {
+        "quantity": "salary difference, 90th percentile of salary",
+        "value": "51% more pay, last vs first birth quarter",
+        "population": "as above",
+        "sample": "not stated in abstract",
+        "quote": "elite players in the 90th percentile of salary who are born in the last quarter of the year earn 51% more pay"
+      },
+      {
+        "quantity": "size of reversal, elite vs lower end",
+        "value": "about three to four times greater",
+        "population": "as above",
+        "sample": "not stated in abstract",
+        "quote": "the RAE reversal is about three to four times greater among elite players"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "PubMed page blocked by a cookie/browser-verification wall; abstract read via Europe PMC REST record for PMID 28806751. Open-access full text not opened.",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28806751&resultType=core&format=json"
+    ],
+    "topics": [
+      "relative-age-effect",
+      "nhl",
+      "salary"
+    ]
+  },
+  {
+    "id": "hockeycanada-2020-u17-team-play",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Hockey Canada"
+    ],
+    "year": 2020,
+    "title": "Team Play Package: Coach 2 – Coach Level (Under 17 Technical Curriculum)",
+    "venue": "Hockey Canada, Program of Excellence (copy hosted by BC Hockey)",
+    "volume": "",
+    "issue": "",
+    "pages": "49",
+    "doi": "",
+    "url": "https://cdn-ca.aglty.io/bc-hockey/image-gallery/coach-page/coach-2-team-play-package.pdf",
+    "abstractRead": false,
+    "accessLevel": "full-text",
+    "finding": "Under-17 technical curriculum for Program of Excellence preparation, stating that 'Four Principles govern offensive and defensive team play': pressure, puck control (defensive: stall/contain), support and transition. Its contents include Defensive Zone Coverage (home base), 'Neutral Zone Forecheck 1-2-2 Press', 'Offensive Zone Forecheck 1-2-2 Press', transition, tracking, breakouts (suggesting the terms up, over, wheel, reverse and wrap, plus a controlled breakout option), entries, offensive zone play, power-play breakouts and set-ups (Spread (3-2), Overload, Umbrella, 1-3-1) and penalty killing ('1-3 Forecheck', DZ vs Overload).",
+    "measured": [],
+    "correctionNote": "",
+    "accessNote": "PDF downloaded and text extracted with pdftotext (diagrams not inspected). PDF metadata title 'U17 Team Play Package - Coach 2 Resource - 2020', created 25 Aug 2020, 49 pages; no year printed in the text read. Key quotes: 'should not be viewed as an instructional manual that binds each coach'; 'we suggest the terms up, over, wheel, reverse and wrap as the terms introduced to the players'. '2-1-2' does not occur in the extracted text.",
+    "verifiedVia": [
+      "https://cdn-ca.aglty.io/bc-hockey/image-gallery/coach-page/coach-2-team-play-package.pdf"
+    ],
+    "topics": [
+      "coaching",
+      "team-systems",
+      "forecheck",
+      "neutral-zone",
+      "defensive-zone",
+      "breakout",
+      "power-play",
+      "penalty-kill",
+      "federation-material"
+    ]
+  },
+  {
+    "id": "hockeycanada-2022-coach1-key-teaching-points",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Hockey Canada",
+      "Coaching Association of Canada"
+    ],
+    "year": 2022,
+    "title": "Coach 1 – Intro to Coach: Skills and Key Teaching Points (Version 1.1)",
+    "venue": "Hockey Canada / Coaching Association of Canada",
+    "volume": "",
+    "issue": "",
+    "pages": "34",
+    "doi": "",
+    "url": "https://cdn.hockeycanada.ca/hockey-canada/Hockey-Programs/Coaching/u9-program/downloads/2022/coach-1%20-skills-and-key-teaching-points-e.pdf",
+    "abstractRead": false,
+    "accessLevel": "full-text",
+    "finding": "Its 'Pyramidal Definitions of Terms' define Strategy as the selection of team play systems (example: when opposing defenders have weak puck-handling, 'shoot the puck in and use a 2-1-2 aggressive forechecking system'), Team Play System as a coordinated pattern of movement of all players toward an offensive or defensive objective (e.g. 2-1-2 forechecking system), Team Tactic as a collective action of two or more players (e.g. 3 vs. 2), Individual Tactic as action by one player, and Technical Skills as the fundamental skills.",
+    "measured": [],
+    "correctionNote": "",
+    "accessNote": "PDF downloaded and text extracted with pdftotext; definitions page read in full, rest not read. Cover: 'Version 1.1, 2022 © Coaching Association of Canada and Hockey Canada'; PDF metadata title 'Coach 1 – Intro to Coach: Reference Material'. Team Play System quote: 'A pattern of play in which the movement of all players is integrated in a coordinated fashion in order to accomplish an offensive or defensive objective (e.g. 2-1-2 forechecking system).'",
+    "verifiedVia": [
+      "https://cdn.hockeycanada.ca/hockey-canada/Hockey-Programs/Coaching/u9-program/downloads/2022/coach-1%20-skills-and-key-teaching-points-e.pdf"
+    ],
+    "topics": [
+      "coaching",
+      "terminology",
+      "team-systems",
+      "federation-material"
+    ]
+  },
+  {
+    "id": "iihf-2002-cdp-level1-offensive-tactics",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "International Ice Hockey Federation"
+    ],
+    "year": 2002,
+    "title": "IIHF Coach Development Program, Level I – Tactical: 19. Individual Offensive Tactics; 20. Offensive Team Tactics and Principles",
+    "venue": "International Ice Hockey Federation (copy hosted by Hockey Eastern Ontario)",
+    "volume": "",
+    "issue": "",
+    "pages": "77",
+    "doi": "",
+    "url": "https://www.hockeyeasternontario.ca/media/n4pf15hp/iihf_coachdev_off_tactics.pdf",
+    "abstractRead": false,
+    "accessLevel": "full-text",
+    "finding": "IIHF Level I manual chapters on individual offensive tactics and offensive team tactics and principles. It sets the progression technical skills, individual tactics, team tactics and principles, then 'teaching team play systems and, finally, strategy'; it states that 'There are four principles which govern offensive play': pressure, puck control, support, transition; and that defensive tactics are presented 'along with Team Play Systems and Special Situations' in Level II.",
+    "measured": [],
+    "correctionNote": "",
+    "accessNote": "PDF downloaded and text extracted with pdftotext; introduction and section 20.1 read, rest keyword-searched. 77 pages; PDF creation date 2 Jul 2002 (no publication year printed in the parts read). Hosted on a branch site, not iihf.com.",
+    "verifiedVia": [
+      "https://www.hockeyeasternontario.ca/media/n4pf15hp/iihf_coachdev_off_tactics.pdf"
+    ],
+    "topics": [
+      "coaching",
+      "terminology",
+      "tactics",
+      "federation-material"
+    ]
+  },
+  {
+    "id": "lemoyne-2023-rae-reversal",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lemoyne, Jean",
+      "Trudeau, François",
+      "Grondin, Simon"
+    ],
+    "year": 2023,
+    "title": "The Relative Age Effect in Ice Hockey: Analysis of Its Presence, Its Fading and of a Reversal Effect among Junior and Professional Leagues",
+    "venue": "Journal of Human Kinetics",
+    "volume": "87",
+    "issue": "",
+    "pages": "119-131",
+    "doi": "10.5114/jhk/161573",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203842/",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Using 2021-2022 data, the study examined the relative age effect in 7,399 players from 15 junior and minor professional leagues and in 812 NHL players. A relative age effect was present in both samples, with higher magnitude in Canadian leagues; late-born junior players reached offensive production similar to early-born players, and at the NHL 90th percentile Q1 players scored fewer points per 60 than Q4 players.",
+    "measured": [
+      {
+        "quantity": "birth quartile 1 share, junior and minor pro",
+        "value": "2 441 (33%)",
+        "population": "players in 15 junior and minor pro leagues, 2021-2022",
+        "sample": "N = 7 399",
+        "quote": "Q1 2 441 (33%) 591.5"
+      },
+      {
+        "quantity": "birth quartile 4 share, junior and minor pro",
+        "value": "1 163 (16%)",
+        "population": "as above",
+        "sample": "N = 7 399",
+        "quote": "Q4 1 163 (16%) –686.5"
+      },
+      {
+        "quantity": "birth quartile 1 share, NHL",
+        "value": "248 (31%)",
+        "population": "NHL players, 2021-2022 regular season",
+        "sample": "n = 812",
+        "quote": "Q1 248 (31%) 45.0"
+      },
+      {
+        "quantity": "birth quartile 4 share, NHL",
+        "value": "162 (20%)",
+        "population": "as above",
+        "sample": "n = 812",
+        "quote": "Q4 162 (20%) –41.0"
+      },
+      {
+        "quantity": "chi-square, quartile distribution, junior and minor pro (Table 3)",
+        "value": "χ2(3) = 528.21; p < 0.001; Cohen's W = 0.27",
+        "population": "as above",
+        "sample": "N = 7 399",
+        "quote": "χ2(3) = 528.21; p < 0.001 Cohen's W = 0.27"
+      },
+      {
+        "quantity": "chi-square reported in text for junior and minor pro samples",
+        "value": "χ2(df) = 130.04(42); p < 0.001",
+        "population": "as above",
+        "sample": "N = 7 399",
+        "quote": "The RAE was observed in all junior and minor pro samples (χ2(df) = 130.04(42); p < 0.001)"
+      },
+      {
+        "quantity": "chi-square, quartile distribution, NHL",
+        "value": "χ2(3) = 22.24; p < 0.001; Cohen's W = 0.16",
+        "population": "NHL players 2021-2022",
+        "sample": "n = 812",
+        "quote": "χ2(3) = 22.24; p < 0.001 Cohen's W = 0.16"
+      },
+      {
+        "quantity": "Q1 vs Q4 points per 60, NHL 90th percentile",
+        "value": "t = −2.70, p = 0.007 (Q1 weaker)",
+        "population": "NHL players at the 90th percentile",
+        "sample": "subset of n = 812",
+        "quote": "Q1 players displayed weaker performances on multiple performance indicators: Pts per 60 (t = −2.70, p = 0.007)"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Open-access full text read on PMC. The paper gives two different chi-square statistics for the junior/minor-pro sample: χ2(3) = 528.21 in Table 3 and χ2(df) = 130.04(42) in the text.",
+    "verifiedVia": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203842/"
+    ],
+    "topics": [
+      "relative-age-effect",
+      "development",
+      "talent-identification"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "manning-2020-puck-flight-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Manning, Aaron"
+    ],
+    "year": 2020,
+    "title": "Measuring Ice Hockey shot accuracy with precision: A 3D puck flight simulation",
+    "venue": "McGill University (M.Sc. thesis, Department of Kinesiology and Physical Education)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.82308/38626",
+    "url": "https://hdl.handle.net/20.500.14905/137685",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The thesis builds a computational model that predicts the trajectory of ice hockey shots from initial puck launch vectors and aerodynamic variables, using 3D puck trajectories of slap shots and dynamic wrist shots. For shots over 6 m and 10 m, predicted puck-to-target positions had under 5 cm absolute error; the author suggests that refining the aerodynamic coefficients and adding the Magnus side force could improve accuracy.",
+    "measured": [
+      {
+        "quantity": "model accuracy, puck-to-target position",
+        "value": "less than 5 cm absolute error",
+        "population": "slap shots and dynamic wrist shots over 6 m and 10 m",
+        "sample": "not stated in the text read",
+        "quote": "pour les lancés de distance de 6m et 10m ... avec une exactitude de moins de 5cm d'erreur absolu"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Repository (mcgill.scholaris.ca, handle and PDF bitstream) returned HTTP 403; escholarship.mcgill.ca redirects there; web.archive.org cannot be fetched. Only the French abstract was read, reconstructed from the OpenAlex record (DOI 10.82308/38626). Full text, Böhm et al. coefficients, wind-tunnel range and shot speeds not read. Supervisor not confirmed.",
+    "verifiedVia": [
+      "https://api.openalex.org/works/doi:10.82308/38626",
+      "https://escholarship.mcgill.ca/downloads/r207tt64h (redirect only)",
+      "https://hdl.handle.net/20.500.14905/137685 (redirect to 403)"
+    ],
+    "topics": [
+      "physics",
+      "puck-flight",
+      "aerodynamics",
+      "shooting"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "martell-2004-gaze-defensive-tactics",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Martell, Stephen G.",
+      "Vickers, Joan N."
+    ],
+    "year": 2004,
+    "title": "Gaze characteristics of elite and near-elite athletes in ice hockey defensive tactics",
+    "venue": "Human Movement Science",
+    "volume": "22",
+    "issue": "6",
+    "pages": "689-712",
+    "doi": "10.1016/j.humov.2004.02.004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15063049/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "In a live defensive-zone task, elite and near-elite players showed a cascade of fixation/tracking gazes; the elite group fixated tactical locations more rapidly than the non-elite on successful plays, and both groups ended with a long final fixation/tracking gaze averaging 30% of the final part of the phase.",
+    "measured": [
+      {
+        "quantity": "final fixation/tracking gaze duration",
+        "value": "averaging 30% of the final part of the phase",
+        "population": "elite and near-elite ice hockey players, live defensive-zone task",
+        "sample": "not stated in abstract",
+        "quote": "averaging 30% of the final part of the phase"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "PubMed web page blocked by a browser check; abstract read through NCBI E-utilities efetch (PMID 15063049). Full text (Elsevier) not read; sample size not in abstract.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15063049&retmode=xml"
+    ],
+    "topics": [
+      "perception",
+      "decision-making",
+      "gaze",
+      "defensive-tactics"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "moneypuck-undated-xg-model",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": null,
+    "title": "About and How it Works",
+    "venue": "MoneyPuck.com",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://moneypuck.com/about.htm",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "The page, opened on 2026-12-06, describes an expected goals model that predicts the probability of each shot being a goal, built with gradient boosting and rebuilt for the 2026-2027 NHL season. It lists seven components beginning with shot location and shot type, does not factor in a player's shooting skill (handled separately), and reports an overall AUC of 0.807 against 0.784 for the old model; a separate flurry adjustment discounts later shots in a flurry.",
+    "measured": [
+      {
+        "quantity": "training sample",
+        "value": "over 289,000 shots, 2023-2024 to 2025-2026 seasons",
+        "population": "NHL shots",
+        "sample": "random sample",
+        "quote": "This model is trained on a random sample of over 289,000 shots from the 2023-2024 to 2025-2026 seasons."
+      },
+      {
+        "quantity": "overall AUC, old vs new model",
+        "value": "0.784 vs 0.807 (2.9%)",
+        "population": "NHL shots",
+        "sample": "not stated",
+        "quote": "| Overall | 0.784 | 0.807 | 2.9% |"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Page opened directly. It is undated and has been rebuilt over time ('The model was rebuilt for the 2026-2027 NHL season'); the record describes the version read on 2026-12-06. Page credits 'MoneyPuck was created by Peter Tanner'; no author is named for the model write-up. Title taken from the page name; exact heading not confirmed.",
+    "verifiedVia": [
+      "https://moneypuck.com/about.htm"
+    ],
+    "topics": [
+      "analytics",
+      "expected-goals",
+      "model-documentation"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "montgomery-2004-task-analysis",
+    "status": "verified",
+    "type": "book-chapter",
+    "authors": [
+      "Montgomery, D. L.",
+      "Nobes, K.",
+      "Pearsall, D. J.",
+      "Turcotte, R. A."
+    ],
+    "year": 2004,
+    "title": "Task Analysis (Hitting, Shooting, Passing, and Skating) of Professional Hockey Players",
+    "venue": "Safety in Ice Hockey: Fourth Volume, ASTM International",
+    "volume": "",
+    "issue": "",
+    "pages": "288-295",
+    "doi": "10.1520/STP11626S",
+    "url": "https://doi.org/10.1520/STP11626S",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Task analysis data were summarised for ten NHL teams from nine home games against the Montreal Canadiens (62 defensemen, 74 wingers, 44 centers, 10 goalies). Average shift times were 44.7 s (C), 43.1 s (W) and 47.6 s (D); defensemen spent 19.2% of their time skating backward versus 4.8% (C) and 5.7% (W), and skating patterns of forwards and defense differed significantly.",
+    "measured": [
+      {
+        "quantity": "average shift time by position",
+        "value": "44.7 s (C), 43.1 s (W), 47.6 s (D)",
+        "population": "NHL players, ten teams, nine games at Montreal",
+        "sample": "62 D, 74 W, 44 C",
+        "quote": "Average shift times were 44.7 s, 43.1 s, and 47.6 s for the C, W, and D, respectively."
+      },
+      {
+        "quantity": "share of time skating backward",
+        "value": "4.8% (C), 5.7% (W), 19.2% (D)",
+        "population": "as above",
+        "sample": "as above",
+        "quote": "The percentage of time spent in backward skating was 4.8% for the C, 5.7% for the W, and 19.2% for the D."
+      },
+      {
+        "quantity": "total forward skating activities",
+        "value": "258 (C), 227 (W), 270 (D)",
+        "population": "as above",
+        "sample": "as above",
+        "quote": "The total forward skating activities were 258, 227, and 270 for the C, W, and D, respectively."
+      },
+      {
+        "quantity": "total backward skating activities",
+        "value": "43 (C), 44 (W), 146 (D)",
+        "population": "as above",
+        "sample": "as above",
+        "quote": "The total backward skating activities were 43, 44, and 146 for the C, W, and D, respectively."
+      },
+      {
+        "quantity": "body contacts per game, most active players",
+        "value": "25-28",
+        "population": "as above",
+        "sample": "as above",
+        "quote": "the most active players totaled 25–28 contacts per game"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read from the Crossref record; full text paywalled at ASTM. The abstract does not define shift time (stoppages in or out). Volume editors not in metadata.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1520/STP11626S"
+    ],
+    "topics": [
+      "shift-structure",
+      "time-motion",
+      "positions",
+      "skating"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "nhl-2015-enhanced-stats-primer",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": 2015,
+    "title": "Primer: Get to know new enhanced stats on NHL.com",
+    "venue": "NHL.com",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "http://www.nhl.com/ice/news.htm?id=754260",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "",
+    "measured": [],
+    "correctionNote": "",
+    "accessNote": "The NHL.com URL now returns HTTP 404 and web.archive.org cannot be fetched from this session. Existence, title and URL confirmed by an Infodocket post of February 21, 2015 (by Gary Price) linking 'Primer: Get to know new enhanced stats on NHL.com' (via NHL.com) at that URL. Content, author and exact date not read; year 2015 rests on that link date.",
+    "verifiedVia": [
+      "http://www.nhl.com/ice/news.htm?id=754260 (404)",
+      "https://www.infodocket.com/2015/02/21/sports-reference-nhl-introduces-access-to-enhanced-stats-on-redesign-statistics-page/"
+    ],
+    "topics": [
+      "analytics",
+      "history",
+      "corsi",
+      "pdo"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "postmedia-2014-alberta-analytics",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": 2014,
+    "title": "Alberta's the hotbed for hockey analytics",
+    "venue": "Norfolk and Tillsonburg News (Postmedia), 24 September 2014",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://norfolkandtillsonburgnews.com/2014/09/24/albertas-the-hot-bed-for-hockey-analytics",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "",
+    "measured": [],
+    "correctionNote": "",
+    "accessNote": "The URL redirects (301) to www.simcoereformer.ca, which the fetch tool refuses; archive.org is not reachable. Existence and title confirmed only by web-search listings of the URL; date taken from the URL path. Text, byline and statements about Matt Fenwick not read.",
+    "verifiedVia": [
+      "https://norfolkandtillsonburgnews.com/2014/09/24/albertas-the-hot-bed-for-hockey-analytics (301 redirect)",
+      "https://www.simcoereformer.ca/2014/09/24/albertas-the-hot-bed-for-hockey-analytics (refused)"
+    ],
+    "topics": [
+      "analytics",
+      "history",
+      "fenwick"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "potvin-2019-head-accelerations-checks",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Potvin, Brigitte M.",
+      "Aguiar, Olivia M. G.",
+      "Komisar, Vicki",
+      "Sidhu, Amerdeep",
+      "Elabd, Karam",
+      "Robinovitch, Stephen N."
+    ],
+    "year": 2019,
+    "title": "A comparison of the magnitude and duration of linear and rotational head accelerations generated during hand-, elbow- and shoulder-to-head checks delivered by hockey players",
+    "venue": "Journal of Biomechanics",
+    "volume": "91",
+    "issue": "",
+    "pages": "43-50",
+    "doi": "10.1016/j.jbiomech.2019.05.002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31153625/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Eleven hockey players aged 21-25 delivered checks 'as hard as comfortable' with the hand, elbow and shoulder to the head of an instrumented dummy. Shoulder-to-head impacts generated lower peak linear and rotational head accelerations than hand or elbow impacts but took longer to reach the peak.",
+    "measured": [
+      {
+        "quantity": "mean peak linear head acceleration (hand, elbow, shoulder)",
+        "value": "20.35, 14.23, 10.55 g",
+        "population": "varsity-level hockey players checking an instrumented dummy",
+        "sample": "n = 11; aged 21-25",
+        "quote": "(mean values = 20.35, 14.23 and 10.55 g, respectively)"
+      },
+      {
+        "quantity": "peak rotational head acceleration (hand, elbow, shoulder)",
+        "value": "1097.9, 944.1, 523.1 rad/s2",
+        "population": "as above",
+        "sample": "n = 11",
+        "quote": "(1097.9, 944.1 and 523.1 rad/s2, respectively)"
+      },
+      {
+        "quantity": "time to peak linear acceleration (shoulder, elbow, hand)",
+        "value": "12.26, 5.94, 4.98 ms",
+        "population": "as above",
+        "sample": "n = 11",
+        "quote": "(12.26, 5.94 and 4.98 ms, respectively)"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "PubMed page blocked by browser check; abstract read via NCBI E-utilities efetch (PMID 31153625). Full text not read. Order of the time-to-peak values (shoulder, elbow, hand) follows the surrounding abstract text ('2.1-fold longer for shoulder than elbow, and 2.5-fold longer for shoulder than hand').",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31153625&retmode=xml"
+    ],
+    "topics": [
+      "bodychecking",
+      "head-impact",
+      "concussion",
+      "biomechanics"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "ramqaj-2022-score-venue-transitions",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Ramqaj, Cédric",
+      "Châtel, Thibaud"
+    ],
+    "year": 2022,
+    "title": "Score and Venue Adjustment on Transition Data in Hockey",
+    "venue": "Proceedings of the Linköping Hockey Analytics Conference LINHAC 2022 Research Track (Linköping Electronic Conference Proceedings)",
+    "volume": "191",
+    "issue": "",
+    "pages": "87-97",
+    "doi": "10.3384/ecp191009",
+    "url": "https://ecp.ep.liu.se/index.php/linhac/article/view/482",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Using NL Ice Data's manually collected transition data from the Swiss National League (440 games, 2019-20 to January 2022, 5v5), the authors find that venue has little overall impact compared with score. Trailing teams make more controlled zone exits with greater success and attempt more zone entries, while leading teams dump the puck out more often; the controlled/dump split on entries stays stable.",
+    "measured": [
+      {
+        "quantity": "transition events analysed",
+        "value": "129,467 (73,778 zone exits, 55,689 zone entries), 5v5",
+        "population": "Swiss National League, 2019-20 to end of January 2022",
+        "sample": "440 games",
+        "quote": "events collected in 440 games between 2019-20 and the end of January 2022. It includes 73,778 zone exits and 55,689 zone entries, all made at 5v5."
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Full-text PDF downloaded from the LiU E-Press page and read; volume and pages from Crossref, printed pages 87-97 match.",
+    "verifiedVia": [
+      "https://ecp.ep.liu.se/index.php/linhac/article/view/482",
+      "https://ecp.ep.liu.se/index.php/linhac/article/download/482/440",
+      "https://api.crossref.org/works/10.3384/ecp191009"
+    ],
+    "topics": [
+      "analytics",
+      "score-effects",
+      "transitions",
+      "zone-entries"
+    ],
+    "verifiedOn": "2026-12-06"
+  },
+  {
+    "id": "rousseau-2015-effective-impact-mass",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Rousseau, Philippe",
+      "Hoshizaki, Thomas B."
+    ],
+    "year": 2015,
+    "title": "Defining the effective impact mass of elbow and shoulder strikes in ice hockey",
+    "venue": "Sports Biomechanics",
+    "volume": "14",
+    "issue": "1",
+    "pages": "57-67",
+    "doi": "10.1080/14763141.2015.1025236",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25895554/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Fifteen participants struck a suspended 50th percentile Hybrid III headform at least three times with elbow or shoulder; effective impact mass was calculated from the change in velocity of player and headform. Mean effective impact mass was 4.8 kg (extended elbow), 3.0 kg (tucked-in elbow) and 12.9 kg (shoulder check); peak linear accelerations were lower than values associated with concussion in American football.",
+    "measured": [
+      {
+        "quantity": "mean effective impact mass by striking technique",
+        "value": "extended elbow 4.8 kg, tucked-in elbow 3.0 kg, shoulder check 12.9 kg",
+        "population": "participants striking a suspended 50th percentile Hybrid III headform (University of Ottawa lab)",
+        "sample": "n = 15",
+        "quote": "Mean effective impact mass for the extended elbow, tucked-in elbow, and shoulder check conditions were 4.8, 3.0, and 12.9 kg, respectively."
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read via NCBI E-utilities (PubMed web page returned a browser-check interstitial). Author given names taken from the candidate record; PubMed shows initials 'Rousseau P, Hoshizaki TB'. Full text not read.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25895554,37398950,35894976,27776004,25859198&rettype=abstract&retmode=text"
+    ],
+    "topics": [
+      "bodychecking",
+      "head-impact",
+      "biomechanics",
+      "effective-mass"
+    ]
+  },
+  {
+    "id": "sprigings-2015-expected-goals",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "DTMAboutHeart (pseudonym; candidate: Sprigings, Dawson)",
+      "asmean (pseudonym; candidate: Toumi, Asmae)"
+    ],
+    "year": 2015,
+    "title": "Expected Goals are a better predictor of future scoring than Corsi, Goals",
+    "venue": "Hockey Graphs (hockey-graphs.com), October 1, 2015 (updated November 4, 2016)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hockey-graphs.com/2015/10/01/expected-goals-are-a-better-predictor-of-future-scoring-than-corsi-goals/",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Blog post presenting an even-strength expected-goals (xG) regression model on Fenwick shots with a shooter-talent 'Shot Multiplier', then testing it against score-adjusted Corsi (CF%) and goals-for (GF%) with in/out-of-sample correlations. The authors report that at team level xG matches CF% and GF% at the 20-game mark and predicts future goals better beyond it (also lower RMSE), and that at player level xG and individual xG/60 outperform CF%, GF%, iCF% and Sh%.",
+    "measured": [
+      {
+        "quantity": "team-level sample used for split-half correlations",
+        "value": "30 teams x 7 seasons = 210 team-seasons (2012-13 excluded)",
+        "population": "NHL teams, even strength",
+        "sample": "210 team-seasons",
+        "quote": "Calculate the correlation between Group A and Group B for each Team-Season (using 30 teams * 7 seasons = 210 Team-Seasons)"
+      },
+      {
+        "quantity": "player-level sample",
+        "value": "approximately 1000 player-seasons (players dressing for at least 80 games)",
+        "population": "NHL players",
+        "sample": "~1000 player-seasons",
+        "quote": "The resulting sample consisted of approximately 1000 player-seasons."
+      },
+      {
+        "quantity": "shots at which 5-on-5 shooting percentage stabilises (K-R 21)",
+        "value": "about 375 shots for forwards, 275 for defencemen",
+        "population": "NHL skaters, 5-on-5",
+        "sample": "not stated",
+        "quote": "Sh% stabilized at approximately 375 shots for forwards and 275 shots for defensemen."
+      },
+      {
+        "quantity": "team-level predictive comparison",
+        "value": "xG equal to CF% and GF% at 20 games, better thereafter",
+        "population": "NHL teams, even strength",
+        "sample": "210 team-seasons",
+        "quote": "xG has the same predictive power at the 20-game mark as score-adjusted Corsi (CF%) and Goals For (GF%) but proves to be a far more superior predictor"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Full post opened and read (text; figures/tables are images and their numbers were not read). The post names its authors only by the handles 'DTMAboutHeart' and 'asmean'; the real names in the candidate record were not confirmed on any page read here (a web-search summary attributes an Oct 2015 model to Dawson Sprigings and Asmae Toumi via hockeystats.com, but that page did not render). Not peer-reviewed. The list of model variables is an image and was not read.",
+    "verifiedVia": [
+      "https://hockey-graphs.com/2015/10/01/expected-goals-are-a-better-predictor-of-future-scoring-than-corsi-goals/"
+    ],
+    "topics": [
+      "analytics",
+      "expected-goals",
+      "corsi",
+      "predictive-value",
+      "blog"
+    ]
+  },
+  {
+    "id": "stastny-2023-sprint-reference-values",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Stastny, Petr",
+      "Musalek, Martin",
+      "Roczniok, Robert",
+      "Cleather, Daniel",
+      "Novak, Dominik",
+      "Vagner, Michal"
+    ],
+    "year": 2023,
+    "title": "Testing distance characteristics and reference values for ice-hockey straight sprint speed and acceleration. A systematic review and meta-analyses.",
+    "venue": "Biology of Sport",
+    "volume": "40",
+    "issue": "3",
+    "pages": "899-918",
+    "doi": "10.5114/biolsport.2023.122479",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37398950/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Systematic review and meta-analysis of 60 studies (2254 males, 398 females, aged 11-37; female data too few for statistics) of straight ice-hockey sprints over 4-48 m. Speed rises with test distance up to about 26 m while average acceleration falls; the highest accelerations occur up to 7 m and the highest speeds between 26 and 39 m, and the authors recommend 6.1 m for peak acceleration and 30 m for peak speed.",
+    "measured": [
+      {
+        "quantity": "highest straight-sprint speed",
+        "value": "8.1 m/s peak, 6.76 m/s average, recorded between 26-39 m",
+        "population": "ice hockey players aged 11-37 pooled across 60 studies",
+        "sample": "2254 males, 398 females (female data not analysed)",
+        "quote": "The highest speed (8.1 m/s peak, 6.76 m/s average) has been recorded between 26-39 m"
+      },
+      {
+        "quantity": "highest straight-sprint acceleration",
+        "value": "5.89 m/s2 peak, 3.31 m/s2 average, at distances up to 7 m",
+        "population": "as above",
+        "sample": "as above",
+        "quote": "The highest acceleration (5.89 m/s2 peak, 3.31 m/s2 average) was achieved in the shortest distances up to 7 m"
+      },
+      {
+        "quantity": "association of test distance with speed / average acceleration",
+        "value": "r = 0.70 / r = -0.87",
+        "population": "60 studies, distances 4-48 m",
+        "sample": "60 studies",
+        "quote": "positively associated with increased speed (r = 0.70) and negatively with average acceleration (r = -0.87)"
+      },
+      {
+        "quantity": "recommended test distances",
+        "value": "6.1 m (peak acceleration), 30 m (peak speed)",
+        "population": "",
+        "sample": "",
+        "quote": "6.1 m is the recommended distance for peak acceleration and 30 m for peak speed"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read via NCBI E-utilities; open-access full text (PMC10286618) not read. The abstract prints the acceleration threshold unit as 'm/s' ('a drop below 3 m/s at distances 15 m and longer').",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25895554,37398950,35894976,27776004,25859198&rettype=abstract&retmode=text"
+    ],
+    "topics": [
+      "skating",
+      "sprint-speed",
+      "acceleration",
+      "meta-analysis"
+    ]
+  },
+  {
+    "id": "swenson-2022-youth-collision-speed",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Swenson, Abigail G.",
+      "Schunicht, Bari A.",
+      "Pritchard, Nicholas S.",
+      "Miller, Logan E.",
+      "Urban, Jillian E.",
+      "Stitzel, Joel D."
+    ],
+    "year": 2022,
+    "title": "Head Kinematics in Youth Ice Hockey by Player Speed and Impact Direction",
+    "venue": "Journal of Applied Biomechanics",
+    "volume": "38",
+    "issue": "4",
+    "pages": "201-209",
+    "doi": "10.1123/jab.2021-0331",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35894976/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Video analysis gave speed and direction for 162 collisions from 13 youth athletes, paired with head kinematics from an instrumented mouthpiece. Mean athlete speeds and relative velocity ranged from 2.05 to 2.76 m/s; most collisions were forward-oblique, frontal collisions had the greatest peak kinematics, and speeds were significantly related to head kinematics when stratified by contact characteristics.",
+    "measured": [
+      {
+        "quantity": "mean athlete speeds and relative velocity between athletes",
+        "value": "2.05 to 2.76 m/s",
+        "population": "youth ice hockey athletes (USA)",
+        "sample": "162 collisions, 13 athletes",
+        "quote": "Mean athlete speeds and relative velocity between athletes ranged from 2.05 to 2.76 m/s."
+      },
+      {
+        "quantity": "mean peak resultant head kinematics",
+        "value": "13.1 g linear acceleration; 10.5 rad/s rotational velocity; 1112 rad/s2 rotational acceleration",
+        "population": "youth ice hockey athletes (USA)",
+        "sample": "162 collisions, 13 athletes",
+        "quote": "Mean peak resultant linear acceleration, rotational velocity, and rotational acceleration were 13.1 g, 10.5 rad/s, and 1112 rad/s2"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read via NCBI E-utilities; full text not read. Author given names taken from the candidate record (PubMed shows initials).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25895554,37398950,35894976,27776004,25859198&rettype=abstract&retmode=text"
+    ],
+    "topics": [
+      "bodychecking",
+      "collision-speed",
+      "head-impact",
+      "youth"
+    ]
+  },
+  {
+    "id": "usahockey-2019-defensive-team-play",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "USA Hockey"
+    ],
+    "year": 2019,
+    "title": "Tactical: Defensive Team Play",
+    "venue": "USA Hockey Coaching Education Program (CEP) curriculum article",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://cdn1.sportngin.com/attachments/document/0138/6342/CEP_Tactical_Defensive_Team_Play.pdf",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Six-page USA Hockey coaching article (marked 'REVISED 2/19') on team defence for youth hockey. It defines territorial defence, 'One-Man Forechecking (1-2-2)' (centre forechecks, wings stay wide/back to control the boards, defencemen play inside the wings; 'a conservative system and is easy to teach'), 'Two-Man Forechecking (1-1-3)' (centre and puck-side wing forecheck, off-side wing stays high), three defensive-zone coverages, and four-on-five penalty killing in a 'box' with a collapsing variant, plus a three-player triangle when two men short.",
+    "measured": [
+      {
+        "quantity": "one-on-one defensive success (coaching rule of thumb)",
+        "value": "as much as 70-80 percent",
+        "population": "coaching statement assuming comparable skill; no data",
+        "sample": "none",
+        "quote": "the defense will win as much as 70-80 percent of the time."
+      },
+      {
+        "quantity": "shots on goal per game (coaching rule of thumb)",
+        "value": "25-30 normally; fewer than 20 if the defence plays well",
+        "population": "coaching statement; no data",
+        "sample": "none",
+        "quote": "Normally, the offensive team will get 25-30 shots on goal. By playing well, the defense may limit the offense to fewer than 20 shots"
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Full PDF (6 pages) read. No individual author or exact date is printed; year 2019 is inferred from 'REVISED 2/19'. The usahockey.com/cepcurriculum index page was fetched but its static HTML did not contain the PDF link (page appears script-rendered), so the PDF's link from that page was not confirmed here.",
+    "verifiedVia": [
+      "https://cdn1.sportngin.com/attachments/document/0138/6342/CEP_Tactical_Defensive_Team_Play.pdf",
+      "https://www.usahockey.com/cepcurriculum"
+    ],
+    "topics": [
+      "coaching",
+      "forecheck",
+      "defensive-zone-coverage",
+      "penalty-kill",
+      "federation-material"
+    ]
+  },
+  {
+    "id": "usahockey-2024-special-teams-everyday-drills",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Doyle, Mike"
+    ],
+    "year": 2024,
+    "title": "Special Teams Skills in Everyday Drills",
+    "venue": "USA Hockey (usahockey.com news article), 05/08/24",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.usahockey.com/news_article/show/1309404",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "USA Hockey article quoting Joe Bonnett, USA Hockey Manager of Player Development, on building power-play habits through small-area games before teaching structures. It names power-play variations 'a 2-3, 1-3-1, overload or umbrella' and advises 'At 14 ... teach an overload, teach a 1-3-1, teach a 2-3', without defining or diagramming them.",
+    "measured": [],
+    "correctionNote": "",
+    "accessNote": "Full article text read.",
+    "verifiedVia": [
+      "https://www.usahockey.com/news_article/show/1309404"
+    ],
+    "topics": [
+      "coaching",
+      "power-play",
+      "youth-development",
+      "federation-material"
+    ]
+  },
+  {
+    "id": "virani-2017-shoulder-pad-head-impact",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Virani, Shane",
+      "Russell, Colin N.",
+      "Bruschetta, Megan L.",
+      "Hua, Kevin Ngoc",
+      "Potvin, Brigitte M.",
+      "Cox, David N.",
+      "Robinovitch, Stephen N."
+    ],
+    "year": 2017,
+    "title": "The Effect of Shoulder Pad Design on Head Impact Severity during Checking",
+    "venue": "Medicine & Science in Sports & Exercise",
+    "volume": "49",
+    "issue": "3",
+    "pages": "573-580",
+    "doi": "10.1249/MSS.0000000000001136",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27776004/",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Fifteen participants delivered 'the hardest shoulder checks they were comfortable delivering' to the instrumented head of a dummy, wearing two common shoulder pads with and without a 2-cm polyurethane foam layer over the cap. The foam layer reduced average peak linear head acceleration by 25.0% and peak rotational head velocity by 12.4%, regardless of pad type or checking scenario.",
+    "measured": [
+      {
+        "quantity": "peak linear head acceleration, foam-modified vs unmodified pads",
+        "value": "28.73 g vs 38.31 g (-25.0%; mean difference 9.58 g, 95% CI 6.35-12.81)",
+        "population": "participants checking an instrumented dummy",
+        "sample": "n = 15",
+        "quote": "a decrease of 25.0% in the average peak linear head acceleration (28.73g vs 38.31g, mean difference = 9.58g"
+      },
+      {
+        "quantity": "peak rotational head velocity, foam-modified vs unmodified pads",
+        "value": "838.0 vs 956.7 (unit printed '°·s'); -12.4%",
+        "population": "participants checking an instrumented dummy",
+        "sample": "n = 15",
+        "quote": "a decrease of 12.4% in the average value of peak rotational head velocity (838.0°·s vs 956.7°·s"
+      },
+      {
+        "quantity": "share of NHL concussions from shoulder-to-head contact (background, cited)",
+        "value": "42%",
+        "population": "NHL concussion cases (cited earlier work)",
+        "sample": "not stated",
+        "quote": "Shoulder-to-head contact is the most common cause of concussions in ice hockey, accounting for 42% of cases in the National Hockey League."
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read via NCBI E-utilities; full text not read. Given names taken from the candidate record (PubMed shows initials).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25895554,37398950,35894976,27776004,25859198&rettype=abstract&retmode=text"
+    ],
+    "topics": [
+      "bodychecking",
+      "head-impact",
+      "equipment",
+      "shoulder-pads"
+    ]
+  },
+  {
+    "id": "washburn-1991-pulling-goalie",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Washburn, Alan R."
+    ],
+    "year": 1991,
+    "title": "Still More on Pulling the Goalie",
+    "venue": "Interfaces",
+    "volume": "21",
+    "issue": "2",
+    "pages": "59-64",
+    "doi": "10.1287/inte.21.2.59",
+    "url": "https://doi.org/10.1287/inte.21.2.59",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Washburn notes that earlier analyses maximised the probability of scoring before the opponent, although 'scoring first is neither necessary nor sufficient for victory', and instead uses dynamic programming over relative score and time remaining, with independent Poisson scoring, to maximise the probability of winning. With Erkut's (1987) multipliers (own rate x2.67, opponent's x7.83) the optimal pull times when one goal down are 1.79-4.00 minutes, larger than Erkut's and far larger than the current practice of about one minute; a superior team two down should pull with up to 7.7 minutes left.",
+    "measured": [
+      {
+        "quantity": "optimal time remaining to pull the goalie, one goal down (DP, base case)",
+        "value": "1.79 to 4.00 min across scoring rates 0.05-0.09/min; 2.47 min when both teams score 0.07/min (Erkut: 1.59-2.82)",
+        "population": "model of an NHL regular-season game",
+        "sample": "model output (Table 1)",
+        "quote": "Table 1: Erkut's optimal goalie pulling times in minutes, with the optimal times in the base case and the play-off variation shown in parentheses."
+      },
+      {
+        "quantity": "pulling-the-goalie rate multipliers (base case input)",
+        "value": "own scoring rate x2.67, opponent's x7.83",
+        "population": "model input from Erkut (1987)",
+        "sample": "",
+        "quote": "increases its own scoring rate by a factor of 2.67 and the opponent's scoring rate by a factor of 7.83 [Erkut 1987]."
+      },
+      {
+        "quantity": "optimal pull time, two goals down (base case example)",
+        "value": "up to 7.7 minutes remaining for the superior team",
+        "population": "model with rates (0.07, 0.09)/min",
+        "sample": "model output (Figure 1)",
+        "quote": "When behind by two goals, the Cats should pull their goalie with up to 7.7 minutes remaining."
+      },
+      {
+        "quantity": "current practice (as stated)",
+        "value": "pull with roughly one minute remaining",
+        "population": "author's statement, 1991",
+        "sample": "",
+        "quote": "current practice, which is to pull the goalie with roughly one minute remaining."
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Full scanned article (pp. 59-64) read as page images from the NPS Calhoun repository (hdl 10945/38402); bibliographic data and abstract from Crossref. Table 1 values read from the scan: DP base case 3.46/2.35/1.79, 3.72/2.47/1.85, 4.00/2.59/1.92. The 'fixed-rate' variant (Table 2) ranges 1.46-4.59 min. Reference list spells the Poisson source 'Mullett, G. 1977'. 'This paper was refereed.'",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1287/inte.21.2.59",
+      "https://calhoun.nps.edu/server/api/core/bitstreams/8e6c1371-dfe6-4a75-9d29-a611bc2e8d47/content"
+    ],
+    "topics": [
+      "analytics",
+      "pulling-the-goalie",
+      "dynamic-programming",
+      "poisson",
+      "decision-making"
+    ]
+  },
+  {
+    "id": "woods-2015-simple-reaction-time",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Woods, David L.",
+      "Wyma, John M.",
+      "Yund, E. William",
+      "Herron, Timothy J.",
+      "Reed, Bruce"
+    ],
+    "year": 2015,
+    "title": "Factors influencing the latency of simple reaction time",
+    "venue": "Frontiers in Human Neuroscience",
+    "volume": "9",
+    "issue": "",
+    "pages": "131",
+    "doi": "10.3389/fnhum.2015.00131",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25859198/",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "With a calibrated visual simple-reaction-time test (stimuli to left or right hemifield, response on a gaming-mouse button), a community sample of 1469 adults aged 18-65 had mean SRT of 231 ms (213 ms corrected for hardware delays), rising 0.55 ms per year of age and unaffected by sex or education. Stimulus detection time, SRT minus movement initiation time, averaged 131 ms and did not change with age.",
+    "measured": [
+      {
+        "quantity": "mean visual simple reaction time",
+        "value": "231 ms (213 ms corrected for hardware delays)",
+        "population": "community sample, adults aged 18-65",
+        "sample": "n = 1469 (Experiment 1)",
+        "quote": "Mean SRT latencies were short (231, 213 ms when corrected for hardware delays)"
+      },
+      {
+        "quantity": "age effect on SRT",
+        "value": "0.55 ms/year",
+        "population": "community sample, adults aged 18-65",
+        "sample": "n = 1469",
+        "quote": "increased significantly with age (0.55 ms/year), but were unaffected by sex or education."
+      },
+      {
+        "quantity": "stimulus detection time",
+        "value": "131 ms average",
+        "population": "community sample, adults aged 18-65",
+        "sample": "n = 1469",
+        "quote": "SDT latencies averaged 131 ms and were unaffected by age."
+      },
+      {
+        "quantity": "replication sample difference",
+        "value": "SRTs and SDTs slightly prolonged, by 7 ms",
+        "population": "adults aged 18-82, different laboratory",
+        "sample": "n = 189 (Experiment 2)",
+        "quote": "Both SRTs and SDTs were slightly prolonged (by 7 ms)."
+      }
+    ],
+    "correctionNote": "",
+    "accessNote": "Abstract read via NCBI E-utilities; PMC full text (PMC4374455) fetched and searched for the response device only, not read in full. Response was a mouse button: 'The response button was a computer gaming mouse designed for ultrafast responding with minimum force'. Article number 131 (no page range).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25895554,37398950,35894976,27776004,25859198&rettype=abstract&retmode=text",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4374455/"
+    ],
+    "topics": [
+      "reaction-time",
+      "perception",
+      "general-population"
+    ]
+  }
+]
