@@ -1,0 +1,45 @@
+import type { Course } from '../../schema.ts';
+
+export const course: Course = {
+  id: 'goaltending-geometry',
+  code: 'SKB 230',
+  title: 'Goaltending I: The Geometry of the Save',
+  department: 'skills',
+  phase: 2,
+  status: 'open',
+  description: 'Goaltending as a problem of angles: the shooter, the goal and the body between them. The course derives the mouth angle, the shadow a goaltender casts and the price of standing out from rule values and plane geometry, compares the same positions on the NHL and IIHF sheets, and sets the few measurements the Library holds — movement counts, gaze, reaction time, shot speed — beside the model, with what each can and cannot carry.',
+  outcomes: [
+    'Compute the mouth angle for any puck position and explain why distance alone is a poor summary of a shooting position.',
+    'Derive the shadow of a goaltender from central projection and compute the depth at which a given width covers the net.',
+    'Explain why a block on the line to the middle of the goal leaves the short side open off centre.',
+    'Set the gain of depth against the lateral path it costs, and say which assumptions the answer is most sensitive to.',
+    'Compare the geometry of the same position on the NHL and IIHF sheets.',
+    'Separate model results (M) from measurements (E) in statements about goaltending, and say what the verified studies do not show.',
+  ],
+  prerequisites: ['rules-and-rink', 'positions-and-structure'],
+  lessons: [
+    'goaltending-geometry.1-angle',
+    'goaltending-geometry.2-depth-and-shadow',
+    'goaltending-geometry.3-price-of-depth',
+    'goaltending-geometry.4-seminar-depth',
+    'goaltending-geometry.5-lab-depth',
+  ],
+  examTaskIds: [
+    'goaltending-geometry.angle-8m',
+    'goaltending-geometry.shadow-width',
+    'goaltending-geometry.near-post-gap',
+    'goaltending-geometry.time-squared',
+    'goaltending-geometry.movement-class',
+    'goaltending-geometry.budget-ms',
+    'goaltending-geometry.explain-shadow',
+    'goaltending-geometry.depth-decision',
+    'goaltending-geometry.critique',
+    'goaltending-geometry.oral',
+  ],
+  research: {
+    question: 'Does the mouth angle at release predict goals better than distance?',
+    brief: 'Design a test of the hypothesis stated in Lecture 1: two models of scoring on unblocked shots, one on distance and one on mouth angle, compared on held-out shots for calibration and discrimination, with a refutation criterion fixed in advance. Data only from the student’s own downloads under their terms; a pilot in the Analytics Workbench is welcome and is reported as a pilot.',
+    taskId: 'goaltending-geometry.research-angle',
+  },
+  crossLinks: ['rules-and-rink'],
+};

@@ -19,7 +19,7 @@ const OPEN = COURSES.filter((c) => c.status === 'open');
 
 describe('the Foundation Term is complete in all five modes', () => {
   it('has the announced scope', () => {
-    expect(OPEN.length).toBe(6);
+    expect(OPEN.length).toBeGreaterThanOrEqual(7);
     expect(LESSONS.length).toBeGreaterThanOrEqual(15);
     expect(CONCEPTS.length).toBeGreaterThanOrEqual(70);
     expect(new Set(TASKS.map((t) => t.format)).size).toBeGreaterThanOrEqual(6);
