@@ -3,6 +3,7 @@ import './institute/institute.css';
 import { href, navigate, useRoute } from '../app/router.ts';
 import { KIND_LABEL, LEAGUES, LEAGUES_NOT_FOUND, REGION_LABEL, SOURCE_LABEL, TEAMS, foundedYear, league as leagueById, teamFor, type League, type Region, type Sourced, type Team } from '../content/almanac.ts';
 import { records, useRecord, type Doc } from '../records/store.ts';
+import { RULE_FACTS } from '../content/library.ts';
 import { Empty, PageHeader, Segmented, Select, Tag } from '../ui/index.tsx';
 
 type View = 'leagues' | 'teams' | 'timeline';
@@ -137,19 +138,32 @@ function Teams({ q, id }: { q: string; id?: string }) {
   );
 }
 
+/** Year of a history fact: its value when the unit is a year, else the first year in its subject, then its statement. */
+export function historyYear(f: { value?: unknown; unit?: string; subject: string; statement: string }): number | null {
+  if (f.unit === 'year' && typeof f.value === 'number') return f.value;
+  const m = /\b(1[6-9]\d\d|20\d\d)\b/.exec(f.subject) ?? /\b(1[6-9]\d\d|20\d\d)\b/.exec(f.statement);
+  return m ? Number(m[1]) : null;
+}
+
 function Timeline() {
-  const ev = LEAGUES.flatMap((l) => {
-    const out: { year: number; text: string; id: string }[] = [];
-    const y0 = foundedYear(l); if (y0) out.push({ year: y0, text: `${l.abbr || l.name} founded`, id: l.id });
-    const m = /\d{4}/.exec(l.ended?.value ?? ''); if (m) out.push({ year: Number(m[0]), text: `${l.abbr || l.name} ends`, id: l.id });
-    return out;
-  }).sort((a, b) => a.year - b.year || a.text.localeCompare(b.text));
+  const [show, setShow] = useState<'all' | 'leagues' | 'history'>('all');
+  const ev: { year: number; text: string; href: string; kind: 'league' | 'history' }[] = [];
+  if (show !== 'history') for (const l of LEAGUES) {
+    const y0 = foundedYear(l); if (y0) ev.push({ year: y0, text: `${l.abbr || l.name} founded`, href: href('almanac', { id: l.id }), kind: 'league' });
+    const m = /\d{4}/.exec(l.ended?.value ?? ''); if (m) ev.push({ year: Number(m[0]), text: `${l.abbr || l.name} ends`, href: href('almanac', { id: l.id }), kind: 'league' });
+  }
+  if (show !== 'leagues') for (const f of RULE_FACTS) {
+    if (f.kind !== 'history' || f.status !== 'verified') continue;
+    const y = historyYear(f); if (y) ev.push({ year: y, text: f.statement, href: href('library', { tab: 'rules', q: f.id }), kind: 'history' });
+  }
+  ev.sort((a, b) => a.year - b.year || a.kind.localeCompare(b.kind) || a.text.localeCompare(b.text));
   const decades = [...new Set(ev.map((e) => Math.floor(e.year / 10) * 10))];
   return (
     <>
-      <p className="small muted measure">Founding and end years as recorded in the league records. Each line opens its record with the quote and the source.</p>
+      <p className="small muted measure">Leagues founded and ended, from the league records, on one axis with the verified facts of history from the Research Library. Each line opens its record with the quote and the source.</p>
+      <div className="ins-tools"><div className="field"><span className="label">Show</span><Segmented label="Show" value={show} onChange={setShow} options={[{ value: 'all', label: 'All' }, { value: 'leagues', label: 'Leagues' }, { value: 'history', label: 'History' }]} /></div></div>
       {decades.map((d) => <section key={d}><h2 className="rule-top">{d}s</h2>
-        <ul className="ins-list">{ev.filter((e) => Math.floor(e.year / 10) * 10 === d).map((e, i) => <li key={i}><span className="t mono">{e.year}</span><span className="d"><a href={href('almanac', { id: e.id })}>{e.text}</a></span></li>)}</ul></section>)}
+        <ul className="ins-list">{ev.filter((e) => Math.floor(e.year / 10) * 10 === d).map((e, i) => <li key={i}><span className="t mono">{e.year}</span><span className="r">{e.kind === 'history' ? 'History' : 'League'}</span><span className="d"><a href={e.href}>{e.text}</a></span></li>)}</ul></section>)}
     </>
   );
 }
