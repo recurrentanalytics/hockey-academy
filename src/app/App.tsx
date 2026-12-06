@@ -4,6 +4,14 @@ import { href, useRoute } from './router.ts';
 import { applyTheme, saveSettings, useSettings } from './settings.ts';
 import { records } from '../records/store.ts';
 import { Button } from '../ui/index.tsx';
+import { applyUpdate, useAppUpdate } from './pwa.ts';
+
+/** Shown only when a new version of the Academy has been downloaded and is waiting. */
+function UpdateButton() {
+  const { waiting } = useAppUpdate();
+  if (!waiting) return null;
+  return <Button small onClick={applyUpdate} title="A new version has been downloaded. Your records are kept.">Update ready</Button>;
+}
 
 class Boundary extends Component<{ children: ReactNode; name: string }, { error: Error | null }> {
   state = { error: null as Error | null };
@@ -47,6 +55,7 @@ export function App() {
     <div className="shell">
       <div className="topbar">
         <a href="#academy">The Hockey Academy</a>
+        <UpdateButton />
         <Button variant="ghost" small aria-expanded={open} aria-controls="rail" onClick={() => setOpen((o) => !o)}>{open ? 'Close' : 'Rooms'}</Button>
       </div>
       <nav className="rail" id="rail" data-open={open} aria-label="Destinations">
@@ -66,11 +75,12 @@ export function App() {
           </div>
         ))}
         <div className="rail-foot">
+          <UpdateButton />
           <Button variant="ghost" small onClick={() => saveSettings({ theme: nextTheme })} title="Switch between system, light and dark">
             Theme · {settings.theme}
           </Button>
-          <span className="store-state" data-kind={kind} title={kind === 'disk' ? 'Records are stored as files by the Academy server.' : 'No Academy server answered: records are kept in this browser only.'}>
-            {kind === 'disk' ? 'Records on disk' : kind === 'browser' ? 'Records in this browser only' : 'Records in memory'}
+          <span className="store-state" data-kind={kind} title={kind === 'disk' ? 'Records are stored as files by the Academy server.' : 'Records are kept on this device only. Export them now and then under Records & Settings.'}>
+            {kind === 'disk' ? 'Records on disk' : kind === 'browser' ? 'Records on this device only' : 'Records in memory'}
           </span>
         </div>
       </nav>
