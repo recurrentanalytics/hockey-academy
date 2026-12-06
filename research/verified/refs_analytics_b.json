@@ -1,0 +1,1349 @@
+[
+  {
+    "id": "radke-2021-passing-pressure",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Radke, David",
+      "Radke, Daniel",
+      "Brecht, Tim",
+      "Pawelczyk, Alex"
+    ],
+    "year": 2021,
+    "title": "Passing and Pressure Metrics in Ice Hockey",
+    "venue": "AI for Sports Analytics (AISA) Workshop at IJCAI 2021 (Montreal / virtual, 21-23 August 2021)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://cs.uwaterloo.ca/~brecht/papers/hockey-aisa-2021.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Excerpts of the author-hosted PDF and a co-author page say the paper uses NHL puck and player tracking data from the 2020 Stanley Cup Playoffs and proposes metrics for passing lanes and player movement, passing effectiveness, and pressure that had not previously been computed in hockey.",
+    "measured": [
+      {
+        "quantity": "data source",
+        "value": "NHL puck and player tracking data, 2020 Stanley Cup Playoffs",
+        "population": "NHL",
+        "sample": "number of games not shown in excerpts",
+        "quote": ""
+      }
+    ],
+    "correctionNote": "Author list and venue confirmed as suspected in the memory citation: four authors (David Radke, Daniel Radke, Tim Brecht, Alex Pawelczyk; affiliations University of Waterloo and Saarland University per excerpt); workshop paper, no DOI found. Formal workshop-proceedings page was not found; the citation rests on the author-hosted PDF header.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://cs.uwaterloo.ca/~brecht/papers/hockey-aisa-2021.pdf",
+      "websearch-excerpt (page not opened directly): https://cs.uwaterloo.ca/~dtradke/aisa-hockey-paper.html",
+      "websearch-excerpt (page not opened directly): https://www.researchgate.net/publication/352465415_Passing_and_Pressure_Metrics_in_Ice_Hockey",
+      "websearch-excerpt (page not opened directly): https://alexpawelczyk.com/"
+    ],
+    "topics": [
+      "passing",
+      "tracking",
+      "player-evaluation"
+    ]
+  },
+  {
+    "id": "fernandez-2018-wide-open-spaces",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Fernandez, Javier",
+      "Bornn, Luke"
+    ],
+    "year": 2018,
+    "title": "Wide Open Spaces: A statistical technique for measuring space creation in professional soccer",
+    "venue": "12th MIT Sloan Sports Analytics Conference (2018)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://sloansportsconference.com/research-papers/wide-open-spaces-a-statistical-technique-for-measuring-space-creation-in-professional-soccer",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Excerpts describe a soccer paper that quantifies how players occupy and generate valuable space during open play, built on a probabilistic pitch-control surface, and demonstrated on a first-division Spanish league match. Soccer, not hockey.",
+    "measured": [],
+    "correctionNote": "Title, authors and Sloan 2018 confirmed. One third-party archive copy of the PDF is labelled \"Paper Year: 2017\"; the Sloan conference listing and video are 2018. The \"bivariate normal\" influence model could not be confirmed from excerpts.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://sloansportsconference.com/research-papers/wide-open-spaces-a-statistical-technique-for-measuring-space-creation-in-professional-soccer",
+      "websearch-excerpt (page not opened directly): https://grootai.github.io/A-Statistical-Technique-for-Measuring-Space-Creation-in-Professional-Soccer",
+      "websearch-excerpt (page not opened directly): https://github.com/anenglishgoat/Metrica-pitch-control",
+      "websearch-excerpt (page not opened directly): https://saberpowers.github.io/teaching/smgt432/lecture/tracking/slides.pdf"
+    ],
+    "topics": [
+      "space-control",
+      "pitch-control",
+      "tracking"
+    ]
+  },
+  {
+    "id": "spearman-2018-beyond-expected-goals",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Spearman, W."
+    ],
+    "year": 2018,
+    "title": "Beyond Expected Goals",
+    "venue": "MIT Sloan Sports Analytics Conference (2018)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Only citations and a course slide deck summarising the paper were seen: they describe an Off-Ball Scoring Opportunity (OBSO) model for soccer that combines a pitch-control model with a scoring model, using 58 matches of tracking data from 2017-2018 provided by Hudl. Soccer, not hockey.",
+    "measured": [
+      {
+        "quantity": "tracking data",
+        "value": "58 matches, 2017-2018, provided by Hudl",
+        "population": "professional soccer",
+        "sample": "58 matches",
+        "quote": "Data: 58 matches of tracking from 2017-2018 (provided by Hudl)"
+      }
+    ],
+    "correctionNote": "Existence, year and venue confirmed through reference lists of later papers (\"Spearman, W. (2018). Beyond expected goals. MIT Sloan Sports Analytics Conference\") and a lecture deck. The paper itself, its abstract and its Sloan URL were NOT read; the author given name and the term \"potential pitch control field\" from the memory citation are unconfirmed. The quote is from the lecture slide, not the paper. Do not confuse with the 2025 arXiv preprint of the same main title by Pipping-Gamon, Feng and Sabin.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://saberpowers.github.io/teaching/smgt432/lecture/tracking/slides.pdf",
+      "websearch-excerpt (page not opened directly): https://arxiv.org/html/2512.00203",
+      "websearch-excerpt (page not opened directly): https://lup.lub.lu.se/student-papers/search/publication/9231638",
+      "websearch-excerpt (page not opened directly): https://www.sfu.ca/~tswartz/papers/off-the-ball.pdf"
+    ],
+    "topics": [
+      "pitch-control",
+      "space-control",
+      "tracking",
+      "xg"
+    ]
+  },
+  {
+    "id": "taki-2000-dominant-region",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Taki, Tsuyoshi",
+      "Hasegawa, Jun-ichi"
+    ],
+    "year": 2000,
+    "title": "Visualization of dominant region in team games and its application to teamwork analysis",
+    "venue": "Proceedings Computer Graphics International 2000 (CGI 2000, Geneva, Switzerland), IEEE Computer Society",
+    "volume": "",
+    "issue": "",
+    "pages": "227-235",
+    "doi": "10.1109/CGI.2000.852338",
+    "url": "https://doi.org/10.1109/CGI.2000.852338",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The abstract defines a \"dominant region\" as the region a person can reach earlier than anyone else, obtained by replacing the distance function of the Voronoi region with a time function. It was built into a motion-analysis system for team ball games and tested on real soccer scenes, where it showed inferior and superior areas per player and team and allowed quantitative evaluation of basic teamwork.",
+    "measured": [
+      {
+        "quantity": "definition of dominant region",
+        "value": "region a person can reach earlier than any other person (time-based Voronoi)",
+        "population": "soccer game scenes",
+        "sample": "",
+        "quote": "A dominant region is defined as a region in where the person can arrive earlier than any other persons"
+      }
+    ],
+    "correctionNote": "Citation correct. Crossref gives the event as CGI-00 (Geneva) with no issue date; OpenAlex lists publication year 2002 (an indexing date), so 2000 is kept. Earlier related papers by the same authors exist (ICIP 1996 with Fukumura; SPIE Videometrics VI, 1998, doi 10.1117/12.333797).",
+    "verifiedVia": [
+      "https://api.crossref.org/works?query.bibliographic=Taki+Hasegawa+Visualization+of+dominant+region+in+team+games+and+its+application+to+teamwork+analysis",
+      "https://api.openalex.org/works/https://doi.org/10.1109/cgi.2000.852338"
+    ],
+    "topics": [
+      "space-control",
+      "pitch-control",
+      "tracking"
+    ]
+  },
+  {
+    "id": "schulte-2017-apples-to-apples",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Schulte, Oliver",
+      "Zhao, Zeyu",
+      "Javan, Mehrsan",
+      "Desaulniers, Philippe"
+    ],
+    "year": 2017,
+    "title": "Apples-to-Apples: Clustering and Ranking NHL Players Using Location Information and Scoring Impact",
+    "venue": "MIT Sloan Sports Analytics Conference (2017), research papers competition",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www2.cs.sfu.ca/~oschulte/files/pubs/sloan-fix.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Excerpts of the author-hosted PDF say players are first clustered using location information so that like is compared with like, then ranked within each cluster by how much their actions change their team's chance of scoring the next goal, building on a Markov game model and SPORTLOGiQ event data that include puck-event locations.",
+    "measured": [],
+    "correctionNote": "Exact author list: the reference lists of two later papers by the same group give four authors in this order - Oliver Schulte, Zeyu Zhao, Mehrsan Javan, Philippe Desaulniers. The search excerpt of the SFU-hosted PDF showed only Schulte and Zhao on its opening lines, so the four-author list should be re-checked against the PDF title page when it can be opened. Number of clusters and dataset size were not visible in excerpts.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://www2.cs.sfu.ca/~oschulte/files/pubs/sloan-fix.pdf",
+      "websearch-excerpt (page not opened directly): https://arxiv.org/pdf/1805.11088",
+      "websearch-excerpt (page not opened directly): https://arxiv.org/html/1802.08765.pdf"
+    ],
+    "topics": [
+      "player-evaluation",
+      "markov",
+      "tracking"
+    ]
+  },
+  {
+    "id": "franks-2016-meta-analytics",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Franks, Alexander M.",
+      "D'Amour, Alexander",
+      "Cervone, Daniel",
+      "Bornn, Luke"
+    ],
+    "year": 2016,
+    "title": "Meta-analytics: tools for understanding the statistical properties of sports metrics",
+    "venue": "Journal of Quantitative Analysis in Sports",
+    "volume": "12",
+    "issue": "4",
+    "pages": "151-165",
+    "doi": "10.1515/jqas-2016-0098",
+    "url": "https://doi.org/10.1515/jqas-2016-0098",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The abstract proposes three \"meta-metrics\" for judging any sports metric - stability (does it measure the same thing over time), discrimination (does it differentiate between players) and independence (does it provide new information) - and demonstrates them on NBA and NHL metrics to identify which metrics are most reliable.",
+    "measured": [
+      {
+        "quantity": "meta-metric 1: stability",
+        "value": "does the metric measure the same thing over time",
+        "population": "NBA and NHL metrics",
+        "sample": "",
+        "quote": "stability: does the metric measure the same thing over time"
+      },
+      {
+        "quantity": "meta-metric 2: discrimination",
+        "value": "does the metric differentiate between players",
+        "population": "NBA and NHL metrics",
+        "sample": "",
+        "quote": "discrimination: does the metric differentiate between players"
+      },
+      {
+        "quantity": "meta-metric 3: independence",
+        "value": "does the metric provide new information",
+        "population": "NBA and NHL metrics",
+        "sample": "",
+        "quote": "independence: does the metric provide new information?"
+      }
+    ],
+    "correctionNote": "Citation correct. Note the abstract lists the criteria in the order stability, discrimination, independence. Pages 151-165 come from the publisher BibTeX record and the RePEc handle as shown in search excerpts (Crossref has no page field). The formal variance-ratio definitions in Section 2 of the arXiv version (arXiv:1609.09830) were not read directly and are therefore not recorded.",
+    "verifiedVia": [
+      "https://api.crossref.org/works?query.bibliographic=Meta-analytics+tools+for+understanding+the+statistical+properties+of+sports+metrics",
+      "https://api.openalex.org/works/https://doi.org/10.1515/jqas-2016-0098",
+      "websearch-excerpt (page not opened directly): https://www.degruyterbrill.com/document/doi/10.1515/jqas-2016-0098/machineReadableCitation/BibTeX",
+      "websearch-excerpt (page not opened directly): https://ideas.repec.org/a/bpj/jqsprt/v12y2016i4p151-165n3.html"
+    ],
+    "topics": [
+      "meta-analytics",
+      "player-evaluation",
+      "predictive-validity"
+    ]
+  },
+  {
+    "id": "kaplan-2014-markov-hockey",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Kaplan, Edward H.",
+      "Mongeon, Kevin",
+      "Ryan, John T."
+    ],
+    "year": 2014,
+    "title": "A Markov Model for Hockey: Manpower Differential and Win Probability Added",
+    "venue": "INFOR: Information Systems and Operational Research",
+    "volume": "52",
+    "issue": "2",
+    "pages": "39-50",
+    "doi": "10.3138/infor.52.2.39",
+    "url": "https://doi.org/10.3138/infor.52.2.39",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The abstract extends the classic Poisson model of hockey (score differential and time remaining) to include penalties, deriving a Markov win-probability model on the goal/manpower-differential state, and uses it to define a win-probability-added metric for individual players. Even after controlling for visiting teams being penalised more often, the home team scores at a higher rate at most equivalent manpower differentials.",
+    "measured": [
+      {
+        "quantity": "games analysed",
+        "value": "4,920",
+        "population": "NHL, seasons 2008/9-2011/12",
+        "sample": "4,920 games",
+        "quote": "Given data from the 2008/9–2011/12 National Hockey League seasons (a total of 4,920 games)"
+      },
+      {
+        "quantity": "observations (second-by-second goal and manpower differentials)",
+        "value": "roughly 17.7 million",
+        "population": "NHL, seasons 2008/9-2011/12",
+        "sample": "4,920 games",
+        "quote": "which results in roughly 17.7 million observations"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://api.crossref.org/works?query.bibliographic=Kaplan+Mongeon+Ryan+Markov+model+hockey+manpower+differential+win+probability+added",
+      "https://api.openalex.org/works/https://doi.org/10.3138/infor.52.2.39"
+    ],
+    "topics": [
+      "markov",
+      "win-probability",
+      "penalties",
+      "player-evaluation"
+    ]
+  },
+  {
+    "id": "lopez-2015-points-system",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lopez, Michael J."
+    ],
+    "year": 2015,
+    "title": "Inefficiencies in the National Hockey League Points System and the Teams That Take Advantage",
+    "venue": "Journal of Sports Economics",
+    "volume": "16",
+    "issue": "4",
+    "pages": "410-424",
+    "doi": "10.1177/1527002513486654",
+    "url": "https://doi.org/10.1177/1527002513486654",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The abstract states that the NHL points system gives teams increased incentives to play overtime games against nonconference opponents. Using data across three recent points systems, it finds that several teams play a significantly higher proportion of overtime games against nonconference than within-conference opponents, and that overtime games are significantly more likely in the months leading up to the postseason.",
+    "measured": [],
+    "correctionNote": "Citation correct. Published online first on 29 April 2013; the print issue 16(4) is dated May 2015, so both 2013 and 2015 appear in the literature. The abstract gives no numeric effect sizes.",
+    "verifiedVia": [
+      "https://api.crossref.org/works?query.bibliographic=Lopez+Inefficiencies+in+the+National+Hockey+League+points+system+and+the+teams+that+take+advantage",
+      "https://api.openalex.org/works/https://doi.org/10.1177/1527002513486654"
+    ],
+    "topics": [
+      "points-system",
+      "forecasting"
+    ]
+  },
+  {
+    "id": "abrevaya-2014-reversal-of-fortune",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Abrevaya, Jason",
+      "McCulloch, Robert"
+    ],
+    "year": 2014,
+    "title": "Reversal of fortune: a statistical analysis of penalty calls in the National Hockey League",
+    "venue": "Journal of Quantitative Analysis in Sports",
+    "volume": "10",
+    "issue": "2",
+    "pages": "",
+    "doi": "10.1515/jqas-2013-0067",
+    "url": "https://doi.org/10.1515/jqas-2013-0067",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Using all NHL penalty calls from 1995-96 to 2001-02, the abstract reports the prevalence of \"reverse calls\": if previous penalties have been on one team, the next penalty is more likely to be on the other. Which team is penalised next also depends on score, time in the game, time since the last penalty, home/away, and whether one or two referees work the game; referees differ in their tendency to reverse calls.",
+    "measured": [
+      {
+        "quantity": "data set",
+        "value": "all NHL penalty calls, seasons 1995-1996 to 2001-2002",
+        "population": "NHL",
+        "sample": "count not given in abstract",
+        "quote": "all penalty calls in the National Hockey League between the 1995–1996 and 2001–2002 seasons"
+      }
+    ],
+    "correctionNote": "Citation correct. Page range not available from Crossref or OpenAlex and not found by search; left empty.",
+    "verifiedVia": [
+      "https://api.crossref.org/works?query.bibliographic=Abrevaya+McCulloch+Reversal+of+fortune+statistical+analysis+of+penalty+calls+National+Hockey+League",
+      "https://api.openalex.org/works/https://doi.org/10.1515/jqas-2013-0067"
+    ],
+    "topics": [
+      "penalties",
+      "referees"
+    ]
+  },
+  {
+    "id": "schuckers-2012-referee-analytics",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Schuckers, Michael",
+      "Brozowski, Lauren"
+    ],
+    "year": 2012,
+    "title": "Referee Analytics: An Analysis of Penalty Rates by National Hockey League Officials",
+    "venue": "MIT Sloan Sports Analytics Conference (2012)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "http://www.sloansportsconference.com/wp-content/uploads/2012/02/53-Schuckers_Brozowski_MIT_Sloan-Final.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. A forum repost of the abstract says the paper studies factors that affect penalty rates with a focus on individual officials, finds that no individual referee or linesman differs significantly from the rest, that the home team is less likely to be penalised than the visiting team, and that calls fall sharply late in close games and in overtime. Beaudoin, Schulte and Swartz later summarise it as finding that penalties decrease as the game progresses.",
+    "measured": [],
+    "correctionNote": "Title, year and the Sloan PDF location come from an OpenAlex record (which lists only Schuckers as author); the second author Lauren Brozowski and the affiliations (St. Lawrence University; Statistical Sports Consulting, LLC) come from search excerpts. Seasons analysed were not visible. Abstract wording is from a forum repost, not the PDF.",
+    "verifiedVia": [
+      "https://api.openalex.org/works?per-page=3&search=Referee%20analytics%3A%20an%20analysis%20of%20penalty%20rates%20by%20National%20Hockey%20League%20officials",
+      "websearch-excerpt (page not opened directly): https://forums.hfboards.com/threads/referee-analytics-an-analysis-of-penalty-rates-by-national-hockey-league-officials.1155785/",
+      "websearch-excerpt (page not opened directly): https://www.sfu.ca/~tswartz/papers/penalty.pdf"
+    ],
+    "topics": [
+      "referees",
+      "penalties"
+    ]
+  },
+  {
+    "id": "weissbock-2013-performance-metrics",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Weissbock, Joshua",
+      "Viktor, Herna",
+      "Inkpen, Diana"
+    ],
+    "year": 2013,
+    "title": "Use of Performance Metrics to Forecast Success in the National Hockey League",
+    "venue": "Workshop on Machine Learning and Data Mining for Sports Analytics (MLSA 2013), co-located with ECML/PKDD 2013, Prague; CEUR Workshop Proceedings Vol-1969",
+    "volume": "1969",
+    "issue": "",
+    "pages": "39-48",
+    "doi": "",
+    "url": "http://ceur-ws.org/Vol-1969/paper-06.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Excerpts say the paper builds a classification model to predict which team wins an NHL game, using readily available traditional statistics (e.g. goal differential, special-teams success rate) together with performance metrics. The paper's own accuracy figure was not visible.",
+    "measured": [],
+    "correctionNote": "Citation correct (authors, title, year, ECML/PKDD sports analytics workshop). Bibliographic detail added: CEUR-WS Vol-1969, paper-06, pages 39-48 (pages from a researchr.org excerpt). The sources seen disagree on the workshop ordinal: the CEUR volume page excerpt calls MLSA 2013 the 1st workshop, a researchr excerpt says 2nd; the ordinal is therefore omitted. The often-quoted 59.8% accuracy belongs to Weissbock's 2014 thesis (see topic-predictive-validity-weissbock-2014), not confirmed for this paper.",
+    "verifiedVia": [
+      "https://api.openalex.org/works?per-page=3&search=Use%20of%20performance%20metrics%20to%20forecast%20success%20in%20the%20National%20Hockey%20League",
+      "websearch-excerpt (page not opened directly): https://www.eecs.uottawa.ca/~diana/publications/ECML_PKDD___2013.pdf",
+      "websearch-excerpt (page not opened directly): https://researchr.org/publication/WeissbockVI13",
+      "websearch-excerpt (page not opened directly): https://ceur-ws.org/Vol-1969"
+    ],
+    "topics": [
+      "forecasting",
+      "predictive-validity",
+      "corsi",
+      "pdo"
+    ]
+  },
+  {
+    "id": "vollman-2016-stat-shot",
+    "status": "corrected",
+    "type": "book",
+    "authors": [
+      "Vollman, Rob",
+      "Awad, Tom",
+      "Fyffe, Iain"
+    ],
+    "year": 2016,
+    "title": "Hockey Abstract Presents... Stat Shot: The Ultimate Guide to Hockey Analytics",
+    "venue": "ECW Press",
+    "volume": "",
+    "issue": "",
+    "pages": "352",
+    "doi": "",
+    "url": "https://ecwpress.com/products/hockey-abstract-presents-stat-shot",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Publisher and retailer listings show the book as by Rob Vollman with Tom Awad and Iain Fyffe, ECW Press, published 13 September 2016, ISBN 9781770413092, and describe it as a guide that makes advanced hockey statistics accessible to fans. No passage of the book was read.",
+    "measured": [],
+    "correctionNote": "Full title is \"Hockey Abstract Presents... Stat Shot: The Ultimate Guide to Hockey Analytics\" (the memory citation dropped the \"Hockey Abstract Presents...\" prefix). Awad and Fyffe are confirmed but credited as \"with\" contributors (Publishers Weekly, 49th Shelf), Vollman being lead author. Page count: 352 on Simon & Schuster, Porchlight and Books-A-Million; Publishers Weekly lists 360. Do not confuse with the separate ECW title \"Stat Shot: A Fan's Guide to Hockey Analytics\" (ISBN 9781770414129, 2018).",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://ecwpress.com/products/hockey-abstract-presents-stat-shot",
+      "websearch-excerpt (page not opened directly): https://www.simonandschuster.com/books/Hockey-Abstract-Presents-Stat-Shot/Rob-Vollman/9781770413092",
+      "websearch-excerpt (page not opened directly): https://publishersweekly.com/978-1-77041-309-2",
+      "websearch-excerpt (page not opened directly): https://49thshelf.com/Books/H/Hockey-Abstract-Presents-Stat-Shot",
+      "websearch-excerpt (page not opened directly): https://www.booksamillion.com/p/9781770413092"
+    ],
+    "topics": [
+      "corsi",
+      "fenwick",
+      "pdo",
+      "player-evaluation"
+    ]
+  },
+  {
+    "id": "krzywicki-2005-shot-quality-model",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Krzywicki"
+    ],
+    "year": 2005,
+    "title": "Shot Quality Model",
+    "venue": "Hockey Analytics (hockeyanalytics.com), self-published research paper",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "http://www.hockeyanalytics.com/Research_files/Shot_Quality_Krzywicki.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Excerpts of the PDF say data were collected from the 2003-04 NHL regular season and a logistic regression model was built on a 75% training sample with the rest held out for validation. A review by Schuckers describes the final model terms as distance, shot type, rebound and situation; another secondary source adds a fifth (shot after opponent turnover).",
+    "measured": [
+      {
+        "quantity": "training data",
+        "value": "2003-04 NHL regular season; 75% training sample, remainder held out",
+        "population": "NHL shots on goal",
+        "sample": "shot count not visible",
+        "quote": "A logistic regression model was constructed on the 75% training sample."
+      }
+    ],
+    "correctionNote": "The PDF exists on hockeyanalytics.com under the title \"Shot Quality Model\". NOT confirmed from what was read: the subtitle \"A Logistic Regression Approach to Assessing NHL Shots on Goal\", the author's given name, and the month; the year 2005 rests on Macdonald, Lennon and Sturdivant (arXiv:1205.1746) citing \"Krzywicki (2005)\". Secondary sources disagree on whether the model has four or five predictors. This is a self-published web paper, not peer-reviewed.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): http://www.hockeyanalytics.com/Research_files/Shot_Quality_Krzywicki.pdf",
+      "websearch-excerpt (page not opened directly): http://myslu.stlawu.edu/~msch/sports/StatEvalofGoalies2016Schuckers.pdf",
+      "websearch-excerpt (page not opened directly): https://arxiv.org/pdf/1205.1746",
+      "websearch-excerpt (page not opened directly): https://keithlyons.me/2020/01/15/alan-ryder/"
+    ],
+    "topics": [
+      "shot-quality",
+      "xg"
+    ]
+  },
+  {
+    "id": "ryder-2004-shot-quality",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Ryder, Alan"
+    ],
+    "year": 2004,
+    "title": "Shot Quality",
+    "venue": "Hockey Analytics (hockeyanalytics.com), self-published research paper",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "http://www.hockeyanalytics.com/Research_files/Shot_Quality.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Secondary sources (a 2025 arXiv paper, Wikipedia, a 2020 blog profile) describe Ryder's 2004 paper as the seminal shot-quality study: it used 2002-03 NHL season data and situational factors such as distance, shot type and rebound status to give each shot a goal probability. The same sources say Ryder issued a \"product recall notice\" in 2007 citing data-quality problems with shot measurements.",
+    "measured": [
+      {
+        "quantity": "data",
+        "value": "2002-03 NHL season",
+        "population": "NHL shots",
+        "sample": "shot count not visible",
+        "quote": ""
+      }
+    ],
+    "correctionNote": "Existence, author, year and host confirmed only through secondary sources that link to the PDF; the PDF title page was not read, so the exact subtitle (reported by a secondary source as a methodology for studying the quality of a team's shots allowed) and month are not recorded. Self-published web paper, not peer-reviewed.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://en.wikipedia.org/wiki/Shot_quality",
+      "websearch-excerpt (page not opened directly): https://keithlyons.me/2020/01/15/alan-ryder",
+      "websearch-excerpt (page not opened directly): https://arxiv.org/html/2511.07703v2",
+      "websearch-excerpt (page not opened directly): https://docs.google.com/presentation/d/1lT3Iafa2QWpf0JwdzG8voc0BgVVjHFFf/htmlpresent"
+    ],
+    "topics": [
+      "shot-quality",
+      "xg"
+    ]
+  },
+  {
+    "id": "topic-corsi-origin-mckenzie-2014",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "McKenzie, Bob"
+    ],
+    "year": 2014,
+    "title": "McKenzie: The real story of how Corsi got its name",
+    "venue": "TSN.ca (6 October 2014); excerpt from the book Hockey Confidential",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.tsn.ca/mckenzie-the-real-story-of-how-corsi-got-its-name-1.100011",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Mainstream-press source (TSN, excerpting McKenzie's book). Per excerpts: \"Vic Ferrari\" was the pseudonym of Tim Barnes, a financial analyst living in Chicago, who ran the Irreverent Oiler Fans site. He heard Sabres GM Darcy Regier talk about shot differential on the radio, first wanted to call the count the \"Regier number\", considered \"Ruff number\", then picked goalie coach Jim Corsi from Sabres staff photos. Jim Corsi had separately said the idea of counting shot attempts was his.",
+    "measured": [
+      {
+        "quantity": "why the name Corsi",
+        "value": "chosen by Ferrari/Barnes from Sabres staff photos",
+        "population": "",
+        "sample": "",
+        "quote": "I just liked his moustache"
+      },
+      {
+        "quantity": "where Corsi, Fenwick and PDO originated",
+        "value": "Irreverent Oiler Fans blog, 2006-2008",
+        "population": "",
+        "sample": "",
+        "quote": "the cradle of #fancystats civilization, the birthplace of the hockey metrics Corsi, Fenwick and PDO"
+      }
+    ],
+    "correctionNote": "Source is journalism, not peer-reviewed; date \"Oct 6, 2014\" as shown in the search result. Accounts differ: the folklore says Ferrari heard Jim Corsi on the radio, McKenzie reports it was Regier. Quotes are as excerpted by the search tool and should be re-read against the page before publication.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://www.tsn.ca/mckenzie-the-real-story-of-how-corsi-got-its-name-1.100011",
+      "websearch-excerpt (page not opened directly): https://www.tsn.ca/talent/mckenzie-the-story-of-how-corsi-got-its-name-1.100011",
+      "websearch-excerpt (page not opened directly): https://www.diebytheblade.com/corsi-number-named-after-darcy-regier-bob-mckenzie/",
+      "websearch-excerpt (page not opened directly): https://en.wikipedia.org/wiki/Corsi_(statistic)"
+    ],
+    "topics": [
+      "corsi",
+      "fenwick",
+      "pdo"
+    ]
+  },
+  {
+    "id": "topic-corsi-origin-espn-2015",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": 2015,
+    "title": "NHL.com rolls out 'enhanced stats'",
+    "venue": "ESPN.com",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.espn.com/nhl/story/_/id/12355124/nhl-unveils-new-enhanced-stats-element-official-website",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. ESPN reports that NHL.com's own explanatory text credited Tim Barnes, under the alias Vic Ferrari, with coining the term \"Corsi\", credited Battle of Alberta blogger Matt Fenwick for the \"Fenwick\" concept, and credited Brian King for the term PDO, which the NHL renamed SPSV% (shooting percentage plus save percentage). The NHL relabelled Corsi as SAT and Fenwick as USAT.",
+    "measured": [],
+    "correctionNote": "Byline and exact date were not visible in excerpts (the NHL.com enhanced-stats launch was February 2015 per other listings). A related NHL.com article (nhl.com/ice/news.htm?id=754260) surfaced only as a fragment saying the PDO idea was developed by Brian King, who began using it in comments on Barnes' blog under the username PDO; its title, author and date could not be read, so it is not recorded separately. A CIO article says PDO is \"taken from the Internet handle of Brian King, who first proposed it\" and that Corsi is named for Sabres goaltending coach Jim Corsi.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://www.espn.com/nhl/story/_/id/12355124/nhl-unveils-new-enhanced-stats-element-official-website",
+      "websearch-excerpt (page not opened directly): https://www.nhl.com/ice/news.htm?id=754260",
+      "websearch-excerpt (page not opened directly): https://www.nhl.com/ice/news.htm?id=754184",
+      "websearch-excerpt (page not opened directly): https://www.cio.com/article/246526/nhl-seeks-to-grab-fans-with-data-analytics.html"
+    ],
+    "topics": [
+      "corsi",
+      "fenwick",
+      "pdo"
+    ]
+  },
+  {
+    "id": "topic-fenwick-origin-yahoo-2015",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": 2015,
+    "title": "NHL takes next step in analytics evolution",
+    "venue": "Yahoo Sports",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://ca.sports.yahoo.com/news/nhl-takes-next-step-in-analytics-evolution-210924146-nhl.html",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Per excerpts, the article says Fenwick was named for stat creator and blogger Matt Fenwick (blog: The Battle of Alberta) and measures all unblocked shot attempts, and summarises the lineage of the shot-attempt idea in four short sentences (see quote). It also reports Fenwick describing himself as weak in math and programming and no longer active in analytics.",
+    "measured": [
+      {
+        "quantity": "lineage of the shot-attempt metric",
+        "value": "Corsi -> Regier -> Barnes -> Fenwick",
+        "population": "",
+        "sample": "",
+        "quote": "Corsi had an idea. Regier revealed it. Barnes adopted it. Fenwick tweaked it."
+      }
+    ],
+    "correctionNote": "Byline and date not visible in excerpts (year inferred from the February 2015 NHL.com enhanced-stats launch the article covers). Wikipedia's Fenwick article dates Matt Fenwick's proposal to drop blocked shots to November 2007; his original Battle of Alberta post was not found or read. Nothing was found in Vollman's books on these origins.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://ca.sports.yahoo.com/news/nhl-takes-next-step-in-analytics-evolution-210924146-nhl.html",
+      "websearch-excerpt (page not opened directly): https://en.wikipedia.org/wiki/Fenwick_(statistic)"
+    ],
+    "topics": [
+      "fenwick",
+      "corsi"
+    ]
+  },
+  {
+    "id": "topic-pdo-origin-province-2012",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": 2012,
+    "title": "Simplest statistic to rate performance",
+    "venue": "The Province (Vancouver), 22 January 2012, via PressReader",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.pressreader.com/canada/the-province/20120122/287251709340546",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Newspaper article stating that PDO is not an acronym: it was the Internet handle of Brian King, a hockey fan who came up with the idea in the comments section of the Edmonton Oilers blog \"Irreverent Oilers Fans\". PDO is the sum of on-ice shooting percentage and save percentage.",
+    "measured": [
+      {
+        "quantity": "origin of the name PDO",
+        "value": "Internet handle of Brian King",
+        "population": "",
+        "sample": "",
+        "quote": "It stands for nothing and was simply the Internet handle of Brian King, a hockey fan who came up with the idea behind PDO"
+      }
+    ],
+    "correctionNote": "Byline not visible; date taken from the PressReader URL (20120122). Corroboration seen in excerpts: Grantland (\"NHL Grab Bag: Farewell, Mustache Stat\") says PDO was a forum poster's username and before that his Counter-Strike name, without naming King; a Sports Daily Q&A calls King the \"Father of PDO\". Attribution is slightly contested: one secondary source credits Vic Ferrari with developing the stat on his blog.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://www.pressreader.com/canada/the-province/20120122/287251709340546",
+      "websearch-excerpt (page not opened directly): https://grantland.com/the-triangle/nhl-grab-bag-farewell-mustache-stat/",
+      "websearch-excerpt (page not opened directly): https://thesportsdaily.com/?p=755350"
+    ],
+    "topics": [
+      "pdo"
+    ]
+  },
+  {
+    "id": "topic-space-control-ritchie-2022",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Ritchie, Robyn",
+      "Harell, Alon",
+      "Shreeves, Phil"
+    ],
+    "year": 2022,
+    "title": "Pass Evaluation in Women's Olympic Ice Hockey",
+    "venue": "MMSports '22: 5th International ACM Workshop on Multimedia Content Analysis in Sports (at ACM Multimedia 2022, Lisboa, Portugal)",
+    "volume": "",
+    "issue": "",
+    "pages": "65-73",
+    "doi": "10.1145/3552437.3555702",
+    "url": "https://doi.org/10.1145/3552437.3555702",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. An ice-hockey rink-control model in a published ACM workshop paper (also arXiv:2205.13678, titled \"Pass Evaluation in Women's Olympic Hockey\"; a Big Data Cup 2022 finalist from Simon Fraser University). Per abstract excerpts it uses event and tracking data from the elimination-round games of the 2022 Winter Olympics, builds a probabilistic passing model that accounts for order of arrival and interceptions, and models rink control for each team and the scoring probability of the offensive team, focused on power plays.",
+    "measured": [
+      {
+        "quantity": "data",
+        "value": "event and tracking data, elimination-round games, 2022 Winter Olympics (women), power plays",
+        "population": "women's Olympic ice hockey",
+        "sample": "number of games not visible",
+        "quote": "we model the rink control for each team and the scoring probability of the offensive team"
+      }
+    ],
+    "correctionNote": "Venue is ACM MMSports 2022, not LINHAC. Pages 65-73 and publication date 14 October 2022 come from a Crossref record as excerpted; author given names vary across sources (Phil / Phillip Shreeves). The quote is an abstract fragment as excerpted and its first word may differ in the original.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://arxiv.org/abs/2205.13678v2",
+      "websearch-excerpt (page not opened directly): https://api.crossref.org/works/10.1145%2F3552437.3555702",
+      "websearch-excerpt (page not opened directly): https://researchr.org/publication/RitchieHS22",
+      "websearch-excerpt (page not opened directly): https://dl.acm.org/doi/abs/10.1145/3552437.3555702",
+      "websearch-excerpt (page not opened directly): https://github.com/picagrad/Big-Data-Cup-2022"
+    ],
+    "topics": [
+      "space-control",
+      "pitch-control",
+      "tracking",
+      "passing"
+    ]
+  },
+  {
+    "id": "topic-space-control-inayatali-2024",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Inayatali, Hassaan",
+      "Chan, Timothy"
+    ],
+    "year": 2024,
+    "title": "Evaluating Space Creation in the National Hockey League using Puck and Player Tracking Data",
+    "venue": "Proceedings of the Linköping Hockey Analytics Conference LINHAC 2024 Research Track, Linköping Electronic Conference Proceedings 209",
+    "volume": "209",
+    "issue": "",
+    "pages": "13-25",
+    "doi": "10.3384/ecp209002",
+    "url": "https://ecp.ep.liu.se/index.php/linhac/article/view/1036",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. The closest hockey counterpart to soccer pitch-control/space-creation work, using NHL puck and player tracking data. Per abstract fragments the model has three components - Rink Control (probability of controlling the puck at a location), Rink Value (probability of scoring from a location) and Transition Probability - combined into an off-puck measure (OPSG); players with high OPSG are more likely to lead their team in goals, assists and points.",
+    "measured": [
+      {
+        "quantity": "tracking sample rate",
+        "value": "12 times per second per player; 60 times per second for the puck",
+        "population": "NHL puck and player tracking",
+        "sample": "",
+        "quote": ""
+      }
+    ],
+    "correctionNote": "Authors affiliated with the University of Toronto. The article-level DOI 10.3384/ecp209002 is as listed on ResearchGate and was not resolved; the volume DOI is 10.3384/ecp209. Conference research-track paper, not a journal article.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://ecp.ep.liu.se/index.php/linhac/article/view/1036",
+      "websearch-excerpt (page not opened directly): https://ecp.ep.liu.se/index.php/linhac/issue/view/88",
+      "websearch-excerpt (page not opened directly): https://www.researchgate.net/publication/382226976_Evaluating_Space_Creation_in_the_National_Hockey_League_using_Puck_and_Player_Tracking_Data",
+      "websearch-excerpt (page not opened directly): https://www.ida.liu.se/research/sportsanalytics/LINHAC/LINHAC24/LINHAC2024_proceedings.pdf"
+    ],
+    "topics": [
+      "space-control",
+      "pitch-control",
+      "tracking"
+    ]
+  },
+  {
+    "id": "topic-space-control-maenpaa-2024",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Mäenpää, Tuomas"
+    ],
+    "year": 2024,
+    "title": "Off-puck scoring opportunities: Detection and visualization of ice-hockey scoring opportunities from position data",
+    "venue": "Master's thesis, Tampere University",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://trepo.tuni.fi/handle/10024/155146",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Per the repository abstract as excerpted, the thesis builds an Off-Puck Scoring Opportunity (OPSO) model for ice hockey from three probability models - pitch control (a parametric model on player position data), probability of a successful pass, and probability of scoring within 5 seconds of the next on-puck event - and concludes that accounting for off-puck positioning improved prediction reliability.",
+    "measured": [
+      {
+        "quantity": "data",
+        "value": "all shot events and successful pass events with full puck and player position data from 250 matches",
+        "population": "Liiga (Finland), season 2022/2023",
+        "sample": "250 matches",
+        "quote": ""
+      }
+    ],
+    "correctionNote": "Thesis, not peer-reviewed. A second Tampere thesis, \"Real-time expected possession value estimation in ice hockey\" (trepo.tuni.fi/handle/10024/161977), appeared in results but was not read.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://trepo.tuni.fi/handle/10024/155146",
+      "websearch-excerpt (page not opened directly): https://trepo.tuni.fi/bitstream/10024/155146/2/MaenpaaTuomas.pdf"
+    ],
+    "topics": [
+      "space-control",
+      "pitch-control",
+      "tracking",
+      "passing"
+    ]
+  },
+  {
+    "id": "topic-space-control-sezgin-2026",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Sezgin, Michele",
+      "Quinn, Tyler"
+    ],
+    "year": 2026,
+    "title": "Introducing a Gaussian Rink Control-Based Expected Threat Framework to Hockey",
+    "venue": "LINHAC 2026 (5th International Ice Hockey Analytics Conference, Linköping), paper 75",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.ida.liu.se/research/sportsanalytics/LINHAC/LINHAC26/papers/linhac26-paper75-sezgin.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Per the excerpt, the paper (authors at Carnegie Mellon University) implements an Expected Threat framework for hockey that incorporates rink control via two-dimensional Gaussian distributions.",
+    "measured": [],
+    "correctionNote": "Only the conference-hosted PDF was surfaced; whether this is a reviewed research-track paper or a community/student submission, its page numbers and DOI were not visible. Year inferred from the LINHAC26 path.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://www.ida.liu.se/research/sportsanalytics/LINHAC/LINHAC26/papers/linhac26-paper75-sezgin.pdf"
+    ],
+    "topics": [
+      "space-control",
+      "pitch-control",
+      "tracking"
+    ]
+  },
+  {
+    "id": "topic-space-control-radke-2022",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Radke, David",
+      "Brecht, Tim",
+      "Radke, Daniel"
+    ],
+    "year": 2022,
+    "title": "Identifying Completed Pass Types and Improving Passing Lane Models",
+    "venue": "Proceedings of the Linköping Hockey Analytics Conference LINHAC 2022 Research Track, Linköping Electronic Conference Proceedings 191",
+    "volume": "191",
+    "issue": "",
+    "pages": "71-86",
+    "doi": "10.3384/ecp191008",
+    "url": "https://doi.org/10.3384/ecp191008",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Bibliographic record read directly from Crossref (no abstract deposited). Search excerpts describe it as using NHL puck and player tracking data to classify pass types and refine a passing-lane model that scores how open a lane is - related to, but not itself, a space-ownership model.",
+    "measured": [],
+    "correctionNote": "Follow-up to radke-2021-passing-pressure. Published online 6 September 2022 per Crossref.",
+    "verifiedVia": [
+      "https://api.crossref.org/works?query.bibliographic=Radke+Passing+and+Pressure+Metrics+in+Ice+Hockey",
+      "websearch-excerpt (page not opened directly): https://cs.uwaterloo.ca/~brecht/papers/passing-linhac-2022.pdf"
+    ],
+    "topics": [
+      "passing",
+      "tracking",
+      "space-control"
+    ]
+  },
+  {
+    "id": "topic-space-control-radke-2023",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Radke, David",
+      "Lu, Jaxin",
+      "Woloschuk, Jackson",
+      "Le, Tin",
+      "Radke, Daniel",
+      "Liu, Charlie",
+      "Brecht, Tim"
+    ],
+    "year": 2023,
+    "title": "Analyzing Passing Metrics in Ice Hockey using Puck and Player Tracking Data",
+    "venue": "Proceedings of the Linköping Hockey Analytics Conference LINHAC 2023 Research Track, Linköping Electronic Conference Proceedings 201",
+    "volume": "201",
+    "issue": "",
+    "pages": "25-39",
+    "doi": "10.3384/ecp201.3",
+    "url": "https://doi.org/10.3384/ecp201.3",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The abstract reports computing recently proposed passing metrics from NHL puck and player tracking for a full season and analysing their distributions by position: forwards tend to complete fewer passes with smaller passing lanes, and defensemen pass to forwards significantly more than to their defensive partners. The new metrics do not correlate well with traditional ones such as assists.",
+    "measured": [
+      {
+        "quantity": "games analysed",
+        "value": "1221",
+        "population": "NHL, 2021-2022 season",
+        "sample": "1221 games",
+        "quote": "we compute recently proposed passing metrics from 1221 NHL games from the 2021-2022 season"
+      }
+    ],
+    "correctionNote": "Passing-lane metrics on tracking data, not a space-ownership model; listed because it is the published NHL-tracking follow-up to radke-2021-passing-pressure.",
+    "verifiedVia": [
+      "https://api.crossref.org/works?query.bibliographic=Radke+Passing+and+Pressure+Metrics+in+Ice+Hockey",
+      "https://api.openalex.org/works?per-page=3&search=Passing%20and%20Pressure%20Metrics%20in%20Ice%20Hockey"
+    ],
+    "topics": [
+      "passing",
+      "tracking",
+      "player-evaluation"
+    ]
+  },
+  {
+    "id": "topic-score-effects-mccurdy-2014",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "McCurdy, Micah Blake"
+    ],
+    "year": 2014,
+    "title": "Adjusted Possession Measures",
+    "venue": "Hockey Graphs (hockey-graphs.com), blog post, 13 November 2014",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hockey-graphs.com/2014/11/13/adjusted-possession-measures/",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Primary source is a blog post. Per excerpts it compares raw, \"close\"-only, score-adjusted and score-and-venue-adjusted versions of Corsi and Fenwick for repeatability and predictivity, and concludes that adjusting for score matters far more than adjusting for venue, that time adjustment is not justified, that \"close\" measures are less repeatable than raw ones, and that adjusted measures are superior for predictivity at all sample sizes.",
+    "measured": [],
+    "correctionNote": "The R-squared tables came through the search tool garbled (figures such as 0.732 for score-adjusted Corsi and 0.693 / 0.662 / 0.614 for score-adjusted / raw / close Fenwick appeared but could not be tied reliably to rows), so no numbers are recorded. The per-score-state weights table was not retrievable. Evolving-Hockey's glossary says its on-ice metrics are score-adjusted \"using the method developed by Micah Blake McCurdy\". Not peer-reviewed.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://hockey-graphs.com/2014/11/13/adjusted-possession-measures/",
+      "websearch-excerpt (page not opened directly): https://hockey-graphs.com/author/mbmccurdy/",
+      "websearch-excerpt (page not opened directly): https://evolving-hockey.com/glossary/score-adjustments/"
+    ],
+    "topics": [
+      "score-effects",
+      "corsi",
+      "fenwick",
+      "predictive-validity"
+    ]
+  },
+  {
+    "id": "topic-score-effects-mccurdy-2020",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "McCurdy, Micah Blake"
+    ],
+    "year": 2020,
+    "title": "Score Sequencing",
+    "venue": "HockeyViz (hockeyviz.com), article, February 2020; companion slides \"Score Sequence Effects\", Columbus Blue Jackets Hockey Analytics Conference 2020",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hockeyviz.com/txt/scoreSeq",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Primary source is the author's own site. Per excerpts, a model of 5v5 unblocked shots for 2016-2019 with score terms for each regulation minute and each pattern of previous goals finds that losing teams dominate shots and goals, that score effects are present right away but strongest in the third period, and that leading teams sitting back drive the effect more than trailing teams pushing. A separate deck by the same author argues ice-time distribution is not the cause.",
+    "measured": [
+      {
+        "quantity": "main conclusion",
+        "value": "leading teams drive score effects on shot rates",
+        "population": "NHL 5v5 unblocked shots, 2016-2019",
+        "sample": "",
+        "quote": "Leading teams sitting back drive score effects on shot rates more than trailing teams pushing."
+      }
+    ],
+    "correctionNote": "No shot-share percentages by score state could be read. No peer-reviewed journal article quantifying NHL score effects was found by search; all sources located are blog posts, conference slides or press (e.g. TSN, Travis Yost, \"Score effects provide critical context in stats analysis\"). An earlier post, JLikens, \"Loose Ends - Part II: Score Effects and Minor Penalties\" (Objective NHL, March 2011), was seen by title only.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://hockeyviz.com/txt/scoreSeq",
+      "websearch-excerpt (page not opened directly): https://hockeyviz.com/static/pdf/cbjhac20.pdf",
+      "websearch-excerpt (page not opened directly): https://hockeyviz.com/static/pdf/dchac.pdf",
+      "websearch-excerpt (page not opened directly): https://hockeyviz.com/txt/magnus4EV",
+      "websearch-excerpt (page not opened directly): https://www.tsn.ca/score-effects-provide-critical-context-in-stats-analysis-1.365877"
+    ],
+    "topics": [
+      "score-effects",
+      "fenwick",
+      "corsi"
+    ]
+  },
+  {
+    "id": "topic-xg-evolving-hockey-2018",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Younggren, Josh",
+      "Younggren, Luke"
+    ],
+    "year": 2018,
+    "title": "A New Expected Goals Model for Predicting Goals in the NHL",
+    "venue": "Evolving-Hockey (evolving-hockey.com blog); originally published on RPubs.com 2018-06-07, republished on the site 25 April 2021",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://evolving-hockey.com/blog/a-new-expected-goals-model-for-predicting-goals-in-the-nhl/",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Primary source is the model authors' own write-up. Per excerpts: four separate XGBoost models (even strength 5v5/4v4/3v3; powerplay and man-advantage; shorthanded offence; shots at an empty net) on NHL RTSS play-by-play data scraped with Manny Perry's dryscrape functions; binary target of whether a Fenwick (unblocked) shot became a goal; AUC used to train and tune, log loss reported for reference; shot distance is the most important variable in every strength state.",
+    "measured": [
+      {
+        "quantity": "validation metric used",
+        "value": "AUC for tuning, log loss for reference (values not retrievable)",
+        "population": "NHL unblocked shots",
+        "sample": "training seasons not visible",
+        "quote": "AUC was used to train and tune the final model parameters – Log Loss was included to reference."
+      }
+    ],
+    "correctionNote": "The complete feature list, the training seasons and the per-model AUC / log-loss values could not be read through search excerpts; they must be taken from the page itself. See topic-xg-younggren-2020-review for AUC figures the same authors presented in 2020.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://evolving-hockey.com/blog/a-new-expected-goals-model-for-predicting-goals-in-the-nhl/",
+      "websearch-excerpt (page not opened directly): https://evolving-hockey.com/?p=394",
+      "websearch-excerpt (page not opened directly): https://rstudio-pubs-static.s3.amazonaws.com/395136_2f4eb1a4d6374c6594fbd52cf2a28b77.html",
+      "websearch-excerpt (page not opened directly): https://www.nhl.com/kraken/news/seattle-kraken-analytics-with-alison-expected-goal-models-328756620"
+    ],
+    "topics": [
+      "xg",
+      "shot-quality"
+    ]
+  },
+  {
+    "id": "topic-xg-younggren-2020-review",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Younggren, Josh",
+      "Younggren, Luke"
+    ],
+    "year": 2020,
+    "title": "Expected Goals in Hockey: A Review (2004-2020)",
+    "venue": "Slides, Columbus Blue Jackets Hockey Analytics Conference 2020 (CBJHAC '20)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://docs.google.com/presentation/d/1lT3Iafa2QWpf0JwdzG8voc0BgVVjHFFf/htmlpresent",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Conference slides (not peer-reviewed) that benchmark five expected-goals approaches with cross-validated AUC and log loss: a shot-distance baseline, Ryder's 2004 model, a base GLM, glmnet, and XGBoost. XGBoost scored best and the shot-distance baseline worst; Ryder's model was only slightly better than distance alone.",
+    "measured": [
+      {
+        "quantity": "AUC / log loss, shot-distance baseline",
+        "value": "0.7294 / 0.1954",
+        "population": "NHL shots",
+        "sample": "evaluation window not visible",
+        "quote": ""
+      },
+      {
+        "quantity": "AUC / log loss, Ryder model",
+        "value": "0.7409 / 0.1943",
+        "population": "NHL shots",
+        "sample": "evaluation window not visible",
+        "quote": ""
+      },
+      {
+        "quantity": "AUC / log loss, GLM base",
+        "value": "0.767 / 0.1878",
+        "population": "NHL shots",
+        "sample": "evaluation window not visible",
+        "quote": ""
+      },
+      {
+        "quantity": "AUC / log loss, glmnet",
+        "value": "0.7675 / 0.1882",
+        "population": "NHL shots",
+        "sample": "evaluation window not visible",
+        "quote": ""
+      },
+      {
+        "quantity": "AUC / log loss, XGBoost (labelled \"3 year\")",
+        "value": "0.778 / 0.1847",
+        "population": "NHL shots",
+        "sample": "evaluation window not visible",
+        "quote": "XGBoost 3 year AUC: 0.778 | LL: 0.1847"
+      }
+    ],
+    "correctionNote": "Table values are as transcribed by the search tool from the slide deck; the XGBoost row was returned identically by two separate searches, the other rows by one. Evaluation seasons, feature sets and whether \"3 year\" means a three-season training window were not visible. Re-read the slide before quoting.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://docs.google.com/presentation/d/1lT3Iafa2QWpf0JwdzG8voc0BgVVjHFFf/htmlpresent"
+    ],
+    "topics": [
+      "xg",
+      "shot-quality",
+      "predictive-validity"
+    ]
+  },
+  {
+    "id": "topic-xg-moneypuck-about",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": null,
+    "title": "Expected Goals Model (About and How it Works)",
+    "venue": "MoneyPuck.com",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://moneypuck.com/about.htm",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Primary source is the site's own methods page (no byline or date visible; secondary sources name Peter Tanner as creator). Per excerpts the model estimates each shot's goal probability and was built using gradient boosting; inputs include shot location (distance and angle), shot type, and the last event before the shot and how long before it occurred. It has no explicit rebound or rush variables, using instead the change in angle between shots divided by the time between them, and it publishes a \"flurry adjusted\" variant.",
+    "measured": [
+      {
+        "quantity": "flurry adjustment, worked example",
+        "value": "0.88 flurry-adjusted vs 1.15 regular expected goals for one flurry",
+        "population": "illustrative example on the page",
+        "sample": "",
+        "quote": "The flurry adjusted expected goal value of the whole flurry is 0.88 instead of 1.15 for regular expected goals."
+      }
+    ],
+    "correctionNote": "Training seasons, number of shots, the full variable list and any reported validation statistics (AUC / log loss) were NOT visible in excerpts and are not recorded. The page title shown by search was \"Pre-Game Prediction Model (Updated January 2025)\" / \"Expected Goals Model\" - the about page covers several models.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://moneypuck.com/about.htm",
+      "websearch-excerpt (page not opened directly): https://jetsnation.ca/2020/01/07/expected-goals-xg-models-explained/"
+    ],
+    "topics": [
+      "xg",
+      "shot-quality"
+    ]
+  },
+  {
+    "id": "topic-predictive-validity-jlikens-2011",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "JLikens (pseudonym)"
+    ],
+    "year": 2011,
+    "title": "Loose Ends - Part I: Predicting Future Success",
+    "venue": "Objective NHL (objectivenhl.blogspot.com), blog post, 17 March 2011",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "http://objectivenhl.blogspot.com/2011/03/loose-ends-part-i-predictive-validity.html",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Primary source is a pseudonymous blog post. What it shows, per excerpts: score-tied Corsi predicts future team success much better than goal ratio or winning percentage early in the schedule, but the advantage shrinks as the sample grows - only marginal at 60 games or more, and by season end all three predict about equally well. The method correlates a metric in one randomly selected sample of games with results in an independent sample; shootout games were treated as ties and excluded.",
+    "measured": [
+      {
+        "quantity": "predictive edge of Corsi Tied at large samples",
+        "value": "only marginal at 60+ games",
+        "population": "NHL teams",
+        "sample": "seasons not visible in excerpts (a later paper says 2007-08 to 2009-10)",
+        "quote": "Corsi Tied is only marginally more predictive of future success than goal ratio or winning percentage when looking at samples of 60 games or more."
+      },
+      {
+        "quantity": "end-of-season comparison",
+        "value": "all three variables about equal",
+        "population": "NHL teams",
+        "sample": "",
+        "quote": "By the end of the season, all three variables seem to predict future success equally well."
+      },
+      {
+        "quantity": "40-game coefficients (footnote)",
+        "value": "predictive validity: Corsi Tied 0.444, Fenwick Tied 0.429; split-half reliability of goal ratio 0.417",
+        "population": "NHL teams, 40-game random samples",
+        "sample": "",
+        "quote": "The split-half reliability of goal ratio (0.417) was lower than the predictive validity coefficients for both Corsi Tied (0.444) and Fenwick Tied (0.429)."
+      }
+    ],
+    "correctionNote": "The folklore \"Corsi beats goals\" overstates this: the source claims a clear edge only in small/early samples. The page title in the blog index is \"Predicting Future Success\" although the URL slug says \"predictive-validity\". The 0.444 / 0.429 / 0.417 footnote appeared in excerpts of this URL but may belong to the companion post \"Shots, Fenwick and Corsi\" (Feb 2011, same blog, which describes the 40-game random-sample design); note 0.417 is a reliability, not a predictive coefficient. The full table by number of games could not be read. Not peer-reviewed.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): http://objectivenhl.blogspot.com/2011/03/loose-ends-part-i-predictive-validity.html",
+      "websearch-excerpt (page not opened directly): https://objectivenhl.blogspot.com/2011/03/loose-ends-part-i-predictive-validity.html?m=1",
+      "websearch-excerpt (page not opened directly): http://objectivenhl.blogspot.com/2011/02/shots-fenwick-and-corsi.html",
+      "websearch-excerpt (page not opened directly): https://thehockeywriters.com/advanced-statistics-pioneer-jlikens-passes/"
+    ],
+    "topics": [
+      "predictive-validity",
+      "corsi",
+      "fenwick",
+      "forecasting"
+    ]
+  },
+  {
+    "id": "topic-predictive-validity-pitassi-2024",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Pitassi, Miles",
+      "Brecht, Tim",
+      "Xie, Mingyue"
+    ],
+    "year": 2024,
+    "title": "Puck Possessions and Team Success in the NHL",
+    "venue": "Proceedings of the Linköping Hockey Analytics Conference LINHAC 2024 Research Track, Linköping Electronic Conference Proceedings 209",
+    "volume": "209",
+    "issue": "",
+    "pages": "51-66",
+    "doi": "10.3384/ecp209005",
+    "url": "https://cs.uwaterloo.ca/~brecht/papers/linhac-2024.pdf",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. A reviewed conference paper that, in its related-work discussion as excerpted, restates the Objective NHL result for 2007-08 to 2009-10: score-tied shot-attempt share predicted team performance (r = 0.47) better than goal ratio (r = 0.35) or winning percentage (r = 0.34). Its own contribution is measured puck-possession time for the 2023-24 season; a follow-up by the same group says offensive-zone possession time differential correlated strongly (r = 0.77) with average goal differential.",
+    "measured": [
+      {
+        "quantity": "correlation with future team performance (as cited from JLikens)",
+        "value": "Corsi Tied r = 0.47; goal ratio r = 0.35; winning percentage r = 0.34",
+        "population": "NHL teams, 2007-08 to 2009-10",
+        "sample": "game-sample size not visible",
+        "quote": "is more predictive of how well a team will perform (r = 0.47) than goal ratio (r = 0.35) or winning percentage (r = 0.34)"
+      }
+    ],
+    "correctionNote": "The r values are a secondary citation of the blog analysis, not new evidence, and the sample size they refer to was not visible. One search returned this passage from the author-hosted PDF; a second search could not re-find it, so re-check the PDF. Pages and DOI as listed on ResearchGate / a 2025 follow-up, not resolved.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://cs.uwaterloo.ca/~brecht/papers/linhac-2024.pdf",
+      "websearch-excerpt (page not opened directly): https://www.researchgate.net/publication/382236177_Puck_Possessions_and_Team_Success_in_the_NHL",
+      "websearch-excerpt (page not opened directly): https://cs.uwaterloo.ca/~brecht/papers/linhac-2025-part-1.pdf"
+    ],
+    "topics": [
+      "predictive-validity",
+      "corsi",
+      "tracking"
+    ]
+  },
+  {
+    "id": "topic-predictive-validity-found-2016",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Found, Rob"
+    ],
+    "year": 2016,
+    "title": "Goal-based Metrics Better Than Shot-based Metrics at Predicting Hockey Success",
+    "venue": "The Sport Journal",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://thesportjournal.org/article/goal-based-metrics-better-than-shot-based-metrics-at-predicting-hockey-success/",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Counter-evidence to the folklore. Per the abstract as excerpted, statistical modelling of 10 years of NHL data found goal-based models outperformed shot-based ones: goal differential predicted team winning percentage in the 2015-16 season while shot differential did not, and relative plus-minus per minute was a better measure of individual contribution to winning than relative Corsi per minute.",
+    "measured": [
+      {
+        "quantity": "data",
+        "value": "10 years of NHL data; out-of-sample season 2015-16",
+        "population": "NHL teams and players",
+        "sample": "exact seasons not visible",
+        "quote": ""
+      }
+    ],
+    "correctionNote": "Volume/issue and any co-authors were not visible. This compares full-season explanatory/predictive power, not the small-sample question, so it does not directly contradict the Objective NHL result.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://thesportjournal.org/article/goal-based-metrics-better-than-shot-based-metrics-at-predicting-hockey-success/",
+      "websearch-excerpt (page not opened directly): https://thesportjournal.org/article/tag/corsi/",
+      "websearch-excerpt (page not opened directly): https://lida.sport-iat.de/twm/Record/4047613?lng=en"
+    ],
+    "topics": [
+      "predictive-validity",
+      "corsi",
+      "forecasting"
+    ]
+  },
+  {
+    "id": "topic-predictive-validity-macdonald-2012",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Macdonald, Brian",
+      "Lennon, Craig",
+      "Sturdivant, Rodney"
+    ],
+    "year": 2012,
+    "title": "Evaluating NHL Goalies, Skaters, and Teams Using Weighted Shots",
+    "venue": "arXiv preprint arXiv:1205.1746 (submitted 8 May 2012)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/1205.1746",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Per the abstract as excerpted, a logistic-regression model of the probability that a shot becomes a goal is used to build weighted-shot statistics for skaters, goalies and teams; these perform well but not better than traditional statistics, and the authors recommend using them alongside existing statistics rather than instead of them.",
+    "measured": [],
+    "correctionNote": "Preprint. The related Sloan 2012 paper by Macdonald, \"An Expected Goals Model for Evaluating NHL Teams and Players\", was seen only by title; its half-season prediction results could not be read and are not recorded.",
+    "verifiedVia": [
+      "websearch-excerpt (page not opened directly): https://arxiv.org/pdf/1205.1746",
+      "websearch-excerpt (page not opened directly): https://web3.arxiv.org/abs/1205.1746"
+    ],
+    "topics": [
+      "predictive-validity",
+      "shot-quality",
+      "xg",
+      "player-evaluation"
+    ]
+  },
+  {
+    "id": "topic-predictive-validity-weissbock-2014",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Weissbock, Josh"
+    ],
+    "year": 2014,
+    "title": "Forecasting Success in the National Hockey League Using In-Game Statistics and Textual Data",
+    "venue": "Thesis, University of Ottawa",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.20381/ruor-6351",
+    "url": "http://hdl.handle.net/10393/31553",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Read only as WebSearch-tool excerpts; the page itself could not be opened from this session. Per the abstract as excerpted: although performance metrics (Corsi-type measures) correlate more strongly with success over the long term, traditional statistics were the most valuable for predicting single games, with the model reaching 59.8% accuracy; the thesis argues a theoretical upper bound limits prediction. For best-of-seven playoff series, over 30 traditional and advanced features raised accuracy to almost 75%.",
+    "measured": [
+      {
+        "quantity": "single-game prediction accuracy",
+        "value": "59.8%",
+        "population": "NHL games",
+        "sample": "season(s) not visible",
+        "quote": "allowing the model to achieve 59.8% accuracy"
+      },
+      {
+        "quantity": "best-of-seven series prediction accuracy",
+        "value": "almost 75%",
+        "population": "NHL playoff series",
+        "sample": "not visible",
+        "quote": ""
+      }
+    ],
+    "correctionNote": "Bibliographic data (title, author, year, DOI, handle) read directly from OpenAlex; the findings are from search excerpts of the repository abstract. The numeric value of the claimed upper bound was not visible and is not recorded.",
+    "verifiedVia": [
+      "https://api.openalex.org/works?per-page=3&search=Use%20of%20performance%20metrics%20to%20forecast%20success%20in%20the%20National%20Hockey%20League",
+      "websearch-excerpt (page not opened directly): https://ruor.uottawa.ca/items/2fed9ade-d592-4f88-8430-fc3b53fa42b0"
+    ],
+    "topics": [
+      "predictive-validity",
+      "forecasting",
+      "corsi",
+      "pdo"
+    ]
+  }
+]
