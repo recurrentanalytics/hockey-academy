@@ -88,3 +88,44 @@ export function validateAlmanac(list: League[]): string[] {
   return errs;
 }
 export const ALMANAC_ALL = all;
+
+/* ---------- teams (`research/verified/teams_*.json`) ---------- */
+
+export interface Team {
+  id: string;
+  league: string;
+  status: 'verified' | 'partial';
+  name: string;
+  city: string;
+  country: string;
+  founded: Sourced | null;
+  arena: Sourced | null;
+  championships: Sourced | null;
+  formerNames: Sourced | null;
+  summary: string;
+  sources: { url: string; kind: SourceKind | 'league' }[];
+  notes: string;
+}
+
+const teamFiles = import.meta.glob('../../research/verified/teams_*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+export const TEAMS: Team[] = Object.values(teamFiles).flatMap((d) => (Array.isArray(d) ? (d as Team[]) : [])).sort((a, b) => a.name.localeCompare(b.name));
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const teamByName = new Map(TEAMS.map((t) => [`${t.league}|${norm(t.name)}`, t]));
+/** The team record for a name in a league's team list, if one exists. */
+export const teamFor = (leagueId: string, name: string) => teamByName.get(`${leagueId}|${norm(name)}`);
+export const teamsOf = (leagueId: string) => TEAMS.filter((t) => t.league === leagueId);
+
+export function validateTeams(list: Team[], leagues: League[]): string[] {
+  const errs: string[] = [];
+  const ids = new Set<string>(); const lg = new Set(leagues.map((l) => l.id));
+  const fact = (t: Team, k: string, f: Sourced | null) => { if (f && (!f.value || !f.url)) errs.push(`${t.id}.${k}: value and url are required`); };
+  for (const t of list) {
+    if (!/^[a-z0-9-]+$/.test(t.id)) errs.push(`${t.id}: id must be kebab-case`);
+    if (ids.has(t.id)) errs.push(`${t.id}: duplicate id`); ids.add(t.id);
+    if (!lg.has(t.league)) errs.push(`${t.id}: unknown league ${t.league}`);
+    if (!t.name || !t.sources?.length) errs.push(`${t.id}: name and sources required`);
+    fact(t, 'founded', t.founded); fact(t, 'arena', t.arena); fact(t, 'championships', t.championships); fact(t, 'formerNames', t.formerNames);
+    if (t.status === 'verified' && (!t.founded || !t.arena || !t.championships)) errs.push(`${t.id}: "verified" needs founded, arena and championships`);
+  }
+  return errs;
+}

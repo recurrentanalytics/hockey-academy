@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALMANAC_ALL, validateAlmanac, type League } from './almanac.ts';
+import { ALMANAC_ALL, LEAGUES, TEAMS, league, teamFor, validateAlmanac, validateTeams, type League } from './almanac.ts';
 
 const base: League = {
   id: 'x', status: 'verified', name: 'X League', abbr: 'XL', countries: ['Nowhere'], region: 'europe', sex: 'men', kind: 'professional',
@@ -11,6 +11,11 @@ const base: League = {
 describe('almanac', () => {
   it('every record passes validation', () => {
     expect(validateAlmanac(ALMANAC_ALL)).toEqual([]);
+  });
+  it('every team record passes validation and is found from its league list', () => {
+    expect(validateTeams(TEAMS, LEAGUES)).toEqual([]);
+    const unmatched = TEAMS.filter((t) => !league(t.league)?.teams?.names.some((n) => teamFor(t.league, n) === t)).map((t) => t.id);
+    expect(unmatched).toEqual([]);
   });
   it('rejects a fact without a quote, a stale team list, and verified without a championship', () => {
     const bad: League[] = [

@@ -1,16 +1,16 @@
 import { useEffect, useMemo, useState } from 'react';
 import './institute/institute.css';
 import { href, navigate, useRoute } from '../app/router.ts';
-import { KIND_LABEL, LEAGUES, LEAGUES_NOT_FOUND, REGION_LABEL, SOURCE_LABEL, foundedYear, type League, type Region, type Sourced } from '../content/almanac.ts';
+import { KIND_LABEL, LEAGUES, LEAGUES_NOT_FOUND, REGION_LABEL, SOURCE_LABEL, TEAMS, foundedYear, league as leagueById, teamFor, type League, type Region, type Sourced, type Team } from '../content/almanac.ts';
 import { records, useRecord, type Doc } from '../records/store.ts';
 import { Empty, PageHeader, Segmented, Select, Tag } from '../ui/index.tsx';
 
-type View = 'leagues' | 'timeline';
+type View = 'leagues' | 'teams' | 'timeline';
 const REGIONS = Object.keys(REGION_LABEL) as Region[];
 
 function Fact({ label, f }: { label: string; f: Sourced | null }) {
   if (!f) return <><dt>{label}</dt><dd className="faint">Not found in the sources read.</dd></>;
-  return <><dt>{label}</dt><dd><strong>{f.value}</strong> <q>{f.quote}</q> <a href={f.url} target="_blank" rel="noreferrer">source</a></dd></>;
+  return <><dt>{label}</dt><dd><strong>{f.value}</strong>{f.quote ? <> <q>{f.quote}</q></> : null} <a href={f.url} target="_blank" rel="noreferrer">source</a></dd></>;
 }
 
 function Note({ id }: { id: string }) {
@@ -46,7 +46,7 @@ function LeagueRow({ l, open }: { l: League; open: boolean }) {
           <dt>Teams</dt>
           <dd>{l.teams ? <>
             {l.teams.count !== null ? <strong>{l.teams.count}</strong> : null} <span className="faint">({l.teams.season}, as read{l.teams.quote ? <>: <q>{l.teams.quote}</q></> : null} <a href={l.teams.url} target="_blank" rel="noreferrer">source</a>)</span>
-            {l.teams.names.length ? <ul className="alm-teams">{l.teams.names.map((n) => <li key={n}>{n}</li>)}</ul> : null}
+            {l.teams.names.length ? <ul className="alm-teams">{l.teams.names.map((n) => { const t = teamFor(l.id, n); return <li key={n}>{t ? <a href={href('almanac', { view: 'teams', team: t.id })}>{n}</a> : n}</li>; })}</ul> : null}
           </> : <span className="faint">No team list found in the sources read.</span>}</dd>
           {l.notes ? <><dt>Notes</dt><dd>{l.notes}</dd></> : null}
           <dt>Sources</dt><dd>{l.sources.map((s, i) => <span key={s.url}>{i ? ' · ' : ''}<a href={s.url} target="_blank" rel="noreferrer">{new URL(s.url).hostname.replace(/^www\./, '')}</a> <span className="faint">({SOURCE_LABEL[s.kind]})</span></span>)}</dd>
@@ -91,6 +91,52 @@ function Leagues({ q, id }: { q: string; id?: string }) {
   );
 }
 
+function TeamRow({ t, open }: { t: Team; open: boolean }) {
+  const lg = leagueById(t.league);
+  return (
+    <details className="ins-ref" id={`team-${t.id}`} open={open || undefined}>
+      <summary>
+        <span className="who">{t.name}{t.status === 'partial' ? <> <Tag>Partly verified</Tag></> : null}</span>
+        <span className="ins-access" data-a="full-text">{lg?.abbr || t.league.toUpperCase()}</span>
+        <span className="ttl">{t.city}, {t.country}{t.arena ? <i> · {t.arena.value}</i> : null}</span>
+      </summary>
+      <div className="body">
+        {t.summary ? <p style={{ margin: 0 }}>{t.summary}</p> : null}
+        <dl className="ins-dl">
+          <Fact label="Founded" f={t.founded} />
+          <Fact label="Arena" f={t.arena} />
+          <Fact label="Championships" f={t.championships} />
+          {t.formerNames ? <Fact label="Earlier names" f={t.formerNames} /> : null}
+          <dt>League</dt><dd>{lg ? <a href={href('almanac', { id: lg.id })}>{lg.name}</a> : t.league}</dd>
+          {t.notes ? <><dt>Notes</dt><dd>{t.notes}</dd></> : null}
+          <dt>Sources</dt><dd>{t.sources.map((s, i) => <span key={s.url}>{i ? ' · ' : ''}<a href={s.url} target="_blank" rel="noreferrer">{new URL(s.url).hostname.replace(/^www\./, '')}</a> <span className="faint">({s.kind === 'league' ? 'league site' : SOURCE_LABEL[s.kind]})</span></span>)}</dd>
+          <dt>Record</dt><dd className="mono">{t.id}</dd>
+        </dl>
+        <Note id={t.id} />
+      </div>
+    </details>
+  );
+}
+
+function Teams({ q, id }: { q: string; id?: string }) {
+  const leagues = [...new Set(TEAMS.map((t) => t.league))];
+  const [lg, setLg] = useState('');
+  const w = q.toLowerCase().trim();
+  const list = TEAMS.filter((t) => (!lg || t.league === lg) && (!w || `${t.name} ${t.city} ${t.country} ${t.arena?.value ?? ''} ${t.formerNames?.value ?? ''}`.toLowerCase().includes(w)));
+  useEffect(() => { if (id) document.getElementById(`team-${id}`)?.scrollIntoView({ block: 'start' }); }, [id]);
+  if (!TEAMS.length) return <Empty title="No team records yet">Team records are added league by league.</Empty>;
+  return (
+    <>
+      <div className="ins-tools">
+        <div className="field q"><label className="label" htmlFor="team-q">Search</label><input id="team-q" type="search" value={q} placeholder="Team, city, arena, earlier name" onChange={(e) => navigate('almanac', { view: 'teams', q: e.target.value }, true)} /></div>
+        <Select label="League" value={lg} onChange={setLg} options={[{ value: '', label: 'All' }, ...leagues.map((l) => ({ value: l, label: leagueById(l)?.abbr || l }))]} />
+      </div>
+      <div className="kicker" style={{ borderBottom: '2px solid var(--ink)', paddingBottom: 6 }}>{list.length} of {TEAMS.length} teams</div>
+      {leagues.filter((l) => !lg || l === lg).map((l) => { const items = list.filter((t) => t.league === l); return items.length ? <section key={l}><h2 className="rule-top">{leagueById(l)?.name ?? l}</h2>{items.map((t) => <TeamRow key={t.id} t={t} open={t.id === id} />)}</section> : null; })}
+    </>
+  );
+}
+
 function Timeline() {
   const ev = LEAGUES.flatMap((l) => {
     const out: { year: number; text: string; id: string }[] = [];
@@ -119,8 +165,8 @@ export default function Almanac() {
         lede={`The hockey world as a reference: ${LEAGUES.length} leagues and competitions (${active} active, ${LEAGUES.length - active} historical). Every fact carries a quote and the page it was read on; team lists carry the season they were read for and will age.`} />
       <p className="small muted measure">How far to trust it: {ENC} of {LEAGUES.length} records rest wholly or partly on an encyclopedia, because the league's own pages could not be read; the source list of each record names the kind of every page. Pages were read through a fetch tool that returns extracts, so a quote can be an infobox value or a close extract rather than a full sentence; where the researcher noticed this, the record's notes say so. Kinds such as “semi-professional” and tiers that no source stated are flagged in the notes.</p>
       <div className="ins-tools"><div className="field"><span className="label">View</span>
-        <Segmented label="View" value={view} onChange={(v) => navigate('almanac', { view: v === 'leagues' ? undefined : v })} options={[{ value: 'leagues', label: 'Leagues' }, { value: 'timeline', label: 'Timeline' }]} /></div></div>
-      {view === 'timeline' ? <Timeline /> : <Leagues q={params.q ?? ''} id={params.id} />}
+        <Segmented label="View" value={view} onChange={(v) => navigate('almanac', { view: v === 'leagues' ? undefined : v })} options={[{ value: 'leagues', label: 'Leagues' }, { value: 'teams', label: 'Teams' }, { value: 'timeline', label: 'Timeline' }]} /></div></div>
+      {view === 'timeline' ? <Timeline /> : view === 'teams' ? <Teams q={params.q ?? ''} id={params.team} /> : <Leagues q={params.q ?? ''} id={params.id} />}
     </div>
   );
 }

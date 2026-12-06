@@ -14,6 +14,8 @@ import { addDays, forecast, isoDay, type ReviewState } from '../learning/srs.ts'
 import { Rink } from '../rink/Rink.tsx';
 import { getRink, formatBoth } from '../rink/geometry.ts';
 import { EVIDENCE_CLASS, EvidenceChip, LevelMeter, LinkButton, fmt, type EvidenceClass } from '../ui/index.tsx';
+import { nextOnPath } from '../content/path.ts';
+import { courseStanding } from '../learning/progress.ts';
 import { coursesInProgress, nearestNext, recentAdvances } from './institute/study.ts';
 
 const lessonHref = (id: string) => href('lecture', { lesson: id });
@@ -42,7 +44,7 @@ export default function Home() {
   }, [ledger, progress, reviews, today]);
   const drafts = notes.filter((n) => n.id.startsWith('draft-')).map((n) => n.id.slice(6)).filter((id) => taskById(id));
   const exams = data.rows.filter((r) => r.standing.state === 'lessons-complete');
-  const start = courseById('rules-and-rink') ?? COURSES.find((c) => c.status === 'open');
+  const start = nextOnPath((id) => { const c = courseById(id); return !!c && c.status === 'open' && courseStanding(c, progress, ledger).state === 'examined'; }).open ?? courseById('rules-and-rink');
   const maxFore = Math.max(1, ...data.fore), maxHist = Math.max(1, ...data.hist);
 
   return (
@@ -100,7 +102,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-            ) : <p className="muted">No course is in progress. {start ? <a href={href('curriculum')}>Choose the next course.</a> : null}</p>}
+            ) : <p className="muted">No course is in progress. {start ? <>Next on your learning path: <a href={href('curriculum', { course: start.id })}>{start.code} {start.title}</a>.</> : null}</p>}
           </section>
 
           <section className="ins-sec narrow">

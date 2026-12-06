@@ -6,7 +6,7 @@
  * (`status: 'in-preparation'`, no lessons, no examination) and no page may present it as available.
  *
  * Codes: department prefix + three digits, the first digit being the phase.
- * The six open Foundation Term courses (HST 101, HST 110, GIA 101, HAD 101, TAC 301, TAC 302) are
+ * The open courses (HST 101, HST 110, GIA 101, HAD 101, TAC 301, TAC 302) are
  * defined in `src/content/courses/` and appear here only as prerequisites.
  */
 import type { Course, DepartmentId } from './schema.ts';
@@ -21,6 +21,26 @@ interface Entry {
 
 const ENTRIES: Entry[] = [
   /* ───────── Phase 1 · Foundations ───────── */
+  {
+    id: 'your-first-game', code: 'GIA 100', title: 'Your First Game', department: 'intelligence', phase: 1,
+    description: 'The starting point for a student who has never followed a hockey game: who is on the ice and why players change so often, how a game is divided into periods and stoppages, what the officials signal, and what the broadcast graphics and the game sheet record. It prepares the first complete game the student watches.',
+    outcomes: [
+      'Follow a complete game and say at any stoppage why play stopped and how it restarts.',
+      'Name the positions on the ice and recognise a line change.',
+      'Read a game sheet: goals, assists, penalties, shots and time on ice.',
+    ],
+    prerequisites: [], subjects: ['Game reading'],
+  },
+  {
+    id: 'hockey-world-today', code: 'HST 105', title: 'The Hockey World Today', department: 'studies', phase: 1,
+    description: 'How the game is organised now: the professional, junior, college and women’s leagues of North America and Europe, the international competitions, how a season is built from a regular season and playoffs, what the trophies are, and how clubs and franchises differ. The Almanac is its reference.',
+    outcomes: [
+      'Place a league in its country’s pyramid and say how a team enters or leaves it.',
+      'Describe how a season is decided in a franchise league and in a league with promotion and relegation.',
+      'Name the principal trophies and international competitions and say who contests them.',
+    ],
+    prerequisites: [], subjects: ['NHL and European league structures', 'Organizations'],
+  },
   {
     id: 'history-of-the-game', code: 'HST 120', title: 'A History of the Game', department: 'studies', phase: 1,
     description: 'The development of ice hockey from its nineteenth-century codification to the modern professional and international game. The course follows the rule changes, institutions and competitions through which the sport took its present form, and asks how such a history is documented.',

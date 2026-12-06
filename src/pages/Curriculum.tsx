@@ -9,6 +9,7 @@ import { courseStanding, useProgress, type CourseStanding } from '../learning/pr
 import { FORMAT_LABEL, type ExamFormat } from '../learning/types.ts';
 import { Empty, LinkButton, PageHeader, Select, Tag, fmt } from '../ui/index.tsx';
 import { countBy, coverageMatrix, unlocks } from './institute/audit.ts';
+import { LEVELS, STRAND_AIM, STRAND_LABEL, nextOnPath, type Strand } from '../content/path.ts';
 
 const dept = (id: DepartmentId) => DEPARTMENTS.find((d) => d.id === id)!;
 const STATE: Record<CourseStanding['state'], string> = { 'not-started': 'Not begun', 'in-progress': 'In progress', 'lessons-complete': 'Lessons complete', examined: 'Examined' };
@@ -27,6 +28,31 @@ export default function Curriculum() {
   return <Overview />;
 }
 
+function LearningPath() {
+  const ledger = useLedger(); const progress = useProgress();
+  const state = (c: Course) => (c.status === 'open' ? courseStanding(c, progress, ledger).state : null);
+  const next = nextOnPath((id) => { const c = courseById(id); return !!c && state(c) === 'examined'; });
+  return (
+    <section aria-label="Learning path" className="path">
+      <h2 className="rule-top">Learning path</h2>
+      <p className="small muted measure">Four levels, each through three strands: {(Object.keys(STRAND_LABEL) as Strand[]).map((k, i) => <span key={k}>{i ? '; ' : ''}<b>{STRAND_LABEL[k]}</b> — {STRAND_AIM[k].toLowerCase()}</span>)}. Within a level the order is a suggestion; a course never comes before one it requires.</p>
+      {next.open ? <p className="path-next"><span className="label">Next step</span> <a href={href('curriculum', { course: next.open.id })}>{next.open.code} {next.open.title}</a>{next.firstGap ? <span className="small faint"> · earlier on the path, still in preparation: {next.firstGap.code} {next.firstGap.title}</span> : null}</p> : null}
+      <div className="path-levels">
+        {LEVELS.map((l) => (
+          <div key={l.id} className="path-level">
+            <header><span className="ins-big">{l.id}</span><div><h3>{l.title}</h3><p className="small muted">{l.goal}</p></div></header>
+            {(Object.keys(STRAND_LABEL) as Strand[]).map((k) => l.courses[k].length ? (
+              <div key={k} className="path-strand"><div className="label">{STRAND_LABEL[k]}</div>
+                <ul>{l.courses[k].map((id) => { const c = courseById(id)!; const st = state(c); return (
+                  <li key={id} data-status={c.status} data-state={st ?? undefined}><a href={href('curriculum', { course: id })}><span className="mono">{c.code}</span> {c.title}</a>{st === 'examined' ? <span className="small faint"> · examined</span> : st && st !== 'not-started' ? <span className="small faint"> · {STATE[st].toLowerCase()}</span> : null}</li>); })}</ul>
+              </div>) : null)}
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function Overview() {
   const { params } = useRoute();
   const ledger = useLedger();
@@ -39,6 +65,9 @@ function Overview() {
       <PageHeader code="01 · Curriculum" title="Curriculum"
         lede={<>Eight phases, seven departments. {open} {open === 1 ? 'course is' : 'courses are'} open and can be studied; {COURSES.length - open} are announced and in preparation. An announced course has a description and outcomes, and nothing else yet.</>} />
 
+      <LearningPath />
+
+      <h2 className="rule-top" style={{ marginTop: 'var(--s-8)' }}>Phases and departments</h2>
       <section aria-label="Coverage by phase and department">
         <div className="ins-scroll">
           <table className="ins-matrix">

@@ -17,7 +17,7 @@ describe('catalogue', () => {
   const all = [...FOUNDATION_COURSE_IDS.map(stub), ...CATALOGUE];
   it('is a coherent announced curriculum', () => {
     expect(CATALOGUE.length).toBeGreaterThanOrEqual(45);
-    expect(CATALOGUE.length).toBeLessThanOrEqual(55);
+    expect(CATALOGUE.length).toBeLessThanOrEqual(60);
     expect(new Set(CATALOGUE.map((c) => c.id)).size).toBe(CATALOGUE.length);
     expect(new Set(CATALOGUE.map((c) => c.code)).size).toBe(CATALOGUE.length);
     for (const c of CATALOGUE) {
