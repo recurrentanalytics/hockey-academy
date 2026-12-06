@@ -8,9 +8,9 @@ export const course: Course = {
   phase: 3,
   status: 'open',
   description:
-    'What a forecheck is for, who does what in it, and what each structure concedes. The 1-2-2 and the 2-1-2 are compared on stated dimensions and paired with the breakouts that answer them, using the lane model of TAC 301. The systems are coaching conventions; the course says so, argues their geometry openly and marks what nobody has measured.',
+    'What a forecheck is for, who does what in it, and what each structure concedes. The 1-2-2 and the 2-1-2 are compared on stated dimensions and paired with the breakouts that answer them, using the lane model of TAC 301. The systems are coaching conventions — the 1-2-2 defined in federation texts, the 2-1-2 only named — and the course says which is which, argues their geometry openly and marks what nobody has measured.',
   outcomes: [
-    'State the purposes of a forecheck and the roles F1, F2, F3 and of the defencemen behind them.',
+    'Place a system in Hockey Canada’s hierarchy of strategy, system and tactics; state the purposes of a forecheck and the roles F1, F2, F3 and of the defencemen behind them.',
     'Compare the 1-2-2 and the 2-1-2 on pressure, coverage of walls and middle, exposure and cost, giving the evidence class of each statement.',
     'Name the five breakout options and say which each structure concedes and denies, and why.',
     'Look at a forecheck in the Tactical Rink Laboratory, list its outlets with their model margins and say what it concedes.',
@@ -24,6 +24,9 @@ export const course: Course = {
     'forechecking.3-laboratory',
   ],
   examTaskIds: [
+    'forechecking.strategy-level',
+    'forechecking.two-one-two-class',
+    'forechecking.pass-speed-margin',
     'forechecking.purpose',
     'forechecking.above-the-puck',
     'forechecking.breakout-names',

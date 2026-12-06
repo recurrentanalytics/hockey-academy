@@ -1,4 +1,5 @@
 import type { Task } from '../../schema.ts';
+import { CLASS_CHOICES, classChoice } from '../../classes.ts';
 
 const TULSKY = 'tulsky-2013-zone-entries';
 
@@ -80,6 +81,125 @@ export const tasks: Task[] = [
     explanation: '0.62 / 0.28 ≈ 2.2. Every data set in the table shows a ratio above two. It is an association: pucks are dumped in when the line is defended, so the ratio is not the effect of choosing to carry.',
   },
 
+  {
+    id: 'forechecking.strategy-level', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['team-play-system', 'forecheck-2-1-2'], sources: ['hockeycanada-2022-coach1-key-teaching-points'],
+    prompt: 'A coach decides to forecheck with an aggressive 2-1-2 tonight because the opposing defencemen handle the puck poorly. In Hockey Canada’s hierarchy of terms, what is that decision?',
+    choices: ['An individual tactic', 'A team tactic', 'A team play system', 'A strategy'],
+    answer: 3,
+    explanation: 'Hockey Canada defines strategy as the selection of team play systems and gives exactly this example. The 2-1-2 itself is a team play system; choosing it for a reason is strategy. A tactic, team or individual, is an action within play (the manual’s team-tactic example is a 3 vs. 2).',
+  },
+  {
+    id: 'forechecking.second-deep', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['forecheck', 'pressure'],
+    prompt: 'A forechecking team sends a second forward deep instead of holding him on the wall. In the terms of this course, what has it done?',
+    choices: [
+      'Gained pressure and coverage together, since the second forward is nearer the puck.',
+      'Taken time from the carrier or his nearest option, at the price of one skater fewer guarding the ice behind.',
+      'Reduced its pressure, because two forecheckers obstruct each other.',
+      'Changed nothing that matters; only the numerals differ.',
+    ],
+    answer: 1,
+    explanation: 'Five skaters are divided between pressure and coverage, and a skater moved to one is taken from the other. In the library drawings the second deep forechecker cuts the carrier’s time from 1.25 s to 0.74 s and opens the long pass to the weak-side winger. A forecheck is a decision about where the opponent may have time.',
+  },
+  {
+    id: 'forechecking.one-two-two-class', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['forecheck-1-2-2', 'evidence-classes'], sources: ['usahockey-2019-defensive-team-play'],
+    prompt: 'Which evidence class does this statement belong to? “In one-man forechecking (1-2-2), the centre forechecks while the wings stay wide and back to control the boards.”',
+    choices: CLASS_CHOICES, answer: classChoice('C'),
+    explanation: 'It is a definition from a federation coaching article the Academy has read in full: what coaches teach and name. No rule book prescribes a forecheck (not R), no data are reported (not E or S), and the Academy is reporting the source’s definition, not its own reading (not I).',
+  },
+  {
+    id: 'forechecking.two-one-two-class', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['forecheck-2-1-2', 'evidence-classes'],
+    prompt: 'As the lecture presents it, which evidence class does this description belong to? “In the 2-1-2, F1 goes at the carrier, F2 to his nearest escape, F3 stays high in the middle and the defencemen wait at the blue line ready to pinch.”',
+    choices: CLASS_CHOICES, answer: classChoice('I'), alsoAccept: [classChoice('C')],
+    explanation: 'Hockey Canada names the 2-1-2 and calls it aggressive, but no source the Academy has read sets out how it is played: the description is the Academy’s schematic, class I. C is accepted because coaches undoubtedly teach the structure — but the Academy labels a description C only when it can cite a document that gives it.',
+  },
+  {
+    id: 'forechecking.attributable', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['forecheck-1-2-2', 'forecheck-2-1-2', 'convention-vs-evidence'],
+    prompt: 'Which of these statements can the Academy attribute to a coaching source it has read? Select all that apply.',
+    choices: [
+      'USA Hockey describes the one-man forecheck (1-2-2) as conservative and easy to teach.',
+      'Hockey Canada names the 2-1-2 forecheck as its example of a team play system.',
+      'Johnston and Walter describe how F3 rotates in the 2-1-2.',
+      'The IIHF Level I manual defines the 1-3-1 neutral-zone forecheck.',
+      'Hockey Canada’s Under-17 package sets out a 1-2-2 press in the offensive zone and in the neutral zone.',
+    ],
+    answer: 0, answers: [0, 1, 4],
+    explanation: 'The first, second and fifth are in the records of documents the Academy has read. Of Johnston and Walter’s book only the publisher’s contents page is held, so nothing may be attributed to it. The IIHF Level I manual leaves team play systems to Level II, and in the documents read “1-3-1” names only a power-play set-up.',
+  },
+  {
+    id: 'forechecking.reverse-drift', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['breakout-reverse', 'time-to-intercept'],
+    prompt: 'A forechecker chases a defenceman around the net at 6 m/s. The defenceman reverses the puck. Braking at the model’s 4 m/s², how many metres does the forechecker travel before he has stopped?',
+    numeric: { value: 4.5, tolerance: 0.1, unit: 'm' },
+    explanation: 'd = u²/(2a) = 36/8 = 4.5 m, taking u/a = 1.5 s. Only then can he start back towards the puck. The reverse makes the forechecker’s own speed the obstacle; one who arrives under control, or curves, pays less than the model charges.',
+  },
+  {
+    id: 'forechecking.deadline', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['breakout', 'support', 'pressure'],
+    prompt: 'The lecture calls a breakout “a support problem with a time limit”. What sets the limit?',
+    choices: [
+      'A rule that a team may not hold the puck behind its own net',
+      'The time until the first forechecker’s stick can reach the carrier',
+      'The speed of the hardest pass the defenceman can make',
+      'The number of patterns the team has practised',
+    ],
+    answer: 1,
+    explanation: 'The deadline is pressure in the sense of TAC 301: F1’s time-to-intercept to the carrier (1.25 s against the library 1-2-2, 0.74 s against the 2-1-2). Within it the four team-mates must have made outlets exist. No rule sets such a limit; pass speed decides which outlets survive, not how long the carrier has.',
+  },
+  {
+    id: 'forechecking.breakout-source', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['breakout', 'convention-vs-evidence'], sources: ['hockeycanada-2020-u17-team-play'],
+    prompt: 'True or false: the lecture’s descriptions of the up, over, wheel and reverse breakouts are taken from Hockey Canada’s Under-17 team-play package.',
+    choices: ['True', 'False'],
+    answer: 1,
+    explanation: 'False. The package suggests the terms up, over, wheel, reverse and wrap, so the names are federation usage (C). But the Academy has not inspected its diagrams, and its record holds no descriptions; the descriptions in the table are the Academy’s summary of common usage, class I.',
+  },
+  {
+    id: 'forechecking.pass-speed-margin', format: 'short-answer', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['passing-lane', 'breakout'],
+    prompt: 'An outlet pass 15 m long has a lane margin of +0.30 s with the default pass (18 m/s, deceleration 1.2 m/s²). The puck then needs 0.86 s for the 15 m; at 12 m/s it needs 1.34 s. Nothing else changes. What is the margin at 12 m/s, in seconds?',
+    numeric: { value: -0.18, tolerance: 0.02, unit: 's' },
+    explanation: 'The puck’s travel time rises by 1.34 − 0.86 = 0.48 s, and the margin falls by the same amount: +0.30 − 0.48 = −0.18 s. An open outlet has closed without any skater moving. Conclusions from the laboratory must be checked against the assumed pass speed.',
+  },
+  {
+    id: 'forechecking.no-best', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['forecheck', 'passing-lane'],
+    prompt: 'Why can there be no forecheck that is best against every opponent?',
+    choices: [
+      'Because the rules limit how many players may enter the attacking zone.',
+      'Because five skaters can contest only a fraction of the zone, so every structure concedes something, and what a concession is worth depends on the opponent.',
+      'Because coaches disagree about the names of the structures.',
+      'Because the laboratory has not yet computed enough structures.',
+    ],
+    answer: 1,
+    explanation: 'Coverage is scarce — about an eighth of the end zone within one second under the default model — so placing skaters is choosing what to give up. A concession that is harmless against weak passers is costly against strong ones. No rule limits the number of forecheckers, and neither naming nor more computation removes the trade.',
+  },
+  {
+    id: 'forechecking.tulsky-limits', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['zone-entry-data', 'controlled-entry'], sources: ['tulsky-2013-zone-entries'],
+    prompt: 'Which of these are limits of Tulsky et al.’s zone-entry study, as stated by its authors or in the Academy’s record of it? Select all that apply.',
+    choices: [
+      'It covers a single season.',
+      'Four teams supply most of the tracked games.',
+      'Failed carry-in attempts were recorded only in one team’s games.',
+      'It uses only play-off games.',
+      'The authors say the data are not sufficient to conclude that teams should carry at every opportunity.',
+    ],
+    answer: 0, answers: [0, 1, 2, 4],
+    explanation: 'One season (2011-12); full season for two teams, half for two more, about 7–10 games for most others; failed attempts recorded only in the Washington games; and the authors’ own caution against carrying at every opportunity. Nothing restricts the sample to play-off games.',
+  },
+  {
+    id: 'forechecking.two-deep-class', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['forecheck-2-1-2', 'evidence-classes'],
+    prompt: 'Which evidence class does this statement belong to? “Teams that forecheck with two forwards deep recover more pucks in the attacking zone, and concede more odd-man rushes, than teams that forecheck with one.”',
+    choices: CLASS_CHOICES, answer: classChoice('H'),
+    explanation: 'It follows plausibly from the trade between pressure and coverage, but no source in the library has counted it: a testable conjecture. No manual read says it (not C), there is no sample (not S), and the laboratory scores outlets at one instant, not recoveries or rushes in games (not M).',
+  },
+
   /* ---------------------------------------------------------- open (rubric) */
   {
     id: 'forechecking.compare-structures', format: 'conceptual-explanation', grading: 'rubric', kind: 'open', level: 2, minWords: 300,
@@ -91,7 +211,7 @@ export const tasks: Task[] = [
       { id: 'typing', criterion: 'Evidence classes', max: 3, full: 'Every statement typed; no convention or model result presented as a finding; the physiological records used only for what they measured.', partial: 'Typing present but inconsistent.' },
       { id: 'data', criterion: 'What would make it a finding', max: 2, full: 'Names observable outcomes (recoveries, controlled exits against, rushes against) and the need to compare like situations.', partial: 'Says “more data”.' },
     ],
-    examinerNotes: 'All structural descriptions are class C. Counting arguments (one forechecker cannot press two defencemen; four against three skaters above the puck; two if a pinch fails) are class M. Cost is I: the only measured context is general — vigh-larsen-2024-physiology-ice-hockey-update (shifts about 30–80 s, nearly 50 % of distance at high-intensity speeds, high-intensity skating apparently compromised late in games) and brocherie-2018-locomotor-activities-periods (ten players, one game, 46.7 % fewer sprints in period 3 than period 1). No record compares forecheck systems; any stated win rate, recovery rate or “studies show” must be marked as unsupported. johnston-2018-hockey-plays-and-strategies may be named as a coaching text with a chapter on forechecking, but no content may be attributed to it (table of contents only).',
+    examinerNotes: 'Structural descriptions: the 1-2-2 definition is C (usahockey-2019-defensive-team-play: centre forechecks, wings wide and back, “a conservative system and … easy to teach”; hockeycanada-2020-u17-team-play: 1-2-2 press in both zones); the 2-1-2 is named C (hockeycanada-2022-coach1-key-teaching-points) but its description is the Academy’s schematic (I); trap and lock are I. Accept C for widely taught structures if the student says what source would be needed. Counting arguments (one forechecker cannot press two defencemen; four against three skaters above the puck; two if a pinch fails) are class M. Cost is I: the only measured context is general — vigh-larsen-2024-physiology-ice-hockey-update (shifts about 30–80 s, nearly 50 % of distance at high-intensity speeds, high-intensity skating apparently compromised late in games) and brocherie-2018-locomotor-activities-periods (ten players, one game, 46.7 % fewer sprints in period 3 than period 1). No record compares forecheck systems; any stated win rate, recovery rate or “studies show” must be marked as unsupported. johnston-2018-hockey-plays-and-strategies may be named as a coaching text with a chapter on forechecking, but no content may be attributed to it (table of contents only).',
   },
   {
     id: 'forechecking.read-forecheck', format: 'diagram-interpretation', grading: 'rubric', kind: 'open', level: 3, minWords: 300,
@@ -117,7 +237,7 @@ export const tasks: Task[] = [
       { id: 'q3', criterion: 'Question 3', max: 4, full: 'A reasoned choice that weighs exposure, the cost of conceding the puck and late-game fatigue, with honest uncertainty.', partial: 'A choice with one consideration.' },
       { id: 'typing', criterion: 'Evidence classes throughout', max: 2, full: 'Each main claim typed correctly; no invented numbers.', partial: 'Mostly typed.' },
     ],
-    examinerNotes: '(1) M: one presses, four above the puck; C: taught as a trap at the second pass; I: the label depends on triggers. (2) F from history.rules2005 and history.twoLinePassRemoved: centre red line eliminated for two-line passes; goal line to 11 ft and blue lines to 75 ft from the end boards, neutral zone 54 ft to 50 ft; tag-up off-side reinstated; trapezoid; no line change after icing; goalkeeper equipment reduced; shootout. The record gives no purpose and no scoring rates; the library has no measure of trapping. Mechanism hypothesis may lean on tulsky-2013-zone-entries (carried entries more than twice the shots per entry of dump-ins, 2011-12) but that is not evidence about the trap era. Any scoring-per-game figure, team or coach attribution for the trap is unsupported by the library and must not be credited. (3) Acceptable supports: asness-2018-pulling-goalie and beaudoin-2010-pulling-goalie only by analogy (risk when trailing); fatigue from brocherie-2018-locomotor-activities-periods, lignell-2018-high-intensity-skating, douglas-2020-local-positioning-in-match-demands; score effects only as hypothesis (the McCurdy records are bibliographic-only).',
+    examinerNotes: '(1) M: one presses, four above the puck; C: taught as a trap at the second pass; I: the label depends on triggers. (2) F from history.rules2005 and history.twoLinePassRemoved: centre red line eliminated for two-line passes; goal line to 11 ft and blue lines to 75 ft from the end boards, neutral zone 54 ft to 50 ft; tag-up off-side reinstated; trapezoid; no line change after icing; goalkeeper equipment reduced; shootout. The record gives no purpose and no scoring rates; the library has no measure of trapping. Mechanism hypothesis may lean on tulsky-2013-zone-entries (carried entries more than twice the shots per entry of dump-ins, 2011-12) but that is not evidence about the trap era. Any scoring-per-game figure, team or coach attribution for the trap is unsupported by the library and must not be credited. (3) Acceptable supports: asness-2018-pulling-goalie and beaudoin-2010-pulling-goalie only by analogy (risk when trailing); fatigue from brocherie-2018-locomotor-activities-periods, lignell-2018-high-intensity-skating, douglas-2020-local-positioning-in-match-demands; score effects as measured: topic-score-effects-mccurdy-2014 (full text; trailing home teams 62–65 % of 5v5 shot events in the last five minutes, road 58–61 %) and topic-score-effects-mccurdy-2020 (full text; ridge regression, 122,589 minutes 2016-19; effect strongest in the third period, driven more by leading teams sitting back). Neither measures forechecking or goals against, so “sitting back raises the risk” stays a hypothesis.',
   },
   {
     id: 'forechecking.lab-improved-structure', format: 'tactical-scenario', grading: 'rubric', kind: 'open', level: 4, minWords: 400, lab: 'lab-tactics',
