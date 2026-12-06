@@ -40,7 +40,9 @@ static HTTPS host, in any folder; open it in Chrome on Android and choose *Insta
   *Update ready* — nothing changes in the middle of a lesson;
 - keeps records on the device (no server answers there); export them under *Records & Settings* now and then.
 
-Publishing a new version is copying a new `dist/` to the host.
+Publishing a new version is copying a new `dist/` to the host. Here that is automatic: every push to `main` runs
+`.github/workflows/pages.yml`, which checks and builds the app and commits `dist/` to the `gh-pages` branch, served by
+GitHub Pages (Settings → Pages → Deploy from a branch → `gh-pages`, `/ (root)`).
 
 ## Project status — Milestone 2 in progress (Milestone 1, “Foundation Term”, complete)
 
