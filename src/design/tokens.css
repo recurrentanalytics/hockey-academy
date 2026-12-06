@@ -1,0 +1,107 @@
+/* The Hockey Academy — design tokens.
+   A scientific institute on ice: ice-white planes, deep navy ink, blue-line blue as the
+   working accent, red-line red sparingly. Two themes of equal care. */
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/source-serif-4/opsz.css';
+@import '@fontsource-variable/source-serif-4/opsz-italic.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+:root {
+  --font-display: 'Archivo Variable', 'Archivo', 'Arial Narrow', system-ui, sans-serif;
+  --font-text: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 72px; --s-9: 112px;
+  --radius: 3px;
+  --rail: 232px;
+  --measure: 66ch;
+
+  --t-fast: 120ms; --t: 220ms;
+  --ease: cubic-bezier(.2,.7,.2,1);
+}
+
+:root, [data-theme='light'] {
+  color-scheme: light;
+  --ice: #f3f7fa;          /* page */
+  --plane: #ffffff;        /* raised surfaces */
+  --plane-2: #e8eff5;      /* recessed surfaces */
+  --ink: #0b1f3a;
+  --ink-2: #3b4d68;
+  --ink-3: #6a7b92;
+  --line: #cdd9e4;
+  --line-strong: #9fb1c4;
+  --blue: #0f55b3;         /* blue-line blue */
+  --blue-soft: #dbe8f8;
+  --red: #c8102e;          /* red-line red */
+  --red-soft: #fbe3e7;
+  --good: #1c6b4a;
+  --warn: #8a5a00;
+  --focus: #0f55b3;
+
+  --rink-ice: #fbfdff;
+  --rink-boards: #0b1f3a;
+  --rink-red: #c8102e;
+  --rink-blue: #1257b8;
+  --rink-crease: #cfe6f6;
+  --rink-goal: #0b1f3a;
+  --rink-soft: #b9c9d8;
+
+  --team-a: #0b1f3a;       /* dark sweaters */
+  --team-a-ink: #ffffff;
+  --team-b: #ffffff;       /* white sweaters */
+  --team-b-ink: #0b1f3a;
+  --team-b-line: #c8102e;
+  --puck: #111418;
+
+  --shadow: 0 1px 0 rgba(11,31,58,.06), 0 8px 24px -12px rgba(11,31,58,.18);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --ice: #061019;
+  --plane: #0b1a2a;
+  --plane-2: #0f2236;
+  --ink: #e8f0f7;
+  --ink-2: #a9bbce;
+  --ink-3: #7388a0;
+  --line: #1c3249;
+  --line-strong: #2f4a66;
+  --blue: #6cb0f5;
+  --blue-soft: #12304f;
+  --red: #f26178;
+  --red-soft: #3a1620;
+  --good: #63c79b;
+  --warn: #e0b25a;
+  --focus: #8cc4ff;
+
+  --rink-ice: #0d2033;
+  --rink-boards: #c9d8e6;
+  --rink-red: #e5546b;
+  --rink-blue: #5a9fe8;
+  --rink-crease: #153a57;
+  --rink-goal: #e8f0f7;
+  --rink-soft: #2c4560;
+
+  --team-a: #f2c230;
+  --team-a-ink: #0b1f3a;
+  --team-b: #e8f0f7;
+  --team-b-ink: #0b1f3a;
+  --team-b-line: #e5546b;
+  --puck: #f4f8fb;
+
+  --shadow: 0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --ice: #061019; --plane: #0b1a2a; --plane-2: #0f2236; --ink: #e8f0f7; --ink-2: #a9bbce; --ink-3: #7388a0;
+    --line: #1c3249; --line-strong: #2f4a66; --blue: #6cb0f5; --blue-soft: #12304f; --red: #f26178; --red-soft: #3a1620;
+    --good: #63c79b; --warn: #e0b25a; --focus: #8cc4ff;
+    --rink-ice: #0d2033; --rink-boards: #c9d8e6; --rink-red: #e5546b; --rink-blue: #5a9fe8; --rink-crease: #153a57;
+    --rink-goal: #e8f0f7; --rink-soft: #2c4560;
+    --team-a: #f2c230; --team-a-ink: #0b1f3a; --team-b: #e8f0f7; --team-b-ink: #0b1f3a; --team-b-line: #e5546b; --puck: #f4f8fb;
+    --shadow: 0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+  }
+}

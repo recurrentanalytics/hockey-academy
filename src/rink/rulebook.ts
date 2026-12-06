@@ -1,0 +1,101 @@
+/**
+ * Rink specifications as the rulebooks state them, in the rulebooks' own units.
+ * Every number carries the id of a record in research/verified/rules_facts.json;
+ * `src/rink/rulebook.test.ts` fails if a value here disagrees with a verified record.
+ */
+export type Standard = 'NHL' | 'IIHF';
+
+export interface Sourced { value: number; fact: string }
+
+export interface RinkSpec {
+  standard: Standard;
+  label: string;
+  unit: 'ft' | 'm';
+  /** all lengths below are in `unit` */
+  length: Sourced;
+  width: Sourced;
+  cornerRadius: Sourced;
+  goalLineFromEnd: Sourced;
+  /** distance from the end boards to the far (neutral-zone side) edge of the blue line */
+  blueLineFarEdgeFromEnd: Sourced;
+  blueLineWidth: Sourced;
+  centreLineWidth: Sourced;
+  goalLineWidth: Sourced;
+  goalWidth: Sourced;
+  goalHeight: Sourced;
+  goalDepth: Sourced;
+  /** crease = strip of this half-width ∩ disc of this radius centred on the middle of the goal line */
+  creaseHalfWidth: Sourced;
+  creaseRadius: Sourced;
+  faceoffCircleRadius: Sourced;
+  faceoffSpotDiameter: Sourced;
+  centreSpotDiameter: Sourced;
+  endSpotFromGoalLine: Sourced;
+  endSpotFromAxis: Sourced;
+  neutralSpotFromBlueLine: Sourced;
+  refereeCreaseRadius: Sourced;
+  /** goalkeeper's restricted area ("trapezoid"): total width on the goal line and at the end boards; null if the code has none */
+  trapezoid: { atGoalLine: Sourced; atEndBoards: Sourced } | null;
+}
+
+const ft = (value: number, fact: string): Sourced => ({ value, fact });
+const IN = 1 / 12;
+
+export const NHL: RinkSpec = {
+  standard: 'NHL',
+  label: 'NHL',
+  unit: 'ft',
+  length: ft(200, 'nhl.rink.length'),
+  width: ft(85, 'nhl.rink.width'),
+  cornerRadius: ft(28, 'nhl.rink.cornerRadius'),
+  goalLineFromEnd: ft(11, 'nhl.goalLine.fromEndBoards'),
+  blueLineFarEdgeFromEnd: ft(75, 'nhl.blueLine.position'),
+  blueLineWidth: ft(12 * IN, 'nhl.blueLine.width'),
+  centreLineWidth: ft(12 * IN, 'nhl.centreLine.width'),
+  goalLineWidth: ft(2 * IN, 'nhl.goalLine.width'),
+  goalWidth: ft(6, 'nhl.goal.width'),
+  goalHeight: ft(4, 'nhl.goal.height'),
+  goalDepth: ft(40 * IN, 'nhl.goal.depth'),
+  creaseHalfWidth: ft(4, 'nhl.crease.width'),
+  creaseRadius: ft(6, 'nhl.crease.radius'),
+  faceoffCircleRadius: ft(15, 'nhl.faceoff.circle.radius'),
+  faceoffSpotDiameter: ft(2, 'nhl.faceoff.spot.diameter'),
+  centreSpotDiameter: ft(12 * IN, 'nhl.faceoff.centreSpot.diameter'),
+  endSpotFromGoalLine: ft(20, 'nhl.faceoff.endZoneSpot.fromGoalLine'),
+  endSpotFromAxis: ft(22, 'nhl.faceoff.endZoneSpot.fromCentreAxis'),
+  neutralSpotFromBlueLine: ft(5, 'nhl.faceoff.neutralSpot.fromBlueLine'),
+  refereeCreaseRadius: ft(10, 'nhl.refereeCrease.radius'),
+  trapezoid: { atGoalLine: ft(22, 'nhl.restrictedArea.goalLineWidth'), atEndBoards: ft(28, 'nhl.restrictedArea.endBoardsWidth') },
+};
+
+const m = (value: number, fact: string): Sourced => ({ value, fact });
+
+export const IIHF: RinkSpec = {
+  standard: 'IIHF',
+  label: 'IIHF',
+  unit: 'm',
+  length: m(60, 'iihf.rink.length'),
+  width: m(26, 'iihf.rink.width'),
+  cornerRadius: m(8.5, 'iihf.rink.cornerRadius'),
+  goalLineFromEnd: m(4, 'iihf.goalLine.fromEndBoards'),
+  blueLineFarEdgeFromEnd: m(22.86, 'iihf.blueLine.position'),
+  blueLineWidth: m(0.3, 'iihf.blueLine.width'),
+  centreLineWidth: m(0.3, 'iihf.centreLine.width'),
+  goalLineWidth: m(0.05, 'iihf.goalLine.width'),
+  goalWidth: m(1.83, 'iihf.goal.width'),
+  goalHeight: m(1.22, 'iihf.goal.height'),
+  goalDepth: m(1.12, 'iihf.goal.depth'),
+  creaseHalfWidth: m(1.22, 'iihf.crease.width'),
+  creaseRadius: m(1.83, 'iihf.crease.radius'),
+  faceoffCircleRadius: m(4.5, 'iihf.faceoff.circle.radius'),
+  faceoffSpotDiameter: m(0.6, 'iihf.faceoff.spot.diameter'),
+  centreSpotDiameter: m(0.3, 'iihf.faceoff.centreSpot.diameter'),
+  endSpotFromGoalLine: m(6, 'iihf.faceoff.endZoneSpot.fromGoalLine'),
+  endSpotFromAxis: m(7, 'iihf.faceoff.endZoneSpot.fromCentreAxis'),
+  neutralSpotFromBlueLine: m(1.5, 'iihf.faceoff.neutralSpot.fromBlueLine'),
+  refereeCreaseRadius: m(3, 'iihf.refereeCrease.radius'),
+  trapezoid: null,
+};
+
+export const SPECS: Record<Standard, RinkSpec> = { NHL, IIHF };
+export const FT = 0.3048;
