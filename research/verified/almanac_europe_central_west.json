@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "del",
+    "status": "partial",
+    "name": "Deutsche Eishockey Liga",
+    "abbr": "DEL",
+    "countries": [
+      "Germany"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1994",
+      "quote": "Founded in 1994, it was formed as a replacement for the Eishockey-Bundesliga.",
+      "url": "https://en.wikipedia.org/wiki/Deutsche_Eishockey_Liga"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 14,
+      "season": "2026-27",
+      "names": [
+        "EHC Red Bull München",
+        "Eisbären Berlin",
+        "Nürnberg Ice Tigers",
+        "Adler Mannheim",
+        "Augsburger Panther",
+        "Kölner Haie",
+        "Pinguins Bremerhaven",
+        "Schwenninger Wild Wings",
+        "Straubing Tigers",
+        "ERC Ingolstadt",
+        "Iserlohn Roosters",
+        "Krefeld Pinguine",
+        "Grizzlys Wolfsburg",
+        "Löwen Frankfurt"
+      ],
+      "quote": "",
+      "url": "https://www.penny-del.org/"
+    },
+    "governingBody": {
+      "value": "Owned and operated by its member clubs (not administered by the DEB)",
+      "quote": "fully owned and operated by its 14 member teams",
+      "url": "https://en.wikipedia.org/wiki/Deutsche_Eishockey_Liga"
+    },
+    "summary": "The DEL is the highest division of German ice hockey, founded in 1994 to replace the Eishockey-Bundesliga; it has 14 clubs and is owned by its member teams.",
+    "sources": [
+      {
+        "url": "https://www.penny-del.org/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Deutsche_Eishockey_Liga",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Sponsor name 'PENNY Deutsche Eishockey Liga'. Wikipedia: 'the highest division in German ice hockey'; 'the DEL is not under the administration of the German Ice Hockey Federation'. In 1999-2000 called 'DEL – Die 1. Bundesliga'. Championship trophy name not found on sources read (official home page lists only a 'Fair Play Trophy'). Krefeld Pinguine are in the 2026-27 list (Dresdner Eislöwen were in 2025-26 per Wikipedia). Team list taken from the source page (Saison 2026/27 (standings table on league home page))."
+  },
+  {
+    "id": "del2",
+    "status": "partial",
+    "name": "DEL2",
+    "abbr": "DEL2",
+    "countries": [
+      "Germany"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "2013",
+      "quote": "The DEL2 league was founded on 2 May 2013.",
+      "url": "https://en.wikipedia.org/wiki/DEL2"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 14,
+      "season": "2026-27",
+      "names": [
+        "Blue Devils Weiden",
+        "Düsseldorfer EG",
+        "EC Bad Nauheim",
+        "EC Kassel Huskies",
+        "EHC Freiburg",
+        "Eisbären Regensburg",
+        "Eispiraten Crimmitschau",
+        "Dresdner Eislöwen",
+        "EV Landshut",
+        "ECDC Memmingen Indians",
+        "Lausitzer Füchse",
+        "Ravensburg Towerstars",
+        "SC Bietigheim Steelers",
+        "Starbulls Rosenheim"
+      ],
+      "quote": "The league continues to feature 14 teams.",
+      "url": "https://en.wikipedia.org/wiki/DEL2"
+    },
+    "governingBody": {
+      "value": "ESBG under licence from the DEB",
+      "quote": "is administered by ESBG, under licence from",
+      "url": "https://en.wikipedia.org/wiki/DEL2"
+    },
+    "summary": "DEL2 is the second tier of German ice hockey, founded in 2013 to replace the defunct 2nd Bundesliga, with 14 teams.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/DEL2",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site del-2.org returned 403. Wikipedia sidebar lists ESV Kaufbeuren instead of Memmingen, conflicting with its own 2026-27 table. Trophy name not stated; infobox gives Krefeld Pinguine as most recent champion. Formerly '2nd Bundesliga'."
+  },
+  {
+    "id": "oberliga-germany",
+    "status": "partial",
+    "name": "Eishockey-Oberliga",
+    "abbr": "",
+    "countries": [
+      "Germany",
+      "Netherlands"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "semi-professional",
+    "tier": 3,
+    "active": true,
+    "founded": {
+      "value": "1948 (original); current iteration 1999",
+      "quote": "1948/1999",
+      "url": "https://de.wikipedia.org/wiki/Eishockey-Oberliga"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Oberliga champion (2026: ECDC Memmingen)",
+      "quote": "ECDC Memmingen",
+      "url": "https://de.wikipedia.org/wiki/Eishockey-Oberliga"
+    },
+    "teams": {
+      "count": 25,
+      "season": "2025-26",
+      "names": [
+        "Füchse Duisburg",
+        "Black Dragons Erfurt",
+        "Saale Bulls Halle",
+        "Hammer Eisbären",
+        "Hannover Indians",
+        "Hannover Scorpions",
+        "Herforder EV",
+        "Herner EV",
+        "Icefighters Leipzig",
+        "Rostock Piranhas",
+        "Tilburg Trappers",
+        "Tölzer Löwen",
+        "EHC Bayreuth",
+        "Deggendorfer SC",
+        "EV Füssen",
+        "Heilbronner Falken",
+        "Höchstadter EC",
+        "EV Lindau",
+        "ECDC Memmingen",
+        "EHF Passau",
+        "EC Peiting",
+        "Erding Gladiators",
+        "SC Riessersee",
+        "Stuttgart Rebels",
+        "VER Selb"
+      ],
+      "quote": "",
+      "url": "https://de.wikipedia.org/wiki/Eishockey-Oberliga"
+    },
+    "governingBody": {
+      "value": "Deutscher Eishockey-Bund (DEB)",
+      "quote": "is administered by the German Ice Hockey Federation (DEB)",
+      "url": "https://en.wikipedia.org/wiki/Oberliga_(ice_hockey)"
+    },
+    "summary": "The Oberliga is the third-highest German ice hockey league, run by the DEB in North and South groups; it was the top league from 1948 to 1958.",
+    "sources": [
+      {
+        "url": "https://www.deb-online.de/",
+        "kind": "federation"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Eishockey-Oberliga",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Oberliga_(ice_hockey)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "de.wikipedia: 'die dritthöchste deutsche Eishockeyliga'. 2026-27 team list not found; 2025-26 list given (Memmingen since promoted to DEL2 per DEL2 article). Tilburg Trappers are a Dutch club. DEB site menu lists 'Oberliga Nord' and 'Oberliga Süd'. Record champion EV Füssen (7). Countries: Netherlands only via Tilburg. Team list taken from the source page (in zwei regionalen Gruppen durchgeführt (Nord 11, Süd 14 listed for 2025/26))."
+  },
+  {
+    "id": "dfel",
+    "status": "verified",
+    "name": "Deutsche Frauen Eishockey Liga",
+    "abbr": "DFEL",
+    "countries": [
+      "Germany",
+      "Slovakia",
+      "Hungary"
+    ],
+    "region": "europe",
+    "sex": "women",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1988",
+      "quote": "Deutsche Frauen Eishockey Liga (DFEL) ... founded in 1988",
+      "url": "https://de.wikipedia.org/wiki/Fraueneishockey-Bundesliga"
+    },
+    "ended": null,
+    "championship": {
+      "value": "German women's champion (2026: ECDC Memmingen)",
+      "quote": "ECDC Memmingen won the title in 2026",
+      "url": "https://de.wikipedia.org/wiki/Fraueneishockey-Bundesliga"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2026-27",
+      "names": [
+        "Veolia Petržalka Bratislava",
+        "ECDC Memmingen",
+        "Eisbären Berlin",
+        "ERC Ingolstadt",
+        "Mad Dogs Mannheim",
+        "HK Budapest"
+      ],
+      "quote": "a three-nation loop, and six-team league overall",
+      "url": "https://thehockeynews.com/womens/international/germanys-dfel-womens-hockey-league-expands-to-become-a-three-nation-league"
+    },
+    "governingBody": {
+      "value": "Deutscher Eishockey-Bund (DEB)",
+      "quote": "Die DFEL wird weiterhin vom DEB veranstaltet.",
+      "url": "https://de.wikipedia.org/wiki/Fraueneishockey-Bundesliga"
+    },
+    "summary": "The DFEL is the highest women's ice hockey league in Germany, organised by the DEB; for 2026-27 it has six teams from Germany, Slovakia and Hungary.",
+    "sources": [
+      {
+        "url": "https://thehockeynews.com/womens/international/germanys-dfel-womens-hockey-league-expands-to-become-a-three-nation-league",
+        "kind": "news"
+      },
+      {
+        "url": "https://www.deb-online.de/",
+        "kind": "federation"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Fraueneishockey-Bundesliga",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Sponsor name 'blossom-ic DFEL' since 2024/25; officially 'Frauen-Bundesliga' until 2024. Founding quote is a paraphrase from de.wikipedia (WebFetch summary); 'ist die höchste Eishockeyliga der Frauen in Deutschland'. Record champion ESC Planegg (8). Kind not stated by a source; EliteProspects lists Mannheim club as 'EKU Mannheim' for 2026-27."
+  },
+  {
+    "id": "national-league-switzerland",
+    "status": "partial",
+    "name": "National League",
+    "abbr": "NL",
+    "countries": [
+      "Switzerland"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1938",
+      "quote": "1938; 88 years ago (1938)",
+      "url": "https://en.wikipedia.org/wiki/National_League_(ice_hockey)"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Swiss champion",
+      "quote": "determine the Swiss champion in best-of-seven series",
+      "url": "https://en.wikipedia.org/wiki/National_League_(ice_hockey)"
+    },
+    "teams": {
+      "count": 14,
+      "season": "2024-25",
+      "names": [
+        "HC Ajoie",
+        "HC Ambrì-Piotta",
+        "SC Bern",
+        "EHC Biel",
+        "HC Davos",
+        "HC Fribourg-Gottéron",
+        "Genève-Servette HC",
+        "EHC Kloten",
+        "Lausanne HC",
+        "HC Lugano",
+        "SCL Tigers",
+        "SC Rapperswil-Jona Lakers",
+        "EV Zug",
+        "ZSC Lions"
+      ],
+      "quote": "14",
+      "url": "https://en.wikipedia.org/wiki/National_League_(ice_hockey)"
+    },
+    "governingBody": null,
+    "summary": "The National League is the highest level of the Swiss league system, known as National League A before 2017-18.",
+    "sources": [
+      {
+        "url": "https://www.nationalleague.ch/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_League_(ice_hockey)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site returned no club names. Former names: NDA (1938–1999), Nationalliga A (1999–2007), National League A (2007–2017). Governing body not stated on page read. Team list labelled 2024-25 on Wikipedia."
+  },
+  {
+    "id": "swiss-league",
+    "status": "partial",
+    "name": "Swiss League",
+    "abbr": "SL",
+    "countries": [
+      "Switzerland"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "1947",
+      "quote": "Founded 1947",
+      "url": "https://en.wikipedia.org/wiki/Swiss_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 11,
+      "season": "current per Wikipedia (season not stated)",
+      "names": [
+        "EHC Arosa",
+        "EHC Basel",
+        "EHC Chur",
+        "HC La Chaux-de-Fonds",
+        "GCK Lions",
+        "GDT Bellinzona Snakes",
+        "EHC Olten",
+        "HC Sierre",
+        "HC Thurgau",
+        "EHC Visp",
+        "EHC Winterthur"
+      ],
+      "quote": "No. of teams 11",
+      "url": "https://en.wikipedia.org/wiki/Swiss_League"
+    },
+    "governingBody": null,
+    "summary": "The Swiss League is the second tier of professional ice hockey in Switzerland, formerly National League B.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Swiss_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Sponsor name 'Sky Swiss League' since 2024. Called National League B 1947–2017. Wikipedia map legend also lists HCB Ticino Rockets and SC Langenthal (inconsistent). Most recent champion per infobox: EHC Visp. Governing body not stated."
+  },
+  {
+    "id": "pfwl",
+    "status": "verified",
+    "name": "Women's League",
+    "abbr": "PFWL",
+    "countries": [
+      "Switzerland"
+    ],
+    "region": "europe",
+    "sex": "women",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1986",
+      "quote": "was founded in 1986 as the Leistungsklasse A",
+      "url": "https://en.wikipedia.org/wiki/Women%27s_League_(Switzerland)"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Swiss Champion",
+      "quote": "declared Swiss Champion",
+      "url": "https://en.wikipedia.org/wiki/Women%27s_League_(Switzerland)"
+    },
+    "teams": {
+      "count": 7,
+      "season": "2026-27",
+      "names": [
+        "SC Bern",
+        "HC Davos",
+        "HC Fribourg-Gottéron",
+        "Lausanne HC",
+        "Neuchâtel Hockey Academy",
+        "EV Zug",
+        "ZSC Lions"
+      ],
+      "quote": "announced that the season would proceed with 7 teams",
+      "url": "https://en.wikipedia.org/wiki/Women%27s_League_(Switzerland)"
+    },
+    "governingBody": {
+      "value": "Swiss Ice Hockey Federation (SIHF)",
+      "quote": "organized",
+      "url": "https://en.wikipedia.org/wiki/Women%27s_League_(Switzerland)"
+    },
+    "summary": "The Women's League, known as the PostFinance Women's League, is the premier Swiss women's league, founded in 1986; it runs with 7 teams in 2026-27 after Ambrì-Piotta withdrew.",
+    "sources": [
+      {
+        "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/women-s-league-spielerinnen-mangel-ambri-zieht-frauen-team-zurueck",
+        "kind": "news"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Women%27s_League_(Switzerland)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "'also known as the PostFinance Women's League (PFWL)'. Former names: Leistungsklasse A (1986–2014), SWHL A (2014–2019). Most recent champion EV Zug (2025-26); ZSC Lions most titles (12). Kind not stated by source. SRF item only seen as search snippet."
+  },
+  {
+    "id": "icehl",
+    "status": "partial",
+    "name": "ICE Hockey League",
+    "abbr": "ICEHL",
+    "countries": [
+      "Austria",
+      "Italy",
+      "Hungary",
+      "Slovenia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1923",
+      "quote": "Founded 1923; 103 years ago",
+      "url": "https://en.wikipedia.org/wiki/ICE_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "League Champion",
+      "quote": "League Champion",
+      "url": "https://en.wikipedia.org/wiki/ICE_Hockey_League"
+    },
+    "teams": {
+      "count": 14,
+      "season": "2026-27 (season inferred from page dated 06.12.2026)",
+      "names": [
+        "EC iDM Wärmepumpen VSV",
+        "EC-KAC",
+        "EC Red Bull Salzburg",
+        "FTC-Telekom",
+        "HC Falkensteiner Pustertal",
+        "HC TIWAG Innsbruck - Die Haie",
+        "HCB Südtirol Alperia",
+        "Hydro Fehérvár AV19",
+        "Milano Hockey Club",
+        "Moser Medical Graz99ers",
+        "Olimpija Ljubljana",
+        "Pioneers Vorarlberg",
+        "Steinbach Black Wings Linz",
+        "Vienna Capitals"
+      ],
+      "quote": "des Meisters Moser Medical Graz99ers",
+      "url": "https://www.ice.hockey/"
+    },
+    "governingBody": null,
+    "summary": "The ICE Hockey League is the top-tier league in Austria with clubs from Austria, Italy, Hungary and Slovenia; it was the Erste Bank Eishockey Liga from 2003 to 2020.",
+    "sources": [
+      {
+        "url": "https://www.ice.hockey/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/ICE_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Current sponsor name 'win2day ICE Hockey League'. Wikipedia lists 13 teams; the official site shows 14 incl. Milano Hockey Club (new). Reigning champion Graz99ers per official site. Only Austrian teams can win the 'Austrian Champion' title. Governing body not stated; CEO Karl Safron. Founding year 1923 refers to the Austrian championship lineage."
+  },
+  {
+    "id": "alps-hockey-league",
+    "status": "partial",
+    "name": "Alps Hockey League",
+    "abbr": "AlpsHL",
+    "countries": [
+      "Austria",
+      "Italy",
+      "Croatia",
+      "Slovenia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2016",
+      "quote": "founded in spring 2016",
+      "url": "https://en.wikipedia.org/wiki/Alps_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "AlpsHL champion (2025-26: Gherdëina)",
+      "quote": "Gherdëina",
+      "url": "https://en.wikipedia.org/wiki/Alps_Hockey_League"
+    },
+    "teams": {
+      "count": 13,
+      "season": "2026-27",
+      "names": [
+        "Asiago",
+        "Cortina",
+        "Gherdëina",
+        "Hockey Unterland",
+        "Merano",
+        "Ritten",
+        "Wipptal Broncos",
+        "KAC Future Team",
+        "Kitzbühel",
+        "Red Bull Hockey Juniors",
+        "Zeller Eisbären",
+        "Sisak",
+        "Jesenice"
+      ],
+      "quote": "13",
+      "url": "https://en.wikipedia.org/wiki/Alps_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Joint venture of the Austrian, Italian and Slovenian federations",
+      "quote": "joint venture of the Austrian Ice Hockey Association, the Italian Ice Sports Federation, and the Ice Hockey Federation of Slovenia",
+      "url": "https://en.wikipedia.org/wiki/Alps_Hockey_League"
+    },
+    "summary": "The Alps Hockey League is a Central European league founded in 2016 by merging Italy's Serie A and the Inter-National League; 13 teams in 2026-27.",
+    "sources": [
+      {
+        "url": "https://siol.net/sportal/hokej/alpska-liga-2025-26-694406",
+        "kind": "news"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Alps_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Tier not stated. Siol.net search snippet: league keeps 13 participants in 2026-27. Governing-body quote is from WebFetch summary."
+  },
+  {
+    "id": "ewhl",
+    "status": "partial",
+    "name": "European Women's Hockey League",
+    "abbr": "EWHL",
+    "countries": [
+      "Austria",
+      "Hungary",
+      "Italy"
+    ],
+    "region": "europe",
+    "sex": "women",
+    "kind": "club-competition",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2004",
+      "quote": "Created as the Elite Women's Hockey League in 2004 by the International Ice Hockey Federation (IIHF).",
+      "url": "https://en.wikipedia.org/wiki/European_Women%27s_Hockey_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 8,
+      "season": "2026-27",
+      "names": [
+        "Budapest JA",
+        "EVB Eagles Südtirol",
+        "Graz99ers Huskies",
+        "KSV Highlanders",
+        "Lakers Kärnten",
+        "MAC Budapest",
+        "Sabres St. Pölten",
+        "VSV Lady Hawks"
+      ],
+      "quote": "Eight clubs",
+      "url": "https://en.wikipedia.org/wiki/European_Women%27s_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Hungarian Ice Hockey Federation",
+      "quote": "Since the 2019–20 season, the Hungarian Ice Hockey Federation has overseen the league.",
+      "url": "https://en.wikipedia.org/wiki/European_Women%27s_Hockey_League"
+    },
+    "summary": "The EWHL is an international women's club league created by the IIHF in 2004 as the Elite Women's Hockey League; overseen by the Hungarian federation since 2019-20.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/European_Women%27s_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Championship trophy not named; most recent champion Sabres St. Pölten (2025-26), also most titles (7). Petržalka Bratislava moved from EWHL to DFEL for 2026-27 (The Hockey News). Kind 'club-competition' chosen as multinational league; amateur/pro status not stated."
+  },
+  {
+    "id": "czech-extraliga",
+    "status": "verified",
+    "name": "Tipsport extraliga",
+    "abbr": "ELH",
+    "countries": [
+      "Czech Republic"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1993",
+      "quote": "1993",
+      "url": "https://en.wikipedia.org/wiki/Czech_Extraliga"
+    },
+    "ended": null,
+    "championship": {
+      "value": "T. G. Masaryk Cup",
+      "quote": "T. G. Masaryk Cup",
+      "url": "https://en.wikipedia.org/wiki/Czech_Extraliga"
+    },
+    "teams": {
+      "count": 14,
+      "season": "2026-27",
+      "names": [
+        "HC Dynamo Pardubice",
+        "HC Oceláři Třinec",
+        "Rytíři Kladno",
+        "Mountfield HK",
+        "HC Škoda Plzeň",
+        "Banes Motor Č. Budějovice",
+        "Bílí Tygři Liberec",
+        "HC Sparta Praha",
+        "BYD Energie Karlovy Vary",
+        "HC Kometa Brno",
+        "HC VERVA Litvínov",
+        "BK Mladá Boleslav",
+        "HC Olomouc",
+        "HC VÍTKOVICE RIDERA"
+      ],
+      "quote": "Tabulka Tipsport extraliga",
+      "url": "https://www.hokej.cz/"
+    },
+    "governingBody": null,
+    "summary": "The Czech Extraliga (sponsor name Tipsport extraliga) is the highest-level league in the Czech Republic, founded in 1993 as successor to the Czechoslovak First Ice Hockey League.",
+    "sources": [
+      {
+        "url": "https://www.hokej.cz/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Czech_Extraliga",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Name confirmed on hokej.cz ('Tipsport ELH' in menu). Season inferred from page date 6.12.2026. Founding quote is the infobox year. Operator not named on pages read (Czech Ice Hockey Association mentioned re licences)."
+  },
+  {
+    "id": "czech-1-liga",
+    "status": "partial",
+    "name": "Maxa liga",
+    "abbr": "",
+    "countries": [
+      "Czech Republic"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "1993",
+      "quote": "1993",
+      "url": "https://en.wikipedia.org/wiki/1st_Czech_Republic_Hockey_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 14,
+      "season": "2023-24",
+      "names": [
+        "HC Baník Sokolov",
+        "VHK Vsetín",
+        "HC Slavia Praha",
+        "HC Stadion Litoměřice",
+        "HC ZUBR Přerov",
+        "HC Frýdek-Místek",
+        "LHK Jestřábi Prostějov",
+        "HC Dukla Jihlava",
+        "SK Horácká Slavia Třebíč",
+        "HC RT Torax Poruba",
+        "HC Dynamo Pardubice B",
+        "SC Kolín",
+        "Piráti Chomutov",
+        "Berani Zlín"
+      ],
+      "quote": "14",
+      "url": "https://en.wikipedia.org/wiki/1st_Czech_Republic_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Czech Ice Hockey Association",
+      "quote": "Czech Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/1st_Czech_Republic_Hockey_League"
+    },
+    "summary": "The second level of Czech professional ice hockey, below the Extraliga; called Chance Liga 2018–2024 and now Maxa liga.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/1st_Czech_Republic_Hockey_League",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.hokej.cz/",
+        "kind": "official"
+      }
+    ],
+    "notes": "RENAMED: 'Chance Liga' 2018–2024, earlier WSM Liga; now Maxa liga (hokej.cz shows a Maxa liga logo labelled 26-27). Team list only for 2023-24. Infobox: HC Dukla Jihlava most recent champion (2024-25)."
+  },
+  {
+    "id": "slovak-extraliga",
+    "status": "partial",
+    "name": "Tipsport Liga",
+    "abbr": "",
+    "countries": [
+      "Slovakia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1993",
+      "quote": "The 1993–94 season was the first of the Slovak Extraliga.",
+      "url": "https://en.wikipedia.org/wiki/Slovak_Extraliga"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Vladimír Dzurilla Trophy",
+      "quote": "Vladimír Dzurilla Trophy",
+      "url": "https://en.wikipedia.org/wiki/Slovak_Extraliga"
+    },
+    "teams": {
+      "count": 12,
+      "season": "2026-27",
+      "names": [
+        "HC Košice",
+        "HC Prešov",
+        "HC Slovan Bratislava",
+        "HC Banská Bystrica",
+        "Vlci Žilina",
+        "HK Dukla Trenčín",
+        "HK Nitra",
+        "HK Poprad",
+        "HKM Zvolen",
+        "MHK 32 Liptovský Mikuláš",
+        "HK Dukla Michalovce",
+        "HK Spišská Nová Ves"
+      ],
+      "quote": "12",
+      "url": "https://en.wikipedia.org/wiki/Slovak_Extraliga"
+    },
+    "governingBody": {
+      "value": "Slovak Ice Hockey Federation",
+      "quote": "Slovak Ice-Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/Slovak_Extraliga"
+    },
+    "summary": "The Slovak Extraliga is the highest-level ice hockey league in Slovakia, first played in 1993-94; since 2025 it is called Tipsport Liga.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Slovak_Extraliga",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "NAME CHANGE: 'The current name, starting 2025, is Tipsport Liga.' Tipos Extraliga was the sponsor name 2020–2025. Successor to Czechoslovak First Ice Hockey League. Governing body only from external-links label. Only Wikipedia read."
+  },
+  {
+    "id": "phl",
+    "status": "partial",
+    "name": "Polska Hokej Liga",
+    "abbr": "PHL",
+    "countries": [
+      "Poland"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2013",
+      "quote": "reorganized as a limited liability company and renamed the",
+      "url": "https://en.wikipedia.org/wiki/Polska_Hokej_Liga"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 9,
+      "season": "2022-23",
+      "names": [
+        "Cracovia",
+        "GKS Katowice",
+        "GKS Tychy",
+        "JKH GKS Jastrzębie",
+        "KH Energa Toruń",
+        "KH Zagłębie Sosnowiec",
+        "STS Sanok",
+        "TH Unia Oświęcim",
+        "TMH Polonia Bytom"
+      ],
+      "quote": "9",
+      "url": "https://en.wikipedia.org/wiki/Polska_Hokej_Liga"
+    },
+    "governingBody": {
+      "value": "Polish Ice Hockey Federation (founder)",
+      "quote": "Polish Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/Polska_Hokej_Liga"
+    },
+    "summary": "The Polska Hokej Liga is the top professional level of Polish ice hockey, reorganised and renamed in 2013.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Polska_Hokej_Liga",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Former names 'I Liga'/'Ekstraklasa' (1926–1999), Polska Liga Hokejowa (1999–2013). Team table is 2022-23; infobox says 9 teams for 2025-26. Champion title not named; infobox lists GKS Tychy as most recent champion."
+  },
+  {
+    "id": "erste-liga",
+    "status": "partial",
+    "name": "Erste Liga",
+    "abbr": "",
+    "countries": [
+      "Hungary",
+      "Romania"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2008",
+      "quote": "2008",
+      "url": "https://en.wikipedia.org/wiki/Erste_Liga_(ice_hockey)"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Erste Liga champion (2025-26: Gyergyói HK)",
+      "quote": "Gyergyói HK",
+      "url": "https://en.wikipedia.org/wiki/Erste_Liga_(ice_hockey)"
+    },
+    "teams": {
+      "count": 9,
+      "season": "2025-26",
+      "names": [
+        "BJA HC",
+        "DEAC",
+        "DVTK Jegesmedvék",
+        "Dunaújvárosi Acélbikák",
+        "FEHA19",
+        "UTE",
+        "Corona Brașov",
+        "Gyergyói HK",
+        "Sport Club Csíkszereda"
+      ],
+      "quote": "an international ice hockey league organized for clubs based in Hungary and Romania",
+      "url": "https://en.wikipedia.org/wiki/Erste_Liga_(ice_hockey)"
+    },
+    "governingBody": null,
+    "summary": "The Erste Liga is an international league for clubs from Hungary and Romania, founded in 2008 as the MOL Liga.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Erste_Liga_(ice_hockey)",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.jegkorongszovetseg.hu/_upload/doclib/138/Erste_Liga_Lebonyolitas_Championship_Format_25-26_HU-EN.pdf",
+        "kind": "federation"
+      }
+    ],
+    "notes": "Renamed from MOL Liga (2008–2017) 'due to a sponsorship agreement with Erste Bank Hungary'. 2026-27 team list not found. Former members HC Nové Zámky (Slovakia) and HK Beograd (Serbia). Governing body not stated (Hungarian federation publishes format document, seen only in search)."
+  },
+  {
+    "id": "ligue-magnus",
+    "status": "verified",
+    "name": "Ligue Magnus",
+    "abbr": "",
+    "countries": [
+      "France"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1906",
+      "quote": "established in 1906",
+      "url": "https://en.wikipedia.org/wiki/Ligue_Magnus"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Magnus Cup (Coupe Magnus)",
+      "quote": "Magnus Cup",
+      "url": "https://en.wikipedia.org/wiki/Ligue_Magnus"
+    },
+    "teams": {
+      "count": 12,
+      "season": "2025-26",
+      "names": [
+        "Gothiques (Amiens)",
+        "Ducs (Angers)",
+        "Hormadi (Anglet)",
+        "Boxers (Bordeaux)",
+        "Diables Rouges (Briançon)",
+        "Jokers (Cergy-Pontoise)",
+        "Pionniers (Chamonix)",
+        "Rapaces (Gap)",
+        "Brûleurs de Loups (Grenoble)",
+        "Spartiates (Marseille)",
+        "Aigles (Nice)",
+        "Dragons (Rouen)"
+      ],
+      "quote": "12 teams for the 2025/26 season",
+      "url": "https://en.wikipedia.org/wiki/Ligue_Magnus"
+    },
+    "governingBody": {
+      "value": "Fédération Française de Hockey sur Glace",
+      "quote": "the French federation",
+      "url": "https://en.wikipedia.org/wiki/Ligue_Magnus"
+    },
+    "summary": "The Ligue Magnus is the top men's division of French ice hockey, established in 1906, awarding the Magnus Cup.",
+    "sources": [
+      {
+        "url": "https://www.liguemagnus.com/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ligue_Magnus",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "'currently known as Synerglace Ligue Magnus for sponsorship reasons'. Official site returned 403. Team list 2025-26."
+  },
+  {
+    "id": "eihl",
+    "status": "partial",
+    "name": "Elite Ice Hockey League",
+    "abbr": "EIHL",
+    "countries": [
+      "United Kingdom"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2003",
+      "quote": "2003",
+      "url": "https://en.wikipedia.org/wiki/Elite_Ice_Hockey_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 10,
+      "season": "2026-27",
+      "names": [
+        "Belfast Giants",
+        "Cardiff Devils",
+        "Coventry Blaze",
+        "Dundee Stars",
+        "Fife Flyers",
+        "Glasgow Clan",
+        "Guildford Flames",
+        "Manchester Storm",
+        "Nottingham Panthers",
+        "Sheffield Steelers"
+      ],
+      "quote": "one division of ten teams",
+      "url": "https://en.wikipedia.org/wiki/Elite_Ice_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Ice Hockey UK (IHUK)",
+      "quote": "Ice Hockey UK",
+      "url": "https://en.wikipedia.org/wiki/Elite_Ice_Hockey_League"
+    },
+    "summary": "The EIHL is the highest level of ice hockey in the UK, founded in 2003 after the Ice Hockey Superleague, with teams from all four UK nations.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Elite_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site eliteicehockey.com was not reachable from this session (network). League title and playoff (British Championship) both awarded; trophy names not read. Countries: England, Scotland, Wales, Northern Ireland — 'the only league in any sport to do so'."
+  },
+  {
+    "id": "nihl",
+    "status": "partial",
+    "name": "National Ice Hockey League",
+    "abbr": "NIHL",
+    "countries": [
+      "United Kingdom"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "semi-professional",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "1996",
+      "quote": "The ENIHL was formed in 1996",
+      "url": "https://en.wikipedia.org/wiki/National_Ice_Hockey_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 11,
+      "season": "2026-27 (National League division only)",
+      "names": [
+        "Basingstoke Bison",
+        "Bristol Pitbulls",
+        "Hull Seahawks",
+        "Leeds Knights",
+        "Milton Keynes Lightning",
+        "Peterborough Phantoms",
+        "Romford Raiders",
+        "Sheffield Steeldogs",
+        "Solway Sharks",
+        "Swindon Wildcats",
+        "Telford Tigers"
+      ],
+      "quote": "It is currently the second tier of British ice hockey",
+      "url": "https://en.wikipedia.org/wiki/National_Ice_Hockey_League"
+    },
+    "governingBody": {
+      "value": "English Ice Hockey Association (EIHA)",
+      "quote": "administered by the English Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/National_Ice_Hockey_League"
+    },
+    "summary": "The NIHL is the second tier of British ice hockey (levels 2–4), administered by the EIHA, with a National League plus Division 1 and 2 (North/South).",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Wikipedia text says 12 National League teams but table lists 11. Lower divisions also listed on the page. 2025-26 champions: Swindon Wildcats (league), Leeds Knights (playoffs). Kind not stated by a source."
+  },
+  {
+    "id": "italy-serie-a",
+    "status": "partial",
+    "name": "Italian Hockey League Serie A",
+    "abbr": "IHL Serie A",
+    "countries": [
+      "Italy"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1925",
+      "quote": "1925",
+      "url": "https://en.wikipedia.org/wiki/Serie_A_(ice_hockey)"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Italian championship (2025-26: Asiago Hockey)",
+      "quote": "Asiago Hockey",
+      "url": "https://en.wikipedia.org/wiki/Serie_A_(ice_hockey)"
+    },
+    "teams": null,
+    "governingBody": {
+      "value": "Federazione Italiana Sport del Ghiaccio (FISG)",
+      "quote": "Federazione Italiana Sport del Ghiaccio",
+      "url": "https://en.wikipedia.org/wiki/Serie_A_(ice_hockey)"
+    },
+    "summary": "The top tier of professional ice hockey in Italy, run by FISG; Italian Alps Hockey League teams also compete in Serie A.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Serie_A_(ice_hockey)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "'the top tier of professional ice hockey in Italy'. 'The league initially merged with the Inter-National League to become the Alps Hockey League in 2016.' Infobox says 7 teams but no current-season list; teams null. Formerly Serie A, Elite.A (2013-14)."
+  },
+  {
+    "id": "bene-league",
+    "status": "partial",
+    "name": "Central European Hockey League",
+    "abbr": "CEHL",
+    "countries": [
+      "Belgium",
+      "Netherlands",
+      "Germany"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "semi-professional",
+    "tier": 1,
+    "active": false,
+    "founded": {
+      "value": "2015",
+      "quote": "founded in 2015 as BeNe League/Beneliga",
+      "url": "https://en.wikipedia.org/wiki/BeNe_League_(ice_hockey)"
+    },
+    "ended": {
+      "value": "2026 (after 2025-26 season; no formal dissolution)",
+      "quote": "effectively ceased to exist",
+      "url": "https://en.wikipedia.org/wiki/Central_European_Hockey_League"
+    },
+    "championship": {
+      "value": "CEHL champion (2025-26: EHC Neuwied)",
+      "quote": "EHC Neuwied",
+      "url": "https://en.wikipedia.org/wiki/Central_European_Hockey_League"
+    },
+    "teams": {
+      "count": 8,
+      "season": "2025-26",
+      "names": [
+        "IHC Leuven",
+        "UNIS Flyers",
+        "Hijs Hokij",
+        "Herentals HYC",
+        "Bulldogs Liège",
+        "Laco Eaters",
+        "Mechelen Golden Sharks",
+        "EHC Die Bären Neuwied"
+      ],
+      "quote": "8",
+      "url": "https://en.wikipedia.org/wiki/Central_European_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Royal Belgian Ice Hockey Federation and Netherlands Ice Hockey Association",
+      "quote": "Royal Belgian Ice Hockey Federation and Netherlands Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Central_European_Hockey_League"
+    },
+    "summary": "Founded in 2015 as the BeNe League by merging the Belgian Hockey League and Dutch Eredivisie, renamed Central European Hockey League in 2024; it effectively ceased after 2025-26.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Central_European_Hockey_League",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/BeNe_League_(ice_hockey)",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.rbihf.be/node/7600",
+        "kind": "federation"
+      }
+    ],
+    "notes": "SURPRISE: 'no formal dissolution has been announced'; plans for 2026-27 abandoned (Wikipedia). RBIHF page 'Possible discontinuation of the CEHL' seen only in search results (fetch 404). Belgian federation later called it 'an independent league outside its control'. Kind not stated."
+  },
+  {
+    "id": "spain-lnhh",
+    "status": "partial",
+    "name": "Liga Nacional de Hockey Hielo",
+    "abbr": "LNHH",
+    "countries": [
+      "Spain"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1972",
+      "quote": "Superliga Española de Hockey Hielo",
+      "url": "https://en.wikipedia.org/wiki/Liga_Nacional_de_Hockey_Hielo"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Spanish champion (2025-26: CH Jaca)",
+      "quote": "Jaca (16th title)",
+      "url": "https://en.wikipedia.org/wiki/Liga_Nacional_de_Hockey_Hielo"
+    },
+    "teams": {
+      "count": 7,
+      "season": "2025-26",
+      "names": [
+        "Barcelona",
+        "Huarte",
+        "Jaca",
+        "Majadahonda",
+        "Milenio Panthers",
+        "Puigcerdà",
+        "Txuri Urdin"
+      ],
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Liga_Nacional_de_Hockey_Hielo"
+    },
+    "governingBody": {
+      "value": "Royal Spanish Ice Sports Federation (RFEDH)",
+      "quote": "Royal Spanish Ice Sports Federation",
+      "url": "https://en.wikipedia.org/wiki/Liga_Nacional_de_Hockey_Hielo"
+    },
+    "summary": "The top men's ice hockey league in Spain, founded in 1972 as the Superliga Española de Hockey Hielo.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Liga_Nacional_de_Hockey_Hielo",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Wikipedia inconsistent: infobox 5 teams vs list of 7. Team list taken from the source page (clubs list (infobox says 5))."
+  },
+  {
+    "id": "slovenia-league",
+    "status": "verified",
+    "name": "Slovenska hokejska liga",
+    "abbr": "",
+    "countries": [
+      "Slovenia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1991",
+      "quote": "1991",
+      "url": "https://en.wikipedia.org/wiki/Slovenian_Ice_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Slovenian national champion (2025-26: HK Olimpija)",
+      "quote": "to determine the national champion",
+      "url": "https://en.wikipedia.org/wiki/Slovenian_Ice_Hockey_League"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2026-27",
+      "names": [
+        "HK Celje",
+        "HK Olimpija",
+        "HDK Maribor",
+        "HD Jesenice",
+        "Slavija Junior",
+        "Triglav Kranj"
+      ],
+      "quote": "6",
+      "url": "https://en.wikipedia.org/wiki/Slovenian_Ice_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Ice Hockey Federation of Slovenia",
+      "quote": "Ice Hockey Federation of Slovenia",
+      "url": "https://en.wikipedia.org/wiki/Slovenian_Ice_Hockey_League"
+    },
+    "summary": "The highest-level ice hockey league in Slovenia, first contested in 1991-92; Olimpija (ICEHL) and Jesenice (AlpsHL) also play abroad.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Slovenian_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Also 'Državno prvenstvo Slovenije'. Kind not stated; national championship with clubs also in ICEHL/AlpsHL."
+  },
+  {
+    "id": "croatia-league",
+    "status": "verified",
+    "name": "Croatian Ice Hockey League",
+    "abbr": "",
+    "countries": [
+      "Croatia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1991",
+      "quote": "The league was formed in 1991 with the dissolution of Yugoslavia.",
+      "url": "https://en.wikipedia.org/wiki/Croatian_Ice_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Croatian champion (2025-26: KHL Sisak)",
+      "quote": "KHL Sisak",
+      "url": "https://en.wikipedia.org/wiki/Croatian_Ice_Hockey_League"
+    },
+    "teams": {
+      "count": 4,
+      "season": "current per Wikipedia (season not stated)",
+      "names": [
+        "Medveščak Admiral",
+        "Mladost",
+        "Sisak",
+        "Zagreb"
+      ],
+      "quote": "4",
+      "url": "https://en.wikipedia.org/wiki/Croatian_Ice_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Croatian Ice Hockey Federation",
+      "quote": "is operated by the Croatian Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/Croatian_Ice_Hockey_League"
+    },
+    "summary": "The top ice hockey league in Croatia, formed in 1991; Croatian teams often also play in foreign leagues because the domestic season is short.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Croatian_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "'Croatian teams often play in other leagues'. Sisak plays in AlpsHL 2026-27 (AlpsHL article). Kind 'amateur' is not stated by a source."
+  },
+  {
+    "id": "serbia-league",
+    "status": "verified",
+    "name": "Serbian Hockey League",
+    "abbr": "",
+    "countries": [
+      "Serbia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2006",
+      "quote": "2006",
+      "url": "https://en.wikipedia.org/wiki/Serbian_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Serbian champion (2025-26: Crvena zvezda)",
+      "quote": "SKHL Crvena zvezda",
+      "url": "https://en.wikipedia.org/wiki/Serbian_Hockey_League"
+    },
+    "teams": {
+      "count": 4,
+      "season": "2026-27",
+      "names": [
+        "Crvena zvezda",
+        "Partizan",
+        "Pro Stars",
+        "Vojvodina"
+      ],
+      "quote": "The following 4 clubs compete in the Serbian Hockey League during the 2026–27 season:",
+      "url": "https://en.wikipedia.org/wiki/Serbian_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Serbian Ice Hockey Association (founder)",
+      "quote": "Serbian Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Serbian_Hockey_League"
+    },
+    "summary": "The Serbian men's ice hockey top division, founded 2006, with four clubs in 2026-27.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Serbian_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Serbian clubs have played in Slohokej League, Panonian League, International Hockey League etc.; HK Beograd formerly in Erste Liga. Kind not stated by source."
+  },
+  {
+    "id": "romania-league",
+    "status": "verified",
+    "name": "Romanian Hockey League",
+    "abbr": "",
+    "countries": [
+      "Romania"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1925",
+      "quote": "1925",
+      "url": "https://en.wikipedia.org/wiki/Romanian_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Romanian champion (latest: ACSH Gheorgheni / Gyergyói HK)",
+      "quote": "Gyergyói HK",
+      "url": "https://en.wikipedia.org/wiki/Romanian_Hockey_League"
+    },
+    "teams": {
+      "count": 9,
+      "season": "2025-26",
+      "names": [
+        "Steaua București",
+        "HSC Csíkszereda",
+        "Gyergyói HK",
+        "Corona Brașov",
+        "CSM Galați",
+        "Háromszéki Ágyúsok",
+        "Sportul Studențesc",
+        "Sapientia U23",
+        "Red Hawks București"
+      ],
+      "quote": "9",
+      "url": "https://en.wikipedia.org/wiki/Romanian_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Federația Română de Hochei pe Gheață (FRHG)",
+      "quote": "Federația Română de Hochei pe Gheață",
+      "url": "https://en.wikipedia.org/wiki/Romanian_Hockey_League"
+    },
+    "summary": "The highest level of Romanian ice hockey (Campionatul Național), founded 1925; three of its clubs also play in the Erste Liga.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Romanian_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Corona Brașov, HSC Csíkszereda and Gyergyói HK also in Erste Liga. Kind not stated."
+  },
+  {
+    "id": "bundesliga-germany-1958",
+    "status": "verified",
+    "name": "Eishockey-Bundesliga",
+    "abbr": "",
+    "countries": [
+      "Germany"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": false,
+    "founded": {
+      "value": "1958",
+      "quote": "was formed in 1958 as the elite hockey competition",
+      "url": "https://en.wikipedia.org/wiki/Eishockey-Bundesliga"
+    },
+    "ended": {
+      "value": "1994",
+      "quote": "the 36th and last of the Bundesliga",
+      "url": "https://en.wikipedia.org/wiki/Eishockey-Bundesliga"
+    },
+    "championship": {
+      "value": "German champion",
+      "quote": "former German champion",
+      "url": "https://en.wikipedia.org/wiki/Eishockey-Bundesliga"
+    },
+    "teams": {
+      "count": 12,
+      "season": "1993-94",
+      "names": [],
+      "quote": "all twelve Bundesliga clubs from 1993 to 1994",
+      "url": "https://en.wikipedia.org/wiki/Eishockey-Bundesliga"
+    },
+    "governingBody": {
+      "value": "Deutscher Eishockey-Bund (DEB) (implied)",
+      "quote": "originally administered by the DEB, the German Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/Eishockey-Bundesliga"
+    },
+    "summary": "The Bundesliga was West Germany's (later Germany's) elite ice hockey competition from 1958, replacing the Oberliga, until it was replaced by the DEL in 1994.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Eishockey-Bundesliga",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Governing-body quote actually refers to the DEL's early administration; article implies but does not state DEB ran the Bundesliga. First season had eight clubs. Kind not stated."
+  },
+  {
+    "id": "czechoslovak-first-league",
+    "status": "partial",
+    "name": "Czechoslovak First Ice Hockey League",
+    "abbr": "",
+    "countries": [
+      "Czechoslovakia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": false,
+    "founded": {
+      "value": "1936",
+      "quote": "from 1936 until 1993",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovak_First_Ice_Hockey_League"
+    },
+    "ended": {
+      "value": "1993",
+      "quote": "split into the Czech Republic and Slovakia",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovak_First_Ice_Hockey_League"
+    },
+    "championship": null,
+    "teams": {
+      "count": null,
+      "season": "varied",
+      "names": [],
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovak_First_Ice_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "The elite ice hockey league in Czechoslovakia from 1936 to 1993; succeeded by the Czech and Slovak Extraligas.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Czechoslovak_First_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "No trophy or governing body named. Last champion HC Sparta Praha (1992-93); most titles HC Dukla Jihlava (12). Kind not stated. Team list taken from the source page (8–24 teams (infobox))."
+  }
+]

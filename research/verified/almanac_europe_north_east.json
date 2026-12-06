@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "shl",
+    "status": "verified",
+    "name": "Swedish Hockey League",
+    "abbr": "SHL",
+    "countries": [
+      "Sweden"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1975",
+      "quote": "The league was founded in 1975 as the Elitserien",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Le Mat Trophy (Swedish Champions)",
+      "quote": "The winning team of the SHL playoffs is named Swedish Champions and awarded the Le Mat Trophy.",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Hockey_League"
+    },
+    "teams": {
+      "count": 14,
+      "season": "2025-26",
+      "names": [
+        "Brynäs IF",
+        "Djurgårdens IF",
+        "Färjestad BK",
+        "Frölunda HC",
+        "HV71",
+        "IF Björklöven",
+        "Linköping HC",
+        "Luleå HF",
+        "Malmö Redhawks",
+        "Örebro HK",
+        "Rögle BK",
+        "Skellefteå AIK",
+        "Timrå IK",
+        "Växjö Lakers"
+      ],
+      "quote": "The league consisted of 14 teams; IF Björklöven returned to the SHL after 25 seasons in the HockeyAllsvenskan.",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "The SHL is the highest level of the Swedish ice hockey system; it was founded in 1975 as the Elitserien and currently has 14 teams.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Swedish_Hockey_League",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.shl.se/",
+        "kind": "official"
+      }
+    ],
+    "notes": "Tier quote: 'the highest level of the Swedish ice hockey system'. Official site shl.se (fetched) shows 'SHL 2026/2027' and 'SHL 50 år' and links 'Le Mat-pokalen' but no team list; team list taken from Wikipedia's section labelled 2025-26 (infobox names 2026-27 as current). Wikipedia does not name a governing body (mentions 'Hockeyligan, the name at that time for the SHL's interest organisation')."
+  },
+  {
+    "id": "hockeyallsvenskan",
+    "status": "partial",
+    "name": "HockeyAllsvenskan",
+    "abbr": "HA",
+    "countries": [
+      "Sweden"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "2005",
+      "quote": "since the first season of HockeyAllsvenskan in 2005–06",
+      "url": "https://en.wikipedia.org/wiki/HockeyAllsvenskan"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 14,
+      "season": "2026-27",
+      "names": [
+        "Kalmar HC",
+        "Södertälje SK",
+        "AIK",
+        "IK Oskarshamn",
+        "Leksands IF",
+        "Modo Hockey",
+        "BIK Karlskoga",
+        "Östersunds IK",
+        "Mora IK",
+        "Almtuna IS",
+        "Västerås IK",
+        "Nybro Vikings",
+        "Vimmerby HC",
+        "Visby Roma"
+      ],
+      "quote": "",
+      "url": "https://www.hockeyallsvenskan.se/"
+    },
+    "governingBody": {
+      "value": "Swedish Ice Hockey Association (SIHA)",
+      "quote": "the board of the SIHA decided to decrease the number of teams to fourteen",
+      "url": "https://en.wikipedia.org/wiki/HockeyAllsvenskan"
+    },
+    "summary": "HockeyAllsvenskan is the second-highest league in the Swedish ice hockey system, after the SHL; it has had fourteen teams since 2009-10.",
+    "sources": [
+      {
+        "url": "https://www.hockeyallsvenskan.se/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/HockeyAllsvenskan",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Tier quote: 'the second-highest league in the Swedish ice hockey system, after the SHL.' Team list is from the official site's standings after round 27 (page does not name the season explicitly; footer '© 2026' and 'SLUTSPELET 2027' imply 2026-27); short names on the page were e.g. 'Leksand (LIF)', 'Visby Roma (VIS)'. Compared with Wikipedia's 2025-26 list, Leksand and Visby Roma are in, IF Björklöven (to SHL) and IF Troja-Ljungby are out. No championship trophy name was read; Wikipedia only lists 'Most recent champion: IF Björklöven'. Founded 2005 is from the infobox. Team list taken from the source page (© 2026 HockeyAllsvenskan ... SLUTSPELET 2027)."
+  },
+  {
+    "id": "sdhl",
+    "status": "verified",
+    "name": "Swedish Women's Hockey League (Svenska damhockeyligan)",
+    "abbr": "SDHL",
+    "countries": [
+      "Sweden"
+    ],
+    "region": "europe",
+    "sex": "women",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2007",
+      "quote": "It was established in 2007 as the Riksserien by the Swedish Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Women%27s_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Women's Swedish Championship (playoffs)",
+      "quote": "the top six teams qualify for the Women's Swedish Championship playoffs",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Women%27s_Hockey_League"
+    },
+    "teams": {
+      "count": 10,
+      "season": "2025-26",
+      "names": [
+        "Brynäs IF",
+        "Djurgårdens IF",
+        "Frölunda HC",
+        "Färjestad BK",
+        "HV71",
+        "Linköping HC",
+        "Luleå HF/MSSK",
+        "MoDo Hockey",
+        "SDE Hockey",
+        "Skellefteå AIK"
+      ],
+      "quote": "The league has ten teams",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Women%27s_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Swedish Ice Hockey Association",
+      "quote": "established in 2007 as the Riksserien by the Swedish Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Women%27s_Hockey_League"
+    },
+    "summary": "The SDHL is the elite league for women's ice hockey in Sweden, established in 2007 as the Riksserien by the Swedish Ice Hockey Association; it has ten teams.",
+    "sources": [
+      {
+        "url": "https://www.sdhl.se/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Swedish_Women%27s_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site title 'SDHL Startsida - Svenska Damhockeyligan' confirms the name but showed no team list (team page sdhl.se/lag returned 'This Page Isn't Available'). Team list is Wikipedia's 2025-26 table; a sidebar labelled 2024-25 has Leksands IF instead of Färjestad BK. Tier 1 inferred from 'the elite league for women's ice hockey in Sweden' with relegation to NDHL; no tier number stated. Predecessor name: Riksserien."
+  },
+  {
+    "id": "liiga",
+    "status": "verified",
+    "name": "Liiga (SM-liiga)",
+    "abbr": "Liiga",
+    "countries": [
+      "Finland"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1975",
+      "quote": "The SM-liiga was established in 1975 to replace the amateur competition SM-sarja.",
+      "url": "https://en.wikipedia.org/wiki/Liiga"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Kanada-malja",
+      "quote": "the Kanada-malja, the championship trophy of the Liiga.",
+      "url": "https://en.wikipedia.org/wiki/Liiga"
+    },
+    "teams": {
+      "count": 16,
+      "season": "2026-27",
+      "names": [
+        "HIFK",
+        "HPK",
+        "Ilves",
+        "Jukurit",
+        "JYP",
+        "KalPa",
+        "Kiekko-Espoo",
+        "KooKoo",
+        "Kärpät",
+        "Lukko",
+        "Pelicans",
+        "SaiPa",
+        "Sport",
+        "Tappara",
+        "TPS",
+        "Ässät"
+      ],
+      "quote": "The league comprises 16 teams from all around Finland with relegation and promotion between the Mestis.",
+      "url": "https://en.wikipedia.org/wiki/Liiga"
+    },
+    "governingBody": null,
+    "summary": "Liiga, established in 1975 as the SM-liiga to replace the SM-sarja, is the top professional ice hockey league in Finland with 16 teams; its champion receives the Kanada-malja.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Liiga",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://liiga.fi/fi/",
+        "kind": "official"
+      }
+    ],
+    "notes": "liiga.fi returned an empty (JavaScript) page, so Wikipedia was used. Team list is Wikipedia's 'Location of teams in 2026–27 SM-liiga' table. Governing body: 'The Liiga is not directly overseen by the Finnish Ice Hockey Association' (cooperation agreement). Conflict: Wikipedia's Mestis article says Jokerit was promoted to the SM-liiga in 2026, but Jokerit is absent from both the Liiga 2026-27 list and the official Mestis 2026-27 standings; a news search found only that Pelicans beat Jokerit 4-1 in a relegation series (flashscore) — Jokerit's 2026-27 status unresolved."
+  },
+  {
+    "id": "mestis",
+    "status": "partial",
+    "name": "Mestis",
+    "abbr": "Mestis",
+    "countries": [
+      "Finland"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "2000",
+      "quote": "was established by the Finnish Ice Hockey Association in 2000 to replace the I-divisioona",
+      "url": "https://en.wikipedia.org/wiki/Mestis"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 9,
+      "season": "2026-27",
+      "names": [
+        "TUTO Hockey",
+        "IPK",
+        "Kiekko-Vantaa",
+        "Jokipojat",
+        "Pyry Hockey",
+        "RoKi",
+        "KeuPa HT",
+        "Ketterä",
+        "Hermes"
+      ],
+      "quote": "",
+      "url": "http://mestis.fi/"
+    },
+    "governingBody": {
+      "value": "Finnish Ice Hockey Association (Suomen Jääkiekkoliitto)",
+      "quote": "Copyright © Mestis 2026 Suomen Jääkiekkoliitto",
+      "url": "http://mestis.fi/"
+    },
+    "summary": "Mestis is the second-highest men's ice hockey league in Finland, established by the Finnish Ice Hockey Association in 2000 to replace the I-divisioona; it still operates under the name Mestis.",
+    "sources": [
+      {
+        "url": "http://mestis.fi/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mestis",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Brief asked whether Mestis still exists or was renamed: official site mestis.fi (title 'Etusivu | Mestis.fi') is live with match links for 2026-2027, so it still exists under the name Mestis. Team names come from the official standings (short forms on the page: 'K-Vantaa', 'JoKP', 'Pyry'); the season is inferred from match links pointing to '2026-2027'. Tier quote (Wikipedia): 'the second-highest men's ice hockey league in Finland'. Wikipedia says Jokerit (2025-26 champion) was promoted to the SM-liiga in 2026, but Jokerit is not in the Liiga 2026-27 list either — unresolved. No championship trophy name was read. Team list taken from the source page (Copyright © Mestis 2026 Suomen Jääkiekkoliitto)."
+  },
+  {
+    "id": "auroraliiga",
+    "status": "verified",
+    "name": "Auroraliiga",
+    "abbr": "",
+    "countries": [
+      "Finland"
+    ],
+    "region": "europe",
+    "sex": "women",
+    "kind": "semi-professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1982",
+      "quote": "Naisten SM-sarja (1982–2017)",
+      "url": "https://en.wikipedia.org/wiki/Naisten_Liiga_(ice_hockey)"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Aurora Borealis Cup (and gold medals as Finnish Champions)",
+      "quote": "The playoff champions receive the Aurora Borealis Cup as league champions, along with gold medals as Finnish Champions.",
+      "url": "https://en.wikipedia.org/wiki/Naisten_Liiga_(ice_hockey)"
+    },
+    "teams": {
+      "count": 8,
+      "season": "2026-27",
+      "names": [
+        "HIFK",
+        "HPK",
+        "Ilves",
+        "Kiekko-Espoo",
+        "Kärpät",
+        "Pelicans",
+        "Team Kuortane",
+        "TPS"
+      ],
+      "quote": "approximately 200 players across eight teams",
+      "url": "https://en.wikipedia.org/wiki/Naisten_Liiga_(ice_hockey)"
+    },
+    "governingBody": {
+      "value": "Finnish Ice Hockey Association",
+      "quote": "the national championship league for women's ice hockey in Finland",
+      "url": "https://en.wikipedia.org/wiki/Naisten_Liiga_(ice_hockey)"
+    },
+    "summary": "Auroraliiga, called Naisten Liiga from 2017 and Naisten SM-sarja from 1982, is the national championship league for women's ice hockey in Finland, with eight teams.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Naisten_Liiga_(ice_hockey)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "RENAMED: Naisten Liiga was 'rebranded as Auroraliiga in 2024'. Official site auroraliiga.fi could not be reached (host not allowed in this session's network). Note: en.wikipedia.org/wiki/Naisten_Liiga is the women's FOOTBALL league — do not confuse. Governing-body quote is weak: the fetched summary said the league was founded by the Finnish Ice Hockey Association but gave no verbatim sentence; the quote shown is the league description. 'kind' semi-professional is not stated by the source (assumption; treat as uncertain). Tier 1 inferred from 'national championship league' with relegation to Naisten Mestis."
+  },
+  {
+    "id": "ehl-norway",
+    "status": "verified",
+    "name": "EliteHockey Ligaen",
+    "abbr": "EHL",
+    "countries": [
+      "Norway"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1934",
+      "quote": "Founded 1934 (first season 1934–35)",
+      "url": "https://en.wikipedia.org/wiki/EliteHockey_Ligaen"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Kongepokal (\"Bøtta\")",
+      "quote": "The Kongepokal, commonly called \"Bøtta,\" is awarded to the playoff winner.",
+      "url": "https://en.wikipedia.org/wiki/EliteHockey_Ligaen"
+    },
+    "teams": {
+      "count": 9,
+      "season": "2026-27",
+      "names": [
+        "Vålerenga Ishockey",
+        "Storhamar Ishockey",
+        "Frisk Asker",
+        "Stavanger Oilers",
+        "Nidaros Hockey",
+        "Stjernen Hockey",
+        "Narvik Hockey",
+        "Ringerike Panthers",
+        "Lillehammer IK"
+      ],
+      "quote": "EHL 2026/2027",
+      "url": "https://www.globalsportsarchive.com/competition/ice_hockey/ehl-2026-2027/regular-season/155549/"
+    },
+    "governingBody": {
+      "value": "Norwegian Ice Hockey Association",
+      "quote": "Governing body: Norwegian Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/EliteHockey_Ligaen"
+    },
+    "summary": "EliteHockey Ligaen is Norway's top men's ice hockey league; it has had no sponsor name since 2023-24, when it dropped Fjordkraft's sponsorship (earlier name Fjordkraftligaen).",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/EliteHockey_Ligaen",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.globalsportsarchive.com/competition/ice_hockey/ehl-2026-2027/regular-season/155549/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.hockey.no/",
+        "kind": "federation"
+      }
+    ],
+    "notes": "Name: Wikipedia says no sponsor name since 2023-24 (formerly Fjordkraftligaen). hockey.no (federation) was fetched but names no league and no standings. The 2026-27 list (9 teams) comes from a statistics aggregator, not an official source; Wikipedia says 10 teams (its 2025-26 list also includes Lørenskog and Sparta Sarpsborg but not Ringerike), and a search snippet from icehockeyman.com listed Sparta Sarpsborg among 2026-27 opponents — count uncertain (9 or 10). Quotes for founded and governingBody are infobox values relayed by the fetch tool, not full sentences. Storhamar qualified for the 2026-27 Champions Hockey League (search result, not opened)."
+  },
+  {
+    "id": "metal-ligaen",
+    "status": "verified",
+    "name": "Metal Ligaen (officially Superisligaen)",
+    "abbr": "",
+    "countries": [
+      "Denmark"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1954",
+      "quote": "Founded 1954",
+      "url": "https://en.wikipedia.org/wiki/Metal_Ligaen"
+    },
+    "ended": null,
+    "championship": {
+      "value": "The Prince Henrik's Cup (Danish champion)",
+      "quote": "The winner will raise The Prince Henrik's Cup.",
+      "url": "https://en.wikipedia.org/wiki/Metal_Ligaen"
+    },
+    "teams": {
+      "count": 9,
+      "season": "2026-27",
+      "names": [
+        "Aalborg Pirates",
+        "Esbjerg Energy",
+        "Frederikshavn White Hawks",
+        "Herning Blue Fox",
+        "Herlev Eagles",
+        "Odense Bulldogs",
+        "Rungsted Seier Capital",
+        "Rødovre Mighty Bulls",
+        "Sønderjyske Ishockey"
+      ],
+      "quote": "",
+      "url": "https://www.metalligaen.dk/"
+    },
+    "governingBody": {
+      "value": "Danish Ice Hockey Union",
+      "quote": "officially recognizes the league as the Superisligaen",
+      "url": "https://en.wikipedia.org/wiki/Metal_Ligaen"
+    },
+    "summary": "Metal Ligaen is the highest-level ice hockey league in Denmark, known by that name for sponsorship reasons (Danish Union of Metalworkers); the Danish Ice Hockey Union officially recognizes it as the Superisligaen.",
+    "sources": [
+      {
+        "url": "https://www.metalligaen.dk/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Metal_Ligaen",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Name confirmed on the official site as 'Metal Ligaen' (2026/27). Team list from the official site's team menu ('Vælg Hold' / 'Alle Hold'), season from the link 'Om Metal Ligaen 2026/27'. Wikipedia: 'known as the Metal Ligaen for sponsorship reasons'. Most recent champion per Wikipedia table: Herning Blue Fox (2025-26), though its infobox still names SønderjyskE. Founded 1954 is an infobox value. Team list taken from the source page (Alle Hold ... Om Metal Ligaen 2026/27)."
+  },
+  {
+    "id": "khl",
+    "status": "verified",
+    "name": "Kontinental Hockey League",
+    "abbr": "KHL",
+    "countries": [
+      "Russia",
+      "Belarus",
+      "Kazakhstan",
+      "China"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2008",
+      "quote": "an international professional ice hockey league founded in 2008",
+      "url": "https://en.wikipedia.org/wiki/Kontinental_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Gagarin Cup",
+      "quote": "The Gagarin Cup is awarded annually to the league's playoff champion at the end of each season.",
+      "url": "https://en.wikipedia.org/wiki/Kontinental_Hockey_League"
+    },
+    "teams": {
+      "count": 22,
+      "season": "2025-26",
+      "names": [
+        "Lokomotiv Yaroslavl",
+        "Severstal Cherepovets",
+        "Dinamo Minsk",
+        "SKA Saint Petersburg",
+        "Torpedo Nizhny Novgorod",
+        "Lada Togliatti",
+        "HC Sochi",
+        "Spartak Moscow",
+        "Dynamo Moscow",
+        "CSKA Moscow",
+        "Shanghai Dragons",
+        "Ak Bars Kazan",
+        "Metallurg Magnitogorsk",
+        "Traktor Chelyabinsk",
+        "Neftekhimik Nizhnekamsk",
+        "Avtomobilist Yekaterinburg",
+        "Sibir Novosibirsk",
+        "Amur Khabarovsk",
+        "Barys Astana",
+        "Salavat Yulaev Ufa",
+        "Avangard Omsk",
+        "Admiral Vladivostok"
+      ],
+      "quote": "member clubs based in Russia (19), Belarus (1), Kazakhstan (1), and China (1) ... for a total of 22 clubs",
+      "url": "https://en.wikipedia.org/wiki/Kontinental_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "The KHL is an international professional ice hockey league founded in 2008 with 22 clubs from Russia, Belarus, Kazakhstan and China; its playoff champion receives the Gagarin Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kontinental_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site en.khl.ru returned HTTP 403, so Wikipedia was used. Membership stated 'for the 2025–26 KHL season' while the infobox names 2026-27 as current; the text says 12 teams per conference but the maps list 11 each. Region set to europe although clubs are also in Asia (Kazakhstan, China) — 'international' would also fit. President per infobox: Alexei Morozov. No governing body named; Wikipedia links it to the Ice Hockey Federation of Russia ('The KHL is the highest level' of Russian hockey)."
+  },
+  {
+    "id": "vhl",
+    "status": "verified",
+    "name": "All-Russian Hockey League (Supreme Hockey League)",
+    "abbr": "VHL",
+    "countries": [
+      "Russia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "2010",
+      "quote": "Since its foundation in 2010, 40 different clubs have played in the VHL.",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Petrov Cup",
+      "quote": "Petrov Cup (trophy for the winner)",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Hockey_League"
+    },
+    "teams": {
+      "count": 32,
+      "season": "2025-26",
+      "names": [
+        "AKM",
+        "Bars",
+        "Buran",
+        "CSK VVS Samara",
+        "Chelmet",
+        "Chelny",
+        "Dizel",
+        "Dynamo Saint Petersburg",
+        "Dynamo-Altai",
+        "Gornyak-UGMK",
+        "HC Norilsk",
+        "HC Tambov",
+        "HC Izhstal",
+        "Khimik",
+        "Kristall Saratov",
+        "HC Magnitka Magnitogorsk",
+        "Metallurg Novokuznetsk",
+        "Molot",
+        "Neftyanik",
+        "Olimpiya Kirovo-Chepetsk",
+        "Omskie Krylya",
+        "HC Rostov",
+        "Rubin",
+        "Ryazan-VDV",
+        "SKA-VMF",
+        "Sokol",
+        "Toros",
+        "Torpedo-Gorky",
+        "Yugra Khanty-Mansiysk",
+        "Yuzhny Ural",
+        "Zauralie",
+        "Zvezda Moscow"
+      ],
+      "quote": "Teams in 2025–26",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "The VHL, founded in 2010, is the second highest level of Russian hockey below the KHL.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Supreme_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site vhl.ru could not be reached (host not allowed in this session's network). Tier quote: 'and the second highest level of Russian hockey'. Trophy ambiguity: the page names the Petrov Cup as 'trophy for the winner', but a colour legend labels the champion 'Bratina Cup Winner' — unresolved. Infobox says '33 (2024–2025 season)' while the 2025-26 table lists 32. Governing body not named ('Though currently acting independently')."
+  },
+  {
+    "id": "mhl",
+    "status": "verified",
+    "name": "Junior Hockey League (Molodyozhnaya Hokkeinaya Liga)",
+    "abbr": "MHL",
+    "countries": [
+      "Russia",
+      "Belarus",
+      "Kazakhstan"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "junior",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2009",
+      "quote": "founded in 2009",
+      "url": "https://en.wikipedia.org/wiki/Junior_Hockey_League_(Russia)"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Kharlamov Cup",
+      "quote": "is awarded annually as the Ice Hockey Federation of Russia's official Junior Championship",
+      "url": "https://en.wikipedia.org/wiki/Junior_Hockey_League_(Russia)"
+    },
+    "teams": {
+      "count": 30,
+      "season": "2024-25",
+      "names": [
+        "Almaz",
+        "Amurskie Tigry",
+        "Atlanty",
+        "Dinamo-Shinnik Bobruysk",
+        "Chaika",
+        "Dinamo Saint Petersburg",
+        "MHC Dynamo Moscow",
+        "JHC Krylya Sovetov",
+        "Kapitan Stupino",
+        "Krasnaya Armiya",
+        "Loko Yaroslavl",
+        "Russkie Vityazi",
+        "SKA-1946",
+        "Spartak",
+        "Taifun",
+        "Avto",
+        "Belye Medvedi",
+        "Irbis",
+        "Kuznetskie Medvedi",
+        "Ladya",
+        "Mamonty Yugry",
+        "Omskie Yastreby",
+        "Reaktor",
+        "Sarmaty",
+        "Sibirskie Snaipery",
+        "Sputnik",
+        "Stalnye Lisy",
+        "Snezhnye Barsy",
+        "Tolpar",
+        "Tyumensky Legion"
+      ],
+      "quote": "all teams but one are subsidiaries (feeder teams) of their respective KHL or VHL professional counterparts",
+      "url": "https://en.wikipedia.org/wiki/Junior_Hockey_League_(Russia)"
+    },
+    "governingBody": null,
+    "summary": "The MHL is a junior league founded in 2009 in which a player's age cannot be older than 20; almost all its teams are feeder teams of KHL or VHL clubs, and its champion receives the Kharlamov Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Junior_Hockey_League_(Russia)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Age rule quote: 'A player's age cannot be older than 20.' Team count inconsistent on the page: text 'It currently consists of 33 teams from 3 countries', infobox 37, and the 2024-25 conference tables list 30 (given here). Only the 2024-25 list was available. Russian name 'Молодёжная хоккейная лига (МХЛ)'. No governing body named explicitly; the Kharlamov Cup is the Ice Hockey Federation of Russia's official junior championship. KHL/MHL official sites not reachable (khl.ru 403)."
+  },
+  {
+    "id": "zhhl",
+    "status": "partial",
+    "name": "Zhenskaya Hockey League (Women's Hockey League)",
+    "abbr": "ZhHL",
+    "countries": [
+      "Russia"
+    ],
+    "region": "europe",
+    "sex": "women",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2015 (19 June)",
+      "quote": "on 19 June 2015",
+      "url": "https://en.wikipedia.org/wiki/Zhenskaya_Hockey_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 7,
+      "season": "2026-27",
+      "names": [
+        "Agidel",
+        "Belye Medveditsy",
+        "Biryusa",
+        "Dynamo-Neva",
+        "Khimik",
+        "Sakhalin",
+        "SKSO"
+      ],
+      "quote": "currently comprising seven teams",
+      "url": "https://en.wikipedia.org/wiki/Zhenskaya_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Kontinental Hockey League (KHL) and Ice Hockey Federation of Russia (FHR), joint partnership",
+      "quote": "joint partnership of the Kontinental Hockey League (KHL) and the Ice Hockey Federation of Russia (FHR)",
+      "url": "https://en.wikipedia.org/wiki/Zhenskaya_Hockey_League"
+    },
+    "summary": "The ZhHL, officially called the Women's Hockey League (WHL), is a professional women's ice hockey league in Russia founded on 19 June 2015 through a partnership of the KHL and the Ice Hockey Federation of Russia; it currently has seven teams.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zhenskaya_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Name quote: 'officially called the Women's Hockey League (WHL)'. No championship trophy named; the page lists the Dmitry Solunsky Cup as a domestic cup without saying it is the championship. Tier 1 is an assumption (it is described as the professional women's league in Russia; no tier stated). Official site not reachable."
+  },
+  {
+    "id": "belarusian-extraleague",
+    "status": "partial",
+    "name": "Belarusian Extraleague (BETERA Extraleague)",
+    "abbr": "",
+    "countries": [
+      "Belarus"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1992",
+      "quote": "Founded: 1992",
+      "url": "https://en.wikipedia.org/wiki/Belarusian_Extraleague"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 14,
+      "season": "2024-25",
+      "names": [
+        "Aviator Baranovichi",
+        "HK Brest",
+        "HK Vitebsk",
+        "HC Dinamo-Molodechno",
+        "HK Gomel",
+        "HK Lida",
+        "HK Lokomotiv Orsha",
+        "Metallurg Zhlobin",
+        "HK Mogilev",
+        "HC Neman Grodno",
+        "Khimik Novopolotsk",
+        "Slavutych Smolensk",
+        "HC Shakhtyor Soligorsk",
+        "HC Yunost-Minsk"
+      ],
+      "quote": "No. of teams: 14",
+      "url": "https://en.wikipedia.org/wiki/Belarusian_Extraleague"
+    },
+    "governingBody": {
+      "value": "Belarusian Ice Hockey Association",
+      "quote": "the Belarusian Ice Hockey Association decided to open the Belarusian Extraleague",
+      "url": "https://en.wikipedia.org/wiki/Belarusian_Extraleague"
+    },
+    "summary": "The Belarusian Extraleague, also known as the BETERA Extraleague for sponsorship reasons, is the top ice hockey league in Belarus, run under the Belarusian Ice Hockey Association.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Belarusian_Extraleague",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Sponsor name quote: 'also known as the BETERA Extraleague for sponsorship reasons'. Founding ambiguous: infobox 1992 vs text 'officially formed in 2006'. Only a 2024-25 team list was available; it includes Slavutych Smolensk (a Russian city). No championship trophy named. Official site not tried due to network limits on .by/.ru hosts seen in this session."
+  },
+  {
+    "id": "pro-hokei-ligasy",
+    "status": "partial",
+    "name": "Pro Hokei Ligasy (Kazakhstan Hockey Championship)",
+    "abbr": "",
+    "countries": [
+      "Kazakhstan"
+    ],
+    "region": "asia",
+    "sex": "men",
+    "kind": "professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1992",
+      "quote": "Founded in 1992, eleven teams from Kazakhstan compete to win the",
+      "url": "https://en.wikipedia.org/wiki/Kazakhstan_Hockey_Championship"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 10,
+      "season": "2024-25 (infobox current season; table undated)",
+      "names": [
+        "Arlan Kokshetau",
+        "Beibarys Atyrau",
+        "Gornyak Rudny",
+        "Torpedo Ust-Kamenogorsk",
+        "HC Aktobe",
+        "HC Almaty",
+        "Kulager Petropavl",
+        "Nomad Astana",
+        "Saryarka Karagandy",
+        "Yertis Pavlodar"
+      ],
+      "quote": "Current teams",
+      "url": "https://en.wikipedia.org/wiki/Kazakhstan_Hockey_Championship"
+    },
+    "governingBody": null,
+    "summary": "The Pro Hokei Ligasy, commonly referred to as the Kazakhstan Hockey Championship, is the highest level of ice hockey in Kazakhstan, founded in 1992.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kazakhstan_Hockey_Championship",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Name quote: 'The Pro Hokei Ligasy, commonly referred to as Kazakhstan Hockey Championship'. Team count inconsistent (infobox 10, lead 'eleven teams'); the current-teams table lists 10 and is undated (infobox current season 2024-25). Governing body not stated (Kazakhstan Ice Hockey Federation only linked). Region: asia (Kazakhstan); could also be seen as Europe/Asia. No trophy named."
+  },
+  {
+    "id": "optibet-hokeja-liga",
+    "status": "partial",
+    "name": "Optibet Hokeja Līga (Latvian Hockey Higher League)",
+    "abbr": "",
+    "countries": [
+      "Latvia",
+      "Lithuania",
+      "Estonia",
+      "Ukraine"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "semi-professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1931",
+      "quote": "The league was established in 1931.",
+      "url": "https://en.wikipedia.org/wiki/Latvian_Hockey_Higher_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 9,
+      "season": "2026-27",
+      "names": [
+        "Energija",
+        "Hockey Punks – Mototoja",
+        "Kyiv Capitals",
+        "Liepājas HK",
+        "Mogo/RSU",
+        "Panter",
+        "Prizma/RTU",
+        "Rīgas HS/Dinaburga",
+        "Zemgale/LBTU"
+      ],
+      "quote": "The league is competed by nine teams from Latvia, Lithuania, Estonia and Ukraine.",
+      "url": "https://en.wikipedia.org/wiki/Latvian_Hockey_Higher_League"
+    },
+    "governingBody": null,
+    "summary": "The Optibet Hokeja Līga is the top tier league of ice hockey in Latvia, established in 1931; it is competed by nine teams from Latvia, Lithuania, Estonia and Ukraine.",
+    "sources": [
+      {
+        "url": "https://lhf.lv/",
+        "kind": "federation"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Latvian_Hockey_Higher_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Name confirmed on the Latvian federation site lhf.lv as 'Optibet Hokeja Līga' (that page showed no team list). Wikipedia: 'also known as the Optibet Hockey League'. Team list from Wikipedia section 'Teams in 2026–27'. Governing body not stated on pages read (lhf.lv is the official website link, which suggests the Latvian Ice Hockey Federation, but not stated). 'kind' semi-professional is an assumption. Abbreviation 'OHL' not read at a source; treat as uncertain."
+  },
+  {
+    "id": "meistriliiga-estonia",
+    "status": "partial",
+    "name": "Meistriliiga (Unibet Hokiliiga)",
+    "abbr": "EML",
+    "countries": [
+      "Estonia"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": null,
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 5,
+      "season": "2026-27",
+      "names": [
+        "HC Everest Kohtla-Järve",
+        "HC Vipers",
+        "Kohtla-Järve Viru Sputnik",
+        "Narva PSK",
+        "Tartu Välk 494"
+      ],
+      "quote": "Teams in Unibet Hockey League as of 2026/27 season",
+      "url": "https://en.wikipedia.org/wiki/Meistriliiga_(ice_hockey)"
+    },
+    "governingBody": {
+      "value": "Estonian Ice Hockey Association",
+      "quote": "Governing body: Estonian Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Meistriliiga_(ice_hockey)"
+    },
+    "summary": "The Meistriliiga, also known as the Unibet Hokiliiga for sponsorship reasons, is the top-tier ice hockey league in Estonia; it consists of five teams.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Meistriliiga_(ice_hockey)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Founding left null because the page conflicts: infobox 'Founded 1934' vs 'The league was formed in the 1990-91 season.' Sponsor quote: 'also known as the Unibet Hokiliiga for sponsorship reasons'. Tier quote: 'the top-tier ice hockey league in Estonia'. 'kind' amateur is an assumption, not stated. Governing-body quote is an infobox value. Estonian federation site not tried."
+  },
+  {
+    "id": "lithuania-hockey-league",
+    "status": "partial",
+    "name": "Lithuania Hockey League (Nacionalinė ledo ritulio lyga)",
+    "abbr": "",
+    "countries": [
+      "Lithuania"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2010",
+      "quote": "Founded: 2010",
+      "url": "https://en.wikipedia.org/wiki/Lithuania_Hockey_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 2,
+      "season": "undated (latest champion listed 2025-26)",
+      "names": [
+        "Energija/GV Elektrėnai",
+        "Hockey Punks Vilnius"
+      ],
+      "quote": "No. of teams: 2",
+      "url": "https://en.wikipedia.org/wiki/Lithuania_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Lithuanian Ice Hockey Federation",
+      "quote": "Lithuanian Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/Lithuania_Hockey_League"
+    },
+    "summary": "The Lithuania Hockey League is the premier men's ice hockey league in Lithuania; the page lists only two teams, Energija/GV Elektrėnai and Hockey Punks Vilnius.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lithuania_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Lead quote: 'is the premier men's ice hockey league in Lithuania'. Most recent champion: 'SC Energija (23rd title) (2025–26)'. Both listed clubs also play in the Latvian Optibet Hokeja Līga 2026-27 (as 'Energija' and 'Hockey Punks – Mototoja') per that league's Wikipedia page — the Lithuanian league appears to be a small national final rather than a full league (inference, not stated). Governing body: the federation is cited as source/external link, not explicitly as governing body; president per infobox Darius Kasparaitis (that may be the federation's president). Abbreviation 'NLRL' not read at a source; uncertain. 'kind' amateur is an assumption."
+  },
+  {
+    "id": "ukrainian-hockey-championship",
+    "status": "partial",
+    "name": "Ukrainian Hockey Championship (Чемпіонат України з хокею)",
+    "abbr": "",
+    "countries": [
+      "Ukraine"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "semi-professional",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1992",
+      "quote": "founded in 1992",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_Hockey_Championship"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Ukrainian Hockey Championship (national title)",
+      "quote": "an annual ice hockey award and national title",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_Hockey_Championship"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2024-25",
+      "names": [
+        "Dnipro Kherson",
+        "HC Kremenchuk",
+        "HC Kryzhynka Kyiv",
+        "HC Storm Odesa",
+        "Kyiv Capitals",
+        "Sokil Kyiv"
+      ],
+      "quote": "No. of teams: 6",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_Hockey_Championship"
+    },
+    "governingBody": null,
+    "summary": "The Ukrainian Hockey Championship, founded in 1992, is the national championship of Ukrainian professional ice hockey; after the Ukrainian Hockey League (2016-2021) folded, the championship was re-instated.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ukrainian_Hockey_Championship",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ukrainian_Hockey_League",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://mezha.net/eng/bukvy/kyiv_sokil_clinches/",
+        "kind": "news"
+      }
+    ],
+    "notes": "Renamings (as read): Ukrainian Hockey Extra League until 2015-16; 'In 2016, the new Ukrainian Hockey League was created instead, which folded in 2021' (UHL page: 'Folded 2021', created June 2016, 8 teams in 2020-21); Hockey Super League 2021-22; then 'the Ukrainian Hockey Championship was re-instated.' '2021–22: no winner' (no reason given). Winners list shows 2025-26: Sokil Kyiv; infobox 'current shield' 2024-2025 HC Kremenchuk. A search snippet (mezha.net, not opened) said Sokil Kyiv clinched the 2025/2026 regular-season title and some sources use the name 'Ukrainian Hockey League' for the current competition. Governing body: FHU historically administered it; 'On July 25, 2011, the FHU transferred the rights of the event to the PHL'; current body not named. The FHU 2025-26 regulation PDF (fhu.com.ua) could not be read (safety check rate-limited). Kyiv Capitals also appear in the Latvian Optibet Hokeja Līga 2026-27. 'kind' is an assumption."
+  },
+  {
+    "id": "soviet-championship-league",
+    "status": "verified",
+    "name": "Soviet Hockey Championship (Soviet Championship League)",
+    "abbr": "",
+    "countries": [
+      "Soviet Union"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": false,
+    "founded": {
+      "value": "1946",
+      "quote": "The Soviet Championship League began in 1946, with 12 teams playing 7 games each.",
+      "url": "https://en.wikipedia.org/wiki/Soviet_Championship_League"
+    },
+    "ended": {
+      "value": "1992",
+      "quote": "from 1946 to 1992",
+      "url": "https://en.wikipedia.org/wiki/Soviet_Championship_League"
+    },
+    "championship": {
+      "value": "Soviet Hockey Championship (title)",
+      "quote": "was the highest level ice hockey league in the Soviet Union",
+      "url": "https://en.wikipedia.org/wiki/Soviet_Championship_League"
+    },
+    "teams": {
+      "count": 12,
+      "season": "1946-47 (inaugural season)",
+      "names": [],
+      "quote": "The Soviet Championship League began in 1946, with 12 teams playing 7 games each.",
+      "url": "https://en.wikipedia.org/wiki/Soviet_Championship_League"
+    },
+    "governingBody": null,
+    "summary": "The Soviet Hockey Championship was the highest level ice hockey league in the Soviet Union, running from 1946 to 1992; CSKA Moscow won 32 titles.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Soviet_Championship_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Historical league. Most successful club: CSKA Moscow, 'which won 32 titles'. After the USSR dissolved it was briefly called the CIS Championship, described as 'the direct predecessor of the International Hockey League'. Teams field gives only the inaugural season's count (12); no names read. Championship quote is only the league description — no trophy name was read (infobox lists the Soviet Cup as associated). 'kind' amateur reflects the page's mention of IOC amateur rules context; not stated as such — uncertain. No governing body named."
+  }
+]

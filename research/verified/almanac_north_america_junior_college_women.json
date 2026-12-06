@@ -1,0 +1,872 @@
+[
+  {
+    "id": "canadian-hockey-league",
+    "status": "partial",
+    "name": "Canadian Hockey League",
+    "abbr": "CHL",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "junior",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1975",
+      "quote": "Founded in 1975, the CHL unites three major junior leagues.",
+      "url": "https://chl.ca/article/half-a-century-of-excellence-the-chl-at-50"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Memorial Cup",
+      "quote": "It was the moment the Memorial Cup truly became the CHL's championship.",
+      "url": "https://chl.ca/article/half-a-century-of-excellence-the-chl-at-50"
+    },
+    "teams": {
+      "count": 61,
+      "season": "2025-26",
+      "names": [],
+      "quote": "it will ice a record 61 clubs in 2025–26",
+      "url": "https://chl.ca/article/half-a-century-of-excellence-the-chl-at-50"
+    },
+    "governingBody": null,
+    "summary": "Umbrella organisation founded in 1975 that unites three major junior leagues: the WHL, the OHL and the QMJHL; the Memorial Cup is its championship.",
+    "sources": [
+      {
+        "url": "https://chl.ca/article/half-a-century-of-excellence-the-chl-at-50",
+        "kind": "official"
+      }
+    ],
+    "notes": "Constitution ratified 8 May 1975 under the name Canadian Major Junior Hockey League (as read in the CHL article). Member leagues: 'the Western Hockey League (WHL), the Ontario Hockey League (OHL), and the Quebec Maritimes Junior Hockey League (QMJHL)'. Team names are listed under the three member-league records (20 + 23 + 18 = 61 in the chl.ca navigation menu, Dec 2026). No governing body above the CHL was stated on the page read."
+  },
+  {
+    "id": "ohl",
+    "status": "verified",
+    "name": "Ontario Hockey League",
+    "abbr": "OHL",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "junior",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1980",
+      "quote": "The league was founded in 1980 when its predecessor, the Ontario Major Junior Hockey League, formally split away from the Ontario Hockey Association.",
+      "url": "https://en.wikipedia.org/wiki/Ontario_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "J. Ross Robertson Cup",
+      "quote": "The J. Ross Robertson Cup is awarded annually to the winner of the Championship Series.",
+      "url": "https://en.wikipedia.org/wiki/Ontario_Hockey_League"
+    },
+    "teams": {
+      "count": 20,
+      "season": "current as shown on chl.ca/ohl in Dec 2026 (page has no season label)",
+      "names": [
+        "Barrie Colts",
+        "Ottawa 67's",
+        "Peterborough Petes",
+        "Guelph Storm",
+        "Brampton Steelheads",
+        "North Bay Battalion",
+        "Brantford Bulldogs",
+        "Owen Sound Attack",
+        "Kitchener Rangers",
+        "London Knights",
+        "Niagara IceDogs",
+        "Sudbury Wolves",
+        "Sarnia Sting",
+        "Flint Firebirds",
+        "Kingston Frontenacs",
+        "Soo Greyhounds",
+        "Oshawa Generals",
+        "Erie Otters",
+        "Windsor Spitfires",
+        "Saginaw Spirit"
+      ],
+      "quote": "There are currently 20 teams in the OHL.",
+      "url": "https://chl.ca/ohl/teams/"
+    },
+    "governingBody": {
+      "value": "Canadian Hockey League (member league)",
+      "quote": "one of the three major junior ice hockey leagues which constitute the Canadian Hockey League",
+      "url": "https://en.wikipedia.org/wiki/Ontario_Hockey_League"
+    },
+    "summary": "Major junior league founded in 1980, one of three leagues in the Canadian Hockey League, with 17 teams in Ontario and three in Michigan and Pennsylvania.",
+    "sources": [
+      {
+        "url": "https://chl.ca/ohl/teams/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ontario_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Team names from the official OHL teams page (chl.ca/ohl/teams); the count quote is from Wikipedia. Wikipedia: 'seventeen in Ontario, two in Michigan, and one in Pennsylvania' and mentions 'direct affiliation with Hockey Canada'. Level described as major junior / 'Tier I (or Major Junior A)' historically; tier left null. Founding, trophy and CHL membership are from Wikipedia only (official 'about' URL redirected to chl.ca/ohl, which does not state them)."
+  },
+  {
+    "id": "whl",
+    "status": "verified",
+    "name": "Western Hockey League",
+    "abbr": "WHL",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "junior",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1966",
+      "quote": "founded in 1966 as the Canadian Major Junior Hockey League",
+      "url": "https://en.wikipedia.org/wiki/Western_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Ed Chynoweth Cup",
+      "quote": "Ed Chynoweth Cup",
+      "url": "https://en.wikipedia.org/wiki/Western_Hockey_League"
+    },
+    "teams": {
+      "count": 23,
+      "season": "2026-27 (inferred from a ticket link on the page; page has no season field)",
+      "names": [
+        "Brandon Wheat Kings",
+        "Calgary Hitmen",
+        "Edmonton Oil Kings",
+        "Everett Silvertips",
+        "Kamloops Blazers",
+        "Kelowna Rockets",
+        "Lethbridge Hurricanes",
+        "Medicine Hat Tigers",
+        "Moose Jaw Warriors",
+        "Penticton Vees",
+        "Portland Winterhawks",
+        "Prince Albert Raiders",
+        "Prince George Cougars",
+        "Red Deer Rebels",
+        "Regina Pats",
+        "Saskatoon Blades",
+        "Seattle Thunderbirds",
+        "Spokane Chiefs",
+        "Swift Current Broncos",
+        "Tri-City Americans",
+        "Vancouver Giants",
+        "Victoria Royals",
+        "Wenatchee Wild"
+      ],
+      "quote": "is composed of 23 teams",
+      "url": "https://chl.ca/whl/teams/"
+    },
+    "governingBody": {
+      "value": "Canadian Hockey League (member league)",
+      "quote": "one of three leagues that constitutes the Canadian Hockey League",
+      "url": "https://en.wikipedia.org/wiki/Western_Hockey_League"
+    },
+    "summary": "Major junior league in Western Canada and the Northwestern United States, founded in 1966, one of three leagues of the Canadian Hockey League; its champion wins the Ed Chynoweth Cup and advances to the Memorial Cup.",
+    "sources": [
+      {
+        "url": "https://chl.ca/whl/teams/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Western_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Team names from official WHL teams page; count quote from Wikipedia ('is composed of 23 teams'; 17 Canada, 6 USA; a 24th team planned for 2027 per Wikipedia). The championship quote is only the trophy name as relayed by the fetch tool, not a full sentence. Wikipedia calls it 'the highest level of junior hockey in Canada'; it was sanctioned by the CAHA from 1970. Note the CHL itself was also constituted under the name 'Canadian Major Junior Hockey League' in 1975 (CHL article) - same name, different bodies."
+  },
+  {
+    "id": "qmjhl",
+    "status": "verified",
+    "name": "Quebec Maritimes Junior Hockey League",
+    "abbr": "QMJHL / LHJMQ",
+    "countries": [
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "junior",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1969",
+      "quote": "In Quebec, the QMJHL had already formed in 1969",
+      "url": "https://chl.ca/article/half-a-century-of-excellence-the-chl-at-50"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Gilles-Courteau Trophy",
+      "quote": "Gilles-Courteau Trophy",
+      "url": "https://en.wikipedia.org/wiki/Quebec_Maritimes_Junior_Hockey_League"
+    },
+    "teams": {
+      "count": 18,
+      "season": "2026-27 (official teams page, rules/suspension links say 2026-27)",
+      "names": [
+        "Newfoundland Regiment",
+        "Baie-Comeau Drakkar",
+        "Blainville-Boisbriand Armada",
+        "Cape Breton Screaming Eagles",
+        "Charlottetown Islanders",
+        "Chicoutimi Saguenéens",
+        "Drummondville Voltigeurs",
+        "Gatineau Olympiques",
+        "Halifax Mooseheads",
+        "Moncton Wildcats",
+        "Québec Remparts",
+        "Rimouski Océanic",
+        "Rouyn-Noranda Huskies",
+        "Saint John Sea Dogs",
+        "Shawinigan Cataractes",
+        "Sherbrooke Phœnix",
+        "Val-d’Or Foreurs",
+        "Victoriaville Tigres"
+      ],
+      "quote": "relocation of the Acadie-Bathurst Titan to St. John's",
+      "url": "https://en.wikipedia.org/wiki/Quebec_Maritimes_Junior_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Canadian Hockey League (member league)",
+      "quote": "the Western Hockey League (WHL), the Ontario Hockey League (OHL), and the Quebec Maritimes Junior Hockey League (QMJHL)",
+      "url": "https://chl.ca/article/half-a-century-of-excellence-the-chl-at-50"
+    },
+    "summary": "Major junior league founded in 1969, one of three CHL leagues; renamed from Quebec Major Junior Hockey League to Quebec Maritimes Junior Hockey League in December 2023. Its playoff champion receives the Gilles-Courteau Trophy and plays in the Memorial Cup.",
+    "sources": [
+      {
+        "url": "https://chl.ca/lhjmq/en/teams/",
+        "kind": "official"
+      },
+      {
+        "url": "https://chl.ca/article/half-a-century-of-excellence-the-chl-at-50",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Quebec_Maritimes_Junior_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "CURRENT NAME: Quebec Maritimes Junior Hockey League / French 'Ligue de hockey junior Maritimes Québec' (league_name field on official site); formerly Quebec Major Junior Hockey League, renamed Dec 2023 (Wikipedia). TEAM LIST DISCREPANCY: the official teams page (chl.ca/lhjmq/en/teams) still listed 'Acadie-Bathurst Titan', but the chl.ca navigation menu shows 'Regiment' instead and Wikipedia states the Titan relocated to St. John's as the Newfoundland Regiment for 2025-26; the list here substitutes Newfoundland Regiment for the Titan (the only edit). Wikipedia also reports a franchise awarded in Nov 2026 for Saint-Constant to debut 2030-31. Countries: all current teams are in Canada (Quebec and Atlantic provinces) per the list; not separately quoted."
+  },
+  {
+    "id": "ushl",
+    "status": "verified",
+    "name": "United States Hockey League",
+    "abbr": "USHL",
+    "countries": [
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "junior",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1947",
+      "quote": "established as the American Amateur Hockey League in 1947",
+      "url": "https://en.wikipedia.org/wiki/United_States_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Clark Cup",
+      "quote": "Clark Cup",
+      "url": "https://en.wikipedia.org/wiki/United_States_Hockey_League"
+    },
+    "teams": {
+      "count": 16,
+      "season": "2025-26",
+      "names": [
+        "Cedar Rapids RoughRiders",
+        "Chicago Steel",
+        "Dubuque Fighting Saints",
+        "Green Bay Gamblers",
+        "Madison Capitols",
+        "Muskegon Lumberjacks",
+        "USA Hockey National Team Development Program",
+        "Youngstown Phantoms",
+        "Des Moines Buccaneers",
+        "Fargo Force",
+        "Lincoln Stars",
+        "Omaha Lancers",
+        "Sioux City Musketeers",
+        "Sioux Falls Stampede",
+        "Tri-City Storm",
+        "Waterloo Black Hawks"
+      ],
+      "quote": "16 active teams",
+      "url": "https://en.wikipedia.org/wiki/United_States_Hockey_League"
+    },
+    "governingBody": {
+      "value": "USA Hockey",
+      "quote": "the country's top sanctioned junior hockey league, classified as Tier I",
+      "url": "https://en.wikipedia.org/wiki/United_States_Hockey_League"
+    },
+    "summary": "The top junior league in the United States sanctioned by USA Hockey, classified Tier I; teams in the Midwest and Great Plains compete for the Clark Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/United_States_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site about page returned 404; all facts from Wikipedia. Team list labelled 2025-26 on Wikipedia; no 2026-27 list read. Most recent Clark Cup winner per Wikipedia: Sioux Falls Stampede. Governing-body quote shows tier; that USA Hockey sanctions the league was relayed by the fetch tool without a separate verbatim quote."
+  },
+  {
+    "id": "nahl",
+    "status": "verified",
+    "name": "North American Hockey League",
+    "abbr": "NAHL",
+    "countries": [
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "junior",
+    "tier": 2,
+    "active": true,
+    "founded": {
+      "value": "1975",
+      "quote": "From its beginning in 1975",
+      "url": "https://en.wikipedia.org/wiki/North_American_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Robertson Cup",
+      "quote": "The Cup is the oldest junior hockey trophy in the United States.",
+      "url": "https://en.wikipedia.org/wiki/North_American_Hockey_League"
+    },
+    "teams": {
+      "count": 36,
+      "season": "2026-27",
+      "names": [
+        "Aberdeen Wings",
+        "Austin Bruins",
+        "Bismarck Bobcats",
+        "Minot Minotauros",
+        "St. Cloud Norsemen",
+        "Watertown Shamrocks",
+        "Danbury Jr. Hat Tricks",
+        "Elmira Aviators",
+        "Johnstown Tomahawks",
+        "Maryland Black Bears",
+        "New Hampshire Mountain Kings",
+        "New Jersey Titans",
+        "Northeast Generals",
+        "Philadelphia Rebels",
+        "Anchorage Wolverines",
+        "Fairbanks Ice Dogs",
+        "Janesville Jets",
+        "Kenai River Brown Bears",
+        "Minnesota Mallards",
+        "Minnesota Wilderness",
+        "Springfield Jr. Blues",
+        "Wisconsin Windigo",
+        "Amarillo Wranglers",
+        "Corpus Christi IceRays",
+        "El Paso Rhinos",
+        "Houston Bulls",
+        "Lone Star Brahmas",
+        "New Mexico Ice Wolves",
+        "Odessa Jackalopes",
+        "Oklahoma Warriors",
+        "Shreveport Mudbugs",
+        "Billings Cattle Punchers",
+        "Grand Junction River Hawks",
+        "Idaho Falls Spud Kings",
+        "Ogden Mustangs",
+        "Pueblo Peppers"
+      ],
+      "quote": "US Tier II junior ice hockey league",
+      "url": "https://en.wikipedia.org/wiki/North_American_Hockey_League"
+    },
+    "governingBody": {
+      "value": "USA Hockey",
+      "quote": "Sanctioned by USA Hockey.",
+      "url": "https://en.wikipedia.org/wiki/North_American_Hockey_League"
+    },
+    "summary": "A US Tier II junior league sanctioned by USA Hockey, dating from 1975, with 36 teams in five divisions in 2026-27; its playoff trophy is the Robertson Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/North_American_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site nahl.com returned 403; all facts from Wikipedia. The teams quote is the tier statement; the count (36 in five divisions for 2026-27) was relayed by the fetch tool. Some new names (e.g. Minnesota Mallards, Pueblo Peppers, Grand Junction River Hawks) were not cross-checked."
+  },
+  {
+    "id": "bchl",
+    "status": "verified",
+    "name": "British Columbia Hockey League",
+    "abbr": "BCHL",
+    "countries": [
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "junior",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1961",
+      "quote": "Okanagan-Mainline Junior \"A\" Hockey League",
+      "url": "https://en.wikipedia.org/wiki/British_Columbia_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Rogers BCHL Cup (formerly Fred Page Cup)",
+      "quote": "League Championship (Rogers BCHL Cup)",
+      "url": "https://bchl.ca/about/"
+    },
+    "teams": {
+      "count": 20,
+      "season": "current per Wikipedia (season not stated)",
+      "names": [
+        "Alberni Valley Bulldogs",
+        "Cowichan Valley Capitals",
+        "Nanaimo Clippers",
+        "Powell River Kings",
+        "Victoria Grizzlies",
+        "Chilliwack Chiefs",
+        "Coquitlam Express",
+        "Langley Rivermen",
+        "Prince George Spruce Kings",
+        "Surrey Eagles",
+        "Cranbrook Bucks",
+        "Salmon Arm Silverbacks",
+        "Trail Smoke Eaters",
+        "Vernon Vipers",
+        "West Kelowna Warriors",
+        "Blackfalds Bulldogs",
+        "Brooks Bandits",
+        "Okotoks Oilers",
+        "Sherwood Park Crusaders",
+        "Spruce Grove Saints"
+      ],
+      "quote": "20 clubs, organized into Coastal and Interior conferences",
+      "url": "https://en.wikipedia.org/wiki/British_Columbia_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "Junior league founded in 1961 as the Okanagan-Mainline Junior \"A\" Hockey League, with 20 clubs in British Columbia and Alberta; independent of Hockey Canada since 2023. Its championship is the Rogers BCHL Cup, formerly the Fred Page Cup.",
+    "sources": [
+      {
+        "url": "https://bchl.ca/about/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/British_Columbia_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Per Wikipedia, on 1 May 2023 the league chose not to renew its agreement with Hockey Canada and became independent; so governingBody is null (no sanctioning body read). Five Alberta teams joined in 2024. Official site's Rosters menu lists 20 teams. Founding quote is the original league name, not a full sentence; year 1961 as relayed from Wikipedia. Tier not stated."
+  },
+  {
+    "id": "ncaa-d1-men",
+    "status": "partial",
+    "name": "NCAA Division I men's ice hockey",
+    "abbr": "NCAA D-I",
+    "countries": [
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "college",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1948 (first national championship)",
+      "quote": "since 1948",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_ice_hockey"
+    },
+    "ended": null,
+    "championship": {
+      "value": "NCAA Division I Men's Ice Hockey Championship (Frozen Four)",
+      "quote": "Frozen Four",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_ice_hockey"
+    },
+    "teams": {
+      "count": 63,
+      "season": "2025-26",
+      "names": [],
+      "quote": "63 men's ice hockey teams",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_ice_hockey"
+    },
+    "governingBody": {
+      "value": "National Collegiate Athletic Association (NCAA)",
+      "quote": "National Collegiate Athletic Association",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_ice_hockey"
+    },
+    "summary": "US college men's ice hockey's top division, with 63 teams in 2025-26 in six conferences; the national title is decided by a 16-team single-elimination tournament ending with the Frozen Four.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_ice_hockey",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Conferences 2025-26 (Wikipedia): Atlantic Hockey America, Big Ten Conference, Central Collegiate Hockey Association, ECAC Hockey, Hockey East Association, National Collegiate Hockey Conference. Wikipedia is inconsistent on the first championship (says 'since 1948' but history section mentions a tournament instituted by 1947). 2026-27 changes from search snippets only (not verified by opening pages): Tennessee State begins D-I play in 2026-27; St. Thomas joins NCHC as 10th member in 2026-27; Maryville transitioning; a Hockey News piece reported Mercyhurst dropping men's hockey. ncaa.com 2026-27 preview pages returned empty content. Program names not listed (63 teams); teams.names left empty."
+  },
+  {
+    "id": "usports-men",
+    "status": "partial",
+    "name": "U Sports men's ice hockey",
+    "abbr": "U SPORTS",
+    "countries": [
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "college",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1963 (first national championship)",
+      "quote": "The first ever national championship was competed for in Kingston, Ontario.",
+      "url": "https://en.wikipedia.org/wiki/U_Sports_men%27s_ice_hockey"
+    },
+    "ended": null,
+    "championship": {
+      "value": "David Johnston University Cup",
+      "quote": "awarded to the U Sports Men's Hockey Championship team",
+      "url": "https://en.wikipedia.org/wiki/U_Sports_men%27s_ice_hockey"
+    },
+    "teams": {
+      "count": 35,
+      "season": "not stated by the source",
+      "names": [],
+      "quote": "U Sports with 35 men's ice hockey teams",
+      "url": "https://en.wikipedia.org/wiki/U_Sports_men%27s_ice_hockey"
+    },
+    "governingBody": {
+      "value": "U Sports",
+      "quote": "Canada's governing body for university sports",
+      "url": "https://en.wikipedia.org/wiki/U_Sports_men%27s_ice_hockey"
+    },
+    "summary": "Canadian university men's ice hockey under U Sports, with teams in three conferences (AUS, OUA, Canada West) competing for the David Johnston University Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/U_Sports_men%27s_ice_hockey",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Year 1963 comes from the start of Wikipedia's championship list (1963 CIAU University Cup), not from prose; the quote does not state the year. Team count 35 from infobox/history; the lead's figure of 48 is dated 2018. Season of the count not stated. Conferences: Atlantic University Sport, Ontario University Athletics, Canada West. Official usports.ca not fetched."
+  },
+  {
+    "id": "pwhl",
+    "status": "verified",
+    "name": "Professional Women's Hockey League",
+    "abbr": "PWHL",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "women",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2023",
+      "quote": "Launched in 2023",
+      "url": "https://en.wikipedia.org/wiki/Professional_Women%27s_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Walter Cup",
+      "quote": "a trophy named after the league's financial backers, the Walter family",
+      "url": "https://en.wikipedia.org/wiki/Professional_Women%27s_Hockey_League"
+    },
+    "teams": {
+      "count": 12,
+      "season": "2026-27",
+      "names": [
+        "Vancouver Goldeneyes",
+        "Seattle Torrent",
+        "San Jose Sea Lions",
+        "Vegas Vanguards",
+        "Minnesota Frost",
+        "Detroit Clutch",
+        "Hamilton Havoc",
+        "Toronto Sceptres",
+        "Ottawa Charge",
+        "New York Sirens",
+        "Montréal Victoire",
+        "Boston Fleet"
+      ],
+      "quote": "bringing the total number of teams in the league up to 12",
+      "url": "https://en.wikipedia.org/wiki/Professional_Women%27s_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "Women's professional league launched in 2023 (first season from January 2024), owned by the Mark Walter Group; 12 teams in 2026-27, seven in the US and five in Canada, competing for the Walter Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Professional_Women%27s_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official thepwhl.com teams page was rate-limited then 404; all facts from Wikipedia. Expansion per Wikipedia: Vancouver (announced 23 Apr 2025), Seattle (30 Apr 2025), Detroit (6 May 2026), Hamilton and Las Vegas (13 May 2026), San Jose (19 May 2026). Successor in the sense that PHF assets were sold to Mark Walter Group/BJK Enterprises, who launched the PWHL (PHF article). conference split: West (Vancouver, Seattle, San Jose, Vegas, Minnesota, Detroit), East (Hamilton, Toronto, Ottawa, New York, Montréal, Boston)."
+  },
+  {
+    "id": "ncaa-d1-women",
+    "status": "partial",
+    "name": "NCAA women's ice hockey (National Collegiate / Division I)",
+    "abbr": "NCAA",
+    "countries": [
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "women",
+    "kind": "college",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2001 (first NCAA championship)",
+      "quote": "The NCAA championship of women's ice hockey began in 2001.",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_women%27s_ice_hockey"
+    },
+    "ended": null,
+    "championship": {
+      "value": "National Collegiate Women's Ice Hockey Championship",
+      "quote": "National Collegiate Women's Ice Hockey Championship",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_women%27s_ice_hockey"
+    },
+    "teams": {
+      "count": 45,
+      "season": "2025-26",
+      "names": [],
+      "quote": "45 Division I women's teams",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_ice_hockey"
+    },
+    "governingBody": {
+      "value": "National Collegiate Athletic Association (NCAA)",
+      "quote": "held in the United States by the National Collegiate Athletic Association",
+      "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_women%27s_ice_hockey"
+    },
+    "summary": "Top-level US college women's ice hockey (the NCAA 'National Collegiate' division), whose national championship, begun in 2001, is an 11-team single-elimination tournament.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_women%27s_ice_hockey",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_ice_hockey",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Women's top level is officially 'National Collegiate' (open to D-I and D-II schools), not strictly 'Division I'. 'a single elimination competition of eleven teams' = tournament field, not program count. Program count 45 (2025-26) was read on the NCAA Division I men's ice hockey Wikipedia page; the quoted phrase is as relayed by the fetch tool. Recognised conferences: Atlantic Hockey America, ECAC Hockey, Hockey East, New England Women's Hockey Alliance, Western Collegiate Hockey Association."
+  },
+  {
+    "id": "usports-women",
+    "status": "partial",
+    "name": "U Sports women's ice hockey",
+    "abbr": "U SPORTS",
+    "countries": [
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "women",
+    "kind": "college",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1998 (first national championship)",
+      "quote": "the first Canadian national university championship in women's ice hockey took place",
+      "url": "https://en.wikipedia.org/wiki/U_Sports_women%27s_ice_hockey"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 35,
+      "season": "not stated by the source",
+      "names": [],
+      "quote": "There are 35 teams, all of which are based in Canada.",
+      "url": "https://en.wikipedia.org/wiki/U_Sports_women%27s_ice_hockey"
+    },
+    "governingBody": {
+      "value": "U Sports",
+      "quote": "Canada's governing body for university sports",
+      "url": "https://en.wikipedia.org/wiki/U_Sports_women%27s_ice_hockey"
+    },
+    "summary": "Canadian university women's ice hockey under U Sports, with 35 teams in four conferences; the first national championship took place in March 1998 (won by Concordia).",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/U_Sports_women%27s_ice_hockey",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Championship trophy name not found: the page linked the 'Dr. Judy McCaw trophy' only to the earlier OWIAA championship (1972-1997). Conferences: Atlantic University Sport, Canada West, Ontario University Athletics, Réseau du sport étudiant du Québec. Season of the count not stated."
+  },
+  {
+    "id": "cwhl",
+    "status": "verified",
+    "name": "Canadian Women's Hockey League",
+    "abbr": "CWHL",
+    "countries": [
+      "Canada",
+      "United States",
+      "China"
+    ],
+    "region": "north-america",
+    "sex": "women",
+    "kind": "semi-professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "2007",
+      "quote": "Established in 2007",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Women%27s_Hockey_League"
+    },
+    "ended": {
+      "value": "2019",
+      "quote": "discontinued operations on May 1, 2019",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Women%27s_Hockey_League"
+    },
+    "championship": {
+      "value": "Clarkson Cup",
+      "quote": "Clarkson Cup",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Women%27s_Hockey_League"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2018-19 (final season)",
+      "names": [
+        "Calgary Inferno",
+        "Les Canadiennes de Montréal",
+        "Markham Thunder",
+        "Shenzhen KRS Vanke Rays",
+        "Toronto Furies",
+        "Worcester Blades"
+      ],
+      "quote": "Calgary Inferno, Les Canadiennes de Montréal, Markham Thunder, Shenzhen KRS Vanke Rays, Toronto Furies, and Worcester Blades",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Women%27s_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "Women's senior league established in 2007 in the Toronto, Montreal and Ottawa areas; it discontinued operations on 1 May 2019 after 12 seasons, citing financial instability.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Canadian_Women%27s_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Kind: Wikipedia calls it a 'women's senior league'; 'semi-professional' is a classification choice, not read. Reason for folding: 'financial instability due in part to the fragmentation of corporate sponsors between the CWHL and NWHL'. The Clarkson Cup became its playoff championship trophy. The teams quote was relayed list form by the fetch tool. Absorbed the WWHL in 2011 per the WWHL article (see wwhl)."
+  },
+  {
+    "id": "nwhl-phf",
+    "status": "verified",
+    "name": "Premier Hockey Federation (founded as National Women's Hockey League)",
+    "abbr": "PHF / NWHL",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "women",
+    "kind": "professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "2015",
+      "quote": "established in 2015 as the National Women's Hockey League",
+      "url": "https://en.wikipedia.org/wiki/Premier_Hockey_Federation"
+    },
+    "ended": {
+      "value": "2023",
+      "quote": "ceased operations on June 29, 2023",
+      "url": "https://en.wikipedia.org/wiki/Premier_Hockey_Federation"
+    },
+    "championship": {
+      "value": "Isobel Cup",
+      "quote": "Isobel Cup",
+      "url": "https://en.wikipedia.org/wiki/Premier_Hockey_Federation"
+    },
+    "teams": {
+      "count": 7,
+      "season": "2022-23 (final season)",
+      "names": [
+        "Boston Pride",
+        "Buffalo Beauts",
+        "Connecticut Whale",
+        "Metropolitan Riveters",
+        "Minnesota Whitecaps",
+        "Montreal Force",
+        "Toronto Six"
+      ],
+      "quote": "Canada (2 teams) and the United States (5 teams)",
+      "url": "https://en.wikipedia.org/wiki/Premier_Hockey_Federation"
+    },
+    "governingBody": null,
+    "summary": "Women's professional league established in 2015 as the National Women's Hockey League and renamed Premier Hockey Federation in September 2021; it ceased operations in June 2023 after being sold to the Mark Walter Group and BJK Enterprises, who launched the PWHL.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Premier_Hockey_Federation",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Renamed PHF in September 2021. The 'ceased operations' wording is as relayed by the fetch tool from Wikipedia; the countries-count phrase used as teams quote was relayed in list form."
+  },
+  {
+    "id": "wwhl",
+    "status": "partial",
+    "name": "Western Women's Hockey League",
+    "abbr": "WWHL",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "women",
+    "kind": "amateur",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "2004",
+      "quote": "was established in 2004",
+      "url": "https://en.wikipedia.org/wiki/Western_Women%27s_Hockey_League"
+    },
+    "ended": {
+      "value": "2011 (infobox; disputed)",
+      "quote": "the WWHL was never folded properly",
+      "url": "https://en.wikipedia.org/wiki/Western_Women%27s_Hockey_League"
+    },
+    "championship": {
+      "value": "WWHL Champions Cup",
+      "quote": "The champion of the WWHL is given the WWHL Champions cup.",
+      "url": "https://en.wikipedia.org/wiki/Western_Women%27s_Hockey_League"
+    },
+    "teams": {
+      "count": 7,
+      "season": "all-time / unspecified (season not stated)",
+      "names": [
+        "British Columbia Breakers",
+        "Calgary Oval X-Treme",
+        "Edmonton Chimos",
+        "Manitoba Maple Leafs",
+        "Minnesota Whitecaps",
+        "Saskatchewan Prairie Ice",
+        "Strathmore Rockies"
+      ],
+      "quote": null,
+      "url": "https://en.wikipedia.org/wiki/Western_Women%27s_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Recreation Sports Management (manager); Hockey Alberta (sanction, 2011-12 plan)",
+      "quote": "managed by Recreation Sports Management",
+      "url": "https://en.wikipedia.org/wiki/Western_Women%27s_Hockey_League"
+    },
+    "summary": "Women's league in Western Canada with one US team, established in 2004; the CWHL announced a merger with it for 2011-12. Its last recorded champion was the Minnesota Whitecaps in 2010-11.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Western_Women%27s_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "End date unclear: infobox says 2011, CWHL announced merger for 2011-12, but article also says 'the WWHL was never folded properly'. Team list is as given on the page, not tied to one season. 'kind' (amateur) is a classification choice, not read. For its 2011-12 plan it was 'sanctioned by Hockey Alberta'."
+  }
+]

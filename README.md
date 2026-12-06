@@ -58,6 +58,7 @@ each with a German equivalent — 98 established terms and 47 renderings of the 
 | Room | Status |
 |---|---|
 | Academy, Curriculum, Atlas, Research Library | open |
+| **Almanac** — 106 leagues and competitions worldwide (85 active, 21 historical; 57 fully verified, 49 partly), with founding, end, trophy, team lists by season, sources and quotes; a timeline | open |
 | Lecture Hall, Examination Office (spaced recall, written work, course examinations), Academic Transcript | open |
 | Faculty Office (Advisor, Dean, Examiner, Research Supervisor) | open as rule-based workflows; **no AI backend connected** (see decisions) |
 | **Tactical Rink Laboratory** — editor, keyframe animation, 17 library scenarios, space-control and lane overlays, 2D/3D, compare | open |

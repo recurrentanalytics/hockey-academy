@@ -1,0 +1,798 @@
+[
+  {
+    "id": "nhl",
+    "status": "verified",
+    "name": "National Hockey League",
+    "abbr": "NHL",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1917",
+      "quote": "The National Hockey League was organized on November 26, 1917, in Montréal.",
+      "url": "https://www.nhl.com/history/a-brief-history-of-the-league"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Stanley Cup",
+      "quote": "The Carolina Hurricanes are 2026 Stanley Cup Champions!",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-win-2026-stanley-cup-final"
+    },
+    "teams": {
+      "count": 32,
+      "season": "2026-27 (current team page, Dec 2026)",
+      "names": [
+        "Carolina Hurricanes",
+        "Columbus Blue Jackets",
+        "New Jersey Devils",
+        "New York Islanders",
+        "New York Rangers",
+        "Philadelphia Flyers",
+        "Pittsburgh Penguins",
+        "Washington Capitals",
+        "Boston Bruins",
+        "Buffalo Sabres",
+        "Detroit Red Wings",
+        "Florida Panthers",
+        "Montréal Canadiens",
+        "Ottawa Senators",
+        "Tampa Bay Lightning",
+        "Toronto Maple Leafs",
+        "Chicago Blackhawks",
+        "Colorado Avalanche",
+        "Dallas Stars",
+        "Minnesota Wild",
+        "Nashville Predators",
+        "St. Louis Blues",
+        "Utah Mammoth",
+        "Winnipeg Jets",
+        "Anaheim Ducks",
+        "Calgary Flames",
+        "Edmonton Oilers",
+        "Los Angeles Kings",
+        "San Jose Sharks",
+        "Seattle Kraken",
+        "Vancouver Canucks",
+        "Vegas Golden Knights"
+      ],
+      "quote": "",
+      "url": "https://www.nhl.com/info/teams"
+    },
+    "governingBody": null,
+    "summary": "The NHL was organized in Montréal on November 26, 1917, following the suspension of the National Hockey Association; its 32 current teams compete for the Stanley Cup.",
+    "sources": [
+      {
+        "url": "https://www.nhl.com/info/teams",
+        "kind": "official"
+      },
+      {
+        "url": "https://www.nhl.com/history/a-brief-history-of-the-league",
+        "kind": "official"
+      },
+      {
+        "url": "https://www.nhl.com/news/nhl-celebrates-100th-anniversary-of-founding-293253526",
+        "kind": "official"
+      },
+      {
+        "url": "https://www.nhl.com/news/carolina-hurricanes-win-2026-stanley-cup-final",
+        "kind": "official"
+      }
+    ],
+    "notes": "NHL.com: formed 'following the suspension of operations by the National Hockey Association of Canada Limited (NHA)'. Some accounts cite Nov 22, 1917 as founding date (search results); NHL.com states Nov 26. 2026 champion: Carolina Hurricanes (over Vegas, six games). Teams quote is a description, not verbatim, because the team page has no count sentence. Team count counted from the list on the source page (Team list by division (Metropolitan, Atlantic, Central, Pacific); page has no sentence stating the count – 32 counted.)."
+  },
+  {
+    "id": "ahl",
+    "status": "verified",
+    "name": "American Hockey League",
+    "abbr": "AHL",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1936",
+      "quote": "was officially born in 1936",
+      "url": "https://theahl.com/news/ahl-unveils-2026-27-schedule"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Calder Cup",
+      "quote": "raise their 2026 Calder Cup championship banner",
+      "url": "https://theahl.com/news/ahl-unveils-2026-27-schedule"
+    },
+    "teams": {
+      "count": 32,
+      "season": "2026-27",
+      "names": [
+        "Charlotte Checkers",
+        "Hartford Wolf Pack",
+        "Hershey Bears",
+        "Lehigh Valley Phantoms",
+        "Providence Bruins",
+        "Springfield Thunderbirds",
+        "Wilkes-Barre/Scranton Penguins",
+        "Belleville Senators",
+        "Cleveland Monsters",
+        "Hamilton Hammers",
+        "Laval Rocket",
+        "Rochester Americans",
+        "Syracuse Crunch",
+        "Toronto Marlies",
+        "Utica Comets",
+        "Chicago Wolves",
+        "Grand Rapids Griffins",
+        "Iowa Wild",
+        "Manitoba Moose",
+        "Milwaukee Admirals",
+        "Rockford IceHogs",
+        "Texas Stars",
+        "Abbotsford Canucks",
+        "Bakersfield Condors",
+        "Calgary Wranglers",
+        "Coachella Valley Firebirds",
+        "Colorado Eagles",
+        "Henderson Silver Knights",
+        "Ontario Reign",
+        "San Diego Gulls",
+        "San Jose Barracuda",
+        "Tucson Roadrunners"
+      ],
+      "quote": "The season, with 32 teams playing 72 games apiece – a total of 1,152 games",
+      "url": "https://theahl.com/news/ahl-unveils-2026-27-schedule"
+    },
+    "governingBody": null,
+    "summary": "The AHL was born in 1936 from a merger of the Canadian-American Hockey League and the International Hockey League; 2026-27 is its 91st year, with 32 teams playing for the Calder Cup.",
+    "sources": [
+      {
+        "url": "https://theahl.com/news/ahl-unveils-2026-27-schedule",
+        "kind": "official"
+      }
+    ],
+    "notes": "Season 2026-27 is the league's '91st year of operation'. Founding by merger of Canadian-American Hockey League and (an earlier) International Hockey League, per theahl.com. Team names taken from the site's navigation on that page (Atlantic/North/Central/Pacific). New York Islanders' affiliate relocated from Bridgeport to Hamilton for 2026-27. 2026 Calder Cup champion: Toronto Marlies (banner raising mentioned)."
+  },
+  {
+    "id": "echl",
+    "status": "verified",
+    "name": "ECHL",
+    "abbr": "ECHL",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1988",
+      "quote": "Formed in 1988-89 with five teams in four states",
+      "url": "https://www.oursportscentral.com/services/releases/echl-releases-2026-27-schedule/n-6361910"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Kelly Cup",
+      "quote": "The Florida Everblades captured the 2026 Kelly Cup title with a 5-4 double overtime win over the Kansas City Mavericks",
+      "url": "https://www.oursportscentral.com/services/releases/florida-claims-2026-kelly-cup-title/n-6375853"
+    },
+    "teams": {
+      "count": 30,
+      "season": "2026-27",
+      "names": [
+        "Adirondack Thunder",
+        "Allen Americans",
+        "Atlanta Gladiators",
+        "Bloomington Bison",
+        "Cincinnati Cyclones",
+        "Fort Wayne Komets",
+        "Florida Everblades",
+        "Greensboro Gargoyles",
+        "Greenville Swamp Rabbits",
+        "Idaho Steelheads",
+        "Indy Fuel",
+        "Jacksonville Icemen",
+        "Kalamazoo Wings",
+        "Kansas City Mavericks",
+        "Maine Mariners",
+        "New Mexico Goatheads",
+        "Norfolk Admirals",
+        "Orlando Solar Bears",
+        "Rapid City Rush",
+        "Reading Royals",
+        "Savannah Ghost Pirates",
+        "South Carolina Stingrays",
+        "Tahoe Knight Monsters",
+        "Toledo Walleye",
+        "Trenton Ironhawks",
+        "Trois-Rivières Lions",
+        "Tulsa Oilers",
+        "Wheeling Nailers",
+        "Wichita Thunder",
+        "Worcester Railers"
+      ],
+      "quote": "the ECHL has grown into a coast-to-coast league that will have 30 teams in 24 states and one Canadian province",
+      "url": "https://www.oursportscentral.com/services/releases/echl-releases-2026-27-schedule/n-6361910"
+    },
+    "governingBody": null,
+    "summary": "Formed in 1988-89 with five teams in four states, the ECHL has 30 teams in 24 states and one Canadian province for 2026-27; its playoff champion wins the Kelly Cup.",
+    "sources": [
+      {
+        "url": "https://www.oursportscentral.com/services/releases/echl-releases-2026-27-schedule/n-6361910",
+        "kind": "official"
+      },
+      {
+        "url": "https://www.oursportscentral.com/services/releases/florida-claims-2026-kelly-cup-title/n-6375853",
+        "kind": "official"
+      }
+    ],
+    "notes": "Both sources are ECHL press releases mirrored on OurSports Central (echl.com refused automated fetch, HTTP 405). Team names collected from the schedule release; the count matches the stated 30. Iowa's membership voluntarily suspended for 2026-27; Utah Grizzlies moved and became Trenton Ironhawks; New Mexico Goatheads are an expansion team (search results / echl.com headlines). Search snippets differed on 23 vs 24 states; the release read says 24. Name 'ECHL' formerly East Coast Hockey League – not read on a source this task."
+  },
+  {
+    "id": "sphl",
+    "status": "verified",
+    "name": "SPHL",
+    "abbr": "SPHL",
+    "countries": [
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2004",
+      "quote": "commencing with the 2004–05 season",
+      "url": "https://en.wikipedia.org/wiki/SPHL"
+    },
+    "ended": null,
+    "championship": {
+      "value": "President's Cup",
+      "quote": "all rounds of the Presidents Cup Playoffs will now be best-of-five series.",
+      "url": "https://www.railyarddawgs.com/sphl-announces-2026-2027-rule-changes-playoff-format"
+    },
+    "teams": {
+      "count": 12,
+      "season": "2026-27",
+      "names": [
+        "Athens Rock Lobsters",
+        "Birmingham Bulls",
+        "Evansville Thunderbolts",
+        "Fayetteville Marksmen",
+        "Huntsville Havoc",
+        "Knoxville Ice Bears",
+        "Macon Mayhem",
+        "Pee Dee IceCats",
+        "Pensacola Ice Flyers",
+        "Peoria Rivermen",
+        "Quad City Storm",
+        "Roanoke Rail Yard Dawgs"
+      ],
+      "quote": "12 (13 in 2027-28 Season)",
+      "url": "https://en.wikipedia.org/wiki/SPHL"
+    },
+    "governingBody": null,
+    "summary": "The SPHL is an independent minor league based in Huntersville, North Carolina, playing since 2004-05; it has 12 teams in 2026-27 and its playoffs are the Presidents Cup Playoffs.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/SPHL",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.railyarddawgs.com/sphl-announces-2026-2027-rule-changes-playoff-format",
+        "kind": "official"
+      }
+    ],
+    "notes": "thesphl.com unreachable (503/404), so team list/founding from Wikipedia. Spelling varies: 'Presidents Cup' (league release via team site) vs 'President's Cup'. Regular-season title: William B. Coffey Trophy, 'Originally known as the Commissioner's Cup'. Athens Rock Lobsters and Pee Dee IceCats moved from the FPHL for 2026-27; Mobile Mysticks scheduled to join 2027-28. Wikipedia calls it an 'independent minor league'; full name 'Southern Professional Hockey League' not read this task. Countries inferred from team cities."
+  },
+  {
+    "id": "fphl",
+    "status": "verified",
+    "name": "Federal Prospects Hockey League",
+    "abbr": "FPHL",
+    "countries": [
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2010",
+      "quote": "The FPHL began operations in November 2010 as the Federal Hockey League.",
+      "url": "https://en.wikipedia.org/wiki/Federal_Prospects_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Commissioner's Cup",
+      "quote": "Those four teams become two conference champions - and those two teams meet for one Commissioner's Cup.",
+      "url": "https://www.oursportscentral.com/services/releases/12-teams-one-championship/n-6408113"
+    },
+    "teams": {
+      "count": 17,
+      "season": "2026-27",
+      "names": [
+        "Binghamton Black Bears",
+        "Blue Ridge Bobcats",
+        "Danbury Hat Tricks",
+        "Twin City Thunderbirds",
+        "Indiana Sentinels",
+        "Motor City Rockers",
+        "Port Huron Prowlers",
+        "Watertown Wolves",
+        "Baton Rouge Kingfish",
+        "Columbus River Dragons",
+        "Mid-South Monarchs",
+        "Monroe Moccasins",
+        "Fresno Falcons",
+        "Minnesota Northern Lights",
+        "Oceanside Shock",
+        "Stockton Thunder",
+        "Topeka Scarecrows"
+      ],
+      "quote": "As our league expands to 17 teams, our playoff field is expanding with it.",
+      "url": "https://www.oursportscentral.com/services/releases/12-teams-one-championship/n-6408113"
+    },
+    "governingBody": null,
+    "summary": "The Federal Prospects Hockey League, a professional independent minor league, began in November 2010 as the Federal Hockey League; it expands to 17 teams in 2026-27 with the Commissioner's Cup as its championship.",
+    "sources": [
+      {
+        "url": "https://www.federalhockey.com/",
+        "kind": "official"
+      },
+      {
+        "url": "https://www.oursportscentral.com/services/releases/12-teams-one-championship/n-6408113",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Federal_Prospects_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site (federalhockey.com, 2026-2027) lists only nicknames (17); city prefixes taken from Wikipedia's teams table, which matches all 17 nicknames. fphl.com is a domain-for-sale page, not the league. Wikipedia infobox says founded 2009, text says began operations November 2010. Former names: Federal Hockey League; 'Federal Professional Hockey League' used occasionally 2015–2018. Commissioner: Don Kirnan (Wikipedia)."
+  },
+  {
+    "id": "lnah",
+    "status": "verified",
+    "name": "Ligue nord-américaine de hockey",
+    "abbr": "LNAH",
+    "countries": [
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "semi-professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1996",
+      "quote": "fondée en 1996 au Québec",
+      "url": "https://fr.wikipedia.org/wiki/Ligue_nord-américaine_de_hockey"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Coupe Gilles-Rousseau",
+      "quote": "Coupe Gilles-Rousseau",
+      "url": "https://fflose.com/un-club-de-hockey-quebecois-est-sacre-champion-mais-ce-qui-suit-est-impensable/"
+    },
+    "teams": {
+      "count": 8,
+      "season": "2026-27",
+      "names": [
+        "Assurancia Thetford",
+        "3L Rivière-du-Loup",
+        "Mariners Manotick",
+        "Éperviers Sorel-Tracy",
+        "National Québec",
+        "Cool FM St-Georges",
+        "Marquis Jonquière",
+        "Bataillon St-Hyacinthe"
+      ],
+      "quote": "",
+      "url": "https://www.lnah.com/"
+    },
+    "governingBody": null,
+    "summary": "The LNAH is a Quebec ice hockey league founded in 1996; it has eight teams in 2026-27 and its playoff champion receives the Coupe Gilles-Rousseau.",
+    "sources": [
+      {
+        "url": "https://www.lnah.com/",
+        "kind": "official"
+      },
+      {
+        "url": "https://fr.wikipedia.org/wiki/Ligue_nord-américaine_de_hockey",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://fflose.com/un-club-de-hockey-quebecois-est-sacre-champion-mais-ce-qui-suit-est-impensable/",
+        "kind": "news"
+      }
+    ],
+    "notes": "kind is uncertain: French Wikipedia infobox says 'Professionnel' (professional since after the 2003 rename); 'semi-professionnelle' applied to predecessor LHSPQ. Names: Ligue de hockey semi-professionnelle du Québec (1996), Ligue de hockey senior majeur du Québec (2003), then LNAH. Trophy names over time: Coupe Futura (1996–2010), Coupe Canam (2011–2014), Coupe Vertdure (2015–2023), Coupe Évirum (2024), Coupe Gilles-Rousseau (since 2025). 2026: Pétroliers de Laval swept Bataillon de Saint-Hyacinthe 4-0, then governors voted for 'l'expulsion et de la dissolution de l'organisation des Pétroliers de Laval' after trophy damaged in celebrations; the team disputed it. Team names on lnah.com are sponsor-name forms. lnah.com/historique returned empty. Team count counted from the list on the source page (Saison 2026-2027 (team list on homepage; no count sentence – 8 counted))."
+  },
+  {
+    "id": "nha",
+    "status": "verified",
+    "name": "National Hockey Association",
+    "abbr": "NHA",
+    "countries": [
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1909",
+      "quote": "was founded on December 2, 1909 at a private meeting",
+      "url": "https://en.wikipedia.org/wiki/National_Hockey_Association"
+    },
+    "ended": {
+      "value": "1917",
+      "quote": "on November 22, 1917, the other four owners voted to suspend the NHA's operations.",
+      "url": "https://en.wikipedia.org/wiki/National_Hockey_Association"
+    },
+    "championship": {
+      "value": "O'Brien Cup",
+      "quote": "The championship trophy of the NHA was the O'Brien Cup, made of solid silver, donated by the O'Brien family.",
+      "url": "https://en.wikipedia.org/wiki/National_Hockey_Association"
+    },
+    "teams": {
+      "count": 11,
+      "season": "all-time (1909–1917)",
+      "names": [
+        "Cobalt Silver Kings",
+        "Haileybury Comets",
+        "Montreal Canadiens",
+        "Montreal Shamrocks",
+        "Montreal Wanderers",
+        "Ottawa Senators",
+        "Quebec Bulldogs",
+        "Renfrew Creamery Kings",
+        "Toronto Blueshirts",
+        "Toronto Tecumsehs",
+        "Toronto 228th Battalion"
+      ],
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/National_Hockey_Association"
+    },
+    "governingBody": null,
+    "summary": "The NHA, founded December 2, 1909 in Montreal with teams in Ontario and Quebec, was the direct predecessor of the National Hockey League; operations were suspended in November 1917.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Hockey_Association",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.nhl.com/history/a-brief-history-of-the-league",
+        "kind": "official"
+      }
+    ],
+    "notes": "NHL.com calls it 'National Hockey Association of Canada Limited (NHA)'. Wikipedia infobox gives folded date December 11, 1918; permanent suspension vote September 20, 1918. Last champion Montreal Canadiens (1916–17). Toronto Tecumsehs later the Ontarios and Shamrocks. Team list taken from the source page (Infobox lists 11 teams over the league's history.)."
+  },
+  {
+    "id": "pcha",
+    "status": "verified",
+    "name": "Pacific Coast Hockey Association",
+    "abbr": "PCHA",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1911",
+      "quote": "The league was formally organized on December 7, 1911.",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Coast_Hockey_Association"
+    },
+    "ended": {
+      "value": "1924",
+      "quote": "Eventually, the league, to survive, merged with the WCHL in 1924.",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Coast_Hockey_Association"
+    },
+    "championship": {
+      "value": "Patterson Cup",
+      "quote": "The first league championship for the Patterson Cup trophy was won by the New Westminster Royals.",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Coast_Hockey_Association"
+    },
+    "teams": {
+      "count": 3,
+      "season": "1923-24 (final season)",
+      "names": [
+        "Seattle Metropolitans",
+        "Vancouver Maroons",
+        "Victoria Cougars"
+      ],
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Coast_Hockey_Association"
+    },
+    "governingBody": null,
+    "summary": "The PCHA was organized on December 7, 1911 by the Patrick family (Frank and Lester Patrick) and merged with the WCHL in 1924; its champion played the NHL champion for the Stanley Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pacific_Coast_Hockey_Association",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://www.nhl.com/news/nhl-celebrates-100th-anniversary-of-founding-293253526",
+        "kind": "official"
+      }
+    ],
+    "notes": "NHL.com: 'the NHL champion earning the right to play the winner of the Pacific Coast Hockey Association for the Stanley Cup.' Inaugural 1912 teams: New Westminster Royals, Vancouver Millionaires, Victoria Senators. Last champion: Vancouver Maroons (1923–24). Teams quote is a description, not verbatim. Team count counted from the list on the source page (Final 1923–24 season teams as listed in the article.)."
+  },
+  {
+    "id": "wchl-1921",
+    "status": "partial",
+    "name": "Western Canada Hockey League",
+    "abbr": "WCHL",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1921",
+      "quote": "founded in 1921, was a major professional ice hockey league originally based in the prairies of Canada",
+      "url": "https://en.wikipedia.org/wiki/Western_Canada_Hockey_League"
+    },
+    "ended": {
+      "value": "1926",
+      "quote": "disbanded in 1926",
+      "url": "https://en.wikipedia.org/wiki/Western_Canada_Hockey_League"
+    },
+    "championship": null,
+    "teams": {
+      "count": 6,
+      "season": "all-time (1921–1926)",
+      "names": [
+        "Calgary Tigers",
+        "Edmonton Eskimos",
+        "Regina Capitals",
+        "Saskatoon Sheiks",
+        "Vancouver Maroons",
+        "Victoria Cougars"
+      ],
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Western_Canada_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "The Western Canada Hockey League, founded in 1921, was a major professional league based in the Canadian prairies; renamed the Western Hockey League in 1925, it disbanded in 1926.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Western_Canada_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Renamed 'Western Hockey League (WHL) in 1925' – not the modern junior WHL. Absorbed PCHA in 1924 (PCHA article). League trophy name not stated on the page read; Victoria Cougars (1924–25 league champions) were 'the last non-NHL team to win the Stanley Cup'. Country split: five Canadian teams, one U.S. team. Team list taken from the source page (Team list from the article (Regina later Portland Rosebuds; Saskatoon earlier Crescents/Moose Jaw Sheiks).)."
+  },
+  {
+    "id": "wha",
+    "status": "verified",
+    "name": "World Hockey Association",
+    "abbr": "WHA",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1971",
+      "quote": "The World Hockey Association was founded in 1971 by American promoters Dennis Murphy and Gary Davidson.",
+      "url": "https://en.wikipedia.org/wiki/World_Hockey_Association"
+    },
+    "ended": {
+      "value": "1979",
+      "quote": "The agreement officially took effect on June 22, 1979.",
+      "url": "https://en.wikipedia.org/wiki/World_Hockey_Association"
+    },
+    "championship": {
+      "value": "Avco World Trophy",
+      "quote": "later renamed the Avco World Trophy",
+      "url": "https://en.wikipedia.org/wiki/World_Hockey_Association"
+    },
+    "teams": {
+      "count": 6,
+      "season": "1978-79 (final season)",
+      "names": [
+        "Edmonton Oilers",
+        "New England Whalers",
+        "Quebec Nordiques",
+        "Winnipeg Jets",
+        "Cincinnati Stingers",
+        "Birmingham Bulls"
+      ],
+      "quote": "By the end of the final season, only six teams remained.",
+      "url": "https://en.wikipedia.org/wiki/World_Hockey_Association"
+    },
+    "governingBody": null,
+    "summary": "The WHA was founded in 1971 by Dennis Murphy and Gary Davidson; play began in 1972 and it ended in 1979, when the Oilers, Whalers, Nordiques and Jets joined the NHL.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/World_Hockey_Association",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Brief gives 1972–1979 (playing seasons); article says founded 1971, twelve teams announced November 1, 1971. 1978-79 standings table also lists Indianapolis Racers (folded during that season), conflicting with 'six teams remained'. New England Whalers renamed Hartford Whalers on joining NHL."
+  },
+  {
+    "id": "ihl-1945",
+    "status": "verified",
+    "name": "International Hockey League",
+    "abbr": "IHL",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1945",
+      "quote": "The IHL was formed on December 5, 1945, in a three-hour meeting at the Norton Palmer Hotel in Windsor, Ontario.",
+      "url": "https://en.wikipedia.org/wiki/International_Hockey_League_(1945–2001)"
+    },
+    "ended": {
+      "value": "2001",
+      "quote": "folded after the 2000–01 season",
+      "url": "https://en.wikipedia.org/wiki/International_Hockey_League_(1945–2001)"
+    },
+    "championship": {
+      "value": "Turner Cup",
+      "quote": "The Turner Cup was the championship trophy of the International Hockey League.",
+      "url": "https://en.wikipedia.org/wiki/International_Hockey_League_(1945–2001)"
+    },
+    "teams": {
+      "count": 7,
+      "season": "2000-01 (final season)",
+      "names": [
+        "Chicago Wolves",
+        "Grand Rapids Griffins",
+        "Houston Aeros",
+        "Utah Grizzlies",
+        "Milwaukee Admirals",
+        "Manitoba Moose"
+      ],
+      "quote": "Six of the surviving seven teams merged into the AHL in 2001.",
+      "url": "https://en.wikipedia.org/wiki/International_Hockey_League_(1945–2001)"
+    },
+    "governingBody": null,
+    "summary": "The IHL, a minor professional league formed December 5, 1945 in Windsor, Ontario, served as an alternate NHL farm system and folded after 2000-01, when six of its seven teams joined the AHL.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/International_Hockey_League_(1945–2001)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Only six of the seven final-season teams are named on the page read (those that joined the AHL). Distinct from the earlier IHL (1929–1936) that merged into the AHL per theahl.com."
+  },
+  {
+    "id": "chl-1992",
+    "status": "verified",
+    "name": "Central Hockey League",
+    "abbr": "CHL",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1992",
+      "quote": "operated from 1992 until 2014",
+      "url": "https://en.wikipedia.org/wiki/Central_Hockey_League"
+    },
+    "ended": {
+      "value": "2014",
+      "quote": "the ECHL accepted the remaining seven teams as members in October 2014",
+      "url": "https://en.wikipedia.org/wiki/Central_Hockey_League"
+    },
+    "championship": {
+      "value": "Ray Miron President's Cup",
+      "quote": "The Levins Cup was renamed the Ray Miron President's Cup.",
+      "url": "https://en.wikipedia.org/wiki/Central_Hockey_League"
+    },
+    "teams": {
+      "count": 10,
+      "season": "2013-14 (final season)",
+      "names": [
+        "Allen Americans",
+        "Arizona Sundogs",
+        "Brampton Beast",
+        "Denver Cutthroats",
+        "Missouri Mavericks",
+        "Quad City Mallards",
+        "Rapid City Rush",
+        "St. Charles Chill",
+        "Tulsa Oilers",
+        "Wichita Thunder"
+      ],
+      "quote": "",
+      "url": "https://en.wikipedia.org/wiki/Central_Hockey_League"
+    },
+    "governingBody": null,
+    "summary": "The Central Hockey League was a mid-level minor professional league that operated from 1992 until 2014, when the ECHL accepted its remaining seven teams.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Central_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Ended after 22 seasons. Championship formerly Levins Cup (named for Bill Levins). Not to be confused with the Canadian Hockey League (junior) or the earlier Central (Professional) Hockey League (1963–1984). Teams quote is a description, not verbatim. Team count counted from the list on the source page (Final-season teams from the article's team table.)."
+  },
+  {
+    "id": "ahac",
+    "status": "partial",
+    "name": "Amateur Hockey Association of Canada",
+    "abbr": "AHAC",
+    "countries": [
+      "Canada"
+    ],
+    "region": "north-america",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1886",
+      "quote": "founded on 8 December 1886, in existence until 1898",
+      "url": "https://en.wikipedia.org/wiki/Amateur_Hockey_Association_of_Canada"
+    },
+    "ended": {
+      "value": "1898",
+      "quote": "founded on 8 December 1886, in existence until 1898",
+      "url": "https://en.wikipedia.org/wiki/Amateur_Hockey_Association_of_Canada"
+    },
+    "championship": null,
+    "teams": {
+      "count": 5,
+      "season": "1898 (final season)",
+      "names": [
+        "Montreal HC",
+        "Montreal Shamrocks",
+        "Montreal Victorias",
+        "Ottawa HC",
+        "Quebec HC"
+      ],
+      "quote": "Montreal HC, Montreal Shamrocks, Montreal Victorias†, Ottawa HC and Quebec HC",
+      "url": "https://en.wikipedia.org/wiki/Amateur_Hockey_Association_of_Canada"
+    },
+    "governingBody": null,
+    "summary": "The AHAC, founded in Montreal on 8 December 1886 and in existence until 1898, was considered Canada's top league; its 1893 champion Montreal HC was the first Stanley Cup winner.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Amateur_Hockey_Association_of_Canada",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "No league trophy name stated on the page; 'Montreal was awarded the Cup as the champions of the AHAC since the AHAC was considered the top league of Canada.' (Dominion Hockey Challenge Cup, later Stanley Cup). Succeeded in December 1898 by the Canadian Amateur Hockey League, formed by withdrawing clubs. Last champion Montreal Victorias (1898)."
+  }
+]

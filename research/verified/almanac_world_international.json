@@ -1,0 +1,1459 @@
+[
+  {
+    "id": "alih",
+    "status": "verified",
+    "name": "Asia League Ice Hockey",
+    "abbr": "ALIH",
+    "countries": [
+      "Japan",
+      "South Korea"
+    ],
+    "region": "asia",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2003",
+      "quote": "The league was formed in 2003 due to declining popularity in the Japan Ice Hockey League",
+      "url": "https://en.wikipedia.org/wiki/Asia_League_Ice_Hockey"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Championship Trophy",
+      "quote": "the winner is awarded the Championship Trophy",
+      "url": "https://en.wikipedia.org/wiki/Asia_League_Ice_Hockey"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2026-27",
+      "names": [
+        "HL Anyang",
+        "Nikkō Ice Bucks",
+        "Red Eagles Hokkaido",
+        "Stars Kobe",
+        "Tohoku Free Blades",
+        "Yokohama Grits"
+      ],
+      "quote": "consists of six teams, with five teams from Japan and one from South Korea",
+      "url": "https://en.wikipedia.org/wiki/Asia_League_Ice_Hockey"
+    },
+    "governingBody": null,
+    "summary": "Professional ice hockey league based in East Asia, formed in 2003; currently six teams, five from Japan and one from South Korea.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Asia_League_Ice_Hockey",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site alih.ice-hockey.jp not reachable from this session. Team renamings read: Oji Paper -> Oji Eagles (2008), now Red Eagles Hokkaido; Kokudo -> Seibu Prince Rabbits (2006). No governing body named beyond 'an association which operates a professional ice hockey league'."
+  },
+  {
+    "id": "jihl",
+    "status": "partial",
+    "name": "Japan Ice Hockey League",
+    "abbr": "JIHL",
+    "countries": [
+      "Japan"
+    ],
+    "region": "asia",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1966",
+      "quote": "began in 1966 and ended in 2004 when it was replaced by Asia League Ice Hockey",
+      "url": "https://en.wikipedia.org/wiki/Japan_Ice_Hockey_League"
+    },
+    "ended": {
+      "value": "2004",
+      "quote": "in 2004 the 38-year-old JIHL was abandoned in favor of Asia League Ice Hockey.",
+      "url": "https://en.wikipedia.org/wiki/Japan_Ice_Hockey_League"
+    },
+    "championship": null,
+    "teams": null,
+    "governingBody": null,
+    "summary": "Japan's national league from 1966 to 2004, replaced by Asia League Ice Hockey.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Japan_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "kind not stated by source (set 'amateur' as placeholder; may have been company-team league). No trophy mentioned. Japan Ice Hockey Federation only in external links."
+  },
+  {
+    "id": "all-japan-championship",
+    "status": "partial",
+    "name": "All Japan Ice Hockey Championship",
+    "abbr": "",
+    "countries": [
+      "Japan"
+    ],
+    "region": "asia",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1930",
+      "quote": "began in 1930",
+      "url": "https://en.wikipedia.org/wiki/All_Japan_Ice_hockey_Championship"
+    },
+    "ended": null,
+    "championship": {
+      "value": "All Japan Championship title (single-elimination tournament)",
+      "quote": "single-elimination tournament",
+      "url": "https://en.wikipedia.org/wiki/All_Japan_Ice_hockey_Championship"
+    },
+    "teams": null,
+    "governingBody": {
+      "value": "Japan Ice Hockey Federation",
+      "quote": "organized by the Japan Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/All_Japan_Ice_hockey_Championship"
+    },
+    "summary": "Annual national cup tournament in Japan organized by the Japan Ice Hockey Federation, first held 1930; most recent winner read: H.C. Tochigi Nikkō Ice Bucks (2024).",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/All_Japan_Ice_hockey_Championship",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Open to professional, amateur and university teams (per search snippet). Most titles: Oji Eagles, 36 (sources differ 35/36). Some sources give 1933 as start. 'kind' set amateur though pro teams compete. No team list (tournament)."
+  },
+  {
+    "id": "korea-national-championship",
+    "status": "partial",
+    "name": "Korea National Ice Hockey Championship",
+    "abbr": "",
+    "countries": [
+      "South Korea"
+    ],
+    "region": "asia",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1946",
+      "quote": "The inaugural edition was held in 1946.",
+      "url": "https://en.wikipedia.org/wiki/Korea_National_Ice_Hockey_Championship"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": null,
+    "governingBody": {
+      "value": "Korea Ice Hockey Association",
+      "quote": "Any team from South Korea could participate, as long as it is a member of the Korea Ice Hockey Association.",
+      "url": "https://en.wikipedia.org/wiki/Korea_National_Ice_Hockey_Championship"
+    },
+    "summary": "Annual national tournament in South Korea open to member teams of the Korea Ice Hockey Association; most recent winner read: HL Anyang (2024).",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Korea_National_Ice_Hockey_Championship",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "South Korea has no current national league found; its pro club HL Anyang plays in Asia League Ice Hockey. A former Korean Ice Hockey League ran 1995-96 to 2003-04 (search snippet only, page not opened). Some sources give 1947 as start. Women: 2026 Handon Cup Women's Ice Hockey League mentioned in news search snippet only."
+  },
+  {
+    "id": "cihl",
+    "status": "partial",
+    "name": "Chinese Ice Hockey League",
+    "abbr": "CIHL",
+    "countries": [
+      "China"
+    ],
+    "region": "asia",
+    "sex": "men",
+    "kind": "professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2024",
+      "quote": "In 2024, China launched its domestic professional league, the Chinese Ice Hockey League (CIHL).",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_in_China"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 4,
+      "season": "2024-25",
+      "names": [
+        "Beijing Lions",
+        "KRS Shenzhen",
+        "Anhui Xinhua",
+        "Liaoning Shenyang"
+      ],
+      "quote": "The inaugural 2024–25 season featured four teams – Beijing Lions, KRS Shenzhen, Anhui Xinhua, and Liaoning Shenyang",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_in_China"
+    },
+    "governingBody": {
+      "value": "Chinese Ice Hockey Association",
+      "quote": "The Chinese Ice Hockey Association acts as the governing body for the sport in the country.",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_in_China"
+    },
+    "summary": "China's domestic professional league launched in 2024; the Beijing Lions won the inaugural 2024-25 championship.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey_in_China",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Separate older Chinese Ice Hockey Championship 'was first held in 1953'. Status after 2025 not confirmed. Governing body quote is for the sport generally, not explicitly the league."
+  },
+  {
+    "id": "aihl",
+    "status": "verified",
+    "name": "Australian Ice Hockey League",
+    "abbr": "AIHL",
+    "countries": [
+      "Australia"
+    ],
+    "region": "oceania",
+    "sex": "men",
+    "kind": "semi-professional",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2000",
+      "quote": "Established in 2000, the AIHL is sanctioned by Ice Hockey Australia",
+      "url": "https://en.wikipedia.org/wiki/Australian_Ice_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Goodall Cup",
+      "quote": "AIHL champions are awarded the Goodall Cup, the world's third oldest ice hockey trophy, having been first awarded in 1909.",
+      "url": "https://en.wikipedia.org/wiki/Australian_Ice_Hockey_League"
+    },
+    "teams": {
+      "count": 10,
+      "season": "2024 (table 'as of 2024'; page current season 2026)",
+      "names": [
+        "Adelaide Adrenaline",
+        "Brisbane Lightning",
+        "Canberra Brave",
+        "Central Coast Rhinos",
+        "Melbourne Ice",
+        "Melbourne Mustangs",
+        "Newcastle Northstars",
+        "Perth Thunder",
+        "Sydney Bears",
+        "Sydney Ice Dogs"
+      ],
+      "quote": "contested by ten franchised teams in two conferences",
+      "url": "https://en.wikipedia.org/wiki/Australian_Ice_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Ice Hockey Australia",
+      "quote": "the AIHL is sanctioned by Ice Hockey Australia",
+      "url": "https://en.wikipedia.org/wiki/Australian_Ice_Hockey_League"
+    },
+    "summary": "Australia's national league, established in 2000 and sanctioned by Ice Hockey Australia; champions win the Goodall Cup, premiers the H Newman Reid Trophy.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Australian_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official site theaihl.com returned 403. Premiership: 'AIHL premiers are awarded the H Newman Reid Trophy'. kind 'semi-professional' not stated by source."
+  },
+  {
+    "id": "awihl",
+    "status": "verified",
+    "name": "Australian Women's Ice Hockey League",
+    "abbr": "AWIHL",
+    "countries": [
+      "Australia"
+    ],
+    "region": "oceania",
+    "sex": "women",
+    "kind": "amateur",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2005",
+      "quote": "Established in 2005 as Australia's first women's national league",
+      "url": "https://en.wikipedia.org/wiki/Australian_Women%27s_Ice_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Joan McKowen Memorial Trophy",
+      "quote": "The league champion is awarded the Joan McKowen Memorial Trophy.",
+      "url": "https://en.wikipedia.org/wiki/Australian_Women%27s_Ice_Hockey_League"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2026",
+      "names": [
+        "Adelaide Rush",
+        "Brisbane Lightning",
+        "Melbourne Ice",
+        "Perth Inferno",
+        "Sydney Sirens",
+        "Melbourne Ducks"
+      ],
+      "quote": "currently contested by six teams from five Australian states",
+      "url": "https://en.wikipedia.org/wiki/Australian_Women%27s_Ice_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Ice Hockey Australia",
+      "quote": "sanctioned by Ice Hockey Australia",
+      "url": "https://en.wikipedia.org/wiki/Australian_Women%27s_Ice_Hockey_League"
+    },
+    "summary": "Australia's first women's national league, established 2005 and sanctioned by Ice Hockey Australia; six teams currently.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Australian_Women%27s_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "History section says league formally formed in 2007 (infobox 2005). Melbourne Ducks joined in 2026, so list taken as 2026. Renamings: Adelaide Assassins -> Adelaide Rush, Melbourne Dragons -> Melbourne Ice, Brisbane Goannas -> Brisbane Lightning. kind not stated."
+  },
+  {
+    "id": "nzihl",
+    "status": "verified",
+    "name": "New Zealand Ice Hockey League",
+    "abbr": "NZIHL",
+    "countries": [
+      "New Zealand"
+    ],
+    "region": "oceania",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2005",
+      "quote": "Established in 2005 by Guenther Birgel, the NZIHL is sanctioned by",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Ice_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Birgel Cup",
+      "quote": "The NZIHL champion is awarded the Birgel Cup.",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Ice_Hockey_League"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2026",
+      "names": [
+        "Auckland Mako",
+        "Botany Swarm",
+        "Canterbury Red Devils",
+        "Dunedin Thunder",
+        "Skycity Stampede",
+        "West Auckland Admirals"
+      ],
+      "quote": "currently contested by six teams from three affiliated regions",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Ice_Hockey_League"
+    },
+    "governingBody": {
+      "value": "New Zealand Ice Hockey Federation",
+      "quote": "is sanctioned by New Zealand Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Ice_Hockey_League"
+    },
+    "summary": "New Zealand's national league, established 2005 by Guenther Birgel; champion receives the Birgel Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Page lists current season as 2026 NZIHL season; team list from Teams table. kind not stated."
+  },
+  {
+    "id": "mongolia-hockey-league",
+    "status": "verified",
+    "name": "Mongolia Hockey League",
+    "abbr": "",
+    "countries": [
+      "Mongolia"
+    ],
+    "region": "asia",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1992",
+      "quote": "It was first contested in 1992.",
+      "url": "https://en.wikipedia.org/wiki/Mongolia_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Mongolian championship (most recent champion: Steppe Monsters)",
+      "quote": "the national ice hockey league in Mongolia",
+      "url": "https://en.wikipedia.org/wiki/Mongolia_Hockey_League"
+    },
+    "teams": {
+      "count": 5,
+      "season": "2025-26",
+      "names": [
+        "Baganuur Mining",
+        "Darkhan Burhant Bulls",
+        "Khangarid",
+        "Sharyn Gol Miners",
+        "Steppe Monsters"
+      ],
+      "quote": "2025-26 teams",
+      "url": "https://en.wikipedia.org/wiki/Mongolia_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Mongolian Ice Hockey Federation (MIHF)",
+      "quote": "Mongolian Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/Mongolia_Hockey_League"
+    },
+    "summary": "The national ice hockey league in Mongolia, first contested in 1992, administered by the Mongolian Ice Hockey Federation.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mongolia_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "No trophy name given. Page inconsistent on titles (infobox: Steppe Monsters 7 titles; titles table: Otgon Od 7). kind/tier inferred from 'the national ice hockey league' - tier 1 is an interpretation."
+  },
+  {
+    "id": "israeli-league",
+    "status": "partial",
+    "name": "Israeli League",
+    "abbr": "",
+    "countries": [
+      "Israel"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1990",
+      "quote": "Founded 1990; First season 1990–91",
+      "url": "https://en.wikipedia.org/wiki/Israeli_League_(ice_hockey)"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": null,
+    "governingBody": {
+      "value": "Ice Hockey Federation of Israel",
+      "quote": "Ice Hockey Federation of Israel",
+      "url": "https://en.wikipedia.org/wiki/Israeli_League_(ice_hockey)"
+    },
+    "summary": "The top level ice hockey league of Israel, founded 1990, under the Ice Hockey Federation of Israel.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Israeli_League_(ice_hockey)",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Tier quote: 'Israeli League is the top level ice hockey league of Israel'. Team tables have no season (10 Top Division teams listed). Most recent champion contradictory: infobox 'Kfar Saba Kings (1st title)', table 'HC Chiefs Ashdod' for 2025. Most titles: Haifa Hawks (6). Region set europe (IIHF/European competitions) - not stated by source."
+  },
+  {
+    "id": "turkish-super-league",
+    "status": "partial",
+    "name": "Turkish Ice Hockey Super League",
+    "abbr": "",
+    "countries": [
+      "Turkey"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "1993",
+      "quote": "laid the ground stone for the establishment of Turkey's first ice hockey league in 1993.",
+      "url": "https://en.wikipedia.org/wiki/Turkish_Ice_Hockey_Super_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": null,
+    "governingBody": {
+      "value": "Turkish Ice Hockey Federation",
+      "quote": "operated under the jurisdiction of the Turkish Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/Turkish_Ice_Hockey_Super_League"
+    },
+    "summary": "The highest level of ice hockey in Turkey, founded 1993 under the Turkish Ice Hockey Federation; 2025-26 champion read: Buzadam Istanbul.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Turkish_Ice_Hockey_Super_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Source calls it 'the highest level of professional ice hockey in Turkey' (kind left amateur; unclear). Team count inconsistent ('six teams, from two cities' vs infobox 5); no current team list. Relegation to Turkish Ice Hockey First League."
+  },
+  {
+    "id": "south-african-super-league",
+    "status": "partial",
+    "name": "South African Super League",
+    "abbr": "",
+    "countries": [
+      "South Africa"
+    ],
+    "region": "africa",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2016",
+      "quote": "The South African Super League, is a South African ice hockey league that was founded in 2016.",
+      "url": "https://en.wikipedia.org/wiki/South_African_Super_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 3,
+      "season": "2022",
+      "names": [
+        "Cape Town Kings",
+        "Pretoria Capitals",
+        "Kempton Park Wildcats"
+      ],
+      "quote": "2022 Super League Teams",
+      "url": "https://en.wikipedia.org/wiki/South_African_Super_League"
+    },
+    "governingBody": null,
+    "summary": "South African ice hockey league founded in 2016; most recent champion listed: Cape Town Kings (2023).",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/South_African_Super_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "No governing body stated for the league; national federation named variously South African Ice Hockey Federation / SAIHA. Current (2026) status not confirmed. Earlier: Interprovincial Championship 2002-2010, Inter-Club Championship 2011-2014 (search snippets only)."
+  },
+  {
+    "id": "lmeh",
+    "status": "partial",
+    "name": "Liga Mexicana Elite de Hockey",
+    "abbr": "LMEH",
+    "countries": [
+      "Mexico"
+    ],
+    "region": "latin-america",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": true,
+    "founded": {
+      "value": "2010",
+      "quote": "La Liga Mexicana Elite de Hockey fue inaugurada en octubre del 2010",
+      "url": "https://www.nhl.com/es/news/la-liga-elite-mexicana-de-hockey-continua-en-ascenso-rumbo-a-su-cuarta-temporada-consecutiva"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 6,
+      "season": "undated (encyclopedia 'current clubs')",
+      "names": [
+        "Aztec Eagle Warriors",
+        "Cholula Hunters",
+        "Mayan Astronomers",
+        "Olmec Stone Heads",
+        "Tarascan Archers",
+        "Teotihuacan Priests"
+      ],
+      "quote": "The teams are based in Mexico City.",
+      "url": "https://en.wikipedia.org/wiki/Liga_Mexicana_Élite"
+    },
+    "governingBody": {
+      "value": "Mexican Ice Hockey Federation",
+      "quote": "president of the Mexican Ice Hockey Federation",
+      "url": "https://mexiconewsdaily.com/lifestyle/do-they-play-ice-hockey-in-mexico/"
+    },
+    "summary": "Mexico's top ice hockey competition, inaugurated in October 2010; in October 2025 it was preparing its eighth season.",
+    "sources": [
+      {
+        "url": "https://www.nhl.com/es/news/la-liga-elite-mexicana-de-hockey-continua-en-ascenso-rumbo-a-su-cuarta-temporada-consecutiva",
+        "kind": "news"
+      },
+      {
+        "url": "https://mexiconewsdaily.com/lifestyle/do-they-play-ice-hockey-in-mexico/",
+        "kind": "news"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Liga_Mexicana_Élite",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Wikipedia calls it 'the highest level ice hockey competition in Mexico'. Infobox founding 2017 conflicts with 2010. Mexico News Daily (June 2025): 'It currently has five teams' - conflicts with six on Wikipedia; team list undated. NHL.com (16 Oct 2025): 'se prepara para abrir su octava temporada'. Championship trophy not found. Search snippet: Olmec Stone Heads won 2024-25."
+  },
+  {
+    "id": "liga-abierta-argentina",
+    "status": "partial",
+    "name": "Liga Abierta de Hockey sobre Hielo",
+    "abbr": "",
+    "countries": [
+      "Argentina"
+    ],
+    "region": "latin-america",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2016",
+      "quote": "The Liga Abierta de Hockey sobre Hielo was founded in 2016.",
+      "url": "https://www.internationalhockeywiki.com/ihw/index.php/Liga_Abierta_de_Hockey_sobre_Hielo"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 5,
+      "season": "undated",
+      "names": [
+        "Buitres",
+        "CAHHL (Club Argentino de Hockey sobre Hielo y en Linea)",
+        "Draco Hockey Club",
+        "Hazard HC",
+        "Hockey Toopers"
+      ],
+      "quote": "Participating teams",
+      "url": "https://www.internationalhockeywiki.com/ihw/index.php/Liga_Abierta_de_Hockey_sobre_Hielo"
+    },
+    "governingBody": {
+      "value": "Argentine Association of Ice and In-Line Hockey (AAHHL)",
+      "quote": "The competition is administered by the Argentine Association of Ice and In-Line Hockey.",
+      "url": "https://www.internationalhockeywiki.com/ihw/index.php/Liga_Abierta_de_Hockey_sobre_Hielo"
+    },
+    "summary": "Argentine ice hockey competition founded in 2016, administered by the Argentine Association of Ice and In-Line Hockey; champions listed 2016 CAHHL, 2017 Hazard HC.",
+    "sources": [
+      {
+        "url": "https://www.internationalhockeywiki.com/ihw/index.php/Liga_Abierta_de_Hockey_sobre_Hielo",
+        "kind": "other"
+      }
+    ],
+    "notes": "Source is a hockey wiki; current status unknown (champions listed only to 2017). Separate Liga Metropolitana run by Federación Argentina de Hockey sobre Hielo (search snippet only). A women's league (Liga Argentina de Hockey Sobre Hielo Femenina) started in 2026 per search snippets of AAHHL rulebook / NHL.com - not opened. No single national league confirmed."
+  },
+  {
+    "id": "icelandic-hockey-league",
+    "status": "partial",
+    "name": "Icelandic Men's Hockey League (Toppdeild karla)",
+    "abbr": "",
+    "countries": [
+      "Iceland"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1991",
+      "quote": "The league was formed in 1991, originally with three teams.",
+      "url": "https://en.wikipedia.org/wiki/Icelandic_Hockey_League"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": {
+      "count": 4,
+      "season": "undated 'Current teams' (page current season 2026-27)",
+      "names": [
+        "Skautafélag Akureyrar Víkingar",
+        "Skautafélag Hafnarfjarðar",
+        "Skautafélag Reykjavíkur",
+        "Ungmennafélagið Fjölnir"
+      ],
+      "quote": "Current teams",
+      "url": "https://en.wikipedia.org/wiki/Icelandic_Hockey_League"
+    },
+    "governingBody": {
+      "value": "Ice Hockey Iceland",
+      "quote": "It is run by Ice Hockey Iceland.",
+      "url": "https://en.wikipedia.org/wiki/Icelandic_Hockey_League"
+    },
+    "summary": "Iceland's men's league (Toppdeild karla), formed in 1991 and run by Ice Hockey Iceland.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Icelandic_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Most recent champion inconsistent: infobox Skautafélag Akureyrar, champions list '2025–2026 – Skautafélag Reykjavíkur'. Trophy not named. An Icelandic Women's Hockey League exists (see-also link only)."
+  },
+  {
+    "id": "irish-ice-hockey-league",
+    "status": "partial",
+    "name": "Irish Ice Hockey League",
+    "abbr": "",
+    "countries": [
+      "Ireland"
+    ],
+    "region": "europe",
+    "sex": "men",
+    "kind": "amateur",
+    "tier": 1,
+    "active": false,
+    "founded": {
+      "value": "2007",
+      "quote": "the league was founded in 2007/2008 by the Irish Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Irish_Ice_Hockey_League"
+    },
+    "ended": {
+      "value": "2010",
+      "quote": "The league collapsed in 2010 following the closure of the Dundalk Ice Dome.",
+      "url": "https://en.wikipedia.org/wiki/Irish_Ice_Hockey_League"
+    },
+    "championship": null,
+    "teams": null,
+    "governingBody": {
+      "value": "Irish Ice Hockey Association",
+      "quote": "the league was founded in 2007/2008 by the Irish Ice Hockey Association",
+      "url": "https://en.wikipedia.org/wiki/Irish_Ice_Hockey_League"
+    },
+    "summary": "The Irish Ice Hockey League ran from 2007 to 2010 as the highest league tier in Ireland, collapsing after the Dundalk Ice Dome closed.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Irish_Ice_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Tier quote: 'was the highest league tier of ice hockey in Ireland'. Champions: Dundalk Bulls 2007-08, 2008-09; Charlestown Chiefs 2009-10. Claim of continued amateur play marked 'citation needed'. No current Irish league found."
+  },
+  {
+    "id": "champions-hockey-league",
+    "status": "verified",
+    "name": "Champions Hockey League",
+    "abbr": "CHL",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "club-competition",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2014",
+      "quote": "Launched in the 2014–15 season by 26 clubs, 6 leagues and the International Ice Hockey Federation (IIHF)",
+      "url": "https://en.wikipedia.org/wiki/Champions_Hockey_League"
+    },
+    "ended": null,
+    "championship": {
+      "value": "European Trophy",
+      "quote": "The winner of the Competition receives the European Trophy",
+      "url": "https://en.wikipedia.org/wiki/Champions_Hockey_League"
+    },
+    "teams": {
+      "count": 24,
+      "season": "2026-27",
+      "names": [],
+      "quote": "The 24-strong line-up for the upcoming season.",
+      "url": "https://www.chl.hockey/en/news/the-2026-27-line-up-is-complete"
+    },
+    "governingBody": {
+      "value": "IIHF together with founding clubs and leagues",
+      "quote": "was launched by the IIHF and a group of 26 clubs from six countries",
+      "url": "https://en.wikipedia.org/wiki/Champions_Hockey_League"
+    },
+    "summary": "European club competition launched in 2014-15 by 26 clubs, six leagues and the IIHF; the 2026-27 edition has 24 teams.",
+    "sources": [
+      {
+        "url": "https://www.chl.hockey/en/news/the-2026-27-line-up-is-complete",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Champions_Hockey_League",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official 'about' page 404. Team names for 2026-27 not listed on the page read. Predecessor: 'European Trophy is the precursor to Champions Hockey League' (the trophy shares the name). Founded 2013 per encyclopedia summary, first played 2014-15. Spengler Cup 2026 page shows CHL-qualified clubs not relevant. Search snippets: season 3 Sep 2026-23 Feb 2027, 12th edition."
+  },
+  {
+    "id": "iihf-continental-cup",
+    "status": "partial",
+    "name": "IIHF Continental Cup",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "club-competition",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1997",
+      "quote": "begun in 1997 after the discontinuing of the European Cup",
+      "url": "https://en.wikipedia.org/wiki/IIHF_Continental_Cup"
+    },
+    "ended": null,
+    "championship": null,
+    "teams": null,
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "Founder: IIHF",
+      "url": "https://en.wikipedia.org/wiki/IIHF_Continental_Cup"
+    },
+    "summary": "IIHF club competition begun in 1997 after the European Cup was discontinued; 2025-26 winner read: Nottingham Panthers.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_Continental_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Infobox: 'Formerly IIHF European Cup'. 1997-98 had '42 clubs from 26 countries'. 2020-21 cancelled (COVID-19). 2026-27 edition listed as current. No current team count/trophy name read."
+  },
+  {
+    "id": "spengler-cup",
+    "status": "verified",
+    "name": "Spengler Cup",
+    "abbr": "",
+    "countries": [
+      "Switzerland"
+    ],
+    "region": "international",
+    "sex": "men",
+    "kind": "club-competition",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1923",
+      "quote": "First held in 1923, the Spengler Cup is often cited as the oldest invitational ice hockey tournament in the world.",
+      "url": "https://en.wikipedia.org/wiki/Spengler_Cup"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Spengler Cup",
+      "quote": "98th Spengler Cup Davos 2026",
+      "url": "https://www.spenglercup.ch/en/"
+    },
+    "teams": {
+      "count": 6,
+      "season": "2026",
+      "names": [
+        "SCL Tigers",
+        "Adler Mannheim",
+        "Ilves Tampere",
+        "HC Davos",
+        "Frölunda HC",
+        "U.S. Collegiate Selects"
+      ],
+      "quote": "SCL Tigers, Adler Mannheim, Ilves Tampere, HC Davos, Frölunda HC and U.S. Collegiate Selects",
+      "url": "https://www.spenglercup.ch/en/"
+    },
+    "governingBody": {
+      "value": "HC Davos",
+      "quote": "The event is hosted by the Swiss team HC Davos and played each year in Davos between 26 and 31 December.",
+      "url": "https://en.wikipedia.org/wiki/Spengler_Cup"
+    },
+    "summary": "Invitational club tournament held in Davos since 1923, hosted by HC Davos each year from 26 to 31 December; the 2026 edition is the 98th.",
+    "sources": [
+      {
+        "url": "https://www.spenglercup.ch/en/",
+        "kind": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Spengler_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "2025: HC Davos beat U.S. Collegiate Selects 6-3 in the final."
+  },
+  {
+    "id": "iihf-ewcc",
+    "status": "partial",
+    "name": "IIHF European Women's Champions Cup",
+    "abbr": "EWCC",
+    "countries": [],
+    "region": "international",
+    "sex": "women",
+    "kind": "club-competition",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "2004",
+      "quote": "The competition was created by the IIHF in 2004, at the same time as a similar competition for men's hockey teams.",
+      "url": "https://en.wikipedia.org/wiki/IIHF_European_Women%27s_Champions_Cup"
+    },
+    "ended": {
+      "value": "2015",
+      "quote": "Defunct: 2015",
+      "url": "https://en.wikipedia.org/wiki/IIHF_European_Women%27s_Champions_Cup"
+    },
+    "championship": null,
+    "teams": null,
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "The event was established and organized by the International Ice Hockey Federation (IIHF).",
+      "url": "https://en.wikipedia.org/wiki/IIHF_European_Women%27s_Champions_Cup"
+    },
+    "summary": "Annual IIHF women's club tournament from 2004-05 to 2014-15; last winner SKIF Nizhny Novgorod.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_European_Women%27s_Champions_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "No longer held. Reason for discontinuation not given. Trophy name not read."
+  },
+  {
+    "id": "iihf-european-cup",
+    "status": "partial",
+    "name": "IIHF European Cup",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "club-competition",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1965",
+      "quote": "contested between 1965 and 1997",
+      "url": "https://en.wikipedia.org/wiki/IIHF_European_Cup"
+    },
+    "ended": {
+      "value": "1997",
+      "quote": "contested between 1965 and 1997",
+      "url": "https://en.wikipedia.org/wiki/IIHF_European_Cup"
+    },
+    "championship": null,
+    "teams": null,
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "governed by the International Ice Hockey Federation (IIHF)",
+      "url": "https://en.wikipedia.org/wiki/IIHF_European_Cup"
+    },
+    "summary": "IIHF club competition contested 1965-1997; succeeded by the European Hockey League and Continental Cup.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_European_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "First season 1965-66; infobox 'Folded 1996' vs intro 1997. Successors: 'the European Hockey League and the Continental Cup, and later the IIHF European Champions Cup'. Most titles: CSKA Moscow (20)."
+  },
+  {
+    "id": "olympics-men",
+    "status": "verified",
+    "name": "Olympic men's ice hockey tournament",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1920",
+      "quote": "The first Olympic ice hockey tournament took place at the 1920 Summer Olympics in Antwerp, Belgium.",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_Olympic_Games"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Olympic gold medal",
+      "quote": "The United States won their first gold medal since 1980",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_–_Men%27s_tournament"
+    },
+    "teams": {
+      "count": 12,
+      "season": "2026",
+      "names": [
+        "Canada",
+        "Finland",
+        "United States",
+        "Germany",
+        "Sweden",
+        "Switzerland",
+        "Czech Republic",
+        "Slovakia",
+        "Latvia",
+        "France",
+        "Denmark",
+        "Italy"
+      ],
+      "quote": "Twelve countries qualified for the tournament",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_–_Men%27s_tournament"
+    },
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "the sport's governing body",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_Olympic_Games"
+    },
+    "summary": "Olympic men's tournament since 1920; in 2026 the United States beat Canada 2-1 in overtime for gold, Finland took bronze.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_Olympic_Games",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_–_Men%27s_tournament",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Nation list summarised from article list. Governing-body quote weak (IIHF identified by summariser)."
+  },
+  {
+    "id": "olympics-women",
+    "status": "verified",
+    "name": "Olympic women's ice hockey tournament",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "women",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1998",
+      "quote": "The women's tournament was first held at the 1998 Winter Olympics.",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_Olympic_Games"
+    },
+    "ended": null,
+    "championship": {
+      "value": "Olympic gold medal",
+      "quote": "The United States won the gold medal by defeating Canada 2–1 in OT in the gold medal game.",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_–_Women%27s_tournament"
+    },
+    "teams": {
+      "count": 10,
+      "season": "2026",
+      "names": [
+        "Canada",
+        "United States",
+        "Finland",
+        "Czech Republic",
+        "Switzerland",
+        "Italy",
+        "Japan",
+        "France",
+        "Sweden",
+        "Germany"
+      ],
+      "quote": "Ten countries qualified for the tournament",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_–_Women%27s_tournament"
+    },
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "the sport's governing body",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_Olympic_Games"
+    },
+    "summary": "Olympic women's tournament since 1998; in 2026 the United States beat Canada 2-1 in overtime, Switzerland won bronze.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_Olympic_Games",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_–_Women%27s_tournament",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "iihf-wc-men",
+    "status": "verified",
+    "name": "IIHF World Championship",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1920",
+      "quote": "first officially held at the 1920 Summer Olympics",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Championship"
+    },
+    "ended": null,
+    "championship": {
+      "value": "World Champion (2026: Finland)",
+      "quote": "Finland won the title for the fifth time, beating the host, Switzerland 1–0 in overtime",
+      "url": "https://en.wikipedia.org/wiki/2026_IIHF_World_Championship"
+    },
+    "teams": {
+      "count": 16,
+      "season": "2026",
+      "names": [],
+      "quote": "Sixteen teams took part in the competition for the 28th time.",
+      "url": "https://en.wikipedia.org/wiki/2026_IIHF_World_Championship"
+    },
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "organized by the International Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Championship"
+    },
+    "summary": "Annual men's world championship organized by the IIHF; the 2026 edition in Zurich and Fribourg (15-31 May) was won by Finland.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_World_Championship",
+        "kind": "encyclopedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_IIHF_World_Championship",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Official IIHF site returned 429 (rate limit). 2027 edition listed as next. 2026 participant names not read."
+  },
+  {
+    "id": "iihf-wc-women",
+    "status": "verified",
+    "name": "IIHF Women's World Championship",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "women",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1990",
+      "quote": "The official world competition was first held in 1990",
+      "url": "https://en.wikipedia.org/wiki/IIHF_Women%27s_World_Championship"
+    },
+    "ended": null,
+    "championship": {
+      "value": "World Champion (2026: United States)",
+      "quote": "United States (12th title)",
+      "url": "https://en.wikipedia.org/wiki/IIHF_Women%27s_World_Championship"
+    },
+    "teams": {
+      "count": 10,
+      "season": "current format (Top Division)",
+      "names": [],
+      "quote": "10 in Top Division",
+      "url": "https://en.wikipedia.org/wiki/IIHF_Women%27s_World_Championship"
+    },
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "It is governed by the International Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/IIHF_Women%27s_World_Championship"
+    },
+    "summary": "Women's world championship first held officially in 1990, governed by the IIHF; the United States won in 2026, beating Canada 6-2 in the final.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_Women%27s_World_Championship",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "iihf-wjc-u20",
+    "status": "verified",
+    "name": "IIHF World Junior Championship",
+    "abbr": "WJC",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1977",
+      "quote": "The first official tournament was held in 1977",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Junior_Championship"
+    },
+    "ended": null,
+    "championship": {
+      "value": "World Junior Champion (2026: Sweden)",
+      "quote": "Sweden is the defending champion, having defeated Czechia to win the 2026 edition",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Junior_Championship"
+    },
+    "teams": {
+      "count": 10,
+      "season": "current format (top division)",
+      "names": [],
+      "quote": "the top ten ranked hockey nations in the world",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Junior_Championship"
+    },
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "organized by the International Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Junior_Championship"
+    },
+    "summary": "IIHF tournament for national under-20 teams, official since 1977 (unofficial 1974-1976); Sweden won the 2026 edition.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_World_Junior_Championship",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Age group quote: 'national under-20 ice hockey teams from around the world'. 2027 host not read."
+  },
+  {
+    "id": "iihf-u18-men",
+    "status": "verified",
+    "name": "IIHF World U18 Championship",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1999",
+      "quote": "The tournament was first held in 1999.",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_U18_Championships"
+    },
+    "ended": null,
+    "championship": {
+      "value": "World U18 Champion (2026: Sweden)",
+      "quote": "Current champions (2026): Sweden",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_U18_Championships"
+    },
+    "teams": {
+      "count": 10,
+      "season": "current format (top division)",
+      "names": [],
+      "quote": "No. of teams: 10",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_U18_Championships"
+    },
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "organized by the International Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_U18_Championships"
+    },
+    "summary": "IIHF tournament for national under-18 men's teams, first held in 1999; Sweden are the 2026 champions.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_World_U18_Championships",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "iihf-u18-women",
+    "status": "verified",
+    "name": "IIHF World Women's U18 Championship",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "women",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "2008",
+      "quote": "the inaugural championship was held in Calgary, Alberta, Canada, in January 2008",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Women%27s_U18_Championship"
+    },
+    "ended": null,
+    "championship": {
+      "value": "World Women's U18 Champion (2026: United States)",
+      "quote": "United States (10th title)",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Women%27s_U18_Championship"
+    },
+    "teams": {
+      "count": 8,
+      "season": "current format (Top Division)",
+      "names": [],
+      "quote": "8 in Top Division",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Women%27s_U18_Championship"
+    },
+    "governingBody": {
+      "value": "IIHF",
+      "quote": "administered by the International Ice Hockey Federation",
+      "url": "https://en.wikipedia.org/wiki/IIHF_World_Women%27s_U18_Championship"
+    },
+    "summary": "IIHF women's under-18 world championship, first held in Calgary in January 2008; the United States won in 2026.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/IIHF_World_Women%27s_U18_Championship",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "4-nations-face-off-2025",
+    "status": "verified",
+    "name": "4 Nations Face-Off",
+    "abbr": "",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "2025",
+      "quote": "held from February 12 to 20, 2025.",
+      "url": "https://en.wikipedia.org/wiki/2025_4_Nations_Face-Off"
+    },
+    "ended": {
+      "value": "2025",
+      "quote": "held from February 12 to 20, 2025.",
+      "url": "https://en.wikipedia.org/wiki/2025_4_Nations_Face-Off"
+    },
+    "championship": {
+      "value": "Canada (2025)",
+      "quote": "Canada won the tournament after defeating the United States 3–2 in overtime of the final.",
+      "url": "https://en.wikipedia.org/wiki/2025_4_Nations_Face-Off"
+    },
+    "teams": {
+      "count": 4,
+      "season": "2025",
+      "names": [
+        "Canada",
+        "Finland",
+        "Sweden",
+        "United States"
+      ],
+      "quote": "teams representing Canada, Finland, Sweden, and the United States.",
+      "url": "https://en.wikipedia.org/wiki/2025_4_Nations_Face-Off"
+    },
+    "governingBody": {
+      "value": "NHL",
+      "quote": "Hosted by the National Hockey League (NHL) and featuring only NHL players",
+      "url": "https://en.wikipedia.org/wiki/2025_4_Nations_Face-Off"
+    },
+    "summary": "One-off NHL-hosted tournament in February 2025 in Montreal and Boston with only NHL players; Canada beat the United States 3-2 in overtime in the final.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_4_Nations_Face-Off",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Temporarily replaced the NHL All-Star Game for 2025. 'active: false' because single edition (not stated as ended by source). Countries = host countries."
+  },
+  {
+    "id": "world-cup-of-hockey",
+    "status": "verified",
+    "name": "World Cup of Hockey",
+    "abbr": "",
+    "countries": [],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": true,
+    "founded": {
+      "value": "1996",
+      "quote": "Inaugurated in 1996, it is the successor to the Canada Cup",
+      "url": "https://en.wikipedia.org/wiki/World_Cup_of_Hockey"
+    },
+    "ended": null,
+    "championship": {
+      "value": "World Cup of Hockey (2016: Canada)",
+      "quote": "Canada again won the championship, defeating Team Europe in the finals.",
+      "url": "https://en.wikipedia.org/wiki/World_Cup_of_Hockey"
+    },
+    "teams": {
+      "count": 8,
+      "season": "2016 (latest edition)",
+      "names": [],
+      "quote": "The tournament expanded to eight teams",
+      "url": "https://en.wikipedia.org/wiki/World_Cup_of_Hockey"
+    },
+    "governingBody": {
+      "value": "NHL and NHLPA",
+      "quote": "organized by the National Hockey League (NHL) and the National Hockey League Players' Association",
+      "url": "https://en.wikipedia.org/wiki/World_Cup_of_Hockey"
+    },
+    "summary": "NHL/NHLPA tournament held 1996, 2004 and 2016 as successor to the Canada Cup; the NHL announced a next edition for 2028.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/World_Cup_of_Hockey",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Eight-team quote refers to 1996 format; infobox lists eight teams. 'In February 2024, the NHL announced plans to hold the next World Cup in 2028 and every four years after that.' Winners: USA 1996, Canada 2004 and 2016."
+  },
+  {
+    "id": "canada-cup",
+    "status": "verified",
+    "name": "Canada Cup",
+    "abbr": "",
+    "countries": [
+      "Canada"
+    ],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1976",
+      "quote": "held on five occasions between 1976 and 1991.",
+      "url": "https://en.wikipedia.org/wiki/Canada_Cup"
+    },
+    "ended": {
+      "value": "1991",
+      "quote": "held on five occasions between 1976 and 1991.",
+      "url": "https://en.wikipedia.org/wiki/Canada_Cup"
+    },
+    "championship": {
+      "value": "Canada Cup",
+      "quote": "Canada won the tournament four times, while the Soviet Union captured the championship once.",
+      "url": "https://en.wikipedia.org/wiki/Canada_Cup"
+    },
+    "teams": {
+      "count": 6,
+      "season": "1991 (last edition)",
+      "names": [],
+      "quote": "Six teams competed in each edition.",
+      "url": "https://en.wikipedia.org/wiki/Canada_Cup"
+    },
+    "governingBody": {
+      "value": "IIHF, Hockey Canada and NHL (sanction)",
+      "quote": "The brainchild of Toronto lawyer Alan Eagleson",
+      "url": "https://en.wikipedia.org/wiki/Canada_Cup"
+    },
+    "summary": "International tournament held five times between 1976 and 1991, devised by Alan Eagleson; succeeded by the World Cup of Hockey in 1996.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Canada_Cup",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Sanctioning bodies (IIHF, Hockey Canada, NHL) per summariser, not in quote. Soviet Union won 1981."
+  },
+  {
+    "id": "summit-series-1972",
+    "status": "verified",
+    "name": "Summit Series",
+    "abbr": "",
+    "countries": [
+      "Canada",
+      "Soviet Union"
+    ],
+    "region": "international",
+    "sex": "men",
+    "kind": "national-team-tournament",
+    "tier": null,
+    "active": false,
+    "founded": {
+      "value": "1972",
+      "quote": "an eight-game ice hockey series between the Soviet Union and Canada, held in September 1972",
+      "url": "https://en.wikipedia.org/wiki/Summit_Series"
+    },
+    "ended": {
+      "value": "1972",
+      "quote": "an eight-game ice hockey series between the Soviet Union and Canada, held in September 1972",
+      "url": "https://en.wikipedia.org/wiki/Summit_Series"
+    },
+    "championship": {
+      "value": "Canada won 4-3-1",
+      "quote": "won the final three games in Moscow to win the series four games to three, with one tie",
+      "url": "https://en.wikipedia.org/wiki/Summit_Series"
+    },
+    "teams": {
+      "count": 2,
+      "season": "1972",
+      "names": [
+        "Canada",
+        "Soviet Union"
+      ],
+      "quote": "an eight-game ice hockey series between the Soviet Union and Canada",
+      "url": "https://en.wikipedia.org/wiki/Summit_Series"
+    },
+    "governingBody": null,
+    "summary": "Eight-game series in September 1972 between Canada and the Soviet Union, four games in Canada and four in Moscow; Canada won 4-3-1, Paul Henderson scoring the decisive goal with 34 seconds left in game eight.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Summit_Series",
+        "kind": "encyclopedia"
+      }
+    ],
+    "notes": "Historic one-off series."
+  }
+]

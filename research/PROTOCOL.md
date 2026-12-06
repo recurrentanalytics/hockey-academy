@@ -54,6 +54,29 @@ The files in `research/verified/` are the single source for the Research Library
 ```
 `value`/`unit` only when the fact is a single number. For history facts `rule` is empty and `url` points to the reliable source.
 
+## Almanac record (`almanac_*.json` is a JSON array of these)
+Leagues and competitions for the Almanac. Source order: the league's own site, the federation or IIHF, a reputable news
+outlet; an encyclopedia only when none of these states the fact, and the source's kind is recorded so the reader sees it.
+Every fact is `{ "value", "quote", "url" }`, the quote verbatim (max ~25 words) from the page opened; an unknown fact is `null`.
+Team lists name the season they were read for, because they age.
+```json
+{
+  "id": "kebab-case", "status": "verified | partial | not_found",
+  "name": "", "abbr": "", "countries": [""], "region": "north-america | europe | asia | oceania | africa | latin-america | international",
+  "sex": "men | women | mixed",
+  "kind": "professional | semi-professional | amateur | junior | college | club-competition | national-team-tournament",
+  "tier": 1, "active": true,
+  "founded": { "value": "", "quote": "", "url": "" }, "ended": null,
+  "championship": { "value": "", "quote": "", "url": "" },
+  "teams": { "count": 0, "season": "", "names": [""], "quote": "", "url": "" },
+  "governingBody": null,
+  "summary": "1–2 sentences, only from what was read",
+  "sources": [ { "url": "", "kind": "official | federation | news | encyclopedia | other" } ],
+  "notes": ""
+}
+```
+`verified` requires at least founded and championship; otherwise `partial`. `src/content/almanac.ts` validates the records.
+
 ## Tools
 Direct `curl` to the open web is blocked in the build container. Use the WebSearch tool and the WebFetch tool
 (or a `web-fetch` subagent). PDFs fetched by WebFetch are saved locally and can be read page by page.

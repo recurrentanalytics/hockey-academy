@@ -18,6 +18,7 @@ export const DESTINATIONS: Destination[] = [
   { id: 'curriculum', code: '01', label: 'Curriculum', group: 'Institute', blurb: 'Eight phases, seven departments, honest status.', page: lazy(() => import('../pages/Curriculum.tsx')) },
   { id: 'atlas', code: '02', label: 'Atlas', group: 'Institute', blurb: 'The knowledge graph of concepts.', page: lazy(() => import('../pages/Atlas.tsx')), wide: true },
   { id: 'library', code: '03', label: 'Research Library', group: 'Institute', blurb: 'Verified sources, rules and glossary.', page: lazy(() => import('../pages/Library.tsx')) },
+  { id: 'almanac', code: '04', label: 'Almanac', group: 'Institute', blurb: 'Leagues, competitions and their history, as verified.', page: lazy(() => import('../pages/Almanac.tsx')) },
 
   { id: 'lecture', code: '10', label: 'Lecture Hall', group: 'Study', blurb: 'Lectures, seminars and laboratory briefs.', page: lazy(() => import('../pages/Lecture.tsx')) },
   { id: 'examinations', code: '11', label: 'Examination Office', group: 'Study', blurb: 'Recall, written work and examinations.', page: lazy(() => import('../pages/Examinations.tsx')) },
