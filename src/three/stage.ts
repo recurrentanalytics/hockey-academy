@@ -128,7 +128,7 @@ export class RinkStage {
     const iceGeo = new THREE.ShapeGeometry(rinkShape(g), 24);
     const pos = iceGeo.attributes.position, uv = iceGeo.attributes.uv;
     for (let i = 0; i < pos.count; i++) uv.setXY(i, (pos.getX(i) + g.halfLength) / (2 * g.halfLength), 1 - (pos.getY(i) + g.halfWidth) / (2 * g.halfWidth));
-    const ice = new THREE.Mesh(iceGeo, new THREE.MeshStandardMaterial({ map: iceTexture(g, th.palette, () => this.invalidate()), roughness: 0.35, metalness: 0.02 }));
+    const ice = new THREE.Mesh(iceGeo, new THREE.MeshStandardMaterial({ map: iceTexture(g, th.palette, () => this.invalidate()), roughness: 0.35, metalness: 0.02, side: THREE.DoubleSide }));
     ice.rotation.x = Math.PI / 2; ice.scale.y = 1; // shape y → world z
     this.rinkGroup.add(ice);
     // boards: a thin wall following the outline
@@ -157,7 +157,7 @@ export class RinkStage {
   setTheme(theme: 'light' | 'dark') {
     this.theme = STAGE_THEMES[theme];
     (this.puck.material as THREE.MeshStandardMaterial).color.set(this.theme.puck);
-    this.buildRink(); this.invalidate();
+    this.buildRink(); this.setPlayers(this.cast); this.invalidate();
   }
 
   setView(v: ViewPreset | { position: [number, number, number]; target: [number, number, number] }) {
@@ -176,7 +176,10 @@ export class RinkStage {
     this.controls.update(); this.invalidate();
   }
 
+  private cast: StagePlayer[] = [];
   setPlayers(list: StagePlayer[]) {
+    this.cast = list.map((p) => ({ ...p }));
+    for (const c of this.players.children) c.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose?.(); });
     this.players.clear();
     const th = this.theme;
     for (const pl of list) {
@@ -190,14 +193,32 @@ export class RinkStage {
       grp.add(body, ring);
       if (pl.facing !== undefined) {
         const nose = new THREE.Mesh(new THREE.ConeGeometry(0.14, 0.5, 10), new THREE.MeshBasicMaterial({ color: th.ink }));
-        nose.rotation.z = -Math.PI / 2; nose.position.set(Math.cos(pl.facing) * (r + 0.35), 0.06, Math.sin(pl.facing) * (r + 0.35)); nose.rotation.y = -pl.facing;
-        grp.add(nose);
+        nose.rotation.z = -Math.PI / 2; nose.position.set(r + 0.35, 0.06, 0); // points along +x; the group turns
+        grp.add(nose); grp.rotation.y = -pl.facing;
       }
       if (pl.label) { const sp = labelSprite(pl.label, pl.team === 'A' ? (th === STAGE_THEMES.dark ? '#0b1f3a' : '#ffffff') : '#0b1f3a', fill); sp.position.y = h + 0.75; grp.add(sp); }
       grp.position.set(pl.x, 0, pl.y); grp.userData.id = pl.id;
       this.players.add(grp);
     }
     this.invalidate();
+  }
+
+  /**
+   * Move players that already exist (cheap: for animation). Returns false when the cast differs,
+   * in which case call `setPlayers` instead.
+   */
+  movePlayers(list: readonly { id: string; x: number; y: number; facing?: number }[]): boolean {
+    if (list.length !== this.players.children.length) return false;
+    const byId = new Map(this.players.children.map((c) => [c.userData.id as string, c]));
+    for (const pl of list) {
+      const grp = byId.get(pl.id); if (!grp) return false;
+      grp.position.set(pl.x, 0, pl.y);
+      if (pl.facing !== undefined) grp.rotation.y = -pl.facing;
+      const kept = this.cast.find((c) => c.id === pl.id);
+      if (kept) { kept.x = pl.x; kept.y = pl.y; if (pl.facing !== undefined) kept.facing = pl.facing; }
+    }
+    this.invalidate();
+    return true;
   }
 
   setPuck(p: (Pt & { z?: number }) | null) {

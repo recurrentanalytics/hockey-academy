@@ -53,6 +53,13 @@ export function validateContent(set: ContentSet): Issue[] {
   };
   const checkClaim = (where: string, cls: string, sources?: string[], rules?: string[]) => {
     checkSources(where, sources);
+    // a finding may only be reported from a work whose abstract or text was actually read
+    if (cls === 'E' || cls === 'S') {
+      for (const id of sources ?? []) {
+        const r = refs.get(id);
+        if (r && r.status !== 'not_found' && r.accessLevel === 'bibliographic-only') bad(where, `reports a finding from "${id}", which was verified bibliographically only (its content was not read)`);
+      }
+    }
     checkRules(where, rules, cls === 'R');
     if (cls === 'R') {
       if (!rules?.length) bad(where, 'a Regulation claim must cite at least one rule record');

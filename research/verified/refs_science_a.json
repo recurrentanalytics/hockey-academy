@@ -1,0 +1,1384 @@
+[
+  {
+    "id": "hache-2002-physics-of-hockey",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Haché, Alain"
+    ],
+    "year": 2002,
+    "title": "The Physics of Hockey",
+    "venue": "Johns Hopkins University Press (Baltimore)",
+    "volume": "",
+    "issue": "",
+    "pages": "xiii, 184 p.",
+    "doi": "",
+    "url": "https://lccn.loc.gov/2001008643",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Library of Congress record: Baltimore, Johns Hopkins University Press, c2002, xiii, 184 p., ISBN 0801870712 / 9780801870712; chapters: On Ice, Skating, Shooting, Collisions and Protective Gear, Keeping the Net, The Game, plus appendixes. The publisher description says the book examines the properties of the ice surface, the science of skating and of skates, the odds of winning and losing streaks, and the principles behind shooting, hitting and goaltending. Only catalogue data and the publisher description were read; the book text was not accessible, so no number from the book is recorded.",
+    "measured": [],
+    "correctionNote": "Citation as given is correct. Open Library also lists a 2002 Raincoast Books edition (ISBN 1551925907) of the same title.",
+    "verifiedVia": [
+      "https://lccn.loc.gov/2001008643/marcxml",
+      "https://catdir.loc.gov/catdir/description/jhu051/2001008643.html",
+      "https://catdir.loc.gov/catdir/toc/fy037/2001008643.html",
+      "https://openlibrary.org/works/OL8396752W/editions.json",
+      "https://archive.org/metadata/physicsofhockey00alai"
+    ],
+    "topics": [
+      "physics",
+      "ice-friction",
+      "skating",
+      "shooting",
+      "puck"
+    ]
+  },
+  {
+    "id": "hache-2015-slap-shot-science",
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Haché, Alain"
+    ],
+    "year": 2015,
+    "title": "Slap Shot Science: A Curious Fan's Guide to Hockey",
+    "venue": "Johns Hopkins University Press (Baltimore)",
+    "volume": "",
+    "issue": "",
+    "pages": "176 pages",
+    "doi": "",
+    "url": "https://lccn.loc.gov/2015002494",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "Library of Congress record: 'Slap shot science : a curious fan's guide to hockey / Alain Haché', Baltimore, Johns Hopkins University Press, 2015, 176 pages, ISBN 9781421417929 (pbk.), 9781421417936 (electronic). The Open Library record lists the contents as three 'periods' with the sections The rink, The skate, The shot, The best, The goalie, The injury, The odds. The book text was not read; no number from it is recorded.",
+    "measured": [],
+    "correctionNote": "Citation as given is correct. Open Library catalogues the title as 'Slapshot science'; the Library of Congress title is 'Slap shot science'.",
+    "verifiedVia": [
+      "https://lccn.loc.gov/2015002494/marcxml",
+      "https://openlibrary.org/books/OL30391237M.json"
+    ],
+    "topics": [
+      "physics",
+      "shooting",
+      "slap-shot",
+      "skating",
+      "puck"
+    ]
+  },
+  {
+    "id": "pearsall-2000-biomechanics-ice-hockey",
+    "status": "verified",
+    "type": "book-chapter",
+    "authors": [
+      "Pearsall, D. J.",
+      "Turcotte, R. A.",
+      "Murphy, S. D."
+    ],
+    "year": 2000,
+    "title": "Biomechanics of ice hockey",
+    "venue": "In: Garrett, W. E., Jr. & Kirkendall, D. T. (eds.), Exercise and Sport Science. Philadelphia: Lippincott Williams & Wilkins",
+    "volume": "",
+    "issue": "",
+    "pages": "675-692",
+    "doi": "",
+    "url": "https://lccn.loc.gov/99038884",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "The host book is catalogued by the Library of Congress (Exercise and sport science, editors William E. Garrett, Jr. and Donald T. Kirkendall, Philadelphia, Lippincott Williams & Wilkins, c2000, xix, 980 p., ISBN 0683034219). The chapter itself is confirmed only through reference lists: a 2001 ISBS paper by Turcotte, Pearsall et al. cites it as chapter 43, pp. 675-692, and a Sensors paper (Khandan et al., vol. 23, article 334) cites it with volume/chapter 43 and pages 675-692. The chapter text was not read.",
+    "measured": [],
+    "correctionNote": "Citation as given is consistent with what was found; chapter number 43 and pages 675-692 added from citing reference lists. One citing reference names the publisher 'Williams & Wilkins, Philadelphia'; the Library of Congress record says Lippincott Williams & Wilkins.",
+    "verifiedVia": [
+      "https://lccn.loc.gov/99038884/marcxml",
+      "https://openlibrary.org/books/OL7719334M.json",
+      "https://ojs.ub.uni-konstanz.de/cpa/article/view/3781/3501",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9824202&retmode=xml"
+    ],
+    "topics": [
+      "biomechanics-review",
+      "skating",
+      "shooting",
+      "stick"
+    ]
+  },
+  {
+    "id": "marino-1977-kinematics-skating-velocities",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Marino, G. Wayne"
+    ],
+    "year": 1977,
+    "title": "Kinematics of Ice Skating at Different Velocities",
+    "venue": "Research Quarterly. American Alliance for Health, Physical Education and Recreation",
+    "volume": "48",
+    "issue": "1",
+    "pages": "93-97",
+    "doi": "10.1080/10671315.1977.10762155",
+    "url": "https://doi.org/10.1080/10671315.1977.10762155",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Ten skaters were filmed at 100 frames per second, three trials at each of a maximal and two submaximal speeds. Stride rate increased with horizontal velocity while stride length showed no statistically significant change; single-support and double-support times both decreased as speed increased, double support proportionately more.",
+    "measured": [
+      {
+        "quantity": "stride rate vs skating velocity",
+        "value": "stride rate increased as a function of horizontal velocity (no numeric value in abstract)",
+        "population": "skaters filmed at a maximal and two submaximal speeds",
+        "sample": "n = 10 skaters, 3 trials per speed",
+        "quote": "stride rate increased as a function of horizontal velocity but that stride length underwent no statistically significant changes"
+      },
+      {
+        "quantity": "stride length vs skating velocity",
+        "value": "no statistically significant change over three speeds (no numeric value in abstract)",
+        "population": "skaters filmed at a maximal and two submaximal speeds",
+        "sample": "n = 10 skaters, 3 trials per speed",
+        "quote": "all have a statistically significant relationship with skating velocity, but, when taken over three speeds, stride length does not"
+      },
+      {
+        "quantity": "support times vs skating velocity",
+        "value": "single and double support time both decreased significantly; double support changed proportionately more",
+        "population": "skaters filmed at a maximal and two submaximal speeds",
+        "sample": "n = 10 skaters, 3 trials per speed",
+        "quote": "both single support time and double support time decreased significantly but double support time underwent proportionately greater changes"
+      }
+    ],
+    "correctionNote": "Citation as given is correct (PubMed abbreviates the journal as 'Res Q'; PMID 266259). PubMed holds no abstract; the abstract was read in the OpenAlex record.",
+    "verifiedVia": [
+      "https://api.openalex.org/works/https://doi.org/10.1080/10671315.1977.10762155",
+      "https://api.crossref.org/works/10.1080/10671315.1977.10762155",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=472447,266259&rettype=abstract&retmode=text"
+    ],
+    "topics": [
+      "skating",
+      "stride"
+    ]
+  },
+  {
+    "id": "upjohn-2008-3d-kinematics-forward-skating",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Upjohn, Tegan",
+      "Turcotte, René",
+      "Pearsall, David J.",
+      "Loh, Jonathan"
+    ],
+    "year": 2008,
+    "title": "Three-dimensional kinematics of the lower limbs during forward ice hockey skating",
+    "venue": "Sports Biomechanics",
+    "volume": "7",
+    "issue": "2",
+    "pages": "206-221",
+    "doi": "10.1080/14763140701841621",
+    "url": "https://doi.org/10.1080/14763140701841621",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Low- and high-calibre hockey players skated on a skating treadmill with a polyethylene slat bed at a self-selected speed (three 1-min trials) while four synchronized video cameras tracked marker triads on thighs, shanks and skates. Gross movement patterns and stride rates were similar, but high-calibre players showed a greater range and rate of joint motion in the sagittal and frontal planes, contributing to greater stride length, and greater lateral excursion during the power stroke. The abstract gives no numeric joint angles and no group sizes.",
+    "measured": [
+      {
+        "quantity": "stride length and joint motion, high vs low calibre",
+        "value": "greater range and rate of joint motion and greater stride length in high-calibre players; similar stride rates (no numeric values in abstract)",
+        "population": "low- and high-calibre hockey players on a skating treadmill at self-selected speed",
+        "sample": "group sizes not stated in abstract",
+        "quote": "high-calibre participants showed a greater range and rate of joint motion in both the sagittal and frontal planes, contributing to greater stride length"
+      }
+    ],
+    "correctionNote": "Citation as given is correct (PMID 18610773).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18610773&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1080/14763140701841621"
+    ],
+    "topics": [
+      "skating",
+      "stride"
+    ]
+  },
+  {
+    "id": "villasenor-2006-recoil-stick-slap-shot",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Villaseñor, A.",
+      "Turcotte, R. A.",
+      "Pearsall, D. J."
+    ],
+    "year": 2006,
+    "title": "Recoil effect of the ice hockey stick during a slap shot",
+    "venue": "Journal of Applied Biomechanics",
+    "volume": "22",
+    "issue": "3",
+    "pages": "202-211",
+    "doi": "10.1123/jab.22.3.202",
+    "url": "https://doi.org/10.1123/jab.22.3.202",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Nine adult males (four elite, five recreational) took stationary slap shots recorded with 1,000 Hz video, a triaxial accelerometer inside the puck and an electrical circuit for blade-puck contact time. Elite players had longer blade-puck contact and higher puck velocity than recreational players, while puck acceleration was essentially the same; recoil timing was greater for elite players.",
+    "measured": [
+      {
+        "quantity": "slap shot puck velocity, elite",
+        "value": "120 +/- 18 km/h",
+        "population": "elite adult male players, stationary slap shot",
+        "sample": "n = 4",
+        "quote": "the elite players were able to generate greater puck velocities (120 +/- 18 km/h and 80.3 +/- 11.6 km/h)"
+      },
+      {
+        "quantity": "slap shot puck velocity, recreational",
+        "value": "80.3 +/- 11.6 km/h",
+        "population": "recreational adult male players, stationary slap shot",
+        "sample": "n = 5",
+        "quote": "the elite players were able to generate greater puck velocities (120 +/- 18 km/h and 80.3 +/- 11.6 km/h)"
+      },
+      {
+        "quantity": "blade-puck contact time",
+        "value": "38 +/- 9 ms (elite) vs 27 +/- 5 ms (recreational)",
+        "population": "adult male players, stationary slap shot",
+        "sample": "n = 4 elite, n = 5 recreational",
+        "quote": "blade-puck contact time was greater for the elite than for recreational players (38 +/- 9 ms and 27 +/- 5 ms)"
+      },
+      {
+        "quantity": "puck acceleration",
+        "value": "63.8 g +/- 9.9 (elite) vs 61.8 g +/- 19.5 (recreational)",
+        "population": "adult male players, stationary slap shot",
+        "sample": "n = 4 elite, n = 5 recreational",
+        "quote": "measures for puck acceleration were essentially the same (63.8 g +/- 9.9 and 61.8 g +/- 19.5)"
+      },
+      {
+        "quantity": "recoil timing, elite",
+        "value": "59.8% of blade-puck contact",
+        "population": "elite adult male players, stationary slap shot",
+        "sample": "n = 4",
+        "quote": "the recoil timing was found to be reater for elite players (59.8% of blade-puck contact)"
+      }
+    ],
+    "correctionNote": "Citation as given is correct (PMID 17215552). The word 'reater' in the last quote is a typo in the PubMed abstract.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17215552&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1123/jab.22.3.202"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "stick",
+      "puck"
+    ]
+  },
+  {
+    "id": "wu-2003-slap-wrist-shots-stick-skill",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Wu, T.-C.",
+      "Pearsall, D.",
+      "Hodges, A.",
+      "Turcotte, R.",
+      "Lefebvre, R.",
+      "Montgomery, D.",
+      "Bateni, H."
+    ],
+    "year": 2003,
+    "title": "The performance of the ice hockey slap and wrist shots: the effects of stick construction and player skill",
+    "venue": "Sports Engineering",
+    "volume": "6",
+    "issue": "1",
+    "pages": "31-39",
+    "doi": "10.1007/BF02844158",
+    "url": "https://doi.org/10.1007/BF02844158",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "The article exists as cited (Crossref and OpenAlex: Sports Engineering 6(1), 31-39, March 2003). Its abstract and text could not be read: the Springer page is behind a bot challenge and Crossref, OpenAlex and Semantic Scholar hold no abstract. The puck velocities by group were therefore read in the first author's McGill master's thesis of the same title (record wu-2002-slap-wrist-shots-thesis) and, for the male slap shot, in the group's 2001 ISBS paper (record topic-puck-speed-pearsall-2001-isbs). No number is recorded here because the journal article itself was not read.",
+    "measured": [],
+    "correctionNote": "Citation as given is correct. Group puck velocities are NOT recorded in this record: they were read only in the thesis of the same title, not in the journal article. Cite the thesis for the numbers, or check them against the article's tables first.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1007/bf02844158",
+      "https://api.openalex.org/works/https://doi.org/10.1007/bf02844158",
+      "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/bf02844158?fields=title,abstract,authors,year,venue,journal,externalIds,openAccessPdf,tldr"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "wrist-shot",
+      "stick",
+      "puck"
+    ]
+  },
+  {
+    "id": "wu-2002-slap-wrist-shots-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Wu, Tong-Ching Tom"
+    ],
+    "year": 2002,
+    "title": "The performance of the ice hockey slap and wrist shots: the effects of stick construction and player skill",
+    "venue": "McGill University, Department of Kinesiology and Physical Education (Master of Arts thesis; supervisor David Pearsall)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.82308/19047",
+    "url": "https://doi.org/10.82308/19047",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Forty subjects (20 males, 20 females; within each gender ten interuniversity or college players classed as skilled and ten recreational players as unskilled, aged 17 to 26) took slap and wrist shots on a polyethylene (artificial ice) sheet with medium, stiff and composite sticks. The slap shot was faster than the wrist shot, and puck velocity was influenced by skill level and body strength, not stick type. This is the thesis with the same title as Wu et al. 2003 (Sports Engineering); the journal article itself was not read.",
+    "measured": [
+      {
+        "quantity": "slap shot peak puck velocity, male skilled",
+        "value": "30.0 ± 2.6 m/s",
+        "population": "male interuniversity/college players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "On average male skilled and unskilled groups performed the slap shots at 30.0 ± 2.6 m/s and 23.3 ± 3.9 m/s"
+      },
+      {
+        "quantity": "slap shot peak puck velocity, male unskilled",
+        "value": "23.3 ± 3.9 m/s",
+        "population": "male recreational players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "On average male skilled and unskilled groups performed the slap shots at 30.0 ± 2.6 m/s and 23.3 ± 3.9 m/s"
+      },
+      {
+        "quantity": "wrist shot peak puck velocity, male skilled",
+        "value": "19.7 ± 2.8 m/s",
+        "population": "male interuniversity/college players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "respectively and wrist shot at 19.7 ± 2.8 m/s and 16.0 ± 2.5 m/s, respectively"
+      },
+      {
+        "quantity": "wrist shot peak puck velocity, male unskilled",
+        "value": "16.0 ± 2.5 m/s",
+        "population": "male recreational players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "respectively and wrist shot at 19.7 ± 2.8 m/s and 16.0 ± 2.5 m/s, respectively"
+      },
+      {
+        "quantity": "slap shot peak puck velocity, female skilled",
+        "value": "18.8 ± 2.6 m/s",
+        "population": "female interuniversity/college players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "Female skilled and unskilled groups performed the slap shot at 18.8 ± 2.6 m/s and 13.3 ± 2.1 m/s"
+      },
+      {
+        "quantity": "slap shot peak puck velocity, female unskilled",
+        "value": "13.3 ± 2.1 m/s",
+        "population": "female recreational players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "Female skilled and unskilled groups performed the slap shot at 18.8 ± 2.6 m/s and 13.3 ± 2.1 m/s"
+      },
+      {
+        "quantity": "wrist shot peak puck velocity, female skilled",
+        "value": "13.6 ± 1.5 m/s",
+        "population": "female interuniversity/college players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "respectively and wrist shot at 13.6 ± 1.5 m/s and 9.4 ± 1.1 m/s, respectively"
+      },
+      {
+        "quantity": "wrist shot peak puck velocity, female unskilled",
+        "value": "9.4 ± 1.1 m/s",
+        "population": "female recreational players, stationary shot on artificial ice sheet",
+        "sample": "n = 10",
+        "quote": "respectively and wrist shot at 13.6 ± 1.5 m/s and 9.4 ± 1.1 m/s, respectively"
+      },
+      {
+        "quantity": "peak puck velocity, all players pooled",
+        "value": "slap shot 21.2 ± 6.8 m/s; wrist shot 14.5 ± 4.4 m/s",
+        "population": "all 40 subjects (both genders, both skill levels)",
+        "sample": "n = 40",
+        "quote": "the slap shot produced greater peak velocity than the wrist shot, 21.2 ± 6.8 m/s and 14.5 ± 4.4 m/s respectively"
+      },
+      {
+        "quantity": "peak puck velocity by skill, genders pooled",
+        "value": "slap shot 24.3 ± 6.2 m/s (skilled) and 18.3 ± 5.9 m/s (unskilled); wrist shot 16.6 ± 3.7 m/s (skilled) and 12.4 ± 4.1 m/s (unskilled)",
+        "population": "skilled vs unskilled players, males and females pooled",
+        "sample": "n = 20 per skill group",
+        "quote": "the skilled and unskilled players performed the slap shot with the range of 24.3 ± 6.2 m/s and 18.3 ± 5.9 m/s, respectively"
+      },
+      {
+        "quantity": "ratio slap shot to wrist shot velocity",
+        "value": "1.2 to 1.4 times",
+        "population": "all groups",
+        "sample": "n = 40",
+        "quote": "In general, the slap shot was 1.2 to 1.4 times faster than the wrist shot."
+      },
+      {
+        "quantity": "range of shot velocities reported in earlier studies (thesis literature summary, secondary)",
+        "value": "standing slap shot 25.6 to 46.4 m/s; skating slap shot 27.8 to 48.6 m/s; standing wrist shot 19.5 to 36.7 m/s; skating wrist shot 25.0 to 45.3 m/s",
+        "population": "elite players (varsity and professional) in previous studies summarised in the thesis' Appendix A",
+        "sample": "several earlier studies, not this study's own data",
+        "quote": "The range of the standing slap shot for elite players (varsity & professional players) is from 25.6 to 46.4 m/s"
+      }
+    ],
+    "correctionNote": "Supporting record added by the verifier: the thesis behind Wu et al. 2003. Numbers were read from the thesis text and checked against the scanned page image (Table 6 and text, thesis p. 41-42). Quotes are from the scanned page; the repository's OCR text layer renders 'm/s' as 'mis'.",
+    "verifiedVia": [
+      "https://doi.org/10.82308/19047",
+      "https://mcgill.scholaris.ca/server/api/pid/find?id=20.500.14905/127210",
+      "https://mcgill.scholaris.ca/server/api/core/bitstreams/363ea6d6-5b92-465a-973d-f49c22b258c4/content",
+      "https://mcgill.scholaris.ca/server/api/core/bitstreams/8b58c85f-274f-438d-a864-20e9d995ccf9/content"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "wrist-shot",
+      "stick",
+      "puck"
+    ]
+  },
+  {
+    "id": "michaud-paquette-2011-wrist-shot-accuracy",
+    "status": "corrected",
+    "type": "journal-article",
+    "authors": [
+      "Michaud-Paquette, Yannick",
+      "Magee, Patrick",
+      "Pearsall, David",
+      "Turcotte, René"
+    ],
+    "year": 2011,
+    "title": "Whole-body predictors of wrist shot accuracy in ice hockey: a kinematic analysis",
+    "venue": "Sports Biomechanics",
+    "volume": "10",
+    "issue": "1",
+    "pages": "12-21",
+    "doi": "10.1080/14763141.2011.557085",
+    "url": "https://doi.org/10.1080/14763141.2011.557085",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Twenty-four subjects each performed 10 successful stationary wrist shots on four targets, recorded with an eight-camera infra-red motion capture system at 240 Hz. Multiple regression found significant accuracy predictors in the lower limbs, torso and upper limbs; the authors interpret them as better stability of the base of support, momentum cancellation, proper trunk orientation and more dynamic control of the lead arm. The abstract reports no puck speeds or joint angles.",
+    "measured": [
+      {
+        "quantity": "predictors of wrist shot accuracy",
+        "value": "significant kinematic predictors in lower limbs, torso and upper limbs (no numeric values in abstract)",
+        "population": "ice hockey players performing stationary wrist shots (skill level not stated in abstract)",
+        "sample": "n = 24, 10 successful shots on each of 4 targets",
+        "quote": "Significant accuracy predictors were identified in the lower limbs, torso and upper limbs."
+      }
+    ],
+    "correctionNote": "Title completed: the published title carries the subtitle ': a kinematic analysis'. Authors, year, journal as given are correct (PMID 21560748).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21560748&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1080/14763141.2011.557085"
+    ],
+    "topics": [
+      "shooting",
+      "wrist-shot"
+    ]
+  },
+  {
+    "id": "renaud-2017-skate-starts-high-low-calibre",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Renaud, Philippe J.",
+      "Robbins, Shawn M. K.",
+      "Dixon, Philippe C.",
+      "Shell, Jaymee R.",
+      "Turcotte, René A.",
+      "Pearsall, David J."
+    ],
+    "year": 2017,
+    "title": "Ice hockey skate starts: a comparison of high and low calibre skaters",
+    "venue": "Sports Engineering",
+    "volume": "20",
+    "issue": "4",
+    "pages": "255-266",
+    "doi": "10.1007/s12283-017-0227-0",
+    "url": "https://doi.org/10.1007/s12283-017-0227-0",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A 10-camera motion capture system on the ice recorded 'hybrid-V' skate starts of high- and low-calibre male players (n = 7 and 8) over the first four steps. Both groups had similar lower body strength, yet high-calibre skaters achieved greater velocity; they produced greater vertical centre-of-mass acceleration in each step, which the authors link to greater horizontal traction, lower double-support times and higher stride rates. The abstract gives no numeric speeds.",
+    "measured": [
+      {
+        "quantity": "start performance, high vs low calibre",
+        "value": "high-calibre skaters achieved greater velocity and greater vertical CoM acceleration per step (no numeric values in abstract)",
+        "population": "high- and low-calibre male ice hockey players, on-ice hybrid-V start, first four steps",
+        "sample": "n = 7 high calibre, n = 8 low calibre",
+        "quote": "high calibre skaters achieved greater vertical CoM acceleration during each step that in turn allowed greater horizontal traction"
+      }
+    ],
+    "correctionNote": "Citation as given is correct (published online 11 Feb 2017; issue dated December 2017). The abstract was read in the sports-literature catalogue record of the Institute for Applied Training Science (IAT), which reproduces it; the Springer page itself could not be opened (bot challenge).",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1007/s12283-017-0227-0",
+      "https://api.openalex.org/works/https://doi.org/10.1007/s12283-017-0227-0",
+      "https://lida.sport-iat.de/ta/Record/4047170"
+    ],
+    "topics": [
+      "skating",
+      "starts",
+      "acceleration"
+    ]
+  },
+  {
+    "id": "shell-2017-skating-start-propulsion",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Shell, Jaymee R.",
+      "Robbins, Shawn M. K.",
+      "Dixon, Philippe C.",
+      "Renaud, Philippe J.",
+      "Turcotte, René A.",
+      "Wu, Tom",
+      "Pearsall, David J."
+    ],
+    "year": 2017,
+    "title": "Skating start propulsion: three-dimensional kinematic analysis of elite male and female ice hockey players",
+    "venue": "Sports Biomechanics",
+    "volume": "16",
+    "issue": "3",
+    "pages": "313-324",
+    "doi": "10.1080/14763141.2017.1306095",
+    "url": "https://doi.org/10.1080/14763141.2017.1306095",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Elite male (n = 9) and female (n = 10) players performed five forward skating starts; an 18-camera on-ice motion capture system recorded the first seven steps within 15 metres. Males reached greater maximum skating speeds. Females showed about 10° lower hip abduction throughout stance and about 10° greater knee extension at initial ice contact, followed by a brief cessation in knee extension at ice contact not seen in males. The abstract gives no numeric speeds.",
+    "measured": [
+      {
+        "quantity": "hip abduction during skating stance, females vs males",
+        "value": "~10° lower in females",
+        "population": "elite male and female ice hockey players, on-ice forward start, first seven steps within 15 m",
+        "sample": "n = 9 males, n = 10 females, five starts each",
+        "quote": "females presented ~10° lower hip abduction throughout skating stance"
+      },
+      {
+        "quantity": "knee extension at initial ice contact, females vs males",
+        "value": "~10° greater in females",
+        "population": "elite male and female ice hockey players, on-ice forward start, first seven steps within 15 m",
+        "sample": "n = 9 males, n = 10 females, five starts each",
+        "quote": "as well as ~10° greater knee extension at initial ice stance contact"
+      },
+      {
+        "quantity": "maximum skating speed, males vs females",
+        "value": "males greater than females (no numeric value in abstract)",
+        "population": "elite male and female ice hockey players, start over 15 m",
+        "sample": "n = 9 males, n = 10 females",
+        "quote": "Males' maximum skating speeds were greater than females."
+      }
+    ],
+    "correctionNote": "Citation as given is correct (PMID 28534433; published online 23 May 2017).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28534433&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1080/14763141.2017.1306095"
+    ],
+    "topics": [
+      "skating",
+      "starts",
+      "acceleration"
+    ]
+  },
+  {
+    "id": "budarick-2020-skating-sprints-run-to-glide",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Budarick, Aleksandra R.",
+      "Shell, Jaymee R.",
+      "Robbins, Shawn M. K.",
+      "Wu, Tom",
+      "Renaud, Philippe J.",
+      "Pearsall, David J."
+    ],
+    "year": 2020,
+    "title": "Ice hockey skating sprints: run to glide mechanics of high calibre male and female athletes",
+    "venue": "Sports Biomechanics",
+    "volume": "19",
+    "issue": "5",
+    "pages": "601-617",
+    "doi": "10.1080/14763141.2018.1503323",
+    "url": "https://doi.org/10.1080/14763141.2018.1503323",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Body centre-of-mass and lower-body kinematics were compared from a static start to maximal speed in high-calibre male and female players on the ice over 30 m. Males reached a higher peak forward skating speed, strongly correlated with peak leg strength, and greater acceleration in the initial steps; afterwards both sexes had similar stride-by-stride accelerations. Males showed greater hip abduction and knee flexion from ice contact to push-off. Group sizes are not given in the abstract.",
+    "measured": [
+      {
+        "quantity": "peak forward skating speed, males",
+        "value": "8.96 ± 0.44 m/s",
+        "population": "high-calibre male ice hockey players, on-ice sprint from static start over 30 m",
+        "sample": "group size not stated in abstract",
+        "quote": "male's greater peak forward skating speed (8.96 ± 0.44 m/s vs the females' 8.02 ± 0.36 m/s, p < 0.001)"
+      },
+      {
+        "quantity": "peak forward skating speed, females",
+        "value": "8.02 ± 0.36 m/s",
+        "population": "high-calibre female ice hockey players, on-ice sprint from static start over 30 m",
+        "sample": "group size not stated in abstract",
+        "quote": "male's greater peak forward skating speed (8.96 ± 0.44 m/s vs the females' 8.02 ± 0.36 m/s, p < 0.001)"
+      },
+      {
+        "quantity": "correlation of peak skating speed with peak leg strength",
+        "value": "R2 = 0.81",
+        "population": "high-calibre male and female ice hockey players",
+        "sample": "group size not stated in abstract",
+        "quote": "which was strongly correlated to peak leg strength (R 2 = 0.81)"
+      },
+      {
+        "quantity": "joint angle differences, males vs females",
+        "value": "greater hip abduction (p = 0.006) and knee flexion (p = 0.026) in males (no angle values in abstract)",
+        "population": "high-calibre male and female ice hockey players",
+        "sample": "group size not stated in abstract",
+        "quote": "males demonstrated greater hip abduction (p = 0.006) and knee flexion (p = 0.026) from ice contact to push off"
+      }
+    ],
+    "correctionNote": "Citation as given is correct: first published online 11 Sep 2018, assigned to volume 19(5), October 2020 (PMID 30200818).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30200818&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1080/14763141.2018.1503323"
+    ],
+    "topics": [
+      "skating",
+      "acceleration",
+      "starts",
+      "stride"
+    ]
+  },
+  {
+    "id": "bowden-1939-mechanism-sliding-ice-snow",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Bowden, Frank Philip",
+      "Hughes, T. P."
+    ],
+    "year": 1939,
+    "title": "The mechanism of sliding on ice and snow",
+    "venue": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+    "volume": "172",
+    "issue": "949",
+    "pages": "280-298",
+    "doi": "10.1098/rspa.1939.0104",
+    "url": "https://doi.org/10.1098/rspa.1939.0104",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The deposited abstract (the paper's opening paragraph) states that a surface layer of a solid may be melted either by pressure melting or by frictional heating, which can give lubricated sliding and a large reduction in friction, and that ice has the properties that favour this. It notes that pressure melting had often been suggested for skating and skiing but that few measurements existed to support or disprove it. The paper's results and conclusions were not read; no number is recorded.",
+    "measured": [],
+    "correctionNote": "Citation as given is correct (published 3 August 1939).",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1098/rspa.1939.0104"
+    ],
+    "topics": [
+      "physics",
+      "ice-friction"
+    ]
+  },
+  {
+    "id": "dekoning-1992-ice-friction-speed-skating",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "de Koning, Jos J.",
+      "de Groot, Gert",
+      "van Ingen Schenau, Gerrit Jan"
+    ],
+    "year": 1992,
+    "title": "Ice friction during speed skating",
+    "venue": "Journal of Biomechanics",
+    "volume": "25",
+    "issue": "6",
+    "pages": "565-571",
+    "doi": "10.1016/0021-9290(92)90099-M",
+    "url": "https://doi.org/10.1016/0021-9290(92)90099-M",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Special skates were developed to measure ice frictional forces during actual speed skating. Mean friction coefficients were 0.0046 on the straights and 0.0059 in the curves, the minimum occurred at an ice surface temperature of about -7 °C, and the coefficient increased with speed. The authors conclude that the liquid-like surface properties of ice seem a reasonable explanation for the low friction.",
+    "measured": [
+      {
+        "quantity": "coefficient of ice friction, straights",
+        "value": "0.0046 (mean)",
+        "population": "speed skaters during actual speed skating, measured with instrumented skates",
+        "sample": "number of skaters not stated in abstract",
+        "quote": "The mean coefficients of friction for the straights and curves were, respectively, 0.0046 and 0.0059."
+      },
+      {
+        "quantity": "coefficient of ice friction, curves",
+        "value": "0.0059 (mean)",
+        "population": "speed skaters during actual speed skating, measured with instrumented skates",
+        "sample": "number of skaters not stated in abstract",
+        "quote": "The mean coefficients of friction for the straights and curves were, respectively, 0.0046 and 0.0059."
+      },
+      {
+        "quantity": "ice surface temperature of minimum friction",
+        "value": "about -7 °C",
+        "population": "speed skating ice, measured with instrumented skates",
+        "sample": "not stated in abstract",
+        "quote": "The minimum value of the coefficient of ice friction was measured at an ice surface temperature of about -7 degrees C."
+      },
+      {
+        "quantity": "speed dependence of friction coefficient",
+        "value": "increases with increasing speed (no numeric value in abstract)",
+        "population": "speed skating, measured with instrumented skates",
+        "sample": "not stated in abstract",
+        "quote": "It was found that the coefficient of friction increases with increasing speed."
+      }
+    ],
+    "correctionNote": "Citation as given is correct (PMID 1517252). The values are for speed skates, not hockey skates.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1517253,1517252&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1016/0021-9290(92)90099-m"
+    ],
+    "topics": [
+      "ice-friction",
+      "blade",
+      "physics"
+    ]
+  },
+  {
+    "id": "rosenberg-2005-why-is-ice-slippery",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Rosenberg, Robert"
+    ],
+    "year": 2005,
+    "title": "Why Is Ice Slippery?",
+    "venue": "Physics Today",
+    "volume": "58",
+    "issue": "12",
+    "pages": "50-54",
+    "doi": "10.1063/1.2169444",
+    "url": "https://doi.org/10.1063/1.2169444",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The article's summary states that in 1859 Michael Faraday postulated that a thin film of liquid covers the surface of ice even at temperatures well below freezing, and that the dynamics of ice surfaces, neglected for nearly a century, has grown into an active research topic. Only this summary was read, not the article text.",
+    "measured": [],
+    "correctionNote": "Citation as given is correct (issue dated 1 December 2005).",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1063/1.2169444"
+    ],
+    "topics": [
+      "physics",
+      "ice-friction"
+    ]
+  },
+  {
+    "id": "federolf-2008-ice-friction-flared-blades",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Federolf, Peter A.",
+      "Mills, Robert",
+      "Nigg, Benno"
+    ],
+    "year": 2008,
+    "title": "Ice friction of flared ice hockey skate blades",
+    "venue": "Journal of Sports Sciences",
+    "volume": "26",
+    "issue": "11",
+    "pages": "1201-1208",
+    "doi": "10.1080/02640410802027360",
+    "url": "https://doi.org/10.1080/02640410802027360",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Friction coefficients of a standard hockey skate blade and three flared (CT Edge) blades were determined from the deceleration of an aluminium test sled carrying three blades, at an initial speed of 1.8 m/s and a load of 53 kg per blade. The standard blade's coefficient was 0.0071; the flared blades were about 13%, 21% and 22% lower, and friction decreased with increasing load.",
+    "measured": [
+      {
+        "quantity": "friction coefficient, standard hockey skate blade on ice",
+        "value": "0.0071 (s = 0.0005)",
+        "population": "standard skate blades on an aluminium test sled (not a skater); initial sled speed 1.8 m/s, load 53 kg per blade",
+        "sample": "three test blades per sled; number of runs not stated in abstract",
+        "quote": "The friction coefficient of the standard blades was 0.0071 (s = 0.0005)."
+      },
+      {
+        "quantity": "friction coefficient, flared CT Edge blades vs standard",
+        "value": "lower by about 13%, 21% and 22% for blade angles of 4°, 6° and 8°",
+        "population": "flared skate blades on an aluminium test sled; initial sled speed 1.8 m/s, load 53 kg per blade",
+        "sample": "three test blades per sled; number of runs not stated in abstract",
+        "quote": "friction coefficients were lower by about 13%, 21%, and 22%, respectively"
+      },
+      {
+        "quantity": "load dependence of friction coefficient",
+        "value": "decreased with increasing load (no numeric value in abstract)",
+        "population": "skate blades on an aluminium test sled",
+        "sample": "not stated in abstract",
+        "quote": "Furthermore, the friction coefficients decreased with increasing load."
+      }
+    ],
+    "correctionNote": "Citation as given is correct (PMID 18608838). The PubMed abstract lists the blade angles once as '4 degrees, 60, and 8 degrees' (a typo) and then as 4, 6 and 8 degrees.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18608838&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1080/02640410802027360"
+    ],
+    "topics": [
+      "ice-friction",
+      "blade",
+      "skating"
+    ]
+  },
+  {
+    "id": "lozowski-2013-model-ice-friction-speed-skate",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lozowski, Edward",
+      "Szilder, Krzysztof",
+      "Maw, Sean"
+    ],
+    "year": 2013,
+    "title": "A model of ice friction for a speed skate blade",
+    "venue": "Sports Engineering",
+    "volume": "16",
+    "issue": "4",
+    "pages": "239-253",
+    "doi": "10.1007/s12283-013-0141-z",
+    "url": "https://doi.org/10.1007/s12283-013-0141-z",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The FAST 2.0i numerical model describes ice friction for an inclined speed skate blade in the hydrodynamic regime, where a lubricating meltwater layer completely separates ice and slider. Friction arises from ploughing a groove in the ice and from shear stress in the lubricating Couette flow; the model includes frictional melting, heat conduction into the ice and lateral squeeze flow. The authors report that model results compare favourably with others' measurements of the ice friction coefficient during speed skating. The abstract gives no numeric values; this is a model, not a measurement.",
+    "measured": [],
+    "correctionNote": "Citation as given is correct (published online 5 Oct 2013; issue dated December 2013). The abstract was read in the sports-literature catalogue record of the Institute for Applied Training Science (IAT), which reproduces it; the Springer page itself could not be opened (bot challenge).",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1007/s12283-013-0141-z",
+      "https://api.openalex.org/works/https://doi.org/10.1007/s12283-013-0141-z",
+      "https://lida.sport-iat.de/ta/Record/4030609?lng=en"
+    ],
+    "topics": [
+      "ice-friction",
+      "blade",
+      "physics"
+    ]
+  },
+  {
+    "id": "weber-2018-molecular-insight-slipperiness-ice",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Weber, Bart",
+      "Nagata, Yuki",
+      "Ketzetzi, Stefania",
+      "Tang, Fujie",
+      "Smit, Wilbert J.",
+      "Bakker, Huib J.",
+      "Backus, Ellen H. G.",
+      "Bonn, Mischa",
+      "Bonn, Daniel"
+    ],
+    "year": 2018,
+    "title": "Molecular Insight into the Slipperiness of Ice",
+    "venue": "The Journal of Physical Chemistry Letters",
+    "volume": "9",
+    "issue": "11",
+    "pages": "2838-2842",
+    "doi": "10.1021/acs.jpclett.8b01188",
+    "url": "https://doi.org/10.1021/acs.jpclett.8b01188",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Steel-on-ice friction measured over a large temperature range shows very high friction at low temperatures (-100 °C) and a steep decrease with increasing temperature; very low friction occurs only in the limited temperature range typical for ice skating. The decrease follows Arrhenius behaviour with an activation energy of about 11.5 kJ/mol, and molecular dynamics simulations give a very similar activation energy for the mobility of surface molecules. The authors conclude that slippery ice arises from the high mobility of its surface molecules.",
+    "measured": [
+      {
+        "quantity": "activation energy of the temperature dependence of steel-on-ice friction",
+        "value": "Ea ≈ 11.5 kJ mol-1",
+        "population": "steel-on-ice friction measurements over a large temperature range (laboratory)",
+        "sample": "not stated in abstract",
+        "quote": "exhibits Arrhenius behavior with an activation energy of Ea ≈ 11.5 kJ mol-1"
+      },
+      {
+        "quantity": "temperature dependence of steel-on-ice friction",
+        "value": "very high friction at -100 °C; very low friction only in the temperature range typical for ice skating (no coefficient values in abstract)",
+        "population": "steel-on-ice friction measurements over a large temperature range (laboratory)",
+        "sample": "not stated in abstract",
+        "quote": "Very low friction is only found over the limited temperature range typical for ice skating."
+      }
+    ],
+    "correctionNote": "Citation as given is correct. Exact author list (nine authors): Weber, Nagata, Ketzetzi, Tang, Smit, Bakker, Backus, M. Bonn, D. Bonn. Published online 16 May 2018, issue 7 June 2018 (PMID 29741089).",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29741089&rettype=abstract&retmode=text",
+      "https://api.crossref.org/works/10.1021/acs.jpclett.8b01188"
+    ],
+    "topics": [
+      "ice-friction",
+      "physics"
+    ]
+  },
+  {
+    "id": "topic-puck-speed-pearsall-2001-isbs",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Pearsall, D.",
+      "Hodges, A.",
+      "Wu, T-C.",
+      "Turcotte, R.",
+      "Lefebvre, R.",
+      "Montgomery, D.",
+      "Bateni, H."
+    ],
+    "year": 2001,
+    "title": "The performance of the ice hockey slap shot: the effects to stick construction and player skill",
+    "venue": "ISBS - Conference Proceedings Archive: Biomechanics Symposia 2001, University of San Francisco",
+    "volume": "",
+    "issue": "",
+    "pages": "74-77",
+    "doi": "",
+    "url": "https://ojs.ub.uni-konstanz.de/cpa/article/view/3779",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Twenty male players (ten varsity = skilled, ten recreational = unskilled) each took three slap shots with three sticks (medium, stiff, carbon composite) from a force platform; puck velocity was recorded by a sports radar gun behind a net 8 m away. Skilled players shot at 30.0 m/s and unskilled at 23.3 m/s on average; velocity differed by skill level but not by stick type, and correlated most with player height (r = 0.67).",
+    "measured": [
+      {
+        "quantity": "slap shot peak puck velocity, skilled",
+        "value": "30.0 m/s (SD 2.5)",
+        "population": "male varsity ice hockey players, stationary slap shot, radar gun",
+        "sample": "n = 10, three shots with each of three sticks",
+        "quote": "On average, skilled and unskilled players performed the slap shot at 30.0 m/s and 23.3 m/s, respectively."
+      },
+      {
+        "quantity": "slap shot peak puck velocity, unskilled",
+        "value": "23.3 m/s (SD 3.8)",
+        "population": "male recreational ice hockey players, stationary slap shot, radar gun",
+        "sample": "n = 10, three shots with each of three sticks",
+        "quote": "On average, skilled and unskilled players performed the slap shot at 30.0 m/s and 23.3 m/s, respectively."
+      },
+      {
+        "quantity": "typical maximum slap shot puck velocity (introductory statement, not this study's data)",
+        "value": "upwards of 30 m/s",
+        "population": "general statement in the introduction",
+        "sample": "not a measurement of this study",
+        "quote": "swung forwards with maximum effort to impact the puck upwards of 30 m/s"
+      }
+    ],
+    "correctionNote": "Peer-reviewed status of this proceedings paper is not stated on the page. Table 2 of the paper labels the same velocity values 'kph'; the text and Table 1 give them in m/s, which is the unit recorded here.",
+    "verifiedVia": [
+      "https://ojs.ub.uni-konstanz.de/cpa/article/view/3779",
+      "https://ojs.ub.uni-konstanz.de/cpa/article/view/3779/3499"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "stick",
+      "puck"
+    ]
+  },
+  {
+    "id": "topic-puck-speed-nhl-edge-hardest-shot-2025",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Jensen, Pete"
+    ],
+    "year": 2025,
+    "title": "NHL EDGE stats: Thompson reaches hardest shot speed in 4 seasons",
+    "venue": "NHL.com",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.nhl.com/news/nhl-edge-stats-tage-thompson-reaches-hardest-shot-speed",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "League news article (1 January 2025) reporting NHL EDGE puck-tracking data: Tage Thompson's shot attempt of 106.0 mph on 31 December 2024 was the hardest shot in an NHL game through four seasons of NHL EDGE data, surpassing his own 104.69 mph (26 Oct 2024) and Michael Kesselring's 103.77 mph (24 Oct 2024). This is league tracking data reported by the league, not a peer-reviewed measurement; later seasons were not checked.",
+    "measured": [
+      {
+        "quantity": "hardest in-game shot speed in the NHL EDGE tracking era (as of 1 Jan 2025)",
+        "value": "106.0 mph",
+        "population": "NHL games, puck tracking (NHL EDGE), one-timer slap shot by Tage Thompson, 31 Dec 2024",
+        "sample": "single shot; maximum over four seasons of tracking data",
+        "quote": "reached the hardest shot speed in an NHL game through four seasons of NHL EDGE stats data when his attempt hit 106.0 miles per hour"
+      },
+      {
+        "quantity": "previous hardest in-game shots, 2024-25 season",
+        "value": "104.69 mph (Thompson, 26 Oct 2024); 103.77 mph (Kesselring, 24 Oct 2024)",
+        "population": "NHL games, puck tracking (NHL EDGE)",
+        "sample": "single shots",
+        "quote": "surpassed his previous NHL-leading attempt of 104.69 mph set against the Detroit Red Wings on Oct. 26, 2024"
+      }
+    ],
+    "correctionNote": "Not peer-reviewed: official league tracking data reported on NHL.com. Value is a record at the article date and may have been surpassed since.",
+    "verifiedVia": [
+      "https://www.nhl.com/news/nhl-edge-stats-tage-thompson-reaches-hardest-shot-speed"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "puck"
+    ]
+  },
+  {
+    "id": "topic-puck-speed-nhl-all-star-hardest-shot",
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Benjamin, Amalie"
+    ],
+    "year": 2024,
+    "title": "Pettersson, Chara help break down science behind Hardest Shot at All-Star Skills",
+    "venue": "NHL.com",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.nhl.com/news/nhl-hardest-shot-past-champions-break-down-science-of-all-star-skills-competition",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "League news article (2 February 2024) on the Hardest Shot skills event: Zdeno Chara's 108.8 mph at the 2012 NHL All-Star Game is given as the NHL record, Martin Frk's 109.2 mph as the AHL mark and Denis Kulyash's 110.3 mph (2011 KHL All-Star Game) is also cited. Guinness World Records lists Chara's shot as 108.8 mph (175.5 km/h), 29 January 2012, Ottawa. These are skills-competition readings on an unopposed slap shot, not in-game or peer-reviewed measurements.",
+    "measured": [
+      {
+        "quantity": "hardest slap shot recorded at an NHL All-Star Skills competition",
+        "value": "108.8 mph (175.5 km/h per Guinness World Records)",
+        "population": "NHL skills competition, unopposed slap shot into an open net, Zdeno Chara, 2012",
+        "sample": "single shot",
+        "quote": "recorded at the 2012 NHL All-Star Game, when the 6-foot-9 Boston Bruins captain blasted the puck 108.8 mph into the open net"
+      },
+      {
+        "quantity": "hardest shots cited from other leagues' skills events",
+        "value": "109.2 mph (Martin Frk, AHL skills event); 110.3 mph (Denis Kulyash, 2011 KHL All-Star Game)",
+        "population": "AHL and KHL all-star skills competitions",
+        "sample": "single shots",
+        "quote": "108.8 remains the record in the NHL, and 109.2 in the AHL -- and 110.3 mph by Denis Kulyash at the 2011 Kontinental Hockey League All-Star Game"
+      },
+      {
+        "quantity": "winning Hardest Shot speeds in other years",
+        "value": "100.4 mph (Al MacInnis, 1998); 103.2 mph (Pettersson, 2023; Victor Hedman the year prior)",
+        "population": "NHL All-Star Skills competition",
+        "sample": "single shots",
+        "quote": "In 2023, Pettersson took the Hardest Shot crown, recording a 103.2 mph bomb"
+      }
+    ],
+    "correctionNote": "Not peer-reviewed: league news article (NHL.com senior writer) and a Guinness World Records entry.",
+    "verifiedVia": [
+      "https://www.nhl.com/news/nhl-hardest-shot-past-champions-break-down-science-of-all-star-skills-competition",
+      "https://www.guinnessworldrecords.com/world-records/fastest-ice-hockey-shot-in-nhl"
+    ],
+    "topics": [
+      "shooting",
+      "slap-shot",
+      "puck"
+    ]
+  },
+  {
+    "id": "topic-skating-top-speed-nhl-edge",
+    "status": "verified",
+    "type": "web",
+    "authors": [],
+    "year": 2025,
+    "title": "EDGE stats: Wood reaches top skating speed of tracking era",
+    "venue": "NHL.com (by Fantasy Hockey Staff)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.nhl.com/news/edge-stats-miles-wood-reaches-top-skating-speed-of-season",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "League news article (11 April 2025) reporting NHL EDGE player-tracking data: Miles Wood's 24.82 mph was the top skating speed of the puck and player tracking era (since 2021-22), ahead of Denis Gurianov's 24.60 mph (16 Oct 2021). An NHL.com video page dated 13 March 2026 reports that Beck Malenstyn was later clocked at 24.94 mph, a new maximum. These are in-game peak speed bursts from league tracking, not peer-reviewed measurements; no acceleration values are given.",
+    "measured": [
+      {
+        "quantity": "maximum in-game skating speed, NHL tracking era 2021-22 to April 2025",
+        "value": "24.82 mph",
+        "population": "NHL game, player tracking (NHL EDGE), forward Miles Wood, game reported in the article of 11 April 2025",
+        "sample": "single speed burst; maximum over four seasons",
+        "quote": "reached the top skating speed of this season and in the NHL’s puck and player tracking era at 24.82 miles per hour"
+      },
+      {
+        "quantity": "maximum in-game skating speed, NHL tracking era, as reported March 2026",
+        "value": "24.94 mph",
+        "population": "NHL game, player tracking (NHL EDGE), forward Beck Malenstyn, March 2026",
+        "sample": "single speed burst",
+        "quote": "was clocked with a 24.94 MPH speed burst on March 16, setting new reord for Max Skating Speed, besting Miles Wood's previous mark of 24.82 MPH"
+      },
+      {
+        "quantity": "other top in-game skating speeds cited",
+        "value": "24.60 mph (Denis Gurianov, 16 Oct 2021); 24.56 mph (Quinn Hughes, March 22 of the 2024-25 season); 24.49 mph (Martin Necas, 5 Dec 2024)",
+        "population": "NHL games, player tracking (NHL EDGE)",
+        "sample": "single speed bursts",
+        "quote": "surpassed forward Denis Gurianov (24.60 for Dallas Stars at Boston Bruins on Oct. 16, 2021)"
+      },
+      {
+        "quantity": "frequency of 20-plus and 22-plus mph bursts, league leader 2024-25",
+        "value": "83 bursts of 22-plus mph and 547 bursts of 20-plus mph in the season (Nathan MacKinnon)",
+        "population": "NHL 2024-25 regular season, player tracking (NHL EDGE)",
+        "sample": "one player, season to 11 April 2025",
+        "quote": "Nathan MacKinnon leads the entire League in 22-plus mph speed bursts (83) and 20-plus mph bursts (547) this season"
+      }
+    ],
+    "correctionNote": "Not peer-reviewed: official league tracking data reported on NHL.com. The 2026 video caption dates Malenstyn's burst 'March 16' although the page itself is dated 13 March 2026, so the exact game date is uncertain; the word 'reord' is a typo in the source.",
+    "verifiedVia": [
+      "https://www.nhl.com/news/edge-stats-miles-wood-reaches-top-skating-speed-of-season",
+      "https://www.nhl.com/video/topic/nhl-edge/nhl-edge-malenstyn-sets-new-speed-burst-record-6390858894112"
+    ],
+    "topics": [
+      "skating",
+      "acceleration"
+    ]
+  },
+  {
+    "id": "topic-skating-sprint-buckeridge-2015",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Buckeridge, Erica",
+      "LeVangie, Marc C.",
+      "Stetter, Bernd",
+      "Nigg, Sandro R.",
+      "Nigg, Benno M."
+    ],
+    "year": 2015,
+    "title": "An On-Ice Measurement Approach to Analyse the Biomechanics of Ice Hockey Skating",
+    "venue": "PLOS ONE",
+    "volume": "10",
+    "issue": "5",
+    "pages": "e0127324",
+    "doi": "10.1371/journal.pone.0127324",
+    "url": "https://doi.org/10.1371/journal.pone.0127324",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "Nine varsity-level (high-calibre) and nine recreational (low-calibre) players performed 15 repetitions of a 30 m maximum-effort forward skating drill on ice, timed with light gates for the first 10 m (acceleration phase), the final 10 m (steady-state phase) and the full sprint. High-calibre players completed the 30 m sprint 12% faster than low-calibre players (acceleration phase 15% faster, steady-state phase 7% faster). The paper reports times, not speeds or accelerations.",
+    "measured": [
+      {
+        "quantity": "30 m on-ice forward sprint time",
+        "value": "4.42 (0.10) s high calibre; 4.95 (0.26) s low calibre [mean (SD)]",
+        "population": "varsity-level (high) and recreational (low) ice hockey players, maximum-effort 30 m forward skating drill on ice, timing light gates",
+        "sample": "n = 9 high, n = 9 low; 15 repetitions each",
+        "quote": "Performance times of the acceleration phase, steady-state phase, and total sprint distance, of maximum effort 30m forward skating. Mean (SD)."
+      },
+      {
+        "quantity": "time for first 10 m of the sprint (acceleration phase)",
+        "value": "1.93 (0.03) s high calibre; 2.26 (0.06) s low calibre [mean (SD)]",
+        "population": "varsity-level (high) and recreational (low) ice hockey players, on ice",
+        "sample": "n = 9 high, n = 9 low; 15 repetitions each",
+        "quote": "This enabled the times for the first 10 m of the sprint (i.e. acceleration phase), final 10 m of the sprint"
+      },
+      {
+        "quantity": "time for final 10 m of the sprint (steady-state phase)",
+        "value": "1.14 (0.02) s high calibre; 1.23 (0.02) s low calibre [mean (SD)]",
+        "population": "varsity-level (high) and recreational (low) ice hockey players, on ice",
+        "sample": "n = 9 high, n = 9 low; 15 repetitions each",
+        "quote": "High performed the full 30 m sprint 12% faster than Low, and this was achieved by completing both the ACC and SS phases significantly faster"
+      }
+    ],
+    "correctionNote": "Open access, full text read via PubMed Central (PMC4431820). Speeds are not stated in the paper; do not publish a derived speed as a quoted value.",
+    "verifiedVia": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4431820&retmode=xml",
+      "https://api.crossref.org/works/10.1371/journal.pone.0127324"
+    ],
+    "topics": [
+      "skating",
+      "acceleration",
+      "starts",
+      "stride"
+    ]
+  },
+  {
+    "id": "topic-skating-acceleration-marino-1983",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Marino, G. Wayne"
+    ],
+    "year": 1983,
+    "title": "Selected Mechanical Factors Associated with Acceleration in Ice Skating",
+    "venue": "Research Quarterly for Exercise and Sport",
+    "volume": "54",
+    "issue": "3",
+    "pages": "234-238",
+    "doi": "10.1080/02701367.1983.10605301",
+    "url": "https://doi.org/10.1080/02701367.1983.10605301",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Two 16 mm cameras at 100 frames per second recorded the first 6.0 m of front-style skating starts of 69 male subjects. Mean time to skate 6.0 m was 1.95 s, mean instantaneous velocity at 6.0 m was 5.75 m/s and mean average acceleration over 6.0 m was 2.96 m/s2. Fast starts were associated with a high stride rate, significant forward lean at touchdown, short single-support periods and placing the recovery foot below the hip.",
+    "measured": [
+      {
+        "quantity": "time to skate the first 6.0 m from a front start",
+        "value": "1.95 sec (mean)",
+        "population": "male skaters, front-style skating start (skill level not stated in abstract)",
+        "sample": "n = 69",
+        "quote": "the mean time taken to skate 6.0m was 1.95 sec"
+      },
+      {
+        "quantity": "instantaneous velocity at the 6.0 m mark",
+        "value": "5.75 m/s (mean)",
+        "population": "male skaters, front-style skating start",
+        "sample": "n = 69",
+        "quote": "the mean instantaneous velocity at the 6.0 mark was 5.75 m/s"
+      },
+      {
+        "quantity": "average acceleration over the first 6.0 m",
+        "value": "2.96 m/s2 (mean)",
+        "population": "male skaters, front-style skating start",
+        "sample": "n = 69",
+        "quote": "the mean average acceleration over 6.0m was 2.96m/s2"
+      }
+    ],
+    "correctionNote": "Found while searching for measured skating acceleration; not in the original list. Abstract read in the OpenAlex record; bibliographic data from Crossref.",
+    "verifiedVia": [
+      "https://api.openalex.org/works/https://doi.org/10.1080/02701367.1983.10605301",
+      "https://api.crossref.org/works/10.1080/02701367.1983.10605301"
+    ],
+    "topics": [
+      "skating",
+      "starts",
+      "acceleration",
+      "stride"
+    ]
+  },
+  {
+    "id": "topic-skating-start-acceleration-marino-1979",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Marino, G. Wayne"
+    ],
+    "year": 1979,
+    "title": "Acceleration-Time Relationships in an Ice Skating Start",
+    "venue": "Research Quarterly",
+    "volume": "50",
+    "issue": "1",
+    "pages": "55-59",
+    "doi": "10.1080/10671315.1979.10615578",
+    "url": "https://doi.org/10.1080/10671315.1979.10615578",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The skating starts of four subjects of moderately skilled to expert ability were filmed at 100 frames per second over the first 20 feet. All showed similar patterns: high acceleration immediately after the first movement lasting about 1.25 seconds, and continuous positive acceleration through roughly the first 1.75 seconds of a front-style power start. The abstract gives durations, not acceleration magnitudes.",
+    "measured": [
+      {
+        "quantity": "duration of the initial period of high acceleration in a skating start",
+        "value": "approximately 1.25 seconds",
+        "population": "skaters of moderately skilled to expert ability, first 20 feet of a front-style start",
+        "sample": "n = 4",
+        "quote": "occurred immediately following the first overt movement from a stationary position and lasted for approximately 1.25 seconds"
+      },
+      {
+        "quantity": "duration of continuous positive acceleration in a skating start",
+        "value": "approximately the first 1.75 seconds",
+        "population": "skaters of moderately skilled to expert ability, first 20 feet of a front-style start",
+        "sample": "n = 4",
+        "quote": "continuous, positive acceleration occurred throughout approximately the first 1.75 seconds of the front style power skating start"
+      }
+    ],
+    "correctionNote": "Found while searching for measured skating acceleration; not in the original list. PubMed (PMID 472447) lists it as Res Q 1979 Mar;50(1):55-9 without abstract or DOI; the DOI and abstract come from the OpenAlex record.",
+    "verifiedVia": [
+      "https://api.openalex.org/works/https://doi.org/10.1080/10671315.1979.10615578",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=472447,266259&rettype=abstract&retmode=text"
+    ],
+    "topics": [
+      "skating",
+      "starts",
+      "acceleration"
+    ]
+  },
+  {
+    "id": "topic-puck-ice-friction-coefficient",
+    "status": "not_found",
+    "type": "web",
+    "authors": [],
+    "year": null,
+    "title": "Measured coefficient of friction between a hockey puck and ice (no reliable measured source found)",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No peer-reviewed or otherwise reliable MEASURED value for puck-on-ice friction was found. What was read: (1) a Physics World essay (Rhett Allain, 9 April 2020) that only assumes 'the coefficient of friction is about 0.1 for our puck on ice' for a worked example; (2) a 2013 WPI undergraduate project report on pucks that states the coefficient 'is roughly less than 0.15' with a citation and did not measure it; (3) an undated Westminster College Physics 211 student class project ('Friction is a Drag') that video-tracked one puck over about 2 m and tabulated speed-dependent values of about 0.066 to 0.118 in one smooth-ice trial, with self-declared large uncertainty. None of these is citable as a measured value. Haché's books may contain a figure, but their text could not be read.",
+    "measured": [],
+    "correctionNote": "Secondary or student sources only. Do not cite a puck-on-ice friction coefficient until a primary measurement is read (candidates to check by hand: Haché 2002, The Physics of Hockey, chapter 1 or 3; Haché 2008, The Physics Teacher 46(7), 398-402, DOI 10.1119/1.2981284).",
+    "verifiedVia": [
+      "https://physicsworld.com/a/physics-on-ice/",
+      "https://digital.wpi.edu/downloads/hh63sx19v?locale=en",
+      "https://cs.westminstercollege.edu/~ccline/courses/resources/wp/proj/211-W-frictiondrag.pdf",
+      "https://hypertextbook.com/facts/2004/GennaAbleman.shtml",
+      "https://api.crossref.org/works/10.1119/1.2981284"
+    ],
+    "topics": [
+      "puck",
+      "ice-friction",
+      "physics"
+    ]
+  },
+  {
+    "id": "topic-puck-flight-bohm-2007",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Böhm, H.",
+      "Schwiewagner, C.",
+      "Senner, V."
+    ],
+    "year": 2007,
+    "title": "Simulation of puck flight to determine spectator safety for various ice hockey board heights",
+    "venue": "Sports Engineering",
+    "volume": "10",
+    "issue": "2",
+    "pages": "75-85",
+    "doi": "10.1007/BF02844205",
+    "url": "https://doi.org/10.1007/BF02844205",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "The article exists as cited by Crossref and OpenAlex (Sports Engineering 10(2), 75-85, June 2007). Its abstract and text could not be read (Springer bot challenge; no abstract in Crossref or OpenAlex), so it is not known from this check whether it reports puck drag or lift coefficients. See topic-puck-flight-schwiewagner-2006 for the conference version whose abstract was read.",
+    "measured": [],
+    "correctionNote": "Bibliographic verification only. No aerodynamic number may be cited from this paper until its text has been read.",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1007/bf02844205",
+      "https://api.openalex.org/works/https://doi.org/10.1007/bf02844205"
+    ],
+    "topics": [
+      "puck",
+      "aerodynamics",
+      "physics"
+    ]
+  },
+  {
+    "id": "topic-puck-flight-schwiewagner-2006",
+    "status": "verified",
+    "type": "book-chapter",
+    "authors": [
+      "Schwiewagner, C.",
+      "Böhm, H.",
+      "Senner, V."
+    ],
+    "year": 2006,
+    "title": "Simulation of puck flight to improve safety in ice hockey arenas",
+    "venue": "In: Developments for Innovation, vol. 3. Springer New York",
+    "volume": "3",
+    "issue": "",
+    "pages": "151-156",
+    "doi": "10.1007/978-0-387-45951-6_28",
+    "url": "https://doi.org/10.1007/978-0-387-45951-6_28",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Puck flight was simulated with a rigid body puck model from 29 initial positions on the rink and 12 take-off angles, using the maximum initial speed and spin determined experimentally with three top-level players. Raising the protective glass by 0.8 m lowered the relative frequency of shots that could hit a spectator by 37% and reduced the maximum velocity of such shots from 22.6 to 15.9 m/s (simulation results). The abstract gives no drag or lift coefficient and does not state the measured initial speed and spin.",
+    "measured": [
+      {
+        "quantity": "maximum velocity of simulated shots that could reach spectators (simulation output, not a measurement)",
+        "value": "22.6 m/s with the 2.05 m board and glass; 15.9 m/s with the glass raised by 0.8 m",
+        "population": "rigid body puck flight simulation; initial speed and spin taken from tests with top-level players",
+        "sample": "initial conditions from 3 top-level players; 29 positions x 12 take-off angles simulated",
+        "quote": "The maximum velocity of such dangerous shots was decreased from 22.6 to 15.9 m/s."
+      }
+    ],
+    "correctionNote": "Found while searching for puck aerodynamics; not in the original list. Abstract and bibliographic data read on the TU Munich research portal (host publication 'Developments for Innovation', volume 3, Springer New York, pages 151-156, published 2006, listed there as a peer-reviewed chapter).",
+    "verifiedVia": [
+      "https://portal.fis.tum.de/en/publications/simulation-of-puck-flight-to-improve-safety-in-ice-hockey-arenas/"
+    ],
+    "topics": [
+      "puck",
+      "aerodynamics",
+      "physics"
+    ]
+  },
+  {
+    "id": "topic-puck-drag-coefficient",
+    "status": "not_found",
+    "type": "web",
+    "authors": [],
+    "year": null,
+    "title": "Measured aerodynamic drag coefficient of an ice hockey puck (no reliable measured source found)",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No source with a measured drag (or lift) coefficient for an ice hockey puck was found and read. The Böhm, Schwiewagner and Senner puck-flight simulations (2006 chapter, 2007 Sports Engineering article) exist, but the only text that could be read (the 2006 abstract) contains no aerodynamic coefficient. A Physics World essay (2020) models air resistance on a puck without stating a measured coefficient. Haché's books may discuss puck drag, but their text could not be read.",
+    "measured": [],
+    "correctionNote": "Nothing citable. Candidates to check by hand: full text of Böhm et al. 2007 (DOI 10.1007/BF02844205) and of the 2006 chapter (DOI 10.1007/978-0-387-45951-6_28); Haché 2002, The Physics of Hockey, shooting chapter.",
+    "verifiedVia": [
+      "https://portal.fis.tum.de/en/publications/simulation-of-puck-flight-to-improve-safety-in-ice-hockey-arenas/",
+      "https://physicsworld.com/a/physics-on-ice/",
+      "https://api.crossref.org/works/10.1007/bf02844205"
+    ],
+    "topics": [
+      "puck",
+      "aerodynamics",
+      "physics"
+    ]
+  }
+]

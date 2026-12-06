@@ -1,10 +1,154 @@
-import { PageHeader, Empty } from '../ui/index.tsx';
+import { useMemo } from 'react';
+import './institute/institute.css';
+import { COURSES, LESSONS, TASKS, course as courseById, lessonsOf } from '../content/index.ts';
+import { DEPARTMENTS, PHASES } from '../content/institution.ts';
+import { MODE_LABEL, type Course, type DepartmentId, type LessonMode } from '../content/schema.ts';
+import { href, navigate, useRoute } from '../app/router.ts';
+import { useLedger } from '../learning/ledger.ts';
+import { courseStanding, useProgress, type CourseStanding } from '../learning/progress.ts';
+import { FORMAT_LABEL, type ExamFormat } from '../learning/types.ts';
+import { Empty, LinkButton, PageHeader, Select, Tag, fmt } from '../ui/index.tsx';
+import { countBy, coverageMatrix, unlocks } from './institute/audit.ts';
 
-export default function Page() {
+const dept = (id: DepartmentId) => DEPARTMENTS.find((d) => d.id === id)!;
+const STATE: Record<CourseStanding['state'], string> = { 'not-started': 'Not begun', 'in-progress': 'In progress', 'lessons-complete': 'Lessons complete', examined: 'Examined' };
+const StatusTag = ({ c }: { c: Course }) => (c.status === 'open' ? <Tag tone="open">Open</Tag> : <Tag tone="prep">In preparation</Tag>);
+function CourseLink({ id }: { id: string }) {
+  const c = courseById(id);
+  return c ? <a href={href('curriculum', { course: id })}>{c.code} {c.title}</a> : <span className="faint">{id} (not yet announced)</span>;
+}
+
+export default function Curriculum() {
+  const { params } = useRoute();
+  const selected = params.course ? courseById(params.course) : undefined;
+  if (params.course) return selected ? <CourseDetail c={selected} /> : (
+    <div className="page"><PageHeader code="01 · Curriculum" title="Curriculum" /><Empty title="No such course">The course “{params.course}” is not in the catalogue. <a href={href('curriculum')}>Back to the curriculum.</a></Empty></div>
+  );
+  return <Overview />;
+}
+
+function Overview() {
+  const { params } = useRoute();
+  const ledger = useLedger();
+  const progress = useProgress();
+  const filter = (DEPARTMENTS.some((d) => d.id === params.dept) ? params.dept : '') as DepartmentId | '';
+  const matrix = useMemo(() => coverageMatrix(COURSES, PHASES.map((p) => p.id), DEPARTMENTS.map((d) => d.id)), []);
+  const open = COURSES.filter((c) => c.status === 'open').length;
   return (
     <div className="page">
-      <PageHeader code="01 · Curriculum" title="Curriculum" />
-      <Empty title="In preparation">This room is being built and is not yet open.</Empty>
+      <PageHeader code="01 · Curriculum" title="Curriculum"
+        lede={<>Eight phases, seven departments. {open} {open === 1 ? 'course is' : 'courses are'} open and can be studied; {COURSES.length - open} are announced and in preparation. An announced course has a description and outcomes, and nothing else yet.</>} />
+
+      <section aria-label="Coverage by phase and department">
+        <div className="ins-scroll">
+          <table className="ins-matrix">
+            <thead><tr><th>Phase</th>{DEPARTMENTS.map((d) => <th key={d.id} title={d.name}><a href={href('curriculum', { dept: d.id })} style={{ color: 'inherit' }}>{d.prefix}</a></th>)}</tr></thead>
+            <tbody>
+              {PHASES.map((p, pi) => (
+                <tr key={p.id}><th scope="row"><a href={`#curriculum-phase-${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(`phase-${p.id}`)?.scrollIntoView({ behavior: 'smooth' }); }} style={{ color: 'inherit', textDecoration: 'none' }}>{p.id} · {p.title}</a></th>
+                  {matrix[pi].map((cell, di) => (
+                    <td key={di} title={[...cell.open, ...cell.prep].map((c) => `${c.code} ${c.title}`).join('\n')} aria-label={`${cell.open.length} open, ${cell.prep.length} in preparation`}>
+                      {cell.open.map((c) => <i key={c.id} className="o" />)}{cell.prep.map((c) => <i key={c.id} />)}
+                      {cell.open.length + cell.prep.length ? <span> {cell.open.length}/{cell.open.length + cell.prep.length}</span> : <span>—</span>}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="small faint" style={{ marginTop: 8 }}>Filled square: open course. Dashed square: in preparation. Figures: open / announced in total.</p>
+      </section>
+
+      <div className="ins-tools" style={{ marginTop: 'var(--s-6)', marginBottom: 0 }}>
+        <Select label="Department" value={filter} onChange={(v) => navigate('curriculum', { dept: v }, true)}
+          options={[{ value: '', label: 'All departments' }, ...DEPARTMENTS.map((d) => ({ value: d.id, label: `${d.numeral} · ${d.name}` }))]} />
+        {filter ? <p className="small muted" style={{ margin: 0, flex: '2 1 300px' }}>{dept(filter).aim}</p> : null}
+      </div>
+
+      {PHASES.map((p) => {
+        const cs = COURSES.filter((c) => c.phase === p.id && (!filter || c.department === filter));
+        return (
+          <section key={p.id} id={`phase-${p.id}`} className="ins-phase">
+            <header><span className="ins-big">{p.id}</span><h2>{p.title}</h2><p>{p.aim}</p></header>
+            {cs.length ? cs.map((c) => {
+              const st = c.status === 'open' ? courseStanding(c, progress, ledger) : null;
+              const modes = countBy(lessonsOf(c), (l) => l.mode);
+              return (
+                <article key={c.id} className="ins-course" data-status={c.status}>
+                  <span className="code">{c.code}</span>
+                  <h3><a href={href('curriculum', { course: c.id })}>{c.title}</a></h3>
+                  <StatusTag c={c} />
+                  <div className="meta">
+                    {dept(c.department).name}
+                    {c.prerequisites.length ? <> · Requires {c.prerequisites.map((id, i) => <span key={id}>{i ? ', ' : ''}<a href={href('curriculum', { course: id })}>{courseById(id)?.code ?? id}</a></span>)}</> : null}
+                    {st ? <><br />{(Object.keys(MODE_LABEL) as LessonMode[]).filter((m) => modes[m]).map((m) => `${modes[m]} ${MODE_LABEL[m].toLowerCase()}${modes[m]! > 1 ? 's' : ''}`).join(', ')} · {STATE[st.state]}{st.lessonsDone ? ` (${st.lessonsDone}/${st.lessonsTotal})` : ''}{st.examScore !== null ? ` · examination ${fmt.pct(st.examScore)}` : ''}</> : null}
+                  </div>
+                </article>
+              );
+            }) : <p className="faint small">No course of this department in this phase.</p>}
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+function CourseDetail({ c }: { c: Course }) {
+  const ledger = useLedger();
+  const progress = useProgress();
+  const d = dept(c.department), phase = PHASES.find((p) => p.id === c.phase);
+  const isOpen = c.status === 'open';
+  const lessons = lessonsOf(c);
+  const st = courseStanding(c, progress, ledger);
+  const exam = c.examTaskIds.map((id) => TASKS.find((t) => t.id === id)).filter((t) => !!t);
+  const formats = countBy(exam, (t) => t!.format);
+  const next = unlocks(c.id, COURSES);
+  const done = new Set(progress.filter((p) => p.completedAt).map((p) => p.id));
+  return (
+    <div className="page">
+      <PageHeader code={`01 · Curriculum · ${c.code}`} title={c.title} lede={c.description}>
+        <p className="row" style={{ marginTop: 'var(--s-4)' }}><StatusTag c={c} /><span className="small muted">{d.numeral} · {d.name} · Phase {c.phase}{phase ? `, ${phase.title}` : ''}</span><a className="small" href={href('curriculum')}>All courses</a></p>
+      </PageHeader>
+      {!isOpen ? <p className="ins-notice">This course is announced and in preparation. It has no lessons, no tasks and no examination, and cannot be studied yet. What follows states its intended subject matter only.</p> : null}
+      <div className="ins-cols" style={{ marginTop: 'var(--s-6)' }}>
+        <section className="ins-sec wide">
+          <header><h2>{isOpen ? 'Outcomes' : 'Intended outcomes'}</h2></header>
+          <ol className="ins-prose" style={{ paddingLeft: '1.2em', margin: 0 }}>{c.outcomes.map((o, i) => <li key={i} style={{ marginBottom: 6 }}>{o}</li>)}</ol>
+        </section>
+        <section className="ins-sec narrow">
+          <header><h2>Place in the curriculum</h2></header>
+          <dl className="ins-dl">
+            <dt>Requires</dt><dd>{c.prerequisites.length ? c.prerequisites.map((id) => <div key={id}><CourseLink id={id} /></div>) : 'No prerequisites.'}</dd>
+            <dt>Unlocks</dt><dd>{next.length ? next.map((n) => <div key={n.id}><CourseLink id={n.id} /> {n.status !== 'open' ? <span className="faint small">· in preparation</span> : null}</div>) : 'No announced course builds on it directly.'}</dd>
+            {c.crossLinks?.length ? <><dt>See also</dt><dd>{c.crossLinks.map((id) => <div key={id}><CourseLink id={id} /></div>)}</dd></> : null}
+            {isOpen ? <><dt>Standing</dt><dd>{STATE[st.state]} · {st.lessonsDone}/{st.lessonsTotal} lessons{st.examScore !== null ? ` · examination ${fmt.pct(st.examScore)}` : ''}</dd></> : null}
+          </dl>
+        </section>
+        {isOpen ? (
+          <>
+            <section className="ins-sec wide">
+              <header><h2>Lessons</h2>{lessons[0] ? <a href={href('lecture', { course: c.id })}>Lecture Hall</a> : null}</header>
+              <ul className="ins-list">
+                {lessons.map((l, i) => (
+                  <li key={l.id}><span className="t"><span className="ins-code">{i + 1}</span><a href={href('lecture', { lesson: l.id })}>{l.title}</a></span>
+                    <span className="r">{MODE_LABEL[l.mode]} · {l.minutes} min{done.has(l.id) ? ' · done' : ''}</span><span className="d">{l.summary}</span></li>
+                ))}
+              </ul>
+            </section>
+            <section className="ins-sec narrow">
+              <header><h2>Examination</h2></header>
+              <p className="small muted">{exam.length} tasks, cumulative; {exam.filter((t) => t!.grading === 'rubric').length} graded against a rubric, {exam.filter((t) => t!.grading === 'auto').length} automatically.</p>
+              <ul className="ins-list">{(Object.keys(formats) as ExamFormat[]).map((f) => <li key={f}><span className="t" style={{ fontWeight: 550 }}>{FORMAT_LABEL[f]}</span><span className="r">{formats[f]}</span></li>)}</ul>
+              <p style={{ marginTop: 'var(--s-4)' }}><LinkButton variant="ghost" small href={href('examinations', { course: c.id })}>Examination Office</LinkButton></p>
+              {c.research ? (<><header style={{ borderTop: '2px solid var(--ink)', paddingTop: 12, marginTop: 'var(--s-6)' }}><h2 style={{ fontSize: '1.35rem' }}>Research prompt</h2></header>
+                <p style={{ fontStyle: 'italic', marginTop: 12 }}>{c.research.question}</p><p className="small muted">{c.research.brief}</p>
+                {c.research.taskId ? <a className="small" href={href('examinations', { task: c.research.taskId })}>The research assignment</a> : null}</>) : null}
+            </section>
+          </>
+        ) : null}
+      </div>
+      <p className="small faint" style={{ marginTop: 'var(--s-7)' }}>{LESSONS.length} lessons and {TASKS.length} tasks are published across the open courses.</p>
     </div>
   );
 }

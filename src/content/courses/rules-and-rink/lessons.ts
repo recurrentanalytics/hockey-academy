@@ -1,0 +1,172 @@
+import type { Lesson } from '../../schema.ts';
+
+const C = 'rules-and-rink';
+
+export const lessons: Lesson[] = [
+  {
+    id: `${C}.1-the-sheet`, courseId: C, mode: 'lecture', title: 'The Sheet', minutes: 45,
+    summary: 'The rink as a legal text: its dimensions, lines, crease, trapezoid and spots in both codes, and the difference between what a rule says, what a diagram shows and what arithmetic gives.',
+    concepts: ['rink', 'zones', 'blue-line', 'centre-line', 'goal-line', 'goal-crease', 'goalkeeper-restricted-area', 'face-off-spots', 'puck', 'international-ice', 'rulebook-edition'],
+    blocks: [
+      { type: 'heading', text: 'A surface defined by a text' },
+      { type: 'prose', text: 'The [[rink]] is the one piece of equipment both teams share, and it is defined twice: by the NHL book (edition 2026-27) and by the IIHF book (2026/27). A [[rulebook-edition|rulebook]] is a legal text with drawings attached. What a spectator “knows” about the sheet may be a sentence of that text, a label on one of its diagrams, or a sum somebody did. This lecture keeps the three apart, because the habit is the beginning of reading any source critically.' },
+      { type: 'claim', cls: 'R', rules: ['nhl.rink.length', 'nhl.rink.width', 'nhl.rink.cornerRadius'], text: 'NHL Rule 1.2: the rink is 200 ft long and 85 ft wide (about 60.96 m by 25.91 m), with corners rounded on a 28 ft radius.' },
+      { type: 'claim', cls: 'R', rules: ['iihf.rink.length', 'iihf.rink.width', 'iihf.rink.cornerRadius', 'diff.rinkSize'], text: 'IIHF Rule 1.2: the rink is 60 m long and “26m to 30m wide”, with a corner radius of 7.0 m to 8.50 m. The width is a range, not a number.' },
+      { type: 'prose', text: 'So [[international-ice|“international ice”]] is not one sheet. The familiar 60 × 30 m surface is the widest the rule allows; 60 × 26 m is equally lawful. The Academy draws the 30 m sheet and says so.' },
+      { type: 'figure', figure: { kind: 'rink', diagram: 'compare' }, caption: 'The NHL sheet and the widest IIHF sheet overlaid. Lengthwise they nearly coincide; the difference is width.', cls: 'R' },
+      { type: 'task', taskId: `${C}.iihf-width` },
+
+      { type: 'heading', text: 'Five lines and three zones' },
+      { type: 'claim', cls: 'R', rules: ['nhl.goalLine.fromEndBoards', 'nhl.goalLine.width', 'iihf.goalLine.fromEndBoards', 'iihf.goalLine.width'], text: 'The [[goal-line|goal lines]] are thin red lines across the full width: 11 ft from each end and 2 in wide (NHL Rule 1.5); 4.0 m from each end and 5 cm wide (IIHF Rule 1.5).' },
+      { type: 'claim', cls: 'R', rules: ['nhl.blueLine.width', 'nhl.blueLine.position', 'iihf.blueLine.width', 'nhl.centreLine.width', 'iihf.centreLine.width'], text: 'The two [[blue-line|blue lines]] and the red [[centre-line|centre line]] are broad: 12 in (NHL) or 30 cm (IIHF). The NHL text draws the blue lines “sixty-four feet (64’) out from the goal lines”. The IIHF text says only that blue lines divide the ice between the goals into three [[zones]]; it gives no distance.' },
+      { type: 'prose', text: 'The zones are named from a team’s point of view: its defending zone, the neutral zone, its attacking zone. One team’s attacking zone is the other’s defending zone.' },
+      { type: 'table', cls: 'R', caption: 'Text, diagram or arithmetic? Commonly quoted values and where they actually stand',
+        rules: ['nhl.blueLine.position', 'nhl.neutralZone.length', 'iihf.blueLine.position', 'iihf.neutralZone.length', 'nhl.crease.width', 'iihf.crease.width', 'nhl.restrictedArea.goalLineWidth', 'nhl.goal.depth'],
+        head: ['Value', 'Code', 'Status'],
+        rows: [
+          ['Blue line 75 ft from the end boards', 'NHL', 'Not in the text: 11 + 64, and a label on the diagram'],
+          ['Neutral zone 50 ft', 'NHL', 'Diagram label only'],
+          ['Blue line 22.5 m from the end; 15 m between blue lines', 'IIHF', 'Appendix VI diagram only'],
+          ['Crease 8 ft wide', 'NHL', 'Never written: 6 ft goal + 1 ft each side; diagram shows 8 ft'],
+          ['Crease 245 cm wide, 183 cm radius', 'IIHF', 'Appendix VI diagram only'],
+          ['Trapezoid 22 ft at the goal line', 'NHL', 'Never written: 6 + 8 + 8; diagram label'],
+          ['Goal 40 in deep', 'NHL', 'Goal-frame diagram only'],
+        ] },
+      { type: 'claim', cls: 'M', rules: ['nhl.rink.length', 'nhl.goalLine.fromEndBoards', 'nhl.blueLine.position', 'nhl.neutralZone.length', 'iihf.blueLine.position', 'iihf.neutralZone.length', 'diff.zones'], text: 'Arithmetic check. NHL: 11 + 64 + 50 + 64 + 11 = 200 ft. IIHF: 22.5 + 15 + 22.5 = 60 m, which puts the blue line 18.5 m from the goal line. Converted, the NHL blue line is about 22.9 m from the end and its neutral zone about 15.2 m: lengthwise the two sheets nearly agree. Neither book says to which edge of the broad blue line its distance is measured.' },
+      { type: 'task', taskId: `${C}.blue-line-arithmetic` },
+      { type: 'task', taskId: `${C}.text-or-diagram` },
+
+      { type: 'heading', text: 'Goal, crease and trapezoid' },
+      { type: 'claim', cls: 'R', rules: ['nhl.goal.width', 'nhl.goal.height', 'iihf.goal.width', 'iihf.goal.height', 'nhl.puck.diameter', 'nhl.puck.thickness', 'nhl.puck.weight', 'iihf.puck.diameter', 'iihf.puck.thickness', 'iihf.puck.weight'], text: 'The goal posts stand 6 ft apart and 4 ft high (NHL Rule 2.1), 1.83 m and 1.22 m (IIHF Rule 2.1), measured inside the posts. The [[puck]] is 1 in thick, 3 in across and 5.5–6 oz (NHL Rule 13.1); 2.5 cm, 7.6 cm and 156–170 g (IIHF Rule 13.1).' },
+      { type: 'claim', cls: 'R', rules: ['nhl.crease.definition', 'nhl.crease.radius', 'iihf.crease.definition', 'iihf.crease.lineWidth', 'diff.creaseAndTrapezoid'], text: 'The [[goal-crease]]: in NHL Rule 1.7, lines 4 ft 6 in long one foot outside each post, joined by an arc of 6 ft radius centred on the middle of the goal line; the area extends upward to the top of the goal frame. IIHF Rule 1.7 defines it only as the area marked by a red line, adds that “the marked line belongs to the Goal Crease” and that it extends to the top of the crossbar. The shape is the same in both books.' },
+      { type: 'claim', cls: 'R', rules: ['nhl.goalkeeperRestrictedArea', 'nhl.restrictedArea.endBoardsWidth', 'iihf.goalkeeperRestrictedArea', 'iihf.restrictedArea.goalLineWidth', 'iihf.restrictedArea.endBoardsWidth'], text: 'The [[goalkeeper-restricted-area]]: behind the goal line the goalkeeper may play the puck only inside a trapezoid. NHL Rule 1.8 starts its lines 8 ft outside each post and ends them 28 ft apart at the boards; IIHF Rule 1.8 gives 6.80 m along the goal line and 8.60 m along the boards, and Rule 27.7 penalises a breach with a minor for delay of game, the position of the puck deciding.' },
+      { type: 'claim', cls: 'I', rules: ['nhl.goalkeeperRestrictedArea', 'nhl.restrictedArea.goalLineWidth'], text: 'A rulebook can contradict itself. NHL Rule 27.8 describes the same trapezoid as beginning “six feet (6’) from either goal post”, which would make it 18 ft wide, not the 22 ft of Rule 1.8 and the diagram. A careful reader reports both passages and does not silently choose; in practice the paint follows Rule 1.8.' },
+      { type: 'figure', figure: { kind: 'rink', diagram: 'crease', standard: 'NHL' }, caption: 'Goal, crease and goalkeeper’s restricted area (NHL values).', cls: 'R' },
+
+      { type: 'heading', text: 'Nine spots' },
+      { type: 'claim', cls: 'R', rules: ['nhl.faceoff.procedure', 'iihf.faceoff.procedure', 'nhl.faceoff.endZoneSpot.fromGoalLine', 'nhl.faceoff.endZoneSpot.fromCentreAxis', 'iihf.faceoff.endZoneSpot.fromGoalLine', 'nhl.faceoff.neutralSpot.fromBlueLine', 'iihf.faceoff.neutralSpot.fromBlueLine', 'nhl.faceoff.circle.radius', 'iihf.faceoff.circle.radius'], text: 'Every face-off takes place on one of nine [[face-off-spots]] (Rule 76.2, both codes). The NHL text puts the end-zone spots 20 ft from the goal line and 22 ft either side of the axis; the IIHF values (6 m and 7 m) are on the diagram only. Neutral-zone spots lie 5 ft (NHL) or 1.50 m (IIHF) outside each blue line. Circles of 15 ft / 4.50 m radius surround the centre spot and the four end-zone spots.' },
+      { type: 'figure', figure: { kind: 'rink', diagram: 'faceoff' }, caption: 'The nine spots and five circles.', cls: 'R' },
+      { type: 'task', taskId: `${C}.faceoff-map` },
+
+      { type: 'heading', text: 'How the lines got there' },
+      { type: 'claim', cls: 'F', rules: ['history.forwardPass', 'history.centreRedLine'], text: 'The NHL allowed the forward pass in steps: in the neutral zone from 1918-19, in the defending and neutral zones from 1927-28, inside all three zones (but not across a blue line) from 1929-30. The centre red line arrived in 1943-44, “to speed up the game and reduce offside calls”.' },
+      { type: 'claim', cls: 'F', rules: ['history.rules2005', 'history.twoLinePassRemoved'], text: 'The NHL package of 2005-06 moved the goal lines to 11 ft and the blue lines to 75 ft from the end boards, shortening the neutral zone from 54 ft to 50 ft; it added the trapezoid and stopped counting the centre line for two-line passes.' },
+      { type: 'claim', cls: 'I', text: 'Markings are instruments of policy. Each of these changes moved space or freedom from defence to attack; the record states the purpose of the red line but not its mechanism, and the Academy has not verified the rule texts of the time.' },
+      { type: 'task', taskId: `${C}.reading-the-rulebook` },
+    ],
+  },
+
+  {
+    id: `${C}.2-laws-of-flow`, courseId: C, mode: 'lecture', title: 'The Laws of Flow', minutes: 50,
+    summary: 'Offside and icing, the goal, the face-off, penalties and their cost in manpower, tied games and the coach’s challenge — each with code and rule number, and with the reasons marked as interpretation or history.',
+    concepts: ['offside', 'delayed-offside', 'icing', 'hybrid-icing', 'goal-scored', 'face-off', 'minor-penalty', 'major-penalty', 'misconduct', 'penalty-shot', 'overtime', 'shootout', 'coachs-challenge'],
+    blocks: [
+      { type: 'heading', text: 'Offside: a rule of position' },
+      { type: 'claim', cls: 'R', rules: ['nhl.offside.definition', 'iihf.offside.definition'], text: '[[offside|Off-side]] (Rule 83.1, both codes): attacking players may not precede the puck into the attacking zone. The skates decide, not the stick: a player is off-side “when both skates are completely over the leading edge of the blue line” before the puck has completely crossed it. A skate that has not broken the vertical plane of that edge keeps him on-side.' },
+      { type: 'claim', cls: 'R', rules: ['nhl.offside.definition', 'iihf.offside.definition'], text: 'The puck carrier is the exception: in the NHL text a player in control of the puck with his stick may cross ahead of it; the IIHF 2026/27 text says a player entering before the puck “must control the puck with the stick to avoid being off-side”.' },
+      { type: 'figure', figure: { kind: 'rink', diagram: 'offside' }, caption: 'An entry: on-side and off-side positions at the instant the puck crosses the line.', cls: 'R' },
+      { type: 'task', taskId: `${C}.offside-skates` },
+      { type: 'claim', cls: 'F', rules: ['history.forwardPass'], text: 'Origin: on 21 December 1929, weeks after forward passing was allowed in all three zones, the NHL amended the rule: “No attacking player allowed to precede the play when entering the opposing defensive zone”.' },
+      { type: 'claim', cls: 'I', text: 'What the rule is for: it stops attackers waiting beside the goal and forces the attack to arrive behind the puck. That makes the blue line a frontier a defence can hold, and it is why hockey has a neutral-zone game at all.' },
+      { type: 'claim', cls: 'R', rules: ['nhl.offside.delayed', 'iihf.offside.delayed'], text: '[[delayed-offside|Delayed off-side]] (Rule 83.3): the linesperson delays the call and waves it off if all attacking players clear the zone at the same instant by skate contact with the blue line, or if the defending team brings the puck out. The IIHF text adds that “3D” judgement is not used here. Note the asymmetry: entering is judged by a plane, clearing by contact.' },
+      { type: 'task', taskId: `${C}.delayed-offside` },
+
+      { type: 'heading', text: 'Icing: a rule of clearance' },
+      { type: 'claim', cls: 'R', rules: ['nhl.icing.definition', 'iihf.icing.definition', 'nhl.icing.shorthandedException', 'iihf.icing.shorthandedException'], text: '[[icing|Icing]] (Rule 81.1): play stops when a team at equal or superior strength shoots, bats or deflects the puck from its own half of the ice beyond the opposing goal line. A team below the strength of its opponent is exempt (Rule 81.6). In the NHL text a puck on the stick that touches the centre red line has “gained the line”.' },
+      { type: 'claim', cls: 'R', rules: ['nhl.icing.hybrid', 'iihf.icing.hybrid', 'diff.icing'], text: '[[hybrid-icing|Hybrid icing]], identical in both codes: the linesperson decides which player would touch the puck first, no later than the instant the first player reaches the end-zone face-off dots; if it is too close to call, icing is called. Neither book uses the word “hybrid”. Only the IIHF adds that with no race, icing waits until a defending skater crosses his blue line and the puck crosses the goal line.' },
+      { type: 'claim', cls: 'I', rules: ['nhl.icing.hybrid'], text: 'The records hold the test, not a sentence on its outcome; the plain implication is that icing is completed if a defending player would be first and waved off if an attacker would be.' },
+      { type: 'figure', figure: { kind: 'rink', diagram: 'icing' }, caption: 'The line of flight and the race, judged at the face-off dots.', cls: 'R' },
+      { type: 'claim', cls: 'F', rules: ['history.hybridIcing', 'history.rules2005'], text: 'The NHL adopted hybrid icing for 2013-14 after a preseason trial; its 2005-06 package had already banned line changes after icing.' },
+      { type: 'claim', cls: 'I', text: 'Why: without icing a team under pressure could buy relief for nothing by sending the puck 60 m away. The rule puts a price on that, and the short-handed exemption spares the team already paying in manpower.' },
+      { type: 'task', taskId: `${C}.icing-halves` },
+      { type: 'task', taskId: `${C}.icing-rulings` },
+
+      { type: 'heading', text: 'Goals and face-offs' },
+      { type: 'claim', cls: 'R', rules: ['nhl.goal.definition', 'iihf.goal.definition', 'nhl.highStick.puck', 'iihf.highStick.puck', 'nhl.videoReview', 'iihf.videoReview'], text: 'A [[goal-scored|goal]] (Rule 78.4, same wording in both codes) requires the puck to go between the posts, below the crossbar and entirely across the goal line, off an attacker’s stick. A puck contacted with a stick above the crossbar cannot score (Rule 80.3). Every goal is video-reviewed (Rule 37.2).' },
+      { type: 'claim', cls: 'R', rules: ['nhl.faceoff.procedure', 'iihf.faceoff.procedure'], text: 'The [[face-off]]: always on one of the nine spots. In the NHL the defending player sets his stick down first at the eight outer spots, the visiting player at centre (Rule 76.4). IIHF 2026/27: a face-off violation ejects the offending team’s centre from the draw, except after icing.' },
+
+      { type: 'heading', text: 'Penalties: what each costs in manpower' },
+      { type: 'table', cls: 'R', caption: 'Penalty classes (NHL 2026-27 and IIHF 2026/27, Rules 16–24)',
+        rules: ['nhl.penalty.minor', 'iihf.penalty.minor', 'nhl.penalty.benchMinor', 'nhl.penalty.doubleMinor', 'nhl.penalty.major', 'iihf.penalty.major', 'nhl.penalty.misconduct', 'iihf.penalty.misconduct', 'nhl.penalty.gameMisconduct', 'iihf.penalty.gameMisconduct', 'nhl.penalty.match', 'diff.matchPenaltyAndEjections', 'nhl.penalty.penaltyShot'],
+        head: ['Penalty', 'Player', 'Team short-handed?'],
+        rows: [
+          ['Minor / bench minor', '2 min, no substitute', 'Yes, 2 min (NHL text: ends if the opponent scores)'],
+          ['Double minor', '4 min, no substitute', 'Yes, 4 min'],
+          ['Major', '5 min, no substitute', 'Yes, 5 min'],
+          ['Misconduct', '10 min', 'No: immediate substitute'],
+          ['Game misconduct', 'Rest of game (recorded as 10 min NHL, 20 min IIHF)', 'No: substitute allowed'],
+          ['Match (NHL only)', 'Rest of game', 'Yes: substitute only after 5 min'],
+          ['Penalty shot', 'No time served', 'No'],
+        ] },
+      { type: 'claim', cls: 'R', rules: ['diff.matchPenaltyAndEjections', 'diff.fighting', 'nhl.penalty.penaltyShot', 'iihf.penalty.penaltyShot'], text: 'Differences: the IIHF book has no match penalty; automatic ejection comes on the third major in the NHL, on the second major or second misconduct under the IIHF; a fight is a major in the NHL and a major plus game misconduct under the IIHF. The penalty shot is the rare rule that states its own purpose: “to restore a scoring opportunity which was lost” (Rule 24.1).' },
+      { type: 'claim', cls: 'I', text: 'The logic: a [[minor-penalty]] or [[major-penalty]] taxes the team, a [[misconduct]] taxes the individual, and the [[penalty-shot]] repays a stolen chance. Ask of any sanction who pays.' },
+      { type: 'task', taskId: `${C}.penalty-manpower` },
+
+      { type: 'heading', text: 'Deciding a tied game' },
+      { type: 'table', cls: 'R', caption: 'Overtime and shootout by code and game type (Rule 84)',
+        rules: ['nhl.overtime.regularSeason', 'nhl.shootout.format', 'nhl.overtime.playoffs', 'iihf.overtime.regularSeason', 'iihf.overtime.playoffs', 'iihf.overtime.goldMedalGame', 'iihf.shootout.format', 'diff.overtime', 'diff.points'],
+        head: ['Game', 'Overtime', 'Then'],
+        rows: [
+          ['NHL regular season', '5 min, 3 skaters a side', 'Shootout: 3 shots each, then sudden death'],
+          ['NHL playoffs', '20-min periods until a goal', '—'],
+          ['IIHF preliminary round', '5 min, 3 skaters a side', 'Shootout: 5 different shooters each, then tie-break'],
+          ['IIHF playoff / bronze', '10 min, 3 skaters a side', 'Shootout as above'],
+          ['IIHF gold medal game', '3-a-side periods until a goal', '—'],
+        ] },
+      { type: 'claim', cls: 'R', rules: ['diff.points', 'nhl.points.system', 'iihf.points.system'], text: 'After [[overtime]] and [[shootout]] come the points (Rule 78.1): the NHL gives two for any win and one for an overtime or shootout loss; the IIHF three for a regulation win, two for an overtime or shootout win, one for such a loss.' },
+      { type: 'claim', cls: 'F', rules: ['history.overtimeIntro', 'history.rules2005', 'history.overtime3on3'], text: 'NHL regular-season overtime returned in 1983-84, went to four skaters a side in 1999-2000, gained the shootout in 2005-06 and went to three a side in 2015-16.' },
+      { type: 'task', taskId: `${C}.iihf-points` },
+
+      { type: 'heading', text: 'The coach’s challenge' },
+      { type: 'claim', cls: 'R', rules: ['nhl.coachsChallenge', 'iihf.coachsChallenge'], text: 'The [[coachs-challenge]] (Rule 38) is deliberately narrow: goal or no-goal situations — off-side, a missed stoppage in the offensive zone, goalkeeper interference — and the puck-over-glass penalty. A failed challenge costs a minor in the NHL (a double minor for a second), a bench minor under the IIHF.' },
+      { type: 'task', taskId: `${C}.explain-offside` },
+    ],
+  },
+
+  {
+    id: `${C}.3-seminar-contested-rules`, courseId: C, mode: 'seminar', title: 'Seminar: Good Law, Bad Law', minutes: 60,
+    summary: 'Four contested questions about rules the two codes now largely share. The rule facts are fixed; what they achieve is argument.',
+    concepts: ['offside', 'goalkeeper-restricted-area', 'hybrid-icing', 'rulebook-edition', 'coachs-challenge'],
+    blocks: [
+      { type: 'prose', text: 'No record in the Research Library measures what any of these rules does to play. The positions below therefore rest on rule text (R) and documented history (F), and are themselves interpretation (I) or hypothesis (H). Say which, every time.' },
+      { type: 'positions', question: 'Should offside be judged by the skate on the ice or by the plane of the line?',
+        positions: [
+          { label: 'The plane is right', cls: 'I', rules: ['nhl.offside.definition', 'iihf.offside.definition'], argument: 'Both codes already protect a skate that “has not broken the plane” of the leading edge. Position, not the accident of a lifted skate, is what the rule is about; a player in the same place should get the same ruling.' },
+          { label: 'Contact is judgeable', cls: 'H', rules: ['iihf.offside.delayed'], argument: 'A skate on the ice is something an official can see. The IIHF itself excludes “3D” judgement for the tag-up. Hypothesis: contact criteria are judged more consistently at speed than planes in the air. Untested here; it would need linespersons’ decisions compared with tracked skate positions.' },
+          { label: 'The criterion is not the problem', cls: 'I', rules: ['nhl.coachsChallenge', 'iihf.coachsChallenge'], argument: 'Since a coach may challenge a goal for off-side, the rule is applied by video to margins no player can perceive. Either criterion is workable live; the question is whether a centimetre at the line should annul a goal scored much later.' },
+        ] },
+      { type: 'positions', question: 'Is the trapezoid good law?',
+        positions: [
+          { label: 'It restores the contest', cls: 'H', rules: ['history.rules2005'], argument: 'It arrived in the NHL’s 2005-06 package. Hypothesis: a goalkeeper who handles every dumped puck acts as a third defenceman and removes the forecheck; confining him gives the chasing forward a chance. The Academy holds no before-and-after data on puck retrievals.' },
+          { label: 'It penalises a skill', cls: 'I', rules: ['iihf.goalkeeperRestrictedArea'], argument: 'A rule that forbids a player to do something difficult well needs a strong reason. Under IIHF Rule 27.7 the price is a minor penalty decided by the position of the puck: a manpower sanction for good puck-handling in the wrong place.' },
+          { label: 'Whatever its merit, it is badly drafted', cls: 'I', rules: ['nhl.goalkeeperRestrictedArea', 'nhl.restrictedArea.goalLineWidth', 'diff.creaseAndTrapezoid'], argument: 'NHL Rules 1.8 and 27.8 describe two different trapezoids (8 ft or 6 ft outside the posts). A rule whose own text disagrees about where its line is has failed a basic test of law, even though both codes have now adopted the idea.' },
+        ] },
+      { type: 'positions', question: 'Does hybrid icing trade fairness for safety?',
+        positions: [
+          { label: 'Yes: a judgement replaces a result', cls: 'I', rules: ['nhl.icing.hybrid', 'iihf.icing.hybrid'], argument: 'The race is not run; it is predicted at the face-off dots, and a tie is awarded to the defence. A faster attacker who would have won in the last strides loses to a forecast.' },
+          { label: 'No: the test is still who gets there', cls: 'I', rules: ['nhl.icing.hybrid'], argument: 'The text makes the determining factor “which player would first touch the puck”, not who reaches the dots. The contest is preserved; only its finish, at the end boards, is removed.' },
+          { label: 'The safety premise is plausible but unmeasured here', cls: 'E', sources: ['topic-injury-tuominen-2015-mens-international'], argument: 'In seven years of men’s IIHF championships and Olympic tournaments (528 game injuries), body checking and stick and puck contact caused 60.7% of injuries, and arenas with flexible boards and glass had 29% lower injury risk. That shows boards and collisions matter; it says nothing about icing races specifically, so the safety case for hybrid icing remains a hypothesis in the Academy’s records.' },
+        ] },
+      { type: 'positions', question: 'One game, two rulebooks: should the codes converge?',
+        positions: [
+          { label: 'They are converging already', cls: 'F', rules: ['diff.icing', 'diff.creaseAndTrapezoid', 'diff.overtime'], argument: 'Hybrid icing is now identical, both books have a trapezoid, and both play overtime with three skaters a side. The remaining differences are fewer than tradition suggests.' },
+          { label: 'The differences that remain are choices of value', cls: 'I', rules: ['diff.fighting', 'diff.matchPenaltyAndEjections', 'diff.points'], argument: 'Ejection for fighting, ejection on a second major, three points for a regulation win: these express what each body wants the game to be. Uniformity would mean one of them giving up a judgement, not a technicality.' },
+          { label: 'Different competitions need different rules', cls: 'I', rules: ['nhl.overtime.playoffs', 'iihf.overtime.playoffs', 'diff.rinkSize'], argument: 'A league that can play twenty-minute periods until someone scores and a tournament that must finish on schedule have different constraints. And a width range of 26 m to 30 m already lets the IIHF game be played on quite different sheets.' },
+        ] },
+      { type: 'task', taskId: `${C}.seminar-position` },
+    ],
+  },
+
+  {
+    id: `${C}.4-lab-entries-and-icing`, courseId: C, mode: 'laboratory', title: 'Laboratory: Lines, Edges and Instants', minutes: 60,
+    summary: 'Build three rulings on the rink — an on-side entry, a delayed off-side and an icing — and find the smallest change that reverses each.',
+    concepts: ['offside', 'delayed-offside', 'icing', 'hybrid-icing', 'blue-line'],
+    blocks: [
+      { type: 'prose', text: 'A rule about position is understood when you can draw the borderline case. Every ruling in this session turns on an edge of a line and an instant in time.' },
+      { type: 'lab', lab: 'lab-tactics', title: 'Two entries and an icing',
+        brief: 'Start a new scenario of your own. Set up: (1) a carrier crossing the blue line with a team-mate whose trailing skate is still on the line — on-side; (2) a puck shot in with a team-mate already wholly inside — delayed off-side — followed by a frame in which every attacker touches the blue line at once; (3) a shot from the shooter’s own half at even strength that crosses the goal line, with a frame at the instant the first chaser reaches the end-zone face-off dots. Vary: move one skate, delay one attacker’s tag-up, make the shooting team short-handed, move the shot across the centre line, switch the sheet between NHL and IIHF. Record in each frame’s note the ruling, the code and rule number, and the detail that decides it; record which single change flips each ruling. What you draw is your model of a situation (M), not a recording of play.' },
+      { type: 'claim', cls: 'R', rules: ['nhl.offside.definition', 'nhl.offside.delayed', 'nhl.icing.definition', 'nhl.icing.hybrid', 'nhl.icing.shorthandedException'], text: 'Rules to cite: off-side 83.1, delayed off-side 83.3, icing 81.1, short-handed exception 81.6 — the same numbers in both codes.' },
+      { type: 'task', taskId: `${C}.lab-entries-and-icing` },
+    ],
+  },
+];

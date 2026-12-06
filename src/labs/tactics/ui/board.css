@@ -1,0 +1,58 @@
+/* The tactical board (prefix tb-). Sizes inside the SVG are metres. */
+.tb-board { touch-action: none; user-select: none; -webkit-user-select: none; width: 100%; height: auto; }
+.tb-board.tool-move { cursor: grab; }
+.tb-board.tool-skate, .tb-board.tool-carry, .tb-board.tool-pass, .tb-board.tool-shot { cursor: crosshair; }
+.tb-board.tool-erase { cursor: not-allowed; }
+.tb-board[class*='tool-add'] { cursor: copy; }
+
+.tb-player .tb-body { stroke-width: 0.14; }
+.tb-player.team-A .tb-body { fill: var(--team-a); stroke: var(--team-a); }
+.tb-player.team-A text { fill: var(--team-a-ink); }
+.tb-player.team-B .tb-body { fill: var(--team-b); stroke: var(--team-b-line); stroke-width: 0.2; }
+.tb-player.team-B text { fill: var(--team-b-ink); }
+.rink .tb-player text { font-family: var(--font-display); font-stretch: 80%; font-weight: 700; pointer-events: none; }
+.tb-ring { fill: none; stroke: var(--focus, var(--blue)); stroke-width: 0.18; stroke-dasharray: 0.5 0.35; }
+.tb-puck { fill: var(--puck); stroke: var(--rink-ice); stroke-width: 0.07; }
+.tb-cone { fill: var(--warn); stroke: var(--ink); stroke-width: 0.06; }
+.tb-net { fill: none; stroke: var(--rink-red); stroke-width: 0.16; }
+
+.tb-mark line, .tb-mark path { fill: none; stroke: var(--ink); stroke-width: 0.17; stroke-linecap: round; }
+.tb-mark polygon { fill: var(--ink); stroke: none; }
+.tb-mark.pass line { stroke-dasharray: 0.75 0.55; }
+.tb-mark.shot line { stroke: var(--red); stroke-width: 0.13; }
+.tb-mark.shot polygon { fill: var(--red); }
+.tb-mark.preview { opacity: 0.55; }
+
+.tb-control rect.a { fill: var(--team-a); }
+.tb-control rect.b { fill: var(--team-b-line); }
+
+.tb-lanes line { stroke-width: 0.3; stroke-linecap: round; opacity: 0.9; }
+.tb-lanes circle { fill: none; stroke-width: 0.14; }
+.tb-lanes .open line { stroke: var(--good); }
+.tb-lanes .tight line, .tb-lanes .tight circle { stroke: var(--warn); }
+.tb-lanes .closed line { stroke: var(--red); stroke-dasharray: 0.3 0.6; }
+.tb-lanes .closed circle { stroke: var(--red); }
+.rink .tb-lanes text { font-family: var(--font-mono); font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--rink-ice); stroke-width: 0.32; stroke-linejoin: round; }
+
+/* toolbar and timeline */
+.tb-toolbar { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; margin-bottom: var(--s-3); }
+.tb-timeline { margin-top: var(--s-3); display: grid; gap: var(--s-2); }
+.tb-transport { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: center; }
+.tb-clock { min-width: 9ch; color: var(--ink-2); }
+.tb-scrub { position: relative; padding-bottom: 8px; }
+.tb-scrub input { width: 100%; display: block; }
+.tb-ticks { position: absolute; left: 8px; right: 8px; bottom: 0; height: 7px; pointer-events: none; }
+.tb-ticks i { position: absolute; top: 0; width: 2px; height: 7px; margin-left: -1px; background: var(--line-strong); }
+.tb-ticks i[data-on='true'] { background: var(--blue); width: 3px; }
+.tb-frames { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.tb-frames > button[aria-pressed] {
+  display: inline-flex; gap: 8px; align-items: baseline; padding: 5px 10px; border: 1px solid var(--line-strong); border-radius: var(--radius);
+  background: var(--plane); color: var(--ink); font-family: var(--font-display); font-stretch: 88%; font-size: .86rem; cursor: pointer;
+}
+.tb-frames > button[aria-pressed] b { color: var(--ink-3); font-weight: 500; }
+.tb-frames > button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--ice); }
+.tb-frames > button[aria-pressed='true'] b { color: inherit; opacity: .7; }
+.tb-frame-fields { display: grid; grid-template-columns: 1fr auto; gap: var(--s-2) var(--s-3); }
+.tb-frame-fields input, .tb-frame-fields textarea, .tb-inspector input[type='text'] { width: 100%; }
+.tb-inspector { display: grid; gap: var(--s-2); justify-items: start; }
+.tb-inspector .field { width: 7rem; }
