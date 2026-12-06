@@ -41,8 +41,8 @@ export const concepts: Concept[] = [
   },
   {
     id: 'centre-line', name: 'Centre line', de: 'Mittellinie', department: 'studies', cls: 'R',
-    definition: 'The red line, 12 in (NHL) or 30 cm (IIHF) wide, drawn across the rink at centre ice. It divides the ice into the two halves that the icing rule refers to.',
-    rules: ['nhl.centreLine.width', 'iihf.centreLine.width', 'nhl.icing.definition'],
+    definition: 'The red line, 12 in (NHL) or 30 cm (IIHF) wide, drawn across the rink at centre ice. It divides the ice into the two halves that the icing rule refers to. The NHL introduced it in 1943-44 “to speed up the game and reduce offside calls” and stopped counting it for two-line passes in 2005-06.',
+    rules: ['nhl.centreLine.width', 'iihf.centreLine.width', 'nhl.icing.definition', 'history.centreRedLine', 'history.twoLinePassRemoved'],
     relations: [
       { type: 'prerequisite-of', to: 'icing' },
       { type: 'related-to', to: 'blue-line' },
@@ -256,6 +256,54 @@ export const concepts: Concept[] = [
       { type: 'related-to', to: 'offside' },
       { type: 'related-to', to: 'goal-scored' },
       { type: 'related-to', to: 'minor-penalty' },
+    ],
+  },
+  {
+    id: 'leading-edge', name: 'Leading edge and plane', department: 'studies', cls: 'R',
+    definition: 'The edge of the blue line that the puck must completely cross to be in the attacking zone, and the vertical plane of that edge, which decides a player’s own side of the line (Rule 83.1, both codes): a skate that has not broken the plane keeps him on-side. The NHL book has no general sentence assigning a line to a zone; each law names its own test.',
+    rules: ['nhl.offside.definition', 'nhl.offside.leadingEdge', 'iihf.offside.definition', 'history.offsidePlane2020'],
+    relations: [
+      { type: 'prerequisite-of', to: 'offside' },
+      { type: 'related-to', to: 'blue-line' },
+    ],
+  },
+  {
+    id: 'forward-pass', name: 'Forward pass', department: 'studies', cls: 'F',
+    definition: 'A pass toward the opponents’ goal. The NHL allowed it in stages: in the neutral zone from 1918-19, in the defending zone from 1927-28, into the attacking zone (receiver in the neutral zone) from 1928-29, and inside all three zones, though not across a blue line, from 1929-30 — a change followed within the season by the forerunner of the offside law.',
+    rules: ['history.blueLines1918', 'history.forwardPass', 'history.forwardPass1928', 'history.offside1929'],
+    relations: [
+      { type: 'prerequisite-of', to: 'offside' },
+      { type: 'related-to', to: 'passing-lane' },
+      { type: 'related-to', to: 'rule-change-experiment' },
+    ],
+  },
+  {
+    id: 'coincidental-penalties', name: 'Coincidental penalties', department: 'studies', cls: 'R',
+    definition: 'Penalties assessed to both teams at the same stoppage (Rule 19, both codes). Equal penalties are cancelled against each other with immediate substitution, so strength is unchanged; in the NHL a single minor to one player of each team, with no other penalties running, is served without substitution and gives four against four.',
+    rules: ['nhl.penalty.coincidental', 'iihf.penalty.coincidental'],
+    relations: [
+      { type: 'instance-of', to: 'minor-penalty' },
+      { type: 'related-to', to: 'strength-state' },
+    ],
+  },
+  {
+    id: 'extra-attacker', name: 'Extra attacker', department: 'studies', cls: 'R',
+    definition: 'A skater substituted for the goalkeeper, without the goalkeeper’s privileges (NHL Rule 5.3; IIHF, also in overtime). It raises a team to six skaters at the price of an empty goal; in NHL regular-season overtime a team that loses while its goalkeeper is off forfeits the point gained for the tie, unless he was pulled on a delayed penalty (Rule 84.2).',
+    rules: ['nhl.goalkeeper.pulled', 'iihf.goalkeeper.pulled', 'nhl.overtime.extraAttacker'],
+    relations: [
+      { type: 'related-to', to: 'strength-state' },
+      { type: 'related-to', to: 'numerical-advantage' },
+      { type: 'related-to', to: 'overtime' },
+    ],
+  },
+  {
+    id: 'rule-change-experiment', name: 'Rule change as natural experiment', department: 'studies', cls: 'I',
+    definition: 'Reading a dated rule change as a before-and-after comparison. Its force as evidence depends on isolation: a single change, such as the NHL forward-pass rules of 1929-30, can be read; a package of simultaneous changes, such as the NHL’s 2005-06 rules, cannot be separated into its parts. It remains a comparison, not a controlled experiment.',
+    rules: ['history.offside1929', 'history.rules2005'],
+    relations: [
+      { type: 'related-to', to: 'correlation-and-causation' },
+      { type: 'related-to', to: 'rulebook-edition' },
+      { type: 'related-to', to: 'source-criticism' },
     ],
   },
 ];
