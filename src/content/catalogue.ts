@@ -488,17 +488,6 @@ const ENTRIES: Entry[] = [
     subjects: ['NHL and European league structures', 'Sport economics', 'Organizations'],
   },
   {
-    id: 'international-hockey', code: 'HST 702', title: 'International Hockey: Competitions, Cultures and Traditions', department: 'studies', phase: 7,
-    description: 'The game between nations: the Olympic tournament, the world championships and the meetings of differing schools of play. The course compares national traditions of playing and teaching the game and asks how far the stereotypes about them survive examination.',
-    outcomes: [
-      'Describe the principal international competitions and the bodies that run them.',
-      'Compare the rules of international and NHL play and their tactical consequences.',
-      'Examine a claim about a national style of play for the evidence behind it.',
-    ],
-    prerequisites: ['history-of-the-game'],
-    subjects: ['International hockey cultures', 'International competitions', 'Comparative traditions', 'Organizations'],
-  },
-  {
     id: 'womens-hockey', code: 'HST 710', title: 'Women’s Hockey', department: 'studies', phase: 7,
     description: 'The history, institutions and present structure of the women’s game, from its early organized play to Olympic competition and professional leagues. The course studies the rules particular to women’s competition and the research conducted on women players.',
     outcomes: [
@@ -599,6 +588,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'watching-the-game': ['Game reading'],
   'history-of-the-game': ['History and evolution'],
   'hockey-world-today': ['NHL and European league structures', 'Organizations'],
+  'international-hockey': ['International hockey cultures', 'International competitions', 'Comparative traditions', 'Organizations'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
 };
 

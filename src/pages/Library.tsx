@@ -98,9 +98,11 @@ function Sources({ q, refId, uses }: { q: string; refId?: string; uses: Map<stri
 }
 
 function Rules({ q, uses }: { q: string; uses: Map<string, Use[]> }) {
-  // A link to one fact (q = its id) opens the view that lists it: history facts are not in the rule table.
+  // A link to one fact (q = its id) or to a family of facts (q = an id prefix ending in '.') opens the view that lists it:
+  // history facts are not in the rule table.
   const [view, setView] = useState<'table' | 'pairs' | 'diff' | 'history'>(() => {
-    const f = RULE_FACTS.find((x) => x.id === q.trim());
+    const k = q.trim();
+    const f = RULE_FACTS.find((x) => x.id === k) ?? (k.endsWith('.') ? RULE_FACTS.find((x) => x.id.startsWith(k)) : undefined);
     return f?.kind === 'history' ? 'history' : f?.id.startsWith('diff.') ? 'diff' : 'table';
   });
   const [league, setLeague] = useState(''); const [subject, setSubject] = useState('');

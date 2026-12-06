@@ -56,6 +56,7 @@ Open means usable end to end. In preparation means announced with a description 
 | **GIA 110** Watching the Game: A Method of Observation | open — 3 lectures, seminar, a period coded twice, examination |
 | **HST 105** The Hockey World Today | open — 4 lectures, seminar, your own league from the Almanac, examination |
 | **HST 120** A History of the Game | open — 5 lectures, seminar, a decade documented from the records, examination |
+| **HST 702** International Hockey: Competitions, Cultures and Traditions | open — 5 lectures, seminar, a tournament documented from the records, examination |
 | **HST 101** Rules and the Rink | open — 7 lessons, examination, research brief |
 | **HST 110** How Hockey Knowledge Is Established | open — 5 lessons, examination, research brief |
 | **GIA 101** Positions and Game Structure | open — 3 lessons, examination, research brief |
@@ -66,12 +67,12 @@ Open means usable end to end. In preparation means announced with a description 
 | **SKB 230** Goaltending I: The Geometry of the Save | open — 5 lessons, examination, research brief |
 | **TAC 301** Principles of Play: Space, Time, Support, Numbers | open — 3 lessons, examination, research brief |
 | **TAC 302** Forechecking | open — 3 lessons, examination, research brief |
-| 49 further courses across eight phases, placed on a learning path of four levels (Spectator, Connoisseur, Analyst, Researcher) | in preparation (catalogue entries only) |
+| 48 further courses across eight phases, placed on a learning path of four levels (Spectator, Connoisseur, Analyst, Researcher) | in preparation (catalogue entries only) |
 
 Each open course is taught in five modes: lecture (with recall questions inside the text), seminar (competing positions,
 then written argument), laboratory (an investigation in one of the rooms below), examination (cumulative, mixed formats,
-published rubrics) and research (an independent question). 282 tasks in eleven formats (including classification by evidence class); 165 Atlas concepts with typed relations,
-each with a German equivalent — 111 established terms and 54 renderings of the Academy’s own, marked as such.
+published rubrics) and research (an independent question). 294 tasks in eleven formats (including classification by evidence class); 169 Atlas concepts with typed relations,
+each with a German equivalent — 113 established terms and 56 renderings of the Academy’s own, marked as such.
 
 ### Rooms
 
