@@ -1,0 +1,46 @@
+import type { Course } from '../../schema.ts';
+
+export const course: Course = {
+  id: 'biomechanics-of-movement',
+  code: 'SSP 201',
+  title: 'Biomechanics I: Ice, Puck and Blade',
+  department: 'science',
+  phase: 2,
+  status: 'open',
+  description: 'The mechanics of a game played on a surface that resists almost nothing: why ice is slippery and how slippery it is, how a puck flies and how fast it is shot, how a skater leans into a turn, what a bending stick can add to a shot, and what impulse and momentum say about a check. Every result is derived from first principles, computed in the Biomechanics laboratory, and set beside the few measurements the Library holds — with what each was measured on.',
+  outcomes: [
+    'Explain why pressure melting cannot account for skating on hockey ice, and set out the explanations that replaced it with the evidence for each.',
+    'State the measured friction coefficients of blades on ice with their conditions, and derive what they imply for a glide.',
+    'Compute the drag length, time of flight and drop of a shot, and judge how much the conclusions depend on an unverified drag coefficient.',
+    'Derive the lean angle of a steady turn from tan θ = v²/(r·g) and read it as the sideways force the ice must supply.',
+    'Explain what a spring model of the stick can and cannot say, and interpret the verified slap-shot measurements.',
+    'Apply the impulse–momentum relation to a collision and report what laboratory studies of checks measured, within their samples.',
+  ],
+  prerequisites: ['hockey-knowledge'],
+  lessons: [
+    'biomechanics-of-movement.1-ice',
+    'biomechanics-of-movement.2-flight',
+    'biomechanics-of-movement.3-turn-store-collide',
+    'biomechanics-of-movement.4-seminar',
+    'biomechanics-of-movement.5-lab',
+  ],
+  examTaskIds: [
+    'biomechanics-of-movement.glide-distance',
+    'biomechanics-of-movement.pressure-fails',
+    'biomechanics-of-movement.sled-conditions',
+    'biomechanics-of-movement.drop-25',
+    'biomechanics-of-movement.no-verified-value',
+    'biomechanics-of-movement.lean-circle',
+    'biomechanics-of-movement.contact-time',
+    'biomechanics-of-movement.effective-mass-class',
+    'biomechanics-of-movement.explain-edge',
+    'biomechanics-of-movement.critique',
+    'biomechanics-of-movement.oral',
+  ],
+  research: {
+    question: 'What is the friction coefficient of a puck sliding on ice, and is it constant over the speeds of a pass?',
+    brief: 'Measure the one input every passing and sliding model in the course lacks. Film a puck released along a measured line with your own camera, mark it frame by frame in the Video laboratory, fit v² against distance, and decide by a criterion fixed in advance whether a constant coefficient describes the data. The video stays on your device; only annotations are kept.',
+    taskId: 'biomechanics-of-movement.research-puck-friction',
+  },
+  crossLinks: ['skating-stride', 'shooting-mechanics', 'goaltending-geometry', 'equipment-and-materials'],
+};

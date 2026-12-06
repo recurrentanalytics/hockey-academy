@@ -44,12 +44,12 @@ const ENTRIES: Entry[] = [
 
   /* ───────── Phase 2 · The Science of Skating and Skills ───────── */
   {
-    id: 'biomechanics-of-movement', code: 'SSP 201', title: 'Functional Anatomy and Biomechanics of Skating', department: 'science', phase: 2,
-    description: 'The mechanical vocabulary needed to study movement on ice: force, impulse, friction, centre of mass and joint action. The course introduces the muscles and joints involved in skating and the methods by which movement is measured.',
+    id: 'biomechanics-of-movement', code: 'SSP 201', title: 'Biomechanics I: Ice, Puck and Blade', department: 'science', phase: 2,
+    description: 'The mechanics of a game played on a surface that resists almost nothing: ice friction, puck flight, the lean of a turn, the stick as a spring, and impulse in a collision. Each result is derived from first principles and set beside the measurements the Library holds.',
     outcomes: [
-      'Describe a skating movement in terms of forces, impulse and the path of the centre of mass.',
-      'Name the principal joint actions and muscle groups of the skating stride.',
-      'Explain what a kinematic or kinetic measurement can and cannot show about a movement.',
+      'Explain why pressure melting cannot account for skating on hockey ice, and set out the explanations that replaced it.',
+      'Compute the drag length, time of flight and drop of a shot, and the lean angle of a steady turn.',
+      'Apply the impulse–momentum relation to a collision and report what laboratory studies of checks measured.',
     ],
     prerequisites: ['hockey-knowledge'], subjects: ['Biomechanics'],
   },
@@ -60,9 +60,9 @@ const ENTRIES: Entry[] = [
       'Explain why a skater must push to the side to travel forwards.',
       'Describe the phases of the forward stride and what each contributes.',
       'Compare the mechanics of the first strides of a start with those of skating at speed.',
-      'State what the published studies of skating measured, and on whom.',
+      'Name the principal joint actions and muscle groups of the stride, and say what a kinematic or kinetic study of skating measured, on whom, and what it can show.',
     ],
-    prerequisites: ['rules-and-rink', 'hockey-knowledge'],
+    prerequisites: ['rules-and-rink', 'biomechanics-of-movement'],
     subjects: ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
     crossLinks: ['biomechanics-of-movement'],
   },
@@ -102,11 +102,11 @@ const ENTRIES: Entry[] = [
     id: 'equipment-and-materials', code: 'SKB 220', title: 'Equipment and Material Science', department: 'skills', phase: 2,
     description: 'The materials of the game: ice, steel, composite shafts, rubber and protective foams. The course studies how the properties of each material shape what players can do and what the rules permit.',
     outcomes: [
-      'Set out the competing explanations of why ice can be skated on, and the evidence for each.',
+      'Relate ice temperature and preparation to blade friction, building on the explanations of slipperiness in SSP 201.',
       'Relate the construction of a stick or a skate blade to its mechanical behaviour.',
       'Identify which properties of equipment the rulebooks regulate, and which they leave open.',
     ],
-    prerequisites: ['rules-and-rink', 'hockey-knowledge'], subjects: ['Equipment and material science'],
+    prerequisites: ['rules-and-rink', 'biomechanics-of-movement'], subjects: ['Equipment and material science'],
   },
   {
     id: 'goaltending-geometry', code: 'SKB 230', title: 'Goaltending I: The Geometry of the Save', department: 'skills', phase: 2,
