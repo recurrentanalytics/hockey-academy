@@ -57,6 +57,8 @@ export type Block =
   | { type: 'figure'; figure: FigureSpec; caption: string; cls?: EvidenceClass }
   | { type: 'table'; caption: string; head: string[]; rows: string[][]; cls?: EvidenceClass; sources?: string[]; rules?: string[] }
   | { type: 'quote'; text: string; source: string; locator?: string }
+  /** a displayed formula in plain notation (Unicode, no TeX), with what its symbols stand for */
+  | { type: 'formula'; text: string; where?: string; cls?: EvidenceClass; sources?: string[]; rules?: string[] }
   | { type: 'task'; taskId: string }
   | { type: 'lab'; lab: string; params?: Record<string, string>; title: string; brief: string }
   /** seminar material: one question, competing positions, each with its evidence class */
@@ -99,7 +101,16 @@ interface TaskBase {
   sources?: string[];
   rules?: string[];
 }
-export interface ChoiceTask extends TaskBase { grading: 'auto'; kind: 'choice'; choices: string[]; answer: number; explanation: string }
+export interface ChoiceTask extends TaskBase {
+  grading: 'auto'; kind: 'choice'; choices: string[];
+  /** the right choice (for a multiple-answer item: the first of `answers`) */
+  answer: number;
+  /** multiple-answer item: the set of choices that must be ticked, all of them and only them */
+  answers?: number[];
+  /** other choices that are also marked right (an evidence classification where two classes are defensible) */
+  alsoAccept?: number[];
+  explanation: string;
+}
 export interface ShortTask extends TaskBase {
   grading: 'auto'; kind: 'short';
   /** accepted answers, compared after normalisation (case, spaces, punctuation) */

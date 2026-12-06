@@ -101,3 +101,22 @@ describe('wordCount', () => {
     expect(wordCount('time-to-intercept isn’t measured')).toBe(3);
   });
 });
+
+describe('multiple answers and evidence classification', () => {
+  const base = { id: 't', format: 'multiple-choice' as const, concepts: ['x'], level: 1 as const, prompt: '', grading: 'auto' as const, kind: 'choice' as const, explanation: '' };
+  it('marks a multiple-answer item right only for exactly the right set', () => {
+    const t = { ...base, choices: ['a', 'b', 'c', 'd'], answer: 0, answers: [0, 2] };
+    expect(gradeChoice(t, [0, 2]).correct).toBe(true);
+    expect(gradeChoice(t, [2, 0]).correct).toBe(true);
+    expect(gradeChoice(t, [0]).correct).toBe(false);
+    expect(gradeChoice(t, [0, 1, 2]).correct).toBe(false);
+    expect(gradeChoice(t, null).correct).toBe(false);
+    expect(gradeChoice(t, [0, 2]).expected).toBe('a; c');
+  });
+  it('accepts a second defensible class', () => {
+    const t = { ...base, format: 'evidence-classification' as const, choices: ['E · Scientific evidence', 'S · Statistical association', 'I · Interpretation'], answer: 1, alsoAccept: [0] };
+    expect(gradeChoice(t, 1).correct).toBe(true);
+    expect(gradeChoice(t, 0).correct).toBe(true);
+    expect(gradeChoice(t, 2).correct).toBe(false);
+  });
+});

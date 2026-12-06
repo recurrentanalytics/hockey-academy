@@ -97,8 +97,14 @@ export function validateContent(set: ContentSet): Issue[] {
     checkInline(w, t.prompt);
     if (t.figure) checkFigure(w, t.figure);
     if (t.kind === 'choice') {
-      if (t.choices.length < 3) bad(w, 'needs at least three choices');
+      const trueFalse = t.choices.length === 2 && /^true$/i.test(t.choices[0]) && /^false$/i.test(t.choices[1]);
+      if (t.choices.length < 3 && !trueFalse) bad(w, 'needs at least three choices (or exactly True / False)');
       if (!(t.answer >= 0 && t.answer < t.choices.length)) bad(w, 'answer index out of range');
+      const inRange = (xs?: number[]) => (xs ?? []).every((i) => Number.isInteger(i) && i >= 0 && i < t.choices.length);
+      if (!inRange(t.answers) || !inRange(t.alsoAccept)) bad(w, 'an answer index is out of range');
+      if (t.answers && (!t.answers.length || t.answers[0] !== t.answer)) bad(w, 'a multiple-answer item lists its answers, the first of them as `answer`');
+      if (t.answers && t.alsoAccept) bad(w, 'a multiple-answer item cannot also accept other answers');
+      if (t.format === 'evidence-classification' && !t.choices.every((c) => /^[RFESKCIHM] · /.test(c))) bad(w, 'an evidence classification offers the classes as choices ("E · Scientific evidence")');
       if (!t.explanation?.trim()) bad(w, 'has no explanation');
       if (t.level > 1) bad(w, 'automatically graded tasks can only evidence level 1');
     } else if (t.kind === 'short') {
@@ -123,6 +129,8 @@ export function validateContent(set: ContentSet): Issue[] {
       case 'table': if (b.cls) checkClaim(w, b.cls, b.sources, b.rules); else { checkSources(w, b.sources); checkRules(w, b.rules, false); }
         if (b.rows.some((r) => r.length !== b.head.length)) bad(w, `table "${b.caption}" has ragged rows`); break;
       case 'quote': checkSources(w, [b.source]); break;
+      case 'formula': if (b.where) checkInline(w, b.where); if (b.cls) checkClaim(w, b.cls, b.sources, b.rules); else { checkSources(w, b.sources); checkRules(w, b.rules, false); }
+        if (/\\[a-z]+|\$/.test(b.text)) bad(w, 'a formula is written in plain notation, not TeX'); break;
       case 'task': if (!tasks.has(b.taskId)) bad(w, `embeds unknown task "${b.taskId}"`); break;
       case 'lab': if (!set.destinations.includes(b.lab)) bad(w, `points to unknown laboratory "${b.lab}"`); break;
       case 'figure': checkFigure(w, b.figure); break;

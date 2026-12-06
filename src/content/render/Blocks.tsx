@@ -59,6 +59,13 @@ export function BlockView({ block: b, index, ctx }: { block: Block; index: numbe
         </blockquote>
       );
     }
+    case 'formula': return (
+      <figure className="cr-formula">
+        <div className="cr-formula-eq" role="math" aria-label={b.text}>{b.text}</div>
+        {b.where || b.cls ? <figcaption>{b.cls ? <EvidenceChip cls={b.cls} /> : null}{b.where ? <span><Inline text={b.where} /></span> : null}</figcaption> : null}
+        <Cite rules={b.rules} sources={b.sources} />
+      </figure>
+    );
     case 'task': {
       const t = catalog().task(b.taskId);
       if (!t) return <div className="cr-pending">Task in preparation.</div>;

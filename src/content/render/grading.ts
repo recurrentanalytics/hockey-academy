@@ -58,7 +58,7 @@ export interface AutoGrade {
 }
 
 export function expectedAnswer(t: ChoiceTask | ShortTask): string {
-  if (t.kind === 'choice') return t.choices[t.answer] ?? '';
+  if (t.kind === 'choice') return t.answers ? t.answers.map((i) => t.choices[i]).join('; ') : t.choices[t.answer] ?? '';
   if (t.numeric) {
     const { value, tolerance, unit } = t.numeric;
     return `${value}${unit ? ` ${unit}` : ''}${tolerance > 0 ? ` (± ${tolerance})` : ''}`;
@@ -66,8 +66,15 @@ export function expectedAnswer(t: ChoiceTask | ShortTask): string {
   return t.accept?.[0] ?? '';
 }
 
-export function gradeChoice(t: ChoiceTask, index: number | null): AutoGrade {
-  const ok = index !== null && index === t.answer;
+export function gradeChoice(t: ChoiceTask, given: number | number[] | null): AutoGrade {
+  if (t.answers) {
+    // multiple answers: all of the right ones and none of the others
+    const set = new Set(Array.isArray(given) ? given : given === null ? [] : [given]);
+    const ok = set.size === t.answers.length && t.answers.every((i) => set.has(i));
+    return { correct: ok, given: [...set].sort((a, b) => a - b).map((i) => t.choices[i]).join('; '), expected: expectedAnswer(t) };
+  }
+  const index = Array.isArray(given) ? (given.length === 1 ? given[0] : null) : given;
+  const ok = index !== null && (index === t.answer || !!t.alsoAccept?.includes(index));
   return { correct: ok, given: index === null ? '' : (t.choices[index] ?? ''), expected: expectedAnswer(t) };
 }
 
@@ -85,8 +92,8 @@ export function gradeShort(t: ShortTask, input: string): AutoGrade {
 }
 
 /** Grade any automatically graded task from a stored answer (a choice index or the typed text). */
-export function gradeAuto(t: Task, answer: number | string | null | undefined): AutoGrade {
-  if (t.kind === 'choice') return gradeChoice(t, typeof answer === 'number' ? answer : null);
+export function gradeAuto(t: Task, answer: number | number[] | string | null | undefined): AutoGrade {
+  if (t.kind === 'choice') return gradeChoice(t, typeof answer === 'number' || Array.isArray(answer) ? answer : null);
   if (t.kind === 'short') return gradeShort(t, typeof answer === 'string' ? answer : '');
   return { correct: false, given: '', expected: '' };
 }

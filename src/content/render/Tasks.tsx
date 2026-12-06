@@ -11,7 +11,7 @@ import { FigureView } from './figures/Figure.tsx';
 import { gradeAuto, type AutoGrade } from './grading.ts';
 
 export type AutoTask = ChoiceTask | ShortTask;
-export type AutoAnswer = number | string | null;
+export type AutoAnswer = number | number[] | string | null;
 
 /** The item itself. `reveal` shows correctness, the expected answer and the explanation. */
 export function AutoItem({ task, value, onChange, reveal, disabled }: { task: AutoTask; value: AutoAnswer; onChange: (v: AutoAnswer) => void; reveal?: boolean; disabled?: boolean }) {
@@ -22,14 +22,31 @@ export function AutoItem({ task, value, onChange, reveal, disabled }: { task: Au
       <p className="cr-prompt"><Inline text={task.prompt} /></p>
       {task.figure ? <FigureView figure={task.figure} /> : null}
       {task.kind === 'choice' ? (
-        <div className="cr-choices" role="radiogroup">
-          {task.choices.map((c, i) => (
-            <label key={i} className="cr-choice" data-state={reveal ? (i === task.answer ? 'right' : value === i ? 'wrong' : '') : ''}>
-              <input type="radio" name={name} checked={value === i} disabled={disabled || reveal} onChange={() => onChange(i)} />
-              <span><Inline text={c} /></span>
-            </label>
-          ))}
-        </div>
+        task.answers ? (
+          <div className="cr-choices" role="group" aria-label="Tick every answer that applies">
+            <p className="small faint" style={{ margin: 0 }}>Tick every answer that applies.</p>
+            {task.choices.map((c, i) => {
+              const ticked = Array.isArray(value) && value.includes(i);
+              const right = task.answers!.includes(i);
+              return (
+                <label key={i} className="cr-choice" data-state={reveal ? (right ? 'right' : ticked ? 'wrong' : '') : ''}>
+                  <input type="checkbox" checked={ticked} disabled={disabled || reveal}
+                    onChange={() => { const cur = Array.isArray(value) ? value : []; const next = ticked ? cur.filter((x) => x !== i) : [...cur, i].sort((a, b) => a - b); onChange(next.length ? next : null); }} />
+                  <span><Inline text={c} /></span>
+                </label>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="cr-choices" role="radiogroup">
+            {task.choices.map((c, i) => (
+              <label key={i} className="cr-choice" data-state={reveal ? (i === task.answer || task.alsoAccept?.includes(i) ? 'right' : value === i ? 'wrong' : '') : ''}>
+                <input type="radio" name={name} checked={value === i} disabled={disabled || reveal} onChange={() => onChange(i)} />
+                <span><Inline text={c} /></span>
+              </label>
+            ))}
+          </div>
+        )
       ) : (
         <div className="cr-short">
           <input type="text" value={typeof value === 'string' ? value : ''} disabled={disabled || reveal} onChange={(e) => onChange(e.target.value)}

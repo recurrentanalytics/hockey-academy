@@ -3,6 +3,7 @@
 export const EXAM_FORMATS = [
   'multiple-choice', 'short-answer', 'conceptual-explanation', 'tactical-scenario', 'diagram-interpretation',
   'video-analysis', 'statistical-interpretation', 'literature-critique', 'research-assignment', 'oral-examination',
+  'evidence-classification',
 ] as const;
 export type ExamFormat = (typeof EXAM_FORMATS)[number];
 
@@ -17,6 +18,7 @@ export const FORMAT_LABEL: Record<ExamFormat, string> = {
   'literature-critique': 'Literature critique',
   'research-assignment': 'Research assignment',
   'oral-examination': 'Oral-style examination',
+  'evidence-classification': 'Evidence classification',
 };
 
 /** What a piece of evidence demonstrates. Automatic grading can only ever demonstrate recall. */
@@ -71,7 +73,8 @@ export function kindForFormat(format: ExamFormat, grading: 'auto' | 'rubric'): E
     case 'multiple-choice':
     case 'short-answer': return 'recall';
     case 'conceptual-explanation':
-    case 'oral-examination': return 'explanation';
+    case 'oral-examination':
+    case 'evidence-classification': return 'explanation';
     case 'tactical-scenario':
     case 'diagram-interpretation':
     case 'video-analysis':
