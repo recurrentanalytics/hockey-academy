@@ -1,4 +1,5 @@
 import type { Task } from '../../schema.ts';
+import { CLASS_CHOICES, classChoice } from '../../classes.ts';
 
 export const tasks: Task[] = [
   /* ---------- automatically graded ---------- */
@@ -75,6 +76,182 @@ export const tasks: Task[] = [
     ],
     answer: 1,
     explanation: '“Verified” says the work exists as cited; “bibliographic-only” says its content was not read. Findings are reported only from records read in abstract or full text. Works with status “not found” are the ones never cited.',
+  },
+
+  /* ---------- ported from the sibling build's RES 101, re-checked against this Library ---------- */
+  {
+    id: 'hockey-knowledge.class-rink-size', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['evidence-classes'], rules: ['nhl.rink.length', 'nhl.rink.width'],
+    prompt: 'Which evidence class does this statement belong to? “The official size of an NHL rink is 200 ft (60.96 m) long and 85 ft (25.91 m) wide.”',
+    choices: CLASS_CHOICES, answer: classChoice('R'), alsoAccept: [classChoice('F')],
+    explanation: 'It reports what a rule book prescribes (NHL Rule 1.2), so it is a regulation: true by definition where that book governs. F is accepted because a dimension of record may also be taught as a documented fact. It is not E: nobody had to measure a sample of rinks to know it.',
+  },
+  {
+    id: 'hockey-knowledge.overrule-test', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['regulation-vs-convention'], sources: ['usahockey-2019-defensive-team-play'],
+    rules: ['nhl.offside.definition', 'nhl.penalty.minor', 'nhl.team.dressedPlayers'],
+    prompt: 'Which of these is a coaching convention rather than a regulation?',
+    choices: [
+      'A player is off-side when both skates are completely over the leading edge of the blue line before the puck completely crosses it.',
+      'In a one-man (1-2-2) forecheck the centre pressures the puck while both wings stay back to control the boards.',
+      'A player serving a minor penalty is off the ice for two minutes and may not be replaced.',
+      'A team dresses twenty players: eighteen skaters and two goalkeepers.',
+    ],
+    answer: 1,
+    explanation: 'Only the forecheck is a convention: a coaching article teaches it, and a team that ignores it breaks no rule. The other three are NHL regulations (Rules 83.1, 16.1 and 5.1). The test: who could overrule the statement — only the body that publishes the rule book, or any coach?',
+  },
+  {
+    id: 'hockey-knowledge.class-system-definition', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['evidence-classes', 'regulation-vs-convention'], sources: ['hockeycanada-2022-coach1-key-teaching-points'],
+    prompt: 'Hockey Canada’s Coach 1 material defines a team play system as “a pattern of play in which the movement of all players is integrated in a coordinated fashion in order to accomplish an offensive or defensive objective”. Which class does that definition carry when the Academy teaches it?',
+    choices: CLASS_CHOICES, answer: classChoice('C'),
+    explanation: 'It is a federation’s definition of a coaching term: what coaches are taught and how they name it. No rule book contains it and no official enforces it (not R), and nothing was measured (not E).',
+  },
+  {
+    id: 'hockey-knowledge.class-odd-man', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['evidence-classes', 'correlation-and-causation', 'odd-man-rush'], sources: ['tulsky-2013-zone-entries'],
+    prompt: 'Which evidence class does this statement belong to? “In 330 hand-tracked NHL games of one season, odd-man rushes were followed by 0.78 shots per entry and standard carry-ins by 0.57.”',
+    choices: CLASS_CHOICES, answer: classChoice('S'), alsoAccept: [classChoice('E')],
+    explanation: 'A pattern counted in a stated sample, so S; E is accepted because it is also a finding of a study. It is not K: the sentence does not say why rushes with a numerical advantage are followed by more shots.',
+  },
+  {
+    id: 'hockey-knowledge.class-extra-carries', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['evidence-classes'],
+    prompt: 'Which evidence class does this statement belong to? “A team that began carrying the puck in on the plays where it now dumps it in would lose the puck on those extra attempts more often than it does on its present carries.”',
+    choices: CLASS_CHOICES, answer: classChoice('H'),
+    explanation: 'A conjecture about what would happen under a change nobody has observed, exact enough to name its own test (record the extra attempts and compare). Not S: no data on such attempts exist in the Library. Not I: it can be shown wrong.',
+  },
+  {
+    id: 'hockey-knowledge.m-promise', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['evidence-classes', 'measurement-vs-model'],
+    prompt: 'A claim in a lesson is labelled M. What has the Academy thereby promised?',
+    choices: [
+      'That the claim was measured in real games.',
+      'That the claim follows from a stated model or derivation, whose assumptions are named, and is true of that model.',
+      'That the claim is less reliable than any claim labelled E.',
+      'That a rule book contains it.',
+    ],
+    answer: 1,
+    explanation: 'M marks the output of a simulation or derivation. It is exactly as true as its assumptions, which must be stated so that the reader can change them. The label is not a grade: a derivation from sound premises may be more secure than a finding from nine shooters.',
+  },
+  {
+    id: 'hockey-knowledge.sample-or-population', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['sample-and-population'], sources: ['tulsky-2013-zone-entries'],
+    prompt: 'In the zone-entry study of Tulsky et al. (2013), which of these describes the sample rather than the population the conclusions are meant to reach?',
+    choices: [
+      'Entries into the attacking zone in NHL hockey.',
+      'Entries in 330 hand-tracked games of 2011-12, most of them games of four teams.',
+      'All teams whose shot differential depends on neutral-zone play.',
+      'Every entry in which the puck is carried across the blue line.',
+    ],
+    answer: 1,
+    explanation: 'The sample is what was observed: 330 games of one season, with a full or half season for four teams and about seven to ten games for most others. Passing from it to NHL hockey in general is an assumption, weakest for other seasons and for the teams seen only a few times.',
+  },
+  {
+    id: 'hockey-knowledge.omissions', format: 'statistical-interpretation', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['inter-observer-reliability', 'video-coding'], sources: ['tulsky-2013-zone-entries'],
+    prompt: 'Observers who tracked the same games agreed on a given entry more than 85 % of the time, and nearly two-thirds of their disagreements were entries one observer omitted. Shots were taken from the official play-by-play. Which conclusions follow? Tick every one.',
+    choices: [
+      'An observer who omits entries reports too few entries for the team tracked.',
+      'Shots per entry are overstated for a team tracked by an observer who omits entries.',
+      'Observers disagreed mostly about whether an entry was carried or dumped.',
+      'Shots-per-entry figures for teams tracked by different observers can be compared without adjustment.',
+    ],
+    answer: 0, answers: [0, 1],
+    explanation: 'Omissions shrink the count of entries while the shots stay the same, so shots per entry rise. The agreement figure does not show that entry type was often disputed — most disagreements were omissions — and it is a reason not to compare teams tracked by different observers naively.',
+  },
+  {
+    id: 'hockey-knowledge.break-even', format: 'statistical-interpretation', grading: 'auto', kind: 'short', level: 1,
+    concepts: ['measurement-vs-model', 'zone-entry-data'], sources: ['tulsky-2013-zone-entries'],
+    prompt: 'In the Washington games a successful carry was worth +0.50 net shots, a failed carry −0.08 and a dump-and-chase +0.12. At what probability of success, in per cent, is a carry attempt worth exactly as much as a dump-and-chase?',
+    numeric: { value: 34.5, tolerance: 1, unit: '%' },
+    explanation: 'p · 0.50 − (1 − p) · 0.08 = 0.12 gives 0.58 p = 0.20 and p ≈ 0.345 — the paper’s “34 %”. A model output: it holds if a marginal attempt that fails costs what the observed failures cost.',
+  },
+  {
+    id: 'hockey-knowledge.shift-definitions', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['operational-definition', 'shift'], sources: ['brocherie-2018-locomotor-activities-periods', 'montgomery-2004-task-analysis'],
+    prompt: 'One study reports shifts averaging 85.72 s for ten international players and states that this includes 41.71 s of stoppage. The abstract of another gives average shift times of 43.1 to 47.6 s by position for NHL players and does not say whether stoppages are included. What may be concluded about who takes longer shifts?',
+    choices: [
+      'International players take shifts about twice as long as NHL players.',
+      'Nothing, until it is known that both studies measured the same quantity.',
+      'NHL players are fitter, so they need shorter shifts.',
+      'The first study must be in error, since the two disagree.',
+    ],
+    answer: 1,
+    explanation: 'The first study’s effective playing time, 44.01 s, is close to the second’s figures; the gap may be only a difference of definition. Without matching operational definitions the comparison is of words, not quantities.',
+  },
+  {
+    id: 'hockey-knowledge.late-born-draftees', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['selection-bias', 'relative-age-effect'], sources: ['deaner-2013-born-at-the-wrong-time', 'lemoyne-2023-rae-reversal', 'fumarco-2017-rae-reversal-nhl'],
+    prompt: 'Among Canadian-born skaters drafted from 1980 to 2006, those born in the fourth quarter were about twice as likely to reach 400 NHL games as those born in the first. Why does this not show that a late birthday makes a better player?',
+    choices: [
+      'A sample of 2,736 is too small to show anything.',
+      'Only drafted players are in the sample; if selection favours the relatively older, a relatively younger player must be better to be drafted at all.',
+      'Games played is not a defined measure of productivity.',
+      'No other study in the Library reports anything similar.',
+    ],
+    answer: 1,
+    explanation: 'Selection bias: entry into the sample depends on the selectors’ judgement, which is tied to birth date. The sample is large, games played is a defined measure, and similar reversals among NHL players are reported elsewhere in the Library (Lemoyne et al. 2023; Fumarco et al. 2017, read in abstract).',
+  },
+  {
+    id: 'hockey-knowledge.class-carry-cause', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['correlation-and-causation', 'evidence-classes'], sources: ['tulsky-2013-zone-entries'],
+    prompt: 'The zone-entry data show more than twice as many shots after carried entries as after dumped ones. Which class does this statement belong to? “Carrying the puck into the zone causes a team to get more shots than dumping it in would have produced on the same play.”',
+    choices: CLASS_CHOICES, answer: classChoice('H'),
+    explanation: 'The data support an association (S). The statement goes to what would have happened on the same play under the other choice, which nobody observed: players carried when the situation allowed. Until entries made against like situations are compared, the causal sentence is a hypothesis — not K, because no mechanism has been checked.',
+  },
+  {
+    id: 'hockey-knowledge.iihf-diagram', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['source-criticism', 'international-ice', 'blue-line'], rules: ['iihf.blueLine.width', 'iihf.blueLine.position'],
+    prompt: 'Where in the IIHF Rule Book 2026/27 does the distance of the blue lines from the end of the rink stand, and how should it be cited?',
+    choices: [
+      'In the text of Rule 1.5, as 22.5 m; cite it as Rule 1.5.',
+      'Only on the Appendix VI rink-lines diagram (2250 cm); cite it as a diagram value of the rule book.',
+      'Nowhere: the IIHF leaves it to the national federations.',
+      'Only in the NHL rule book, which the IIHF adopts by reference.',
+    ],
+    answer: 1,
+    explanation: 'The IIHF text fixes the width of the blue lines (30 cm) but gives no distance; the Appendix VI diagram dimensions each blue line 2250 cm from the end, with 1500 cm between them. It is a regulation, but one that stands on a diagram, and the diagram does not say which edge of the line is meant.',
+  },
+  {
+    id: 'hockey-knowledge.class-corsi-tied', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['evidence-classes', 'shot-share', 'source-criticism'], sources: ['topic-predictive-validity-jlikens-2011'],
+    prompt: 'Which evidence class does this statement belong to? “In three NHL seasons (2007-08 to 2009-10), score-tied shot-attempt share over 20 randomly drawn games correlated more strongly with winning percentage in a team’s remaining games (0.471) than goal ratio over the same games did (0.354).”',
+    choices: CLASS_CHOICES, answer: classChoice('S'),
+    explanation: 'A pattern counted in stated data — three seasons, 30 teams, random splits — and read in full at its source, a blog post; so S. It is not the general claim that shot share “predicts better”: that, stated for the first twenty games of any season, remains H until tested, and a full-season study in the Library points the other way for raw shot differential.',
+  },
+  {
+    id: 'hockey-knowledge.class-simulated-league', format: 'evidence-classification', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['measurement-vs-model', 'evidence-classes'],
+    prompt: 'Which evidence class does this statement belong to? “In a simulated league where teams differ only in shot volume and every shot has the same chance of scoring, goal share after twenty games is a noisier guide to a team’s talent than shot share.”',
+    choices: CLASS_CHOICES, answer: classChoice('M'),
+    explanation: 'The sentence states its assumptions and reports what follows from them: true of the model. It would become S only if somebody measured it in a real league, and H if it were asserted of the NHL without such a measurement.',
+  },
+  {
+    id: 'hockey-knowledge.simulator-cannot', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['measurement-vs-model'],
+    prompt: 'What can the Analytics Workbench’s simulated league not establish, however many seasons it runs?',
+    choices: [
+      'That goal share is noisier than shot share when all shots are equally dangerous.',
+      'That the best team does not always finish first when games are decided partly by chance.',
+      'Whether real NHL teams differ in finishing talent.',
+      'How the agreement between standings and talent changes as the season lengthens.',
+    ],
+    answer: 2,
+    explanation: 'The others are consequences of the model’s assumptions, which the simulator can display as often as asked. Whether real teams differ in finishing talent is a fact about a league; no output of a model whose talents were set by its designer can decide it.',
+  },
+  {
+    id: 'hockey-knowledge.challenge-e-claim', format: 'multiple-choice', grading: 'auto', kind: 'choice', level: 1,
+    concepts: ['source-criticism', 'evidence-classes', 'reproducibility'],
+    prompt: 'A lesson makes a class E claim with a number in it. Which of these are legitimate ways to challenge it? Tick every one.',
+    choices: [
+      'Compare the number with the measured values and quotes in the cited work’s Library record.',
+      'Check whether the record says the work was read in full or in abstract, and whether the claim stays within that.',
+      'Open the source at the address the record gives.',
+      'Run a laboratory simulation and, if it disagrees, declare the finding false.',
+    ],
+    answer: 0, answers: [0, 1, 2],
+    explanation: 'The first three follow the claim back to its evidence, which is what the label promises is possible. A simulation cannot overturn a measurement: it yields what its assumptions imply (M), and a disagreement shows only that the assumptions and the measured sample differ somewhere.',
   },
 
   /* ---------- rubric-graded ---------- */

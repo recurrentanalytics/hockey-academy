@@ -78,7 +78,7 @@ export const concepts: Concept[] = [
   },
   {
     id: 'source-criticism', name: 'Source criticism', de: 'Quellenkritik', department: 'studies', cls: 'I',
-    definition: 'Asking of every source what it is, who produced it, what was actually read, and what it can therefore support. In the Academy each source record states whether the full text, only the abstract, or only the bibliographic entry was read; findings are reported only from the first two.',
+    definition: 'Asking of every source what it is, who produced it, what was actually read, and what it can therefore support. In the Academy each source record states whether the full text, only the abstract, or only the bibliographic entry was read; findings are reported only from the first two, a bibliographic-only work may be named and nothing more, and a work not found is never cited. The same applies to rule books: a value may stand in the rule text or only on a diagram, and a citation should say which.',
     relations: [
       { type: 'related-to', to: 'evidence-classes' },
       { type: 'related-to', to: 'reproducibility' },
@@ -110,6 +110,51 @@ export const concepts: Concept[] = [
       { type: 'related-to', to: 'sample-size' },
       { type: 'related-to', to: 'selection-bias' },
       { type: 'prerequisite-of', to: 'shooting-percentage' },
+    ],
+  },
+  {
+    id: 'regulation-vs-convention', name: 'Regulation versus convention', department: 'studies', cls: 'I',
+    definition: 'A regulation binds because a governing body has written it into a rule book, and an official enforces it; a convention is what coaches teach and name, and binds nobody. The practical test is to ask who could overrule the statement: only the body that publishes the book, or any coach on any night.',
+    relations: [
+      { type: 'related-to', to: 'convention-vs-evidence' },
+      { type: 'related-to', to: 'evidence-classes' },
+      { type: 'related-to', to: 'rulebook-edition' },
+    ],
+  },
+  {
+    id: 'sample-and-population', name: 'Sample and population', de: 'Stichprobe und Grundgesamtheit', department: 'studies', cls: 'I',
+    definition: 'The population is the set of players, teams or events a conclusion is meant to describe; the sample is what was actually observed. Passing from the second to the first is an assumption, weakest where the sample is small, unusual or drawn from one season, team or level of play.',
+    relations: [
+      { type: 'prerequisite-of', to: 'sample-size' },
+      { type: 'related-to', to: 'selection-bias' },
+    ],
+  },
+  {
+    id: 'operational-definition', name: 'Operational definition', de: 'Operationalisierung', department: 'studies', cls: 'I',
+    definition: 'A definition of a quantity by the procedure used to record it, precise enough that two observers of the same play would write down the same thing. Counts built on different operational definitions of the same word — a shift with or without its stoppages — are not comparable.',
+    sources: ['brocherie-2018-locomotor-activities-periods'],
+    relations: [
+      { type: 'prerequisite-of', to: 'video-coding' },
+      { type: 'related-to', to: 'shift' },
+      { type: 'related-to', to: 'inter-observer-reliability' },
+    ],
+  },
+  {
+    id: 'video-coding', name: 'Video coding', department: 'studies', cls: 'I',
+    definition: 'Turning film into data by having an observer record defined events, each with a time and usually a player and a location. The counts are only as good as the scheme’s operational definitions and the consistency with which observers apply them; the zone-entry data of 2011-12 are an example.',
+    sources: ['tulsky-2013-zone-entries'],
+    relations: [
+      { type: 'related-to', to: 'zone-entry-data' },
+      { type: 'measured-by', to: 'inter-observer-reliability' },
+    ],
+  },
+  {
+    id: 'inter-observer-reliability', name: 'Inter-observer reliability', de: 'Beobachterübereinstimmung', department: 'studies', cls: 'I',
+    definition: 'The extent to which independent observers recording the same games agree, event by event. It tests whether a coding scheme can be applied consistently, and the kind of disagreement — an omitted event or a different category — shows which counts built on the scheme are at risk. In the zone-entry study observers agreed on more than 85 % of entries, and most disagreements were omissions.',
+    sources: ['tulsky-2013-zone-entries'],
+    relations: [
+      { type: 'related-to', to: 'reproducibility' },
+      { type: 'related-to', to: 'operational-definition' },
     ],
   },
 ];

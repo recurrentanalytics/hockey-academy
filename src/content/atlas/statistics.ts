@@ -133,4 +133,23 @@ export const concepts: Concept[] = [
       { type: 'related-to', to: 'correlation-and-causation' },
     ],
   },
+  {
+    id: 'shot-share', name: 'Shot share', department: 'analytics', cls: 'M',
+    definition: 'A team’s shot attempts divided by all shot attempts in its games, over stated minutes and a stated strength state; 50 % means both sides attempted equally often. Because there are about ten times as many shots as goals, it is measured more precisely than goal share over the same games. Whether it predicts future results better is a separate, empirical question, answered differently by the two sources the Library holds.',
+    sources: ['macdonald-2012-ridge-plus-minus', 'topic-predictive-validity-jlikens-2011', 'topic-predictive-validity-found-2016'],
+    relations: [
+      { type: 'related-to', to: 'corsi' },
+      { type: 'related-to', to: 'goal-share' },
+      { type: 'related-to', to: 'sample-size' },
+    ],
+  },
+  {
+    id: 'goal-share', name: 'Goal share', department: 'analytics', cls: 'M',
+    definition: 'A team’s goals divided by all goals in its games, over stated minutes and a stated strength state. It describes results exactly, but because goals are rare it carries a large chance component in small samples.',
+    relations: [
+      { type: 'related-to', to: 'shot-share' },
+      { type: 'related-to', to: 'pdo' },
+      { type: 'related-to', to: 'regression-to-the-mean' },
+    ],
+  },
 ];
