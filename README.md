@@ -4,7 +4,7 @@
 study — its rules, mechanics, tactics, numbers and history — with laboratories in which every idea can be tested, and an
 academic record in which competency is derived from evidence, never awarded.
 
-Everything runs on your own computer. No account, no telemetry, nothing uploaded.
+Everything runs on your own computer. No account, no telemetry, nothing uploaded. The one outside connection is Your Team, which reads a public game feed when you open it.
 
 ## Run it
 
@@ -90,6 +90,7 @@ each with a German equivalent — 133 established terms and 66 renderings of the
 | **Learning path** in the Curriculum — a map per level: examined, in progress, open, open after prerequisites, in preparation; progress bar per level | open |
 | **Almanac** — 106 leagues and competitions worldwide (85 active, 21 historical; 57 fully verified, 49 partly), with founding, end, trophy, team lists by season, sources and quotes; 58 team records (NHL, DEL, PWHL); a timeline | open |
 | **Game Log** — companion for watching real games by level; counters, prompts, reports | open |
+| **Your Team** — follow one NHL or PWHL team: next game with what to watch for at your level, last results, conference table, the league’s scoreboard; a game report starts with the game filled in. Data from ESPN’s public site API, read on demand, last copy kept for offline (decision 5). The DEL has no feed a browser may read | open |
 | Lecture Hall, Examination Office (spaced recall, written work, course examinations), Academic Transcript | open |
 | Faculty Office (Advisor, Dean, Examiner, Research Supervisor) | open as rule-based workflows; **no AI backend connected** (see decisions) |
 | **Tactical Rink Laboratory** — editor, keyframe animation, 20 library scenarios (three of them rule scenes: offside, delayed offside, icing), space-control and lane overlays, 2D/3D, compare | open |
@@ -114,7 +115,6 @@ each with a German equivalent — 133 established terms and 66 renderings of the
   Data User Agreement. Rebound and rush flags are not in those files.
 - Skaters move on smooth curves through the keyframes (stopping only where the drawing makes them stand or turn back).
   The curves are interpolation, not a model of skating: no acceleration limits, no edges, no crossovers.
-- Women’s and para ice hockey are in the catalogue but have no open course yet.
 
 ### Founder decisions
 
@@ -122,6 +122,8 @@ each with a German equivalent — 133 established terms and 66 renderings of the
 2. A private repository is approved; nothing is pushed until the founder says so.
 3. The Academy is written in English, with German equivalents in the Atlas and the glossary.
 4. Real data sets (Big Data Cup, SportsDataverse) are downloaded by the student and never bundled.
+5. Your Team reads ESPN’s public site API directly from the device: the official NHL API refuses reads from a browser, and a
+   server or scheduled job would mean republishing the data. The feed is unofficial and may change; the page then says “no data”.
 
 ## How knowledge is handled
 

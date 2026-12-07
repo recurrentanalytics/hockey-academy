@@ -28,7 +28,7 @@ export interface RecordStore {
 /** Every collection the Academy writes. Adding one here is all a laboratory needs to do. */
 export const COLLECTIONS = [
   'evidence', 'reviews', 'progress', 'scenarios', 'drills', 'notes', 'video-projects',
-  'datasets', 'analyses', 'research', 'settings', 'faculty-log', 'biomech', 'goalie', 'games', 'daily',
+  'datasets', 'analyses', 'research', 'settings', 'faculty-log', 'biomech', 'goalie', 'games', 'daily', 'follow',
 ] as const;
 export type Collection = (typeof COLLECTIONS)[number];
 

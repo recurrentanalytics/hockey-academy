@@ -25,6 +25,7 @@ export const DESTINATIONS: Destination[] = [
   { id: 'transcript', code: '12', label: 'Academic Transcript', group: 'Study', blurb: 'Competencies and the evidence behind them.', page: lazy(() => import('../pages/Transcript.tsx')) },
   { id: 'faculty', code: '13', label: 'Faculty Office', group: 'Study', blurb: 'Advisor, Dean, Examiner and Supervisor workflows.', page: lazy(() => import('../pages/Faculty.tsx')) },
   { id: 'gamelog', code: '14', label: 'Game Log', group: 'Study', blurb: 'Watch real games with a companion; keep your reports.', page: lazy(() => import('../pages/GameLog.tsx')) },
+  { id: 'team', code: '15', label: 'Your Team', group: 'Study', blurb: 'Follow one NHL or PWHL team; watch its games with the Game Log.', page: lazy(() => import('../pages/Team.tsx')) },
 
   { id: 'lab-tactics', code: 'L1', label: 'Tactical Rink Lab', group: 'Laboratories', blurb: 'Systems as experiments: space control and passing lanes.', page: lazy(() => import('../labs/tactics/index.tsx')), wide: true },
   { id: 'lab-3d', code: 'L2', label: '3D Hockey Lab', group: 'Laboratories', blurb: 'The rink and its scenarios in three dimensions.', page: lazy(() => import('../labs/three/index.tsx')), wide: true },
