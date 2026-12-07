@@ -165,3 +165,13 @@
 .gl-counters { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 10px; }
 .gl-counter { display: flex; justify-content: space-between; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 10px; }
 .gl-n { min-width: 2ch; text-align: center; font-size: 1.1rem; }
+
+/* today's training */
+.ins-daily-meta { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.ins-daily-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1.2fr); gap: var(--s-5); align-items: start; }
+@media (max-width: 1100px) { .ins-daily-grid { grid-template-columns: minmax(0, 1fr); } }
+.ins-daily-grid > article { border: 1px solid var(--line); border-radius: var(--radius); background: var(--plane); padding: var(--s-4); display: flex; flex-direction: column; gap: var(--s-3); min-width: 0; }
+.ins-daily-grid > article.done { opacity: .72; }
+.ins-daily-grid h3 { margin: 0; font-size: 1.1rem; }
+.ins-daily-grid p { margin: 0; }
+.ins-daily-tick { font-size: 1.4rem; line-height: 1; color: var(--good); }

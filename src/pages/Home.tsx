@@ -16,6 +16,7 @@ import { getRink, formatBoth } from '../rink/geometry.ts';
 import { EVIDENCE_CLASS, EvidenceChip, LevelMeter, LinkButton, fmt, type EvidenceClass } from '../ui/index.tsx';
 import { nextOnPath } from '../content/path.ts';
 import { courseStanding } from '../learning/progress.ts';
+import { DailyTraining } from './institute/DailyTraining.tsx';
 import { coursesInProgress, nearestNext, recentAdvances } from './institute/study.ts';
 
 const lessonHref = (id: string) => href('lecture', { lesson: id });
@@ -60,6 +61,8 @@ export default function Home() {
           <figcaption>{g.spec.label} · {formatBoth(g.halfLength * 2)} × {formatBoth(g.halfWidth * 2)} · drawn from the rulebook</figcaption>
         </figure>
       </header>
+
+      <div className="ins-cols" style={{ marginBottom: 'var(--s-7)' }}><DailyTraining today={today} due={data.fore[0]} readLessons={progress.map((p) => p.id)} /></div>
 
       {firstRun ? (
         <div className="ins-cols">

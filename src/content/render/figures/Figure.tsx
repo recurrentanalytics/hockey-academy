@@ -2,6 +2,7 @@
  * Figures of the lessons: rink diagrams drawn from the rink geometry (every dimension from the rule records)
  * and tactical scenarios drawn from the laboratory's library. Compact by design.
  */
+import '../render.css';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { FigureSpec, RinkDiagram } from '../../schema.ts';
 import { Rink, RinkLabel, viewBounds } from '../../../rink/Rink.tsx';
