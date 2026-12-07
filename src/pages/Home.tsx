@@ -17,6 +17,7 @@ import { EVIDENCE_CLASS, EvidenceChip, LevelMeter, LinkButton, fmt, type Evidenc
 import { nextOnPath } from '../content/path.ts';
 import { courseStanding } from '../learning/progress.ts';
 import { DailyTraining } from './institute/DailyTraining.tsx';
+import { Standing } from './institute/Standing.tsx';
 import { coursesInProgress, nearestNext, recentAdvances } from './institute/study.ts';
 
 const lessonHref = (id: string) => href('lecture', { lesson: id });
@@ -62,7 +63,7 @@ export default function Home() {
         </figure>
       </header>
 
-      <div className="ins-cols" style={{ marginBottom: 'var(--s-7)' }}><DailyTraining today={today} due={data.fore[0]} readLessons={progress.map((p) => p.id)} /></div>
+      <div className="ins-cols" style={{ marginBottom: 'var(--s-7)' }}><DailyTraining today={today} due={data.fore[0]} readLessons={progress.map((p) => p.id)} /><Standing ledger={ledger} progress={progress} /></div>
 
       {firstRun ? (
         <div className="ins-cols">

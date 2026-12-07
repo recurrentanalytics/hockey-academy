@@ -9,6 +9,7 @@ import { courseStanding, useProgress, type CourseStanding } from '../learning/pr
 import { FORMAT_LABEL, type ExamFormat } from '../learning/types.ts';
 import { Empty, LinkButton, PageHeader, Select, Tag, fmt } from '../ui/index.tsx';
 import { countBy, coverageMatrix, unlocks } from './institute/audit.ts';
+import { currentLevel, levelProgress, pathState, type PathState } from '../learning/standing.ts';
 import { LEVELS, STRAND_AIM, STRAND_LABEL, nextOnPath, type Strand } from '../content/path.ts';
 
 const dept = (id: DepartmentId) => DEPARTMENTS.find((d) => d.id === id)!;
@@ -28,26 +29,35 @@ export default function Curriculum() {
   return <Overview />;
 }
 
+const MARK: Record<PathState, string> = { examined: 'Examined', active: 'In progress', open: 'Open', locked: 'Open after its prerequisites', prep: 'In preparation' };
+
 function LearningPath() {
   const ledger = useLedger(); const progress = useProgress();
   const state = (c: Course) => (c.status === 'open' ? courseStanding(c, progress, ledger).state : null);
-  const next = nextOnPath((id) => { const c = courseById(id); return !!c && state(c) === 'examined'; });
+  const examined = (id: string) => { const c = courseById(id); return !!c && state(c) === 'examined'; };
+  const isOpen = (id: string) => courseById(id)?.status === 'open';
+  const next = nextOnPath(examined);
+  const here = currentLevel(LEVELS, isOpen, examined);
   return (
     <section aria-label="Learning path" className="path">
       <h2 className="rule-top">Learning path</h2>
       <p className="small muted measure">Four levels, each through three strands: {(Object.keys(STRAND_LABEL) as Strand[]).map((k, i) => <span key={k}>{i ? '; ' : ''}<b>{STRAND_LABEL[k]}</b> — {STRAND_AIM[k].replace(/\.$/, '').toLowerCase()}</span>)}. Within a level the order is a suggestion; a course never comes before one it requires.</p>
       {next.open ? <p className="path-next"><span className="label">Next step</span> <a href={href('curriculum', { course: next.open.id })}>{next.open.code} {next.open.title}</a>{next.firstGap ? <span className="small faint"> · earlier on the path, still in preparation: {next.firstGap.code} {next.firstGap.title}</span> : null}</p> : null}
+      <ul className="path-legend small muted" aria-label="Legend">{(Object.keys(MARK) as PathState[]).map((k) => <li key={k}><i className="path-mark" data-mark={k} aria-hidden="true" />{MARK[k]}</li>)}</ul>
       <div className="path-levels">
-        {LEVELS.map((l) => (
-          <div key={l.id} className="path-level">
-            <header><span className="ins-big">{l.id}</span><div><h3>{l.title}</h3><p className="small muted">{l.goal}</p></div></header>
+        {LEVELS.map((l) => { const p = levelProgress(l, isOpen, examined); return (
+          <div key={l.id} className="path-level" data-current={l.id === here.id || undefined}>
+            <header><span className="ins-big">{l.id}</span><div><h3>{l.title}{l.id === here.id ? <span className="path-here">You are here</span> : null}</h3><p className="small muted">{l.goal}</p></div></header>
+            <div className="path-progress" role="img" aria-label={`${p.examined} of ${p.total} courses examined; ${p.open} open`}>
+              <span className="path-track"><i className="o" style={{ width: `${(p.open / p.total) * 100}%` }} /><i className="e" style={{ width: `${(p.examined / p.total) * 100}%` }} /></span>
+              <span className="small faint">{p.examined}/{p.total} examined · {p.open} open</span>
+            </div>
             {(Object.keys(STRAND_LABEL) as Strand[]).map((k) => l.courses[k].length ? (
               <div key={k} className="path-strand"><div className="label">{STRAND_LABEL[k]}</div>
-                <ul>{l.courses[k].map((id) => { const c = courseById(id)!; const st = state(c); return (
-                  <li key={id} data-status={c.status} data-state={st ?? undefined}><a href={href('curriculum', { course: id })}><span className="mono">{c.code}</span> {c.title}</a>{st === 'examined' ? <span className="small faint"> · examined</span> : st && st !== 'not-started' ? <span className="small faint"> · {STATE[st].toLowerCase()}</span> : null}</li>); })}</ul>
+                <ol>{l.courses[k].map((id) => { const c = courseById(id)!; const m = pathState(c, state(c), examined); return (
+                  <li key={id} data-mark={m} data-next={next.open?.id === id || undefined}><i className="path-mark" data-mark={m} title={MARK[m]} aria-hidden="true" /><a href={href('curriculum', { course: id })}><span className="mono">{c.code}</span> {c.title}</a><span className="sr-only"> — {MARK[m]}</span></li>); })}</ol>
               </div>) : null)}
-          </div>
-        ))}
+          </div>); })}
       </div>
     </section>
   );
