@@ -456,17 +456,6 @@ const ENTRIES: Entry[] = [
     subjects: ['NHL and European league structures', 'Sport economics', 'Organizations'],
   },
   {
-    id: 'equipment-evolution', code: 'HST 720', title: 'The Evolution of Equipment', department: 'studies', phase: 7,
-    description: 'How skates, sticks, goaltending equipment, protection and the ice itself have changed, and how the game changed with them. The course reads equipment history as an exchange between technology, safety and the rulebook.',
-    outcomes: [
-      'Trace the development of one piece of equipment and its effect on play.',
-      'Explain how a change in equipment prompted a change in the rules, or the reverse.',
-      'Evaluate a claim that an innovation changed the game, and say what would support it.',
-    ],
-    prerequisites: ['history-of-the-game', 'equipment-and-materials'], subjects: ['Equipment evolution'],
-    crossLinks: ['equipment-and-materials'],
-  },
-  {
     id: 'ethics-and-society', code: 'HST 730', title: 'Ethics and Societal Questions', department: 'studies', phase: 7,
     description: 'The questions the game poses beyond the boards: violence and its regulation, head injury and duty of care, access and inclusion, and the conduct of institutions. The course teaches how to set out an ethical argument and how to separate its factual premises from its values.',
     outcomes: [
@@ -540,6 +529,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'womens-hockey': ['Women’s hockey'],
   'para-ice-hockey': ['Para ice hockey'],
   'equipment-and-materials': ['Equipment and material science'],
+  'equipment-evolution': ['Equipment evolution'],
   'skating-edges': ['Edge control', 'Turning and transitions', 'Balance and body positioning', 'Acceleration and deceleration'],
   'shooting-mechanics': ['Shooting mechanics', 'Stick mechanics'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],

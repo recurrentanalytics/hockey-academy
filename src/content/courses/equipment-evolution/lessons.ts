@@ -1,0 +1,110 @@
+import type { Lesson } from '../../schema.ts';
+
+const C = 'equipment-evolution';
+
+export const lessons: Lesson[] = [
+  {
+    id: `${C}.1-the-curved-blade`, courseId: C, mode: 'lecture', title: 'The Curved Blade', minutes: 35,
+    summary: 'A split blade in a Chicago practice, the “banana stick” of the late 1960s, the disputed inventor and the disputed date of the first limit — a case study in how equipment and rulebook answer each other.',
+    concepts: ['curved-blade', 'source-criticism', 'rules-history'],
+    blocks: [
+      { type: 'prose', text: 'For most of its history the hockey stick had a flat blade. Within a decade, in the 1960s, most NHL players were shooting with a curve — and the league was writing a limit into the book. The story is well known; its details are less certain than the telling suggests.' },
+      { type: 'claim', cls: 'F', rules: ['equip.curvedBlade.origin'], text: 'NHL.com: Chicago’s Stan Mikita “is often credited with experimenting with a bend in his blade to get more lift and velocity on his shot”, with his teammate Bobby Hull. The same article reports that the Rangers’ Andy Bathgate disputed that Mikita and Hull were first.' },
+      { type: 'claim', cls: 'F', rules: ['equip.curvedBlade.origin', 'equip.curvedBlade.spread1969'], text: 'TIME magazine, in February 1969, dated Mikita’s accidentally split blade to a practice “seven years ago” — about 1962 — and reported that “now more than half of the players in the National Hockey League are using the bowed blades”. Mikita’s own hook measured about 1½ inches, and goaltenders complained of shots that moved unpredictably.' },
+      { type: 'claim', cls: 'I', rules: ['equip.curvedBlade.origin'], text: '“Often credited” is a careful phrase. A first that the best-known player of the story is given, and another player of the time disputes, is a disputed first: the Academy records both and decides neither.' },
+      { type: 'task', taskId: `${C}.hook` },
+      { type: 'heading', text: 'The limit' },
+      { type: 'claim', cls: 'F', rules: ['equip.curvedBlade.firstLimit'], text: 'When the limit came is told differently. One encyclopedia article says the NHL began limiting the curve by 1967; another says the rule first allowed between ½ and ¾ inch and was set at ½ inch in 1970. The league’s own stick history says only that curves were eventually limited. Nothing read dates the change to today’s ¾ inch.' },
+      { type: 'claim', cls: 'R', rules: ['nhl.stick.bladeCurve', 'iihf.stick.bladeCurve'], text: 'Today: a skater’s blade curve may not exceed three-quarters of an inch in the NHL, 1.9 cm under the IIHF.' },
+      { type: 'task', taskId: `${C}.first-limit` },
+      { type: 'claim', cls: 'I', rules: ['equip.curvedBlade.spread1969', 'equip.curvedBlade.firstLimit', 'nhl.stick.bladeCurve'], text: 'The sequence is the pattern of this course: an innovation spreads because it works, it produces a harm or an advantage the game had not priced, and the rulebook draws a line through it — not banning the curve, but setting how much.' },
+      { type: 'task', taskId: `${C}.explain-curve` },
+    ],
+  },
+  {
+    id: `${C}.2-sticks-skates-ice`, courseId: C, mode: 'lecture', title: 'Sticks, Skates and Ice', minutes: 30,
+    summary: 'The stick from Nova Scotia to the composite, the skate from attached blade to plastic holder and safety tip, the rink from the Glaciarium to the resurfacer, and the puck from a cut-down ball — with the kind of source behind each date.',
+    concepts: ['source-criticism', 'puck', 'ice-friction'],
+    blocks: [
+      { type: 'table', caption: 'Dates in the history of equipment, with the kind of source.', head: ['Year', 'Event', 'Source'], cls: 'F',
+        rules: ['equip.stick.origin1830s', 'equip.rink.glaciarium1876', 'equip.puck.rubberOrigins', 'equip.skates.bauer1933', 'history.zamboni1949', 'equip.skates.tuuk1975', 'equip.stick.onePieceBauer2002'],
+        rows: [
+          ['c. 1830s', 'Origin of the hockey stick in Nova Scotia, with the Mi’kmaq', 'League (NHL.com)'],
+          ['1876', 'First permanent, mechanically frozen rink: Gamgee’s Glaciarium, London', 'Reference database (Guinness)'],
+          ['1880s', 'First round pucks, credited to the Victoria Hockey Club of Montreal; Kingston 1886 used a cut-down lacrosse ball', 'Encyclopedia only'],
+          ['1933', 'First skate with the blade permanently attached to the boot', 'Manufacturer (Bauer)'],
+          ['1949', 'First successful ice resurfacer, Zamboni’s Model A', 'Documented history'],
+          ['1975', 'Tuuk blade holder launched', 'Manufacturer (Bauer)'],
+          ['2002', 'First one-piece stick, the Tri-Flex', 'Manufacturer (Bauer)'],
+        ] },
+      { type: 'claim', cls: 'I', rules: ['equip.skates.bauer1933', 'equip.stick.onePieceBauer2002'], text: 'Three of the seven dates come from one company’s own timeline. A manufacturer can vouch for what it made and when; that its product was the first anywhere is a claim about everyone else’s products, which its own page cannot settle. The Library marks such firsts as the company’s claims.' },
+      { type: 'task', taskId: `${C}.which-first` },
+      { type: 'claim', cls: 'F', rules: ['equip.stick.woodToAluminiumToComposite'], text: 'NHL.com describes the stick’s last thirty years as a move “from wood to aluminum to the composite sticks used today” — fibreglass, carbon fibre and Kevlar. An encyclopedia dates one-piece aluminium sticks to the early 1980s and a period in the 1990s when most NHL players used aluminium.' },
+      { type: 'claim', cls: 'E', sources: ['couture-1989-skate-blade-safety'], text: 'Safety drove the skate as well: in the 1950s the open rear end of the all-steel tubular blade caused “saber-like” injuries, and a safety tip was invented and made mandatory (Couture 1989).' },
+      { type: 'claim', cls: 'I', text: 'Some gaps are worth knowing. The Library looked for dates of the tube skate, the plastic boot and the first frozen pucks and found no reliable source; a history that gives them confidently has a source this one has not read.' },
+    ],
+  },
+  {
+    id: `${C}.3-the-goaltender`, courseId: C, mode: 'lecture', title: 'The Goaltender’s Equipment', minutes: 40,
+    summary: 'From cricket pads to synthetic foams, Plante’s mask of 1959, and the NHL’s cuts of 2005, 2013 and 2018 that tied the size of the gear to the size of the goaltender.',
+    concepts: ['goaltender-equipment-limits', 'goaltender', 'net-coverage'],
+    blocks: [
+      { type: 'claim', cls: 'F', rules: ['equip.goaliePads.cricketOrigin', 'equip.goaliePads.synthetic1990s'], text: 'An encyclopedia records that the first leg pads were adapted from cricket pads, of leather stuffed with deer hair or kapok, that they grew wider and thicker in the 1930s, and that their construction “remained static until the 1990s when synthetic leathers and high density foams began to be used”.' },
+      { type: 'claim', cls: 'F', rules: ['history.goalieMask'], text: 'On 1 November 1959 Jacques Plante, cut by an Andy Bathgate shot at Madison Square Garden, came back wearing a fibreglass mask and kept it on. NHL.com calls it his first game in a mask, not the first by any goaltender, and notes that by the end of 1973-74 no bare-faced goaltender remained.' },
+      { type: 'task', taskId: `${C}.plante` },
+      { type: 'heading', text: 'Cutting the gear' },
+      { type: 'claim', cls: 'F', rules: ['equip.goalieGear.nhl2005'], text: 'Among the rule changes for 2005-06: “The dimensions of goaltender equipment will be reduced by approximately 11 percent”, including leg pads cut by an inch to 11 inches wide.' },
+      { type: 'claim', cls: 'F', rules: ['equip.goaliePads.height2013', 'nhl.equip.legPadHeight'], text: 'From 2013-14 pad height was tied to the goaltender’s own legs. Sports Illustrated: “most goalies will lose roughly two inches off the height of their pads”. Today’s Rule 11.2 sets the limit as floor-to-knee plus 45% of knee-to-pelvis plus four inches for the skate.' },
+      { type: 'claim', cls: 'F', rules: ['equip.goalieGear.chestArm2018', 'nhl.equip.chestArm'], text: 'In 2018 the pants (January) and then the chest and arm protectors (training camps) followed, under a rule agreed by the NHL and the players’ association: the protector must be “anatomically proportional and size specific” (Rule 11.3). NHL.com gives the stated aim as saves made by ability rather than equipment; a players’ association official said that increasing scoring was a big part.' },
+      { type: 'table', caption: 'Goaltender equipment limits today (NHL 2026-27, IIHF 2026/27).', head: ['Item', 'NHL', 'IIHF'], cls: 'R',
+        rules: ['nhl.equip.legPadWidth', 'iihf.equip.legGuardWidth', 'nhl.equip.catchingGlove', 'iihf.equip.catchingGlove', 'nhl.equip.blocker', 'iihf.equip.blocker'],
+        rows: [
+          ['Leg pad width', '11 in (Rule 11.2)', '28 cm (Rule 11.2)'],
+          ['Catching glove perimeter', '45 in (11.6)', '114.5 cm (11.6)'],
+          ['Blocker', '8 × 15 in (11.7)', '20.5 × 38.5 cm (11.7)'],
+        ] },
+      { type: 'task', taskId: `${C}.pad-width` },
+      { type: 'claim', cls: 'H', rules: ['equip.goalieGear.nhl2005', 'equip.goalieGear.chestArm2018'], text: 'If smaller equipment makes goaltenders easier to beat, save percentage should fall after each cut, other things equal. Other things were not equal: 2005-06 brought other rule changes in the same summer. A test would need the cut alone — for instance goaltenders who changed equipment in mid-season.' },
+      { type: 'task', taskId: `${C}.scoring-class` },
+    ],
+  },
+  {
+    id: `${C}.4-protection`, courseId: C, mode: 'lecture', title: 'Helmets, Visors, Neck Guards', minutes: 30,
+    summary: 'Three protective rules, each grandfathered: the helmet of 1979, the visor of 2013-14, the neck guard of 2026-27 — and how long a grandfathered rule takes to reach everyone.',
+    concepts: ['grandfather-clause', 'cut-resistance', 'regulation-vs-convention'],
+    blocks: [
+      { type: 'claim', cls: 'F', rules: ['history.helmetsMandatory1979'], text: 'In 1979 the NHL voted to make helmets mandatory, with players already in the league exempt. The last of them, Craig MacTavish, retired after 1996-97.' },
+      { type: 'task', taskId: `${C}.grandfather` },
+      { type: 'claim', cls: 'F', rules: ['equip.visors.nhl2013', 'nhl.equip.visor'], text: 'Visors followed in 2013-14, “for the first time ever”, after Marc Staal’s eye injury the season before. The threshold was reported two ways — fewer than 25 games (the players’ association), or exemption from 26 (NBC) — and today’s Rule 9.7 says fewer than 25 games of NHL experience.' },
+      { type: 'claim', cls: 'S', sources: ['cimba-2021-face-shields-cmf-injuries', 'pradeep-2021-nhl-eye-injuries-visor'], text: 'What followed: face and jaw injuries fell from 30.7 to 14.3 a season after the rule (Cimba and colleagues 2021), and eye injuries trended down from 2010 to 2018 as visors spread (Pradeep and colleagues 2021) — associations in injury records, as SKB 220 showed.' },
+      { type: 'claim', cls: 'F', rules: ['equip.neckGuard.nhl2026', 'nhl.equip.neckProtection', 'iihf.equip.neckLaceration'], text: 'Under the agreement ratified in July 2025, players who debut in 2026-27 or later must wear cut-resistant neck protection; for others it stays optional (Rule 9.8). The IIHF already requires a neck laceration protector for every player in every category.' },
+      { type: 'claim', cls: 'I', rules: ['history.helmetsMandatory1979', 'equip.visors.nhl2013', 'equip.neckGuard.nhl2026', 'iihf.equip.visorBornAfter1974'], text: 'The NHL makes safety rules for newcomers and lets them spread with time; the IIHF has written some rules for everyone, or by year of birth — every player born after 1974 wears a visor. A grandfathered rule respects players’ habits and contracts, and leaves the protection incomplete for years.' },
+    ],
+  },
+  {
+    id: `${C}.5-seminar-did-equipment-change-the-game`, courseId: C, mode: 'seminar', title: 'Did Equipment Change the Game?', minutes: 30,
+    summary: 'Three readings of the history: equipment drives the game, the rulebook drives the equipment, or the record cannot yet tell.',
+    concepts: ['curved-blade', 'goaltender-equipment-limits', 'correlation-and-causation'],
+    blocks: [
+      { type: 'positions', question: 'Has equipment changed how hockey is played?',
+        positions: [
+          { label: 'Yes: equipment leads', cls: 'I', rules: ['equip.curvedBlade.spread1969', 'equip.goaliePads.synthetic1990s', 'equip.goalieGear.nhl2005'], argument: 'The curve made shots rise and swerve; light foam made goaltenders larger without slowing them; each time, the league had to cut back what the makers had added. The rulebook has been chasing the equipment for sixty years.' },
+          { label: 'No: the rulebook leads', cls: 'I', rules: ['nhl.stick.bladeCurve', 'nhl.equip.legPadHeight', 'history.helmetsMandatory1979'], argument: 'What matters on the ice is what the book allows: a ¾-inch curve, pads sized to the leg, helmets for all. Makers build to the limit the league sets; the league, not the factory, decides what the game looks like.' },
+          { label: 'The record cannot tell', cls: 'H', rules: ['equip.curvedBlade.firstLimit', 'equip.goalieGear.chestArm2018'], argument: 'The dates are disputed, several changes came in the same seasons, and the stated aims — saves by ability, more scoring — are claims, not measurements. Without data that separate one change from the others, both stories fit.' },
+        ],
+        prompt: 'Take a position in 200–300 words with one dated change as your example. Say what data would test it.' },
+      { type: 'task', taskId: `${C}.innovation-claim` },
+    ],
+  },
+  {
+    id: `${C}.6-lab-a-timeline`, courseId: C, mode: 'laboratory', title: 'A Timeline', minutes: 75,
+    summary: 'Build the dated history of one piece of equipment from the Library’s records, mark the kind of source behind each date, and name the gap.',
+    concepts: ['source-criticism', 'rules-history'],
+    blocks: [
+      { type: 'prose', text: 'A timeline is only as good as its weakest date. Build one for a single piece of equipment and show the reader which dates rest on a rulebook, which on a newspaper, which on an encyclopedia, and which on the maker’s word.' },
+      { type: 'lab', lab: 'library', params: { tab: 'rules', q: 'equip.' }, title: 'The records', brief: 'The view opens on the documented history of equipment; the Table and NHL / IIHF views hold today’s rule values. Choose one piece — stick, skate, goaltender’s pads, mask or neck guard — and collect every record on it with its date and the kind of source named in its note.' },
+      { type: 'lab', lab: 'library', params: { tab: 'sources', q: 'helmet' }, title: 'The studies', brief: 'Look for studies that measured the piece you chose (search for it by name). Note which change of equipment or rule each could speak to.' },
+      { type: 'task', taskId: `${C}.timeline-report` },
+    ],
+  },
+];
