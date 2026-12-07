@@ -1,0 +1,520 @@
+[
+  {
+    "id": "sandbakk-2014-sledge-repeated-sprints",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Sandbakk, Ø.",
+      "Spencer, M.",
+      "Ettema, G.",
+      "Bucher Sandbakk, S.",
+      "Skovereng, K.",
+      "Welde, B."
+    ],
+    "year": 2014,
+    "title": "The physiology and biomechanics of upper-body repeated sprints in ice sledge hockey",
+    "venue": "International Journal of Sports Physiology and Performance",
+    "volume": "9",
+    "issue": "1",
+    "pages": "77-84",
+    "doi": "10.1123/ijspp.2012-0355",
+    "url": "https://doi.org/10.1123/ijspp.2012-0355",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Twelve Norwegian national-team players did eight 30-m sprints starting every 30 s. Sprint performance dropped 7% over the eight trials together with a 9% fall in cycle rate; heart rate reached 94% of maximum and blood lactate reached maximal levels, but no kinematic or physiological measure correlated with repeated-sprint ability.",
+    "measured": [
+      {
+        "quantity": "sprint decrement over 8 × 30 m",
+        "value": "7%",
+        "population": "male national-team ice sledge hockey players",
+        "sample": "n = 12",
+        "quote": "The percentage sprint decrement was 7% over the 8 trials"
+      },
+      {
+        "quantity": "cycle rate reduction",
+        "value": "9%",
+        "population": "same",
+        "sample": "n = 12",
+        "quote": "cycle rate was reduced by 9% over the 8 trials"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23628782%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "repeated-sprint",
+      "physiology",
+      "propulsion"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 23628782)."
+  },
+  {
+    "id": "skovereng-2013-sledge-strength-sprint",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Skovereng, K.",
+      "Ettema, G.",
+      "Welde, B.",
+      "Sandbakk, Ø."
+    ],
+    "year": 2013,
+    "title": "On the relationship between upper-body strength, power, and sprint performance in ice sledge hockey",
+    "venue": "Journal of Strength and Conditioning Research",
+    "volume": "27",
+    "issue": "12",
+    "pages": "3461-3466",
+    "doi": "10.1519/JSC.0b013e31828f2799",
+    "url": "https://doi.org/10.1519/JSC.0b013e31828f2799",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Thirteen Norwegian national-team players did 30-m sprints and 1RM and peak-power tests in bench press, bench pull and pull-down. Strength and power correlated strongly with sprint times, but not with sprint kinematics (cycle length and rate).",
+    "measured": [
+      {
+        "quantity": "correlation of 1RM/peak power with total 30-m sprint time",
+        "value": "−0.75 < r < −0.86 (all p < 0.005)",
+        "population": "male national-team ice sledge hockey players",
+        "sample": "n = 13",
+        "quote": "correlated significantly with the total sprint time (-0.75 < r < - 0.86, all p < 0.005)"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23478478%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "strength",
+      "sprint",
+      "poling"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 23478478)."
+  },
+  {
+    "id": "baumgart-2016-sledge-lab-determinants",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Baumgart, J. K.",
+      "Sandbakk, Ø."
+    ],
+    "year": 2016,
+    "title": "Laboratory Determinants of Repeated-Sprint and Sport-Specific-Technique Ability in World-Class Ice Sledge Hockey Players",
+    "venue": "International Journal of Sports Physiology and Performance",
+    "volume": "11",
+    "issue": "2",
+    "pages": "182-190",
+    "doi": "10.1123/ijspp.2014-0516",
+    "url": "https://doi.org/10.1123/ijspp.2014-0516",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Twelve Norwegian national-team players did eight 30-m sprints and a technique test on ice, plus strength, 8-s power and 3-min VO2peak ergometer-poling tests. Maximal strength and power were linked to sprint speed and technique-test time, while poling endurance capacity was linked to keeping sprint ability over repeats.",
+    "measured": [
+      {
+        "quantity": "fastest 30-m sprint time",
+        "value": "6.5 ± 0.4 s",
+        "population": "world-class (Norwegian national team) ice sledge hockey players",
+        "sample": "n = 12",
+        "quote": "The fastest 30-m sprint time was 6.5 ± 0.4 s"
+      },
+      {
+        "quantity": "fastest initial 10-m split and power",
+        "value": "2.9 ± 0.2 s; 212 ± 37 W",
+        "population": "same",
+        "sample": "n = 12",
+        "quote": "the fastest initial 10-m split-time 2.9 ± 0.2 s, and the corresponding power output 212 ± 37 W"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26182436%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "sprint",
+      "strength",
+      "aerobic-capacity"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 26182436)."
+  },
+  {
+    "id": "sandbakk-2014-sledge-strength-training",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Sandbakk, Ø.",
+      "Hansen, M.",
+      "Ettema, G.",
+      "Rønnestad, B."
+    ],
+    "year": 2014,
+    "title": "The effects of heavy upper-body strength training on ice sledge hockey sprint abilities in world class players",
+    "venue": "Human Movement Science",
+    "volume": "38",
+    "issue": "",
+    "pages": "251-261",
+    "doi": "10.1016/j.humov.2014.10.004",
+    "url": "https://doi.org/10.1016/j.humov.2014.10.004",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Eight world-class players added six weeks of heavy upper-body strength training (3 sessions a week). 1RM rose 4–8% and 30-m sprint time, 10-m split times and acceleration power improved 2–3%; strength gains correlated with sprint gains.",
+    "measured": [
+      {
+        "quantity": "change after 6 weeks",
+        "value": "1RM +4–8%; 30-m sprint time and 10-m sections improved 2–3%",
+        "population": "world-class ice sledge hockey players",
+        "sample": "n = 8",
+        "quote": "1RM in the strength exercises improved by 4-8%, whereas 30-m sprint time, all 10-m section times and the calculated power output in the 10-m acceleration phase all improved by 2-3%"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25457423%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "strength-training",
+      "sprint"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 25457423). No control group mentioned in the abstract."
+  },
+  {
+    "id": "gal-2017-sledge-stroking-biomechanics-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Gal, Alicia Maria"
+    ],
+    "year": 2017,
+    "title": "Biomechanical Analysis of the Stroking Cycle in the Sport of Sledge Hockey",
+    "venue": "Carleton University (M.A.Sc. thesis, Biomedical Engineering)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.22215/etd/2017-11915",
+    "url": "https://repository.library.carleton.ca/downloads/9593tv964",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A mechanical prototype (SLAM-80) and off-ice double poling over force plates were used to study the sledge-hockey stroke. Free-fall downward poling produced 2.0 times body weight at impact; in human double poling an initial force spike at stick impact reached up to 3.1 times body weight against at most 0.4 times at push-off, and stick impact was identified as a potential injury mechanism.",
+    "measured": [
+      {
+        "quantity": "force at stick impact vs push-off, off-ice double poling",
+        "value": "≤ 3.1 BW at impact; ≤ 0.4 BW at push-off",
+        "population": "task-naïve participants, off-ice, force plates",
+        "sample": "not stated in abstract",
+        "quote": "an initial spiking force occurs at stick impact ≤ 3.1 times BW with only ≤ 0.4 times BW of force at push-off"
+      },
+      {
+        "quantity": "free-fall downward pole, prototype",
+        "value": "2.0 BW at impact",
+        "population": "mechanical prototype SLAM-80",
+        "sample": "—",
+        "quote": "free fall downward poling in sledge hockey produces 2.0 times bodyweight"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://repository.library.carleton.ca/downloads/9593tv964",
+      "https://api.crossref.org/works/10.22215/etd/2017-11915"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "propulsion",
+      "poling",
+      "kinetics",
+      "injury-mechanism"
+    ],
+    "accessNote": "Thesis PDF downloaded; abstract read. Participants were task-naïve and the poling was off-ice, so values are not on-ice player data. Quotes normalised: the PDF prints 'BW' in italic math type."
+  },
+  {
+    "id": "molik-2012-sledge-game-performance-disability",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Molik, B.",
+      "Morgulec-Adamowicz, N.",
+      "Kosmol, A.",
+      "Yilla, A. B.",
+      "Filipkowska, A.",
+      "Lewandowski, M.",
+      "Pijanowska, J.",
+      "Słyk, K.",
+      "Zubala, T.",
+      "Flis, S.",
+      "Herink, R."
+    ],
+    "year": 2012,
+    "title": "Game performance in ice sledge hockey: an exploratory examination into type of disability and anthropometric parameters",
+    "venue": "Clinical Journal of Sport Medicine",
+    "volume": "22",
+    "issue": "1",
+    "pages": "65-69",
+    "doi": "10.1097/JSM.0b013e3182420677",
+    "url": "https://doi.org/10.1097/JSM.0b013e3182420677",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "At the 2010 Vancouver Paralympics, 54 of 114 players were grouped by impairment type and all 20 games were video-analysed with a purpose-built game-efficiency sheet. Groups differed in training frequency, height and sledge length but not clearly in game efficiency; the authors say this may mean no further classification is needed beyond minimum eligibility, or that lower-functioning impairments are under-represented.",
+    "measured": [
+      {
+        "quantity": "game efficiency by impairment group",
+        "value": "no strong evidence of differences",
+        "population": "elite players, 2010 Paralympic Games",
+        "sample": "n = 54 of 114",
+        "quote": "There was no strong evidence to support disability group differences in game efficiency measures."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22222590%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "classification",
+      "game-analysis",
+      "impairment"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 22222590)."
+  },
+  {
+    "id": "hawkeswood-2011-sledge-injury-survey",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Hawkeswood, J.",
+      "Finlayson, H.",
+      "O'Connor, R.",
+      "Anton, H."
+    ],
+    "year": 2011,
+    "title": "A pilot survey on injury and safety concerns in international sledge hockey",
+    "venue": "International Journal of Sports Physical Therapy",
+    "volume": "6",
+    "issue": "3",
+    "pages": "173-185",
+    "doi": "",
+    "url": "https://europepmc.org/abstract/MED/21904696",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Ten staff members from the five top-ranked international teams reported muscle strains and concussions as common, with more upper-body than lower-body injuries, overuse and body checking as main mechanisms, and concerns about elbowing, refereeing and equipment standards. The authors call it the first publication focused primarily on sledge hockey injury.",
+    "measured": [
+      {
+        "quantity": "respondents",
+        "value": "10 professionals from the 5 top-ranked international teams",
+        "population": "trainers, physiotherapists, physicians, coaches, managers",
+        "sample": "n = 10",
+        "quote": "a total of 10 respondents from the 5 top-ranked international teams"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21904696%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "injury",
+      "equipment-safety"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 21904696). Opinion survey of staff, not injury surveillance."
+  },
+  {
+    "id": "sobry-2022-sledge-concussion-injury",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Sobry, A. J.",
+      "Kolstad, A. T.",
+      "Janzen, L.",
+      "Black, A. M.",
+      "Emery, C. A."
+    ],
+    "year": 2022,
+    "title": "Concussions and Injuries in Sledge Hockey: Grassroots to Elite Participation",
+    "venue": "Clinical Journal of Sport Medicine",
+    "volume": "32",
+    "issue": "5",
+    "pages": "e478-e484",
+    "doi": "10.1097/JSM.0000000000001023",
+    "url": "https://doi.org/10.1097/JSM.0000000000001023",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A worldwide survey of sledge hockey players for the 2019–20 season (77 gave injury data) found 13.2 injuries per 1000 athlete-exposures, a much higher game than practice rate, and head, wrist/hand and shoulder as the commonest sites. Concussion was the most common significant injury type and body checking the main contact mechanism.",
+    "measured": [
+      {
+        "quantity": "overall injury rate",
+        "value": "13.2 per 1000 athlete-exposures (95% CI 9.6–17.6)",
+        "population": "sledge hockey players aged ≥14, all levels, 2019–20",
+        "sample": "n = 77 with injury data",
+        "quote": "The overall IR was 13.2 injuries/1000 athlete-exposures"
+      },
+      {
+        "quantity": "most common injury locations",
+        "value": "head 34.0%, wrist/hand 14.8%, shoulder 10.6%",
+        "population": "same",
+        "sample": "47 injuries",
+        "quote": "The most common injury locations were the head (34.0%), wrist/hand (14.8%), and shoulder (10.6%)."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36083334%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "injury",
+      "concussion",
+      "body-checking"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 36083334). Self-reported survey."
+  },
+  {
+    "id": "webborn-2012-vancouver-2010-paralympic-injuries",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Webborn, N.",
+      "Willick, S.",
+      "Emery, C. A."
+    ],
+    "year": 2012,
+    "title": "The injury experience at the 2010 winter paralympic games",
+    "venue": "Clinical Journal of Sport Medicine",
+    "volume": "22",
+    "issue": "1",
+    "pages": "3-9",
+    "doi": "10.1097/JSM.0b013e318243309f",
+    "url": "https://doi.org/10.1097/JSM.0b013e318243309f",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The injury surveillance system at the 2010 Vancouver Winter Paralympics recorded 120 injuries among 505 athletes (23.8%). Medical encounters for musculoskeletal complaints were generated in 34% of sledge hockey athletes, the highest share of the four sports.",
+    "measured": [
+      {
+        "quantity": "share of athletes with musculoskeletal medical encounters, by sport",
+        "value": "sledge hockey 34%; alpine 22%; Nordic 19%; wheelchair curling 18%",
+        "population": "athletes at the 2010 Winter Paralympic Games",
+        "sample": "505 athletes",
+        "quote": "Medical encounters for musculoskeletal complaints were generated in 34% of all sledge hockey athletes"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22222596%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "injury-surveillance",
+      "paralympic-games"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 22222596). Injury defined broadly as any musculoskeletal complaint leading to a medical visit."
+  },
+  {
+    "id": "berthold-2013-sledge-seated-pressure",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Berthold, J.",
+      "Dicianno, B. E.",
+      "Cooper, R. A."
+    ],
+    "year": 2013,
+    "title": "Pressure mapping to assess seated pressure distributions and the potential risk for skin ulceration in a population of sledge hockey players and control subjects",
+    "venue": "Disability and Rehabilitation: Assistive Technology",
+    "volume": "8",
+    "issue": "5",
+    "pages": "387-391",
+    "doi": "10.3109/17483107.2013.769123",
+    "url": "https://doi.org/10.3109/17483107.2013.769123",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Pressure mapping of 26 participants (controls and people with spinal cord injury, multiple sclerosis, limb amputation or brain injury) in sledges suggests sledge hockey players may be at increased risk of pressure ulcers. Special cushioning showed no benefit, while knee extension significantly lowered average seated pressure.",
+    "measured": [
+      {
+        "quantity": "effect of knee extension on seated pressure",
+        "value": "significantly lower average pressure",
+        "population": "sledge users with impairments and active controls",
+        "sample": "n = 26",
+        "quote": "knee angle positioning, particularly, knee extension significantly lowered the average seated pressures"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23992457%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-design",
+      "seating",
+      "pressure-ulcer",
+      "equipment"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 23992457)."
+  },
+  {
+    "id": "notfound-sledge-hockey-shooting-biomechanics",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "Biomechanical study of shooting (puck speed, technique) in para ice hockey / sledge hockey",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No peer-reviewed biomechanical study of shooting or puck speed in para ice hockey was found. Propulsion (poling) has been studied (Sandbakk, Skovereng, Baumgart, Gal), shooting has not, as far as these searches show.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(%22sledge%20hockey%22%20OR%20%22sled%20hockey%22%20OR%20%22para%20ice%20hockey%22%20OR%20%22para%20hockey%22%20OR%20%22ice%20sledge%22)",
+      "https://api.crossref.org/works?query.bibliographic=sledge+hockey+shooting+biomechanics",
+      "https://api.crossref.org/works?query.bibliographic=sledge+hockey+wrist+shot+puck+velocity"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "sledge-hockey",
+      "shooting"
+    ],
+    "accessNote": "All 133 Europe PMC hits for the broad para/sledge query were reviewed by title (first 80 listed)."
+  },
+  {
+    "id": "notfound-para-ice-hockey-evidence-based-classification",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "Evidence-based classification research for para ice hockey (impairment vs performance)",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No study developing or testing evidence-based classification for para ice hockey was found. Molik et al. 2012 is the only study found that relates impairment type to game performance, and it discusses classification only in its conclusion. A 2026 study of trunk strength in seated para-athletes (Lund Ohlsson et al.) turned up but was not checked for para ice hockey content.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(%22sledge%20hockey%22%20OR%20%22sled%20hockey%22%20OR%20%22para%20ice%20hockey%22)%20AND%20(classification%20OR%20impairment%20OR%20trunk%20OR%20shooting%20OR%20stick%20OR%20%22sport-specific%22)",
+      "https://api.crossref.org/works?query.bibliographic=para+ice+hockey+classification+trunk+impairment"
+    ],
+    "topics": [
+      "para-ice-hockey",
+      "classification"
+    ],
+    "accessNote": "Searched Europe PMC and Crossref on 6 Dec 2026."
+  }
+]

@@ -1,0 +1,690 @@
+[
+  {
+    "id": "lawrie-2014-stickhandling-kinematics-stick-inertia",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Lawrie, Robert"
+    ],
+    "year": 2014,
+    "title": "Kinematic analysis of a stickhandling task in ice hockey and the effect of stick inertial properties",
+    "venue": "McGill University (M.Sc. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/102508",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Twenty-seven male players (varsity vs recreational) stickhandled a puck through a figure-8 route around two static obstacles while 3D motion capture tracked puck and stick. Instead of the two expected techniques, four puck-displacement patterns appeared; varsity players finished 18% faster without more errors and reached higher stick and puck peak velocities and accelerations. Changing stick mass and inertial properties had a negligible effect on the gross stick movement patterns.",
+    "measured": [
+      {
+        "quantity": "task completion time, varsity vs recreational",
+        "value": "18% less time for varsity players",
+        "population": "male players, figure-8 stickhandling around two obstacles",
+        "sample": "n = 27",
+        "quote": "Varsity players complete the task in 18 percent less time than recreational players without increased error."
+      },
+      {
+        "quantity": "puck path position",
+        "value": "varsity puck patterns 5 cm further forward",
+        "population": "same",
+        "sample": "n = 27",
+        "quote": "the puck patterns were shifted 5cm further forward for varsity players"
+      },
+      {
+        "quantity": "effect of stick mass / inertial properties",
+        "value": "negligible on gross stick movement patterns",
+        "population": "same",
+        "sample": "n = 27",
+        "quote": "Variation in stick mass and inertial properties had a negligible effect on the gross movement patterns of the stick."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=stickhandling",
+      "https://mcgill.ca/ihrg/students/alumni-and-theses"
+    ],
+    "topics": [
+      "stickhandling",
+      "puck-control",
+      "kinematics",
+      "stick-properties",
+      "skill-level"
+    ],
+    "accessNote": "Abstract read in the McGill repository record (scholaris API). Repository date 2014; the McGill Ice Hockey Research Group alumni page lists the thesis as 2015 under the name 'Cam Lawrie'. Full text not read."
+  },
+  {
+    "id": "chmelir-2024-puck-control-standards-age-6-15",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Chmelíř, Lukáš",
+      "Perič, Tomáš"
+    ],
+    "year": 2024,
+    "title": "Establishment of Puck Control Standards for Ice Hockey Players Ages 6-15",
+    "venue": "Studia sportiva",
+    "volume": "17",
+    "issue": "2",
+    "pages": "120-128",
+    "doi": "10.5817/sts2023-2-10",
+    "url": "https://doi.org/10.5817/sts2023-2-10",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Using Rasch and Mokken analysis, the authors built a puck-control test arranged as a Guttman scale of items ordered by difficulty (scale 1–17) and set age standards for Czech players under 7, 9, 11, 13 and 15 years. The aim was to replace expert judgement, which the authors note can be biased, with a scientifically based test of puck control.",
+    "measured": [
+      {
+        "quantity": "puck-control standard by age cohort (items mastered on a 1–17 scale)",
+        "value": "U7: 0, U9: 2, U11: 4, U13: 6, U15: 9 items",
+        "population": "Czech ice hockey players aged 6–15",
+        "sample": "not stated in abstract",
+        "quote": "Standards have been set for cohorts of players under the ages of 7, 9, 11, 13, and 15. The standards are 0, 2, 4, 6, and 9 items."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.5817/sts2023-2-10",
+      "https://api.openalex.org/works/doi:10.5817/sts2023-2-10"
+    ],
+    "topics": [
+      "puck-control",
+      "stickhandling",
+      "skill-test",
+      "youth",
+      "test-development"
+    ],
+    "accessNote": "Abstract read in Crossref metadata (identical in OpenAlex). Open-access PDF exists at journals.muni.cz but was not read. DOI carries '2023' although Crossref dates the issue 2024."
+  },
+  {
+    "id": "chmelir-2025-puck-control-assessment-tool",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Chmelíř, Lukáš",
+      "Perič, Tomáš",
+      "Štochl, Jan"
+    ],
+    "year": 2025,
+    "title": "An assessment tool for puck control in ice hockey",
+    "venue": "Sport Sciences for Health",
+    "volume": "21",
+    "issue": "3",
+    "pages": "2303-2313",
+    "doi": "10.1007/s11332-025-01462-2",
+    "url": "https://doi.org/10.1007/s11332-025-01462-2",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "The paper describes how item response theory and Guttman-scale techniques were used to develop a puck-control assessment tool for players aged 6 to 15. The authors note that scientific methods in ice hockey mostly assess non-specific motor skills, while specific skills are judged by 'expert' opinion.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/s11332-025-01462-2?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/s11332-025-01462-2"
+    ],
+    "topics": [
+      "puck-control",
+      "stickhandling",
+      "skill-test",
+      "item-response-theory",
+      "youth"
+    ],
+    "accessNote": "Short abstract read via Springer citation export (RIS AB field); the Springer article page is behind a bot challenge. No numbers given in the abstract."
+  },
+  {
+    "id": "fait-2011-task-complexity-stickhandling-youth",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Fait, P. E.",
+      "McFadyen, B. J.",
+      "Zabjek, K.",
+      "Reed, N.",
+      "Taha, T.",
+      "Keightley, M."
+    ],
+    "year": 2011,
+    "title": "Increasing task complexity and ice hockey skills of youth athletes",
+    "venue": "Perceptual and Motor Skills",
+    "volume": "112",
+    "issue": "1",
+    "pages": "29-43",
+    "doi": "10.2466/05.10.23.25.PMS.112.1.29-43",
+    "url": "https://doi.org/10.2466/05.10.23.25.PMS.112.1.29-43",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "In a pilot study, eight boys aged 10–12 skated with progressively added tasks (stickhandling, a Stroop visual interference task, obstacle avoidance). Both cognitive and physical performance decreased as task complexity increased, measured as maximal skating speed and minimal obstacle clearance.",
+    "measured": [
+      {
+        "quantity": "cognitive and locomotor performance with added stickhandling/interference/obstacles",
+        "value": "decreased with increased task complexity",
+        "population": "male youth players aged 10–12",
+        "sample": "n = 8",
+        "quote": "Results revealed decreased performance on both cognitive and physical measures with increased task complexity"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21466078%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "stickhandling",
+      "dual-task",
+      "cognition",
+      "youth",
+      "skating-speed"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 21466078). Full text not read."
+  },
+  {
+    "id": "macnab-1979-longitudinal-puck-control-boys",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "MacNab, R. B."
+    ],
+    "year": 1979,
+    "title": "A longitudinal study of ice hockey in boys aged 8--12",
+    "venue": "Canadian Journal of Applied Sport Sciences",
+    "volume": "4",
+    "issue": "1",
+    "pages": "11-17",
+    "doi": "",
+    "url": "https://europepmc.org/abstract/MED/498394",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Fifteen competitive boys were followed for five years from age 8 (about 66 games a year, practices stressing skating and individual puck handling) and eleven less competitive boys from age 10 to 12; all were tested yearly on skating and puck-control skills, fitness, grip strength and work capacity. The skating and puck-control tests showed typical learning curves at extremely high levels of achievement.",
+    "measured": [
+      {
+        "quantity": "games per season, competitive group",
+        "value": "average 66 (50 at age 8 to 78 at age 12)",
+        "population": "competitive boys' team, ages 8–12",
+        "sample": "n = 15 (plus 11 controls)",
+        "quote": "The subjects were members of a team which averaged 66 games per year, ranging from 50 at age 8 to 78 at age 12."
+      },
+      {
+        "quantity": "skating and puck-control test results over 5 years",
+        "value": "learning curves with extremely high levels of achievement",
+        "population": "same",
+        "sample": "n = 15",
+        "quote": "The results demonstrate learning curves for skating and puck control tests which, while typical in nature, show extremely high levels of achievement."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:498394%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "puck-control",
+      "skill-test",
+      "youth",
+      "longitudinal",
+      "history-of-research"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 498394). No DOI. Full text not read; the puck-control test itself is not described in the abstract."
+  },
+  {
+    "id": "leger-2022-imu-stick-fitting",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Léger, T.",
+      "Renaud, P. J.",
+      "Robbins, S. M.",
+      "Pearsall, D. J."
+    ],
+    "year": 2022,
+    "title": "Pilot Study of Embedded IMU Sensors and Machine Learning Algorithms for Automated Ice Hockey Stick Fitting",
+    "venue": "Sensors",
+    "volume": "22",
+    "issue": "9",
+    "pages": "3419",
+    "doi": "10.3390/s22093419",
+    "url": "https://doi.org/10.3390/s22093419",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Ten experienced players took 80 shots with four sticks differing in stiffness, blade pattern or kick point, with IMUs embedded in their gloves. Fine k-nearest-neighbour classifiers using hand kinematics sorted players by optimal stick flex, blade pattern and kick point with 90–98% accuracy for slap shots and 93–97% for wrist shots.",
+    "measured": [
+      {
+        "quantity": "classification accuracy for optimal flex, blade pattern and kick point",
+        "value": "90–98% (slap shots); 93–97% (wrist shots)",
+        "population": "experienced hockey players, four sticks",
+        "sample": "n = 10 players, 80 shots each",
+        "quote": "correctly classifying players by optimal stick flex, blade pattern, and kick point with 90-98% accuracy for slap shots and 93-97% accuracy for wrist shots"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35591104%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "stick-fitting",
+      "blade-pattern",
+      "stick-flex",
+      "wearable-sensors",
+      "machine-learning"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 35591104). Open access; full text not read. Stick lie and length were not among the varied properties."
+  },
+  {
+    "id": "novak-2022-heavy-puck-training",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Novak, D.",
+      "Loskot, J.",
+      "Roczniok, R.",
+      "Opath, L.",
+      "Stastny, P."
+    ],
+    "year": 2022,
+    "title": "Training with a Heavy Puck Elicits a Higher Increase of Shooting Speed Than Unloaded Training in Midget Ice Hockey Players",
+    "venue": "Journal of Human Kinetics",
+    "volume": "82",
+    "issue": "",
+    "pages": "191-200",
+    "doi": "10.2478/hukin-2022-0045",
+    "url": "https://doi.org/10.2478/hukin-2022-0045",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Sixteen male players about 13.6 years old trained six weeks with a light (60 g) and six weeks with a heavy (260 g) puck. Variable-load training raised shooting speed, accuracy and bottom-hand grip strength; heavy pucks were more effective than light pucks for puck speed, while accuracy gains were similar.",
+    "measured": [
+      {
+        "quantity": "training puck masses",
+        "value": "60 g (light) and 260 g (heavy)",
+        "population": "male youth players",
+        "sample": "n = 16 (13.62 ± 0.35 y)",
+        "quote": "lighter 60g pucks and heavier 260g pucks"
+      },
+      {
+        "quantity": "gains after variable-load training",
+        "value": "snapshot +7.4% (long hand), +8.5% (short hand), wrist shot +13%, accuracy +14%",
+        "population": "same",
+        "sample": "n = 16",
+        "quote": "the long hand snapshot by 7.4%, the shorthand snapshot by 8.5%, and the wrist shot by 13%), shooting accuracy (by 14%)"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36196350%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "puck-mass",
+      "training-load",
+      "shooting-speed",
+      "youth"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 36196350). The abstract prints the light-puck effect size as 'd=23-25' (decimal points apparently missing); not recorded as a value."
+  },
+  {
+    "id": "tremblay-2026-classify-passing-shooting-imu",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Tremblay, S.",
+      "Renaud, P. J.",
+      "Robbins, S. M.",
+      "Pearsall, D. J.",
+      "Dixon, P. C."
+    ],
+    "year": 2026,
+    "title": "A Deep Learning Approach to Automatically Classify Ice Hockey Shooting Actions Using Acceleration Signals",
+    "venue": "Sensors",
+    "volume": "26",
+    "issue": "11",
+    "pages": "3361",
+    "doi": "10.3390/s26113361",
+    "url": "https://doi.org/10.3390/s26113361",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A convolutional neural network classified seven stick actions (wrist shot, slap shot, backhand, one-timer, pass, other, rest) from IMU acceleration in 43 elite players. The 17-sensor setup reached an average F1 score of 95.0% and a hands-only (2-sensor) setup 93.5%, supporting sensor-integrated gloves.",
+    "measured": [
+      {
+        "quantity": "average F1 score",
+        "value": "95.0 ± 3.0% (17 sensors); 93.5 ± 1.6% (hands only)",
+        "population": "elite players",
+        "sample": "n = 43",
+        "quote": "the all-sensor model reaching an average F1 score of 95.0 ± 3.0% and the hands-only model achieving 93.5 ± 1.6%"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42280881%20AND%20SRC:MED&resultType=core&format=json",
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=stickhandling"
+    ],
+    "topics": [
+      "passing",
+      "shooting",
+      "one-timer",
+      "wearable-sensors",
+      "machine-learning"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 42280881). It builds on Tremblay's 2022 McGill M.Sc. thesis (39 participants, which also included a stick-handling task); the thesis was seen in the McGill repository but is not recorded separately."
+  },
+  {
+    "id": "swaren-2019-one-timer-slap-shot-motion-capture",
+    "status": "verified",
+    "type": "conference-paper",
+    "authors": [
+      "Swarén, Mikael",
+      "Söhnlein, Quirin",
+      "Stöggl, Thomas",
+      "Björklund, Glenn"
+    ],
+    "year": 2019,
+    "title": "Using 3D Motion Capture to Analyse Ice Hockey Shooting Technique on Ice",
+    "venue": "Proceedings of the 7th International Conference on Sport Sciences Research and Technology Support (icSPORTS 2019), SCITEPRESS",
+    "volume": "",
+    "issue": "",
+    "pages": "204-208",
+    "doi": "10.5220/0008351602040208",
+    "url": "https://www.scitepress.org/Papers/2019/83516/83516.pdf",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "A 20-camera passive-marker system captured ten slap shots and ten one-timers from each of two professional players on ice. Mean puck velocity was 38.0 m/s for one-timers vs 36.4 m/s for slap shots (p = 0.053); puck contact time was longer for slap shots (0.020 s vs 0.015 s). The authors state they know of no earlier study of the one-timer.",
+    "measured": [
+      {
+        "quantity": "puck velocity, one-timer vs slap shot",
+        "value": "38.0 ± 2.7 m/s vs 36.4 ± 1.0 m/s (p = 0.053)",
+        "population": "professional players (Deutsche Eishockey Liga team), on ice",
+        "sample": "n = 2 players, 10 shots per technique",
+        "quote": "The total mean puck velocity was 38.0 ± 2.7 m/s vs. 36.4 ± 1.0 m/s. (p=0.053), for one timers and slap shots respectively."
+      },
+      {
+        "quantity": "puck contact time",
+        "value": "slap shot 0.020 ± 0.002 s vs one-timer 0.015 ± 0.002 s (p < 0.001)",
+        "population": "same",
+        "sample": "n = 2",
+        "quote": "Puck contact time was longer for slap shots than for one timers, 0.020 ± 0.002 s vs. 0.015 ± 0.002 s, (p<0.001)."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.scitepress.org/Papers/2019/83516/83516.pdf"
+    ],
+    "topics": [
+      "one-timer",
+      "passing-reception",
+      "slap-shot",
+      "motion-capture",
+      "puck-speed"
+    ],
+    "accessNote": "5-page PDF downloaded; abstract, introduction and method opening read. Only two players: a feasibility study."
+  },
+  {
+    "id": "voyenli-1985-motion-of-puck",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Voyenli, K.",
+      "Eriksen, E."
+    ],
+    "year": 1985,
+    "title": "On the motion of an ice hockey puck",
+    "venue": "American Journal of Physics",
+    "volume": "53",
+    "issue": "12",
+    "pages": "1149-1153",
+    "doi": "10.1119/1.14071",
+    "url": "https://doi.org/10.1119/1.14071",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A physics paper pointing out and discussing some easily observed but surprising properties of a homogeneous circular ring or disk sliding on a smooth horizontal surface under friction. A comment by Daniels and a response by the authors followed in 1986 (same journal).",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1119/1.14071",
+      "https://api.openalex.org/works/doi:10.1119/1.14071"
+    ],
+    "topics": [
+      "puck",
+      "friction",
+      "sliding-disk",
+      "physics"
+    ],
+    "accessNote": "Only the one-sentence abstract (Crossref) was read; the results themselves were not read. Comment and response: DOIs 10.1119/1.14441 and 10.1119/1.14442 (seen in Crossref search only)."
+  },
+  {
+    "id": "bigford-2009-puck-and-stick-characterization",
+    "status": "verified",
+    "type": "book-chapter",
+    "authors": [
+      "Bigford, Rosanna L.",
+      "Smith, Lloyd V."
+    ],
+    "year": 2009,
+    "title": "Experimental Characterization of Ice Hockey Pucks and Sticks",
+    "venue": "Fifth International Symposium on Safety in Ice Hockey (ASTM STP; ASTM International)",
+    "volume": "",
+    "issue": "",
+    "pages": "186-197",
+    "doi": "10.1520/STP48871S",
+    "url": "https://doi.org/10.1520/STP48871S",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A high-speed impact test measured puck impact force and coefficient of restitution: puck brand, temperature and speed all measurably affected the puck response. The same rig compared six wood and eleven composite sticks via the maximum puck speed of an idealised slap-shot model; on average the wood sticks performed 10% better, and puck hardness had a negligible effect on stick performance.",
+    "measured": [
+      {
+        "quantity": "stick performance (idealised slap-shot puck speed), wood vs composite",
+        "value": "wood on average 10% higher",
+        "population": "laboratory, 6 wood and 11 composite sticks",
+        "sample": "17 sticks",
+        "quote": "on average the performance of the wood sticks was 10 % higher than the composite sticks"
+      },
+      {
+        "quantity": "factors affecting puck impact response",
+        "value": "brand, temperature and speed",
+        "population": "laboratory high-speed puck impact test",
+        "sample": "not stated in abstract",
+        "quote": "Puck brand, temperature, and speed were all shown to have a measurable effect on the relative puck response."
+      },
+      {
+        "quantity": "puck hardness vs stick performance",
+        "value": "negligible effect",
+        "population": "laboratory",
+        "sample": "not stated",
+        "quote": "puck hardness was shown to have a negligible effect on stick performance"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://store.astm.org/stp48871s.html",
+      "https://api.crossref.org/works/10.1520/stp48871s"
+    ],
+    "topics": [
+      "puck",
+      "coefficient-of-restitution",
+      "puck-temperature",
+      "stick-construction",
+      "composite-vs-wood"
+    ],
+    "accessNote": "Abstract read on the ASTM store page and in Crossref. Laboratory model only, not player shots; size of the temperature effect not given in the abstract."
+  },
+  {
+    "id": "deane-shinbrot-2013-puck-temperature-wpi-report",
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Deane-Shinbrot, Steven J.",
+      "Rapp, Jonathan A."
+    ],
+    "year": 2013,
+    "title": "Mechanical Characteristics of Elastomeric Hockey Pucks under Practice and Game Conditions",
+    "venue": "Worcester Polytechnic Institute (Major Qualifying Project report, B.Sc. Mechanical Engineering; advisor S. Shivkumar)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://digital.wpi.edu/downloads/hh63sx19v",
+    "abstractRead": true,
+    "accessLevel": "full-text",
+    "finding": "An undergraduate project measured practice, game and generic pucks: surface roughness, surface temperature during use, coefficient of restitution (ASTM F2117-10 drop test after freezing at −30 °C), contact pressure, tensile and Charpy impact properties. Puck surface temperature rose by 25 °C after 20 minutes of play; rebound height peaked after 5 minutes of warming and fell below the unwarmed value after 20 minutes.",
+    "measured": [
+      {
+        "quantity": "rise in puck surface temperature during play",
+        "value": "25 °C after 20 minutes",
+        "population": "practice/game/generic pucks",
+        "sample": "not stated in abstract",
+        "quote": "The surface temperature increased by 25°C after 20 minutes of play"
+      },
+      {
+        "quantity": "surface pressure during a strike",
+        "value": "about 0.2 MPa",
+        "population": "same",
+        "sample": "not stated",
+        "quote": "surface pressure during strike was measured to be about (0.2MPa)"
+      },
+      {
+        "quantity": "vertical rebound height after freezing at −30 °C and warming in an ice bucket",
+        "value": "63.4 mm peak after 5 min; 40.3 mm after 20 min; 54.2 mm unwarmed",
+        "population": "pucks dropped per ASTM F2117-10",
+        "sample": "not stated",
+        "quote": "A peak in rebound height of 63.4 mm was observed after five minutes of warming up in the ice bucket"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://digital.wpi.edu/downloads/hh63sx19v?locale=en"
+    ],
+    "topics": [
+      "puck",
+      "puck-temperature",
+      "frozen-puck",
+      "coefficient-of-restitution",
+      "materials"
+    ],
+    "accessNote": "Undergraduate project report, not peer-reviewed. PDF read: abstract, introduction, procedure and first results section. Its statement about NHL puck-freezing practice is cited from another source and is not recorded here."
+  },
+  {
+    "id": "plesch-2022-blade-tape-vs-sticker",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Plesch, Martin"
+    ],
+    "year": 2022,
+    "title": "Influence of Physical Properties of Hockey Stick Blade on Shots",
+    "venue": "Biomedical Journal of Scientific & Technical Research",
+    "volume": "41",
+    "issue": "4",
+    "pages": "",
+    "doi": "10.26717/BJSTR.2022.41.006629",
+    "url": "https://doi.org/10.26717/BJSTR.2022.41.006629",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "High-speed recordings of two shot types by 13 players (amateurs to NHL players) compared traditional blade tape with a blade sticker covering both sides of the blade. The stiffer, rougher sticker gave significantly greater puck speed, rotation and energy (more than 99% confidence).",
+    "measured": [
+      {
+        "quantity": "effect of blade cover on shot",
+        "value": "greater speed, rotation and energy with the stiffer and rougher sticker",
+        "population": "players from amateur to NHL level, two shot types",
+        "sample": "n = 13",
+        "quote": "significantly (more than 99% confidence) greater speed, rotation and energy when using the stiffer and rougher sticker"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.26717/bjstr.2022.41.006629",
+      "https://api.openalex.org/works/doi:10.26717/bjstr.2022.41.006629"
+    ],
+    "topics": [
+      "stick-blade",
+      "blade-tape",
+      "friction",
+      "puck-spin",
+      "shooting"
+    ],
+    "accessNote": "Abstract read via OpenAlex/Crossref. The journal's peer-review standing was not checked; the blade-sticker comparison may involve a commercial product. Use with caution."
+  },
+  {
+    "id": "notfound-passing-receiving-biomechanics",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "Peer-reviewed study of ice hockey passing or pass reception (pass speed, accuracy, receiving technique)",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No peer-reviewed biomechanical or skill-test study of passing or receiving a pass in ice hockey was found. Closest finds: Tremblay et al. 2026 (sensor classification that includes passes), Swarén et al. 2019 (one-timer on a received pass), and tracking-data passing metrics already in the library (Radke).",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22ice%20hockey%22%20AND%20ABSTRACT%3A%22passing%20accuracy%22",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22ice%20hockey%22%20AND%20(passing%20OR%20%22pass%20accuracy%22%20OR%20%22receiving%22)%20AND%20(skill%20OR%20test)",
+      "https://api.crossref.org/works?query.bibliographic=ice+hockey+passing+puck+speed+accuracy",
+      "https://api.crossref.org/works?query.bibliographic=ice+hockey+pass+reception+receiving+puck"
+    ],
+    "topics": [
+      "passing",
+      "pass-reception"
+    ],
+    "accessNote": "Searched Europe PMC (PubMed-indexed) and Crossref on 6 Dec 2026; the 907 Europe PMC hits for the broad query were screened by title (first 30)."
+  },
+  {
+    "id": "notfound-stick-lie-length-curve-puckhandling",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "Study of how stick lie, stick length or blade curve affects puckhandling or passing",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No study isolating stick lie, stick length or blade curve and measuring their effect on stickhandling or passing was found. Léger et al. 2022 varied blade pattern among other properties, but for shot-based stick fitting, and Lawrie 2014 varied stick mass and inertia.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22hockey%20stick%22%20AND%20(length%20OR%20lie%20OR%20%22blade%20curve%22%20OR%20%22blade%20pattern%22)",
+      "https://api.crossref.org/works?query.bibliographic=ice+hockey+stick+lie+length",
+      "https://api.crossref.org/works?query.bibliographic=ice+hockey+stick+blade+curve"
+    ],
+    "topics": [
+      "stick-lie",
+      "stick-length",
+      "blade-curve",
+      "stickhandling"
+    ],
+    "accessNote": "Europe PMC search mostly returns the medical 'hockey-stick' sign/incision; screened by title."
+  },
+  {
+    "id": "notfound-frozen-vs-unfrozen-puck-on-ice",
+    "status": "not_found",
+    "type": "journal-article",
+    "authors": [],
+    "year": null,
+    "title": "Peer-reviewed on-ice study comparing frozen and unfrozen pucks (glide, bounce, control)",
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "abstractRead": false,
+    "accessLevel": "bibliographic-only",
+    "finding": "No peer-reviewed study measuring frozen versus room-temperature pucks on ice during play was found. Temperature effects were found only in a laboratory impact test (Bigford & Smith 2009) and an undergraduate project report (Deane-Shinbrot & Rapp 2013). A puck rubber patent and a newspaper piece turned up in web search but were not read or recorded. See also the existing not_found record topic-puck-ice-friction-coefficient.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22hockey%22%20AND%20TITLE%3Apuck",
+      "https://api.crossref.org/works?query.bibliographic=hockey+puck+frozen+temperature+coefficient+of+restitution",
+      "https://api.crossref.org/works?query.bibliographic=ice+hockey+puck+vulcanized+rubber+properties"
+    ],
+    "topics": [
+      "puck",
+      "frozen-puck",
+      "puck-temperature"
+    ],
+    "accessNote": "Also one web search (6 Dec 2026)."
+  }
+]

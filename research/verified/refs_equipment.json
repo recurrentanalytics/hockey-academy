@@ -1,0 +1,923 @@
+[
+  {
+    "id": "robert-lachaine-2011-drom-skate-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Robert-Lachaine, Xavier"
+    ],
+    "year": 2011,
+    "title": "Force measurement and ankle motion of the forward skating and crossovers with a standard hockey skate and a modified hockey skate",
+    "venue": "McGill University (M.Sc. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/121729",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "On-ice forces and ankle motion were compared between a standard Bauer One95 and the same skate with a modified tendon guard and eyelet configuration (DROM). The modified skate allowed more plantarflexion and range of motion, with 14–20% more work and power, yet skating times did not improve; the author suggests unfamiliarity with the extra ankle mobility.",
+    "measured": [
+      {
+        "quantity": "work and power output, modified vs standard skate",
+        "value": "14–20% higher with DROM; no faster skating times",
+        "population": "players doing forward skating and forward crossovers",
+        "sample": "n = 10",
+        "quote": "The 14 to 20% increases in work and power output while wearing the DROM skates did not translate into improved times for these skating tasks."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=skate%20blade%20design"
+    ],
+    "topics": [
+      "skate-design",
+      "ankle-mobility",
+      "boot-stiffness",
+      "kinetics",
+      "crossovers"
+    ],
+    "accessNote": "Abstract read in the McGill repository record. Full text not read."
+  },
+  {
+    "id": "baig-2011-skate-boot-ankle-stiffness-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Baig, Zubair"
+    ],
+    "year": 2011,
+    "title": "Functional mechanical assessment of foot and ankle stiffness and work production in ice hockey skate boots",
+    "venue": "McGill University (M.Sc. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/135856",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A dynamometer isolated foot–ankle/boot dynamics for a shoe, a production skate boot and a modified prototype boot, followed by 3D motion capture of skating push-offs. Range of motion was greatest in the shoe and the modified boot and smallest in the regular boot; in push-offs only maximum plantarflexion was greater with the modified skate.",
+    "measured": [
+      {
+        "quantity": "ankle range of motion by footwear",
+        "value": "shoe 65.2°, modified boot 52.4°, regular boot 35.7° (p < 0.05)",
+        "population": "dynamometer test",
+        "sample": "not stated in abstract",
+        "quote": "(65.2 deg vs. 52.4 deg vs. 35.7 deg, p < 0.05)"
+      },
+      {
+        "quantity": "maximum plantarflexion in skating push-off",
+        "value": "11.3° modified vs 1.3° regular (p < 0.05)",
+        "population": "3D motion capture",
+        "sample": "not stated",
+        "quote": "only the maximum plantar flexion was greater with the modified skate (11.3 deg vs. 1.3 deg, p < 0.05)"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=foot%20and%20ankle%20stiffness%20work%20production%20ice%20hockey%20skate"
+    ],
+    "topics": [
+      "skate-design",
+      "boot-stiffness",
+      "ankle-mobility"
+    ],
+    "accessNote": "Abstract read in the McGill repository record. Full text not read."
+  },
+  {
+    "id": "holman-2024-blade-profile-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Holman, Laura"
+    ],
+    "year": 2024,
+    "title": "A biomechanical analysis of ice hockey skate blade design",
+    "venue": "McGill University (M.Sc. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/83650",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Twenty-six elite players (12 male, 14 female) did forward skating and 180° tight turns on four blade-profile conditions. Blade profile had no significant effect on completion time, joint angles or perception, but preferences varied widely between individuals, and joint angles differed between the sexes.",
+    "measured": [
+      {
+        "quantity": "effect of blade profile on completion time, kinematics, perception",
+        "value": "no significant effect",
+        "population": "elite players, 19.5 m forward skating and 23 m tight turns",
+        "sample": "n = 26 (12 m, 14 f)",
+        "quote": "Blade condition had no significant effect on spatiotemporal (task completion time), kinematic, and perception variables across all tasks."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=skate%20blade%20design"
+    ],
+    "topics": [
+      "skate-blade",
+      "blade-profile",
+      "rocker",
+      "tight-turns",
+      "female-players"
+    ],
+    "accessNote": "Abstract (English and French) read in the McGill repository record. Full text not read."
+  },
+  {
+    "id": "ertekin-2026-blade-roc-backward-skating-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Ertekin, Tayfun"
+    ],
+    "year": 2026,
+    "title": "Blade and Sex Comparisons of Plantar Pressure during Backward Skating in Ice Hockey",
+    "venue": "McGill University (M.Sc. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/140994",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Sixteen university players did backward C-cuts on four blades: standard 10-foot radius, Quad, Zuperior and Ellipse. Males showed large drops in plantar pressure with the Quad and Zuperior blades compared with the standard blade, while females changed less; the author concludes that males did not adapt to the changed radius and pitch.",
+    "measured": [
+      {
+        "quantity": "blades compared",
+        "value": "standard (10-foot ROC), Quad (4 ROC), Zuperior (3 ROC), Ellipse",
+        "population": "university-level players, backward C-cuts",
+        "sample": "n = 16 (9 f, 7 m)",
+        "quote": "The blades used were standard (10-foot ROC), Quad (four different ROC on the blade), Zuperior (three different ROC on the blade), and Ellipse blades."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=skate%20blade%20design"
+    ],
+    "topics": [
+      "skate-blade",
+      "radius-of-contour",
+      "backward-skating",
+      "plantar-pressure",
+      "female-players"
+    ],
+    "accessNote": "Abstract read in the McGill repository record. Full text not read."
+  },
+  {
+    "id": "federolf-2010-skate-sharpening-agility",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Federolf, Peter",
+      "Redmond, Adam"
+    ],
+    "year": 2010,
+    "title": "Does skate sharpening affect individual skating performance in an agility course in ice hockey?",
+    "venue": "Sports Engineering",
+    "volume": "13",
+    "issue": "1",
+    "pages": "39-46",
+    "doi": "10.1007/s12283-010-0050-3",
+    "url": "https://doi.org/10.1007/s12283-010-0050-3",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Blade–ice friction (sled deceleration), agility-course performance (15 players) and perception were tested on different hollow radii. Friction increased as the hollow radius decreased; performance was significantly impeded at 3.18 mm; between 9.53 and 22.23 mm differences were player-specific; players could not reliably identify the hollow radius.",
+    "measured": [
+      {
+        "quantity": "hollow radius that impeded performance",
+        "value": "3.18 mm",
+        "population": "agility course",
+        "sample": "n = 15",
+        "quote": "Skating performance was significantly impeded at a hollow radius of 3.18 mm."
+      },
+      {
+        "quantity": "performance effect within 9.53–22.23 mm",
+        "value": "subject-specific; several players showed no difference",
+        "population": "same",
+        "sample": "n = 15",
+        "quote": "Within the range of 9.53–22.23 mm performance differences were subject specific and several subjects showed no differences."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://citation-needed.springer.com/v2/references/10.1007/s12283-010-0050-3?format=refman&flavour=citation",
+      "https://api.crossref.org/works/10.1007/s12283-010-0050-3"
+    ],
+    "topics": [
+      "skate-blade",
+      "radius-of-hollow",
+      "friction",
+      "agility",
+      "perception"
+    ],
+    "accessNote": "Abstract read via Springer citation export (RIS). Full text not read."
+  },
+  {
+    "id": "whittom-2009-nitinol-skate-blade",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Whittom, Francois",
+      "Desmeules-Roy, Olivier",
+      "Bouchard, Fanny",
+      "Comtois, Alain Steve"
+    ],
+    "year": 2009,
+    "title": "Ice Hockey Players Skating Speed Improved By A Novel Material Skate Blade",
+    "venue": "Medicine & Science in Sports & Exercise (conference abstract)",
+    "volume": "41",
+    "issue": "5",
+    "pages": "127",
+    "doi": "10.1249/01.mss.0000353678.31614.8e",
+    "url": "https://doi.org/10.1249/01.mss.0000353678.31614.8e",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A pilot test with four junior/university players compared a titanium-alloy blade (Nitinol) with regular steel blades in double-blind skating time trials. The Nitinol blade gave faster short and medium time trials and more strides; the authors report a 2–5% skating-speed advantage.",
+    "measured": [
+      {
+        "quantity": "skating speed advantage, Nitinol vs regular blade",
+        "value": "2–5%",
+        "population": "Canadian junior and college/university players",
+        "sample": "n = 4",
+        "quote": "Nitinol blades showed an advantage of 2-5% in terms of skating speed."
+      },
+      {
+        "quantity": "claimed blade mass difference",
+        "value": "14% lighter (manufacturer claim)",
+        "population": "—",
+        "sample": "—",
+        "quote": "the blade is 14% lighter than the regular steel blade"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://api.openalex.org/works/doi:10.1249/01.mss.0000353678.31614.8e",
+      "https://api.crossref.org/works/10.1249/01.mss.0000353678.31614.8e"
+    ],
+    "topics": [
+      "skate-blade",
+      "blade-material",
+      "skating-speed"
+    ],
+    "accessNote": "Conference abstract read via OpenAlex. Very small pilot (n = 4); the abstract says no mean comparisons were made because of the small sample but then reports p < 0.05. The 14% weight figure is the manufacturer's claim."
+  },
+  {
+    "id": "couture-1989-skate-blade-safety",
+    "status": "verified",
+    "type": "book-chapter",
+    "authors": [
+      "Couture, G."
+    ],
+    "year": 1989,
+    "title": "Safety Factors in the Modern Ice Hockey Skate Blade",
+    "venue": "Safety in Ice Hockey (ASTM International)",
+    "volume": "",
+    "issue": "",
+    "pages": "117-140",
+    "doi": "10.1520/STP24043S",
+    "url": "https://doi.org/10.1520/STP24043S",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Concern about skate-blade injuries in the 1950s centred on the open rear end of the all-steel tubular blade, whose sharpened point caused 'saber-like' injuries; the plastic or metal safety tip was invented and made mandatory. The closed-end plastic-metal blade solved this but broke often. The chapter traces blade evolution in relation to ASTM F 737-86.",
+    "measured": [],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://api.crossref.org/works/10.1520/stp24043s",
+      "https://api.openalex.org/works/doi:10.1520/stp24043s"
+    ],
+    "topics": [
+      "skate-blade",
+      "history",
+      "safety",
+      "standards"
+    ],
+    "accessNote": "Abstract read in Crossref; venue as Crossref names it. Full text not read."
+  },
+  {
+    "id": "kays-2014-field-stick-performance",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Kays, Brendan",
+      "Smith, Lloyd"
+    ],
+    "year": 2014,
+    "title": "Field Measurements of Ice Hockey Stick Performance and Player Motion",
+    "venue": "Procedia Engineering",
+    "volume": "72",
+    "issue": "",
+    "pages": "563-568",
+    "doi": "10.1016/j.proeng.2014.06.071",
+    "url": "https://doi.org/10.1016/j.proeng.2014.06.071",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Six players, quasi-static stiffness measurements and video analysis examined how stick stiffness and swing motion affect puck speed. Differences between players (32%) were larger than between sticks (14%); swings where the blade bounced on the ice released stored energy and gave lower puck speeds.",
+    "measured": [
+      {
+        "quantity": "difference in average puck speed: between players vs between sticks",
+        "value": "32% vs 14%",
+        "population": "field study",
+        "sample": "6 players",
+        "quote": "The difference in average puck speed between players was greater (32%) than the difference between sticks (14%)."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://api.openalex.org/works/doi:10.1016/j.proeng.2014.06.071",
+      "https://api.crossref.org/works/10.1016/j.proeng.2014.06.071"
+    ],
+    "topics": [
+      "stick-construction",
+      "stick-stiffness",
+      "composite",
+      "puck-speed"
+    ],
+    "accessNote": "Abstract read via OpenAlex. Open access at the publisher; full text not read."
+  },
+  {
+    "id": "gerbe-2017-blade-dic-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Gerbé, Adrien"
+    ],
+    "year": 2017,
+    "title": "Analysis of hockey blade dynamic behavior using digital image correlation (DIC)",
+    "venue": "McGill University (M.Eng. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/94542",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Six high-level players took slap shots with four sticks of different blade and construction, filmed with high-speed cameras for 3D digital image correlation of the blade. Shot velocity and maximum strain differed significantly between blade types; strain along the blade length was lower than shear strain and strain along its height; between-player differences were also significant.",
+    "measured": [
+      {
+        "quantity": "effect of blade type",
+        "value": "significant differences in shot velocity and maximum strain",
+        "population": "high-level players, slap shots",
+        "sample": "n = 6 players, 4 sticks",
+        "quote": "Statistically significant differences between blade types were identified for shot velocity and maximum strain values."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=hockey%20blade%20dynamic%20behavior%20digital%20image%20correlation"
+    ],
+    "topics": [
+      "stick-blade",
+      "stick-construction",
+      "strain",
+      "slap-shot"
+    ],
+    "accessNote": "Abstract read in the McGill repository record. Full text not read."
+  },
+  {
+    "id": "lemair-2006-facial-protector-impact-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Lemair, Mylene"
+    ],
+    "year": 2006,
+    "title": "Evaluation of impact attenuation of facial protectors in ice hockey helmets",
+    "venue": "McGill University (M.Sc. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/111731",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Three cages and three visors fitted to helmets were tested with blunt impacts on a headform. Face protectors together with helmets substantially reduced peak head acceleration, within safety limits (below 300 g); cages showed lower peak accelerations than visors.",
+    "measured": [
+      {
+        "quantity": "peak acceleration, cages vs visors",
+        "value": "cages lower (p = 0.004)",
+        "population": "headform, blunt impacts",
+        "sample": "3 cages, 3 visors",
+        "quote": "In general, cages showed lower PA than visors (p=0.004)."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=facial%20protectors"
+    ],
+    "topics": [
+      "visor",
+      "cage",
+      "helmet",
+      "impact-attenuation",
+      "face-protection"
+    ],
+    "accessNote": "Abstract read in the McGill repository record. Full text not read."
+  },
+  {
+    "id": "hakim-zadeh-2002-helmet-durability-thesis",
+    "status": "verified",
+    "type": "thesis",
+    "authors": [
+      "Hakim-Zadeh, Roghieh"
+    ],
+    "year": 2002,
+    "title": "Durability of ice hockey helmets to repeated impacts",
+    "venue": "McGill University (M.A. thesis)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://hdl.handle.net/20.500.14905/136498",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Forty-five helmets of five models were impacted up to 50 times at four sites at 40, 50 or 60 J under the CSA drop-test standard. Although all met the CSA standard, attenuation fell substantially beyond three repeated impacts and above 40 J, and multiple-impact durability was poor at the side.",
+    "measured": [
+      {
+        "quantity": "repeated-impact attenuation",
+        "value": "substantially reduced beyond three impacts and above 40 J",
+        "population": "5 helmet models, monorail drop test (CAN/CSA-Z262.1-M90)",
+        "sample": "45 helmets",
+        "quote": "attenuation properties were found to be substantially reduced beyond three repeated impacts and above 40 J impact energy"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://mcgill.scholaris.ca/server/api/discover/search/objects?query=durability%20of%20ice%20hockey%20helmets%20repeated%20impacts"
+    ],
+    "topics": [
+      "helmet",
+      "impact-attenuation",
+      "durability",
+      "standards"
+    ],
+    "accessNote": "Abstract read in the McGill repository record. Full text not read."
+  },
+  {
+    "id": "emerson-2024-xrd-foam-helmet",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Emerson, H. N.",
+      "Claiborne, T. L.",
+      "Liberi, V.",
+      "Kelleran, K. J."
+    ],
+    "year": 2024,
+    "title": "A comparison of sub-concussive impact attenuating capabilities of ice hockey helmets with and without XRD foam",
+    "venue": "Journal of Science and Medicine in Sport",
+    "volume": "27",
+    "issue": "10",
+    "pages": "697-701",
+    "doi": "10.1016/j.jsams.2024.05.005",
+    "url": "https://doi.org/10.1016/j.jsams.2024.05.005",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Helmets with and without XRD foam, with and without an XRD skullcap, were dropped 25 times each onto a Hybrid III headform at sub-concussive levels. The helmet without XRD foam gave the lowest peak linear acceleration; XRD-foam helmets attenuated sub-concussive impacts less well.",
+    "measured": [
+      {
+        "quantity": "peak linear acceleration",
+        "value": "XRD helmet 32.97 ± 0.61 g; XRD helmet + skullcap 21.38 ± 0.76 g; non-XRD helmet 16.10 ± 0.73 g",
+        "population": "laboratory drop tests, left temporal side",
+        "sample": "25 drops per condition",
+        "quote": "The helmet without XRD foam elicited the lowest peak linear accelerations (16.10 ± 0.73 g)"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39013696%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "helmet",
+      "impact-attenuation",
+      "sub-concussive",
+      "materials"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 39013696). Single impact site and one helmet model per condition as far as the abstract shows."
+  },
+  {
+    "id": "norman-1980-face-mask-puck-impact",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Norman, R. W.",
+      "Bishop, P. J.",
+      "Pierrynowski, M. R."
+    ],
+    "year": 1980,
+    "title": "Puck impact response of ice hockey face masks",
+    "venue": "Canadian Journal of Applied Sport Sciences",
+    "volume": "5",
+    "issue": "4",
+    "pages": "208-214",
+    "doi": "",
+    "url": "https://europepmc.org/abstract/MED/7449035",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "New face masks on a headform were struck over the nose or eye by pucks at 11–39 m/s. Peak accelerations stayed below 86 g, but high-speed film showed mask or puck contact with the face at 28 m/s and above, a lower 'safe' velocity than the 32 m/s in the CSA standard then applying.",
+    "measured": [
+      {
+        "quantity": "puck velocity at which mask or puck contacted the face",
+        "value": "28 m/s (60 mph) and above",
+        "population": "new face masks on a headform",
+        "sample": "not stated in abstract",
+        "quote": "The film showed contact of the mask or puck with the face at puck velocities of 28 m/s (60 m.p.h.) and above."
+      },
+      {
+        "quantity": "peak headform acceleration",
+        "value": "never above 86 g",
+        "population": "same",
+        "sample": "not stated",
+        "quote": "Peak accelerations never exceeded 86 G's"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:7449035%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "face-mask",
+      "cage",
+      "puck-impact",
+      "standards"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 7449035). No DOI."
+  },
+  {
+    "id": "nur-2015-goaltender-mask-puck-impact",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Nur, S.",
+      "Kendall, M.",
+      "Clark, J. M.",
+      "Hoshizaki, T. B."
+    ],
+    "year": 2015,
+    "title": "A comparison of the capacity of ice hockey goaltender masks for the protection from puck impacts",
+    "venue": "Sports Biomechanics",
+    "volume": "14",
+    "issue": "4",
+    "pages": "459-469",
+    "doi": "10.1080/14763141.2015.1084035",
+    "url": "https://doi.org/10.1080/14763141.2015.1084035",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Four goaltender masks on a Hybrid III headform were hit by a puck at 25 m/s at three sites. Protection differed by location (the thickest liner was best for side impacts, the thinnest mask for front impacts), but no mask was superior overall, and peak acceleration and force stayed below concussion thresholds.",
+    "measured": [
+      {
+        "quantity": "puck impact speed in test",
+        "value": "25 m/s",
+        "population": "Hybrid III headform, 4 masks, 3 sites",
+        "sample": "4 masks",
+        "quote": "impacted with a hockey puck in three locations at 25 m/s"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26644178%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "goaltender",
+      "goalie-mask",
+      "puck-impact",
+      "impact-attenuation"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 26644178)."
+  },
+  {
+    "id": "cimba-2021-face-shields-cmf-injuries",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Cimba, M. J.",
+      "Labe, B.",
+      "Dazen, C. M.",
+      "Lee, K. C.",
+      "Rose, M. J.",
+      "Heinle, J. T.",
+      "Ford, B. P."
+    ],
+    "year": 2021,
+    "title": "Do Mandatory Face Shields Reduce the Number of Craniomaxillofacial Injuries in the National Hockey League?",
+    "venue": "Journal of Oral and Maxillofacial Surgery",
+    "volume": "79",
+    "issue": "6",
+    "pages": "1313-1318",
+    "doi": "10.1016/j.joms.2021.01.012",
+    "url": "https://doi.org/10.1016/j.joms.2021.01.012",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Using NHL injury databases for 2009–10 to 2016–17 (149 craniomaxillofacial injuries), injuries per season fell after the mandatory visor rule, and upper-face injuries made up a smaller share among visor wearers. Visors did not change games missed once an injury occurred.",
+    "measured": [
+      {
+        "quantity": "craniomaxillofacial injuries per season, after vs before mandatory visor rule",
+        "value": "14.3 vs 30.7 (P = .01)",
+        "population": "NHL players, 2009-10 to 2016-17",
+        "sample": "149 injuries",
+        "quote": "significant decreases in the total number of CMF injuries per season (14.3 vs 30.7, P = .01)"
+      },
+      {
+        "quantity": "upper-face share of CMF injuries, visor vs no visor",
+        "value": "42.9% vs 64.6% (P < .01)",
+        "population": "same",
+        "sample": "149 injuries",
+        "quote": "lower proportion of upper face injuries among all CMF injuries sustained (42.9 vs 64.6%, P < .01)"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33607010%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "visor",
+      "face-shield",
+      "facial-injury",
+      "nhl",
+      "rule-change"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 33607010). Data from public injury databases (NHL Injury Viz, Pro Sports Transactions)."
+  },
+  {
+    "id": "pradeep-2021-nhl-eye-injuries-visor",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Pradeep, T.",
+      "Arun, S.",
+      "Ravipati, A.",
+      "Poudel, B.",
+      "Aradhya, A.",
+      "Pradeep, K."
+    ],
+    "year": 2021,
+    "title": "Eye injuries in the National Hockey League from 2010 to 2018: an analysis of injury rates, mechanisms, and the National Hockey League visor policy",
+    "venue": "Canadian Journal of Ophthalmology",
+    "volume": "56",
+    "issue": "1",
+    "pages": "17-23",
+    "doi": "10.1016/j.jcjo.2020.08.003",
+    "url": "https://doi.org/10.1016/j.jcjo.2020.08.003",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A retrospective review of public NHL injury reports found 31 eye injuries in 2010–2018, causing 233 missed games, with a strong downward trend in eye injuries over the period of widespread visor adoption. Direct puck strikes led to more missed games than stick injuries.",
+    "measured": [
+      {
+        "quantity": "eye injuries 2010–2018",
+        "value": "31 injuries, 233 missed games; trend r = −0.83 (p = 0.01)",
+        "population": "NHL players",
+        "sample": "31 injuries",
+        "quote": "There were 31 total eye injuries causing 233 missed games"
+      },
+      {
+        "quantity": "missed games per injury, puck vs stick",
+        "value": "14.6 vs 4.3",
+        "population": "same",
+        "sample": "31 injuries",
+        "quote": "led to significantly more missed games compared with stick injuries (14.6 vs 4.3)"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32919999%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "visor",
+      "eye-injury",
+      "nhl",
+      "puck-impact"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 32919999). Sources were team reports and transaction websites, not medical records."
+  },
+  {
+    "id": "loyd-2015-neck-guard-cut-resistance",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Loyd, A. M.",
+      "Berglund, L.",
+      "Twardowski, C. P.",
+      "Stuart, M. B.",
+      "Smith, A. M.",
+      "Gaz, D. V.",
+      "Krause, D. A.",
+      "An, K. N.",
+      "Stuart, M. J."
+    ],
+    "year": 2015,
+    "title": "The most cut-resistant neck guard for preventing lacerations to the neck",
+    "venue": "Clinical Journal of Sport Medicine",
+    "volume": "25",
+    "issue": "3",
+    "pages": "254-259",
+    "doi": "10.1097/JSM.0000000000000121",
+    "url": "https://doi.org/10.1097/JSM.0000000000000121",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Forty-six samples of 14 neck-guard types on a neck surrogate were sliced by a sharpened skate blade on a custom machine at 5 m/s. Only one product failed at 300 N, but nearly all failed at 600 N; a 45° blade angle was more likely to cut than 90°, visible damage to a guard did not indicate its cut resistance, and guards with Spectra fibres were the most cut-resistant.",
+    "measured": [
+      {
+        "quantity": "failures at 600 N",
+        "value": "all neck guards failed except Skate Armor and 1 of 3 Reebok 11K samples",
+        "population": "laboratory, neck surrogate, blade speed 5 m/s",
+        "sample": "46 samples of 14 types",
+        "quote": "All of the neck guards failed during 600-N test condition except for the Skate Armor device and 1 of the 3 Reebok 11K devices."
+      },
+      {
+        "quantity": "most cut-resistant material",
+        "value": "Spectra fibres",
+        "population": "same",
+        "sample": "same",
+        "quote": "Neck protectors with Spectra fibers were the most cut resistant."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24949830%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "neck-guard",
+      "laceration",
+      "cut-resistance",
+      "skate-blade"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 24949830). Products tested are those on sale before 2015."
+  },
+  {
+    "id": "wu-2024-upper-body-pads-mobility",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Wu, Y.",
+      "Shen, Y.",
+      "Tian, Y.",
+      "Chen, Q.",
+      "Sun, L."
+    ],
+    "year": 2024,
+    "title": "Quantifying the effects of ice hockey upper body pads on mobility and comfort",
+    "venue": "iScience",
+    "volume": "27",
+    "issue": "1",
+    "pages": "108606",
+    "doi": "10.1016/j.isci.2023.108606",
+    "url": "https://doi.org/10.1016/j.isci.2023.108606",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Nine elite college players did single-joint upper-body movements and wrist and slap shots with no pads and five types of shoulder/elbow pads. All pad types restricted range of motion to different degrees, and range of motion correlated highly with perceived comfort.",
+    "measured": [
+      {
+        "quantity": "conditions",
+        "value": "no pads and five types of shoulder/elbow pads",
+        "population": "elite college-level players",
+        "sample": "n = 9",
+        "quote": "six pad conditions (no S/EPs and five types of S/EPs)"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38169817%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "shoulder-pads",
+      "elbow-pads",
+      "mobility",
+      "comfort"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 38169817). Open access; full text not read."
+  },
+  {
+    "id": "lennartz-2024-protective-equipment-motion",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Lennartz, R.",
+      "Khassetarash, A.",
+      "Nigg, S. R.",
+      "Eskofier, B. M.",
+      "Nigg, B. M."
+    ],
+    "year": 2024,
+    "title": "Neural network and layer-wise relevance propagation reveal how ice hockey protective equipment restricts players' motion",
+    "venue": "PLoS ONE",
+    "volume": "19",
+    "issue": "10",
+    "pages": "e0312268",
+    "doi": "10.1371/journal.pone.0312268",
+    "url": "https://doi.org/10.1371/journal.pone.0312268",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Twenty male players performed four drills with and without protective equipment. Wearing the equipment significantly reduced performance; a neural network on 3D kinematics told the conditions apart mainly from upper-extremity and sagittal-plane variables. The authors recommend equipment that supports knee and hip flexion and lets players keep their arms close to the torso.",
+    "measured": [
+      {
+        "quantity": "effect of full protective equipment",
+        "value": "significantly reduced performance",
+        "population": "male players, four drills",
+        "sample": "n = 20",
+        "quote": "The study indicated that wearing the protective equipment, significantly reduced performance."
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39405314%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "protective-equipment",
+      "mobility",
+      "kinematics",
+      "machine-learning"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 39405314). Open access; size of the performance loss not in the abstract."
+  },
+  {
+    "id": "frayne-2015-goalie-pads-hip",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Frayne, R. J.",
+      "Kelleher, L. K.",
+      "Wegscheider, P. K.",
+      "Dickey, J. P."
+    ],
+    "year": 2015,
+    "title": "Development and verification of a protocol to quantify hip joint kinematics: an evaluation of ice hockey goaltender pads on hip motion",
+    "venue": "The American Journal of Sports Medicine",
+    "volume": "43",
+    "issue": "9",
+    "pages": "2157-2163",
+    "doi": "10.1177/0363546515588941",
+    "url": "https://doi.org/10.1177/0363546515588941",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "A new marker set allowed hip kinematics to be measured under goalie equipment; twelve junior goaltenders did butterfly movements on synthetic ice in four pad conditions. Pad condition did not change peak hip internal rotation but did change butterfly width; on average goaltenders exceeded their active internal-rotation range during the butterfly.",
+    "measured": [
+      {
+        "quantity": "effect of pad condition",
+        "value": "no effect on peak hip internal rotation; significant effect on butterfly width (P = .022)",
+        "population": "junior goaltenders on synthetic ice",
+        "sample": "n = 12",
+        "quote": "There was no significant main effect of goal pad condition on the peak amount of hip internal rotation"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26122387%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "goaltender",
+      "goalie-pads",
+      "hip",
+      "butterfly"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 26122387)."
+  },
+  {
+    "id": "hutchins-2026-water-quality-ice-hardness",
+    "status": "verified",
+    "type": "journal-article",
+    "authors": [
+      "Hutchins, R. H. S.",
+      "Wang, J.",
+      "Impellizzeri, S."
+    ],
+    "year": 2026,
+    "title": "Effect of water quality on ice hardness and skate-to-ice friction in ice rinks",
+    "venue": "Sports Engineering",
+    "volume": "29",
+    "issue": "1",
+    "pages": "7",
+    "doi": "10.1007/s12283-025-00538-z",
+    "url": "https://doi.org/10.1007/s12283-025-00538-z",
+    "abstractRead": true,
+    "accessLevel": "abstract",
+    "finding": "Using nondestructive hardness testing and a skate-to-ice static friction index under controlled rink conditions, colder ice was harder and showed higher static friction. Lower total dissolved solids reduced static friction about as much as a 1 °C warmer ice, ultra-pure water gave softer ice, and the findings support keeping dissolved solids near 80–100 ppm for hockey.",
+    "measured": [
+      {
+        "quantity": "ice temperature effect",
+        "value": "colder ice harder, with higher static friction",
+        "population": "controlled rink conditions",
+        "sample": "not stated in abstract",
+        "quote": "colder ice being harder and exhibiting higher static friction"
+      },
+      {
+        "quantity": "recommended total dissolved solids for hockey rinks",
+        "value": "80 to 100 ppm",
+        "population": "same",
+        "sample": "not stated",
+        "quote": "maintain total dissolved solids near 80 to 100 ppm"
+      }
+    ],
+    "correctionNote": "",
+    "verifiedVia": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41626305%20AND%20SRC:MED&resultType=core&format=json"
+    ],
+    "topics": [
+      "ice-quality",
+      "ice-hardness",
+      "ice-temperature",
+      "friction",
+      "rink"
+    ],
+    "accessNote": "Abstract read via Europe PMC (PMID 41626305). Static friction index, not a sliding friction coefficient. Companion survey of 55 arena managers: Hutchins et al. 2025, Sci Rep 15:13600 (abstract seen, not recorded)."
+  }
+]
