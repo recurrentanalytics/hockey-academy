@@ -40,8 +40,8 @@
   },
   {
     "id": "para.rules.iihfBasis",
-    "kind": "regulation",
-    "league": "World Para Ice Hockey",
+    "kind": "history",
+    "league": "—",
     "edition": "",
     "rule": "",
     "subject": "Rules based on IIHF rules",
@@ -49,7 +49,7 @@
     "quote": "It follows the rules of the International Ice Hockey Federation (IIHF) with modifications.",
     "url": "https://www.paralympic.org/ice-hockey/about",
     "status": "verified",
-    "note": "Source: paralympic.org (official)."
+    "note": "Source: paralympic.org (official). Filed as a documented fact, not a regulation: the source is the governing body’s description of the sport, not a numbered rule."
   },
   {
     "id": "para.history.stockholmLeague1969",
@@ -274,8 +274,8 @@
   },
   {
     "id": "para.eligibility.mixedGender",
-    "kind": "regulation",
-    "league": "World Para Ice Hockey",
+    "kind": "history",
+    "league": "—",
     "edition": "",
     "rule": "",
     "subject": "Men and women on the same teams",
@@ -283,7 +283,7 @@
     "quote": "It is fast-paced, highly physical and played by male and female athletes with a physical impairment in the lower part of the body.",
     "url": "https://www.paralympic.org/ice-hockey/about",
     "status": "verified",
-    "note": "Source: paralympic.org (official). The same page's table counts female players at the Paralympics: 1 in 1994, 0 from 1998 to 2014, 1 in 2018, 1 in 2022. 'Same teams' rests on the roster rule in para.eligibility.femaleRosterBonus."
+    "note": "Source: paralympic.org (official). The same page's table counts female players at the Paralympics: 1 in 1994, 0 from 1998 to 2014, 1 in 2018, 1 in 2022. 'Same teams' rests on the roster rule in para.eligibility.femaleRosterBonus. Filed as a documented fact, not a regulation: the source is the governing body’s description of the sport, not a numbered rule."
   },
   {
     "id": "para.eligibility.femaleRosterBonus",
@@ -315,8 +315,8 @@
   },
   {
     "id": "para.classification.oneSportClass",
-    "kind": "regulation",
-    "league": "World Para Ice Hockey",
+    "kind": "history",
+    "league": "—",
     "edition": "",
     "rule": "",
     "subject": "One sport class",
@@ -324,7 +324,7 @@
     "quote": "In Para Ice Hockey there is only one sport class.",
     "url": "https://www.paralympic.org/ice-hockey/classification",
     "status": "verified",
-    "note": "Source: paralympic.org classification page (official, 'in no way legally binding'). Eligible impairments listed: limb deficiency, impaired muscle power, impaired passive range of motion, ataxia/athetosis/hypertonia, leg length difference."
+    "note": "Source: paralympic.org classification page (official, 'in no way legally binding'). Eligible impairments listed: limb deficiency, impaired muscle power, impaired passive range of motion, ataxia/athetosis/hypertonia, leg length difference. Filed as a documented fact, not a regulation: the source is the governing body’s description of the sport, not a numbered rule."
   },
   {
     "id": "para.classification.mic.limbDeficiency",
@@ -548,8 +548,8 @@
   },
   {
     "id": "para.rules.periods",
-    "kind": "regulation",
-    "league": "World Para Ice Hockey",
+    "kind": "history",
+    "league": "—",
     "edition": "",
     "rule": "",
     "subject": "Game length",
@@ -559,12 +559,12 @@
     "quote": "Ice sledge hockey games consist of three 15-minute periods.",
     "url": "https://www.paralympic.org/ice-hockey/about",
     "status": "verified",
-    "note": "Source: paralympic.org (official). Not read in the 2018-2022 rulebook itself (no text layer); the IPC Ice Sledge Hockey Rule Book v1.5 (2009) says 'three (15) minute actual time periods'."
+    "note": "Source: paralympic.org (official). Not read in the 2018-2022 rulebook itself (no text layer); the IPC Ice Sledge Hockey Rule Book v1.5 (2009) says 'three (15) minute actual time periods'. Filed as a documented fact, not a regulation: the source is the governing body’s description of the sport, not a numbered rule."
   },
   {
     "id": "para.rules.propulsion",
-    "kind": "regulation",
-    "league": "World Para Ice Hockey",
+    "kind": "history",
+    "league": "—",
     "edition": "",
     "rule": "",
     "subject": "How players move and shoot",
@@ -572,6 +572,6 @@
     "quote": "with a quick flip of the wrist, the players are able to propel themselves using the spikes and then play the puck using the blade-end of the sticks.",
     "url": "https://www.paralympic.org/ice-hockey/about",
     "status": "verified",
-    "note": "Source: paralympic.org (official). The page continues: 'A player may use two sticks with blades in order to facilitate stick handling and ambidextrous shooting.' Six players including the goalkeeper per team on the ice."
+    "note": "Source: paralympic.org (official). The page continues: 'A player may use two sticks with blades in order to facilitate stick handling and ambidextrous shooting.' Six players including the goalkeeper per team on the ice. Filed as a documented fact, not a regulation: the source is the governing body’s description of the sport, not a numbered rule."
   }
 ]

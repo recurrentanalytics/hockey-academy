@@ -1,0 +1,46 @@
+import type { Course } from '../../schema.ts';
+
+export const course: Course = {
+  id: 'para-ice-hockey',
+  code: 'HST 711',
+  title: 'Para Ice Hockey',
+  department: 'studies',
+  phase: 7,
+  status: 'open',
+  description: 'The game played on sledges: from a lake south of Stockholm in the early 1960s to the United States’ fifth Paralympic title in a row at Milano Cortina 2026. The course reads the sledge and the double-ended stick in the official rulebook, the changes to the IIHF rules and the foul only this game knows, the single sport class and its minimum impairment criteria, and the small body of science on players who move with their arms — and it says plainly where that science stops.',
+  outcomes: [
+    'Describe the equipment and the principal rules of para ice hockey, with the rule that sets each value.',
+    'Explain how propulsion with the arms changes skating, shooting and space, and what has been measured about it.',
+    'Outline the governance of the sport and its Paralympic and world-championship history, with dates and sources.',
+    'Evaluate what the research on para ice hockey can and cannot say, given its samples and designs.',
+  ],
+  prerequisites: ['rules-and-rink', 'history-of-the-game'],
+  lessons: [
+    'para-ice-hockey.1-from-stockholm',
+    'para-ice-hockey.2-sledge-and-sticks',
+    'para-ice-hockey.3-the-rules-changed',
+    'para-ice-hockey.4-who-may-play',
+    'para-ice-hockey.5-what-was-measured',
+    'para-ice-hockey.6-seminar-one-class',
+    'para-ice-hockey.7-lab-read-the-studies',
+  ],
+  examTaskIds: [
+    'para-ice-hockey.paralympic-debut',
+    'para-ice-hockey.usa-titles',
+    'para-ice-hockey.frame-height',
+    'para-ice-hockey.curve-difference',
+    'para-ice-hockey.teeing',
+    'para-ice-hockey.roster',
+    'para-ice-hockey.leg-length',
+    'para-ice-hockey.injury-rate',
+    'para-ice-hockey.strength-class',
+    'para-ice-hockey.explain-sledge',
+    'para-ice-hockey.class-critique',
+    'para-ice-hockey.studies-report',
+  ],
+  research: {
+    question: 'How does a game played with the arms differ from a game played with the legs?',
+    brief: 'From the Library’s para ice hockey studies and the course’s rule records, list what is known about propulsion, speed and fatigue on a sledge, with sample and design for each. Then name one question of the standing game — shooting, passing, or the distances players cover — on which nothing has been measured for sledges, and design the study: who, how many, what is measured and with which instrument, and what result would show that the sledge game differs.',
+  },
+  crossLinks: ['history-of-the-game', 'international-hockey', 'womens-hockey', 'rules-and-rink', 'skating-stride'],
+};

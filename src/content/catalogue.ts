@@ -466,16 +466,6 @@ const ENTRIES: Entry[] = [
     subjects: ['NHL and European league structures', 'Sport economics', 'Organizations'],
   },
   {
-    id: 'para-ice-hockey', code: 'HST 711', title: 'Para Ice Hockey', department: 'studies', phase: 7,
-    description: 'The game played on sledges: its origins, its rules and equipment, its classification system and its place in the Paralympic movement. The course studies how the principles of play carry over when the means of movement change.',
-    outcomes: [
-      'Describe the equipment and the principal rules of para ice hockey.',
-      'Explain how propulsion on a sledge changes skating, shooting and space.',
-      'Outline the governance of the sport and its Paralympic history.',
-    ],
-    prerequisites: ['rules-and-rink', 'history-of-the-game'], subjects: ['Para ice hockey'],
-  },
-  {
     id: 'equipment-evolution', code: 'HST 720', title: 'The Evolution of Equipment', department: 'studies', phase: 7,
     description: 'How skates, sticks, goaltending equipment, protection and the ice itself have changed, and how the game changed with them. The course reads equipment history as an exchange between technology, safety and the rulebook.',
     outcomes: [
@@ -558,6 +548,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'hockey-world-today': ['NHL and European league structures', 'Organizations'],
   'international-hockey': ['International hockey cultures', 'International competitions', 'Comparative traditions', 'Organizations'],
   'womens-hockey': ['Women’s hockey'],
+  'para-ice-hockey': ['Para ice hockey'],
   'skating-edges': ['Edge control', 'Turning and transitions', 'Balance and body positioning', 'Acceleration and deceleration'],
   'shooting-mechanics': ['Shooting mechanics', 'Stick mechanics'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
