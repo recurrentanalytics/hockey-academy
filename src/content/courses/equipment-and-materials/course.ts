@@ -1,0 +1,45 @@
+import type { Course } from '../../schema.ts';
+
+export const course: Course = {
+  id: 'equipment-and-materials',
+  code: 'SKB 220',
+  title: 'Equipment and Material Science',
+  department: 'skills',
+  phase: 2,
+  status: 'open',
+  description: 'The materials of the game — ice, steel, wood and composite, rubber, foam and fibre — and what each does. The course reads what laboratories measured on rink ice, blade hollows and profiles, sticks, pucks, helmets, masks and neck guards; what the NHL and IIHF books regulate and what they leave to the manufacturer; and why so many changes of equipment show up in a laboratory and not on the clock.',
+  outcomes: [
+    'Relate ice temperature and preparation to friction and hardness, building on the explanations of slipperiness in Biomechanics I.',
+    'Relate the construction of a stick, a skate blade or a puck to its mechanical behaviour, with the measurements that show it.',
+    'Explain how protective equipment attenuates an impact or resists a cut, and what an equipment standard does and does not guarantee.',
+    'Identify which properties of equipment the rulebooks regulate, and which they leave open.',
+  ],
+  prerequisites: ['rules-and-rink', 'biomechanics-of-movement'],
+  lessons: [
+    'equipment-and-materials.1-made-ice',
+    'equipment-and-materials.2-steel',
+    'equipment-and-materials.3-the-stick',
+    'equipment-and-materials.4-rubber',
+    'equipment-and-materials.5-protection',
+    'equipment-and-materials.6-seminar-does-equipment-make-the-player',
+    'equipment-and-materials.7-lab-two-sticks',
+  ],
+  examTaskIds: [
+    'equipment-and-materials.glaciarium',
+    'equipment-and-materials.ice-solids',
+    'equipment-and-materials.hollow',
+    'equipment-and-materials.skate-parts',
+    'equipment-and-materials.players-or-sticks',
+    'equipment-and-materials.rebound',
+    'equipment-and-materials.visor-injuries',
+    'equipment-and-materials.visor-class',
+    'equipment-and-materials.explain-regulated',
+    'equipment-and-materials.faster-blade',
+    'equipment-and-materials.stick-report',
+  ],
+  research: {
+    question: 'Does a change of equipment change the game, or only the laboratory?',
+    brief: 'Choose one piece of equipment — blade hollow, blade profile, stick construction, puck temperature or a protective pad. From the Library, list each study with its sample, its setting (laboratory, on ice, game) and its result. Say which results were measured on players in play, and where a laboratory effect was not found again on the ice. Then design an on-ice study that could find the effect if it exists: who, how many, which conditions in which order, and what would count as a difference that matters.',
+  },
+  crossLinks: ['biomechanics-of-movement', 'skating-edges', 'shooting-mechanics', 'rules-and-rink'],
+};

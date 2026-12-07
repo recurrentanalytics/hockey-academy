@@ -44,16 +44,6 @@ const ENTRIES: Entry[] = [
     prerequisites: ['hockey-knowledge'], subjects: ['Puckhandling', 'Stick mechanics', 'Passing and receiving'],
   },
   {
-    id: 'equipment-and-materials', code: 'SKB 220', title: 'Equipment and Material Science', department: 'skills', phase: 2,
-    description: 'The materials of the game: ice, steel, composite shafts, rubber and protective foams. The course studies how the properties of each material shape what players can do and what the rules permit.',
-    outcomes: [
-      'Relate ice temperature and preparation to blade friction, building on the explanations of slipperiness in SSP 201.',
-      'Relate the construction of a stick or a skate blade to its mechanical behaviour.',
-      'Identify which properties of equipment the rulebooks regulate, and which they leave open.',
-    ],
-    prerequisites: ['rules-and-rink', 'biomechanics-of-movement'], subjects: ['Equipment and material science'],
-  },
-  {
     id: 'goaltending-geometry', code: 'SKB 230', title: 'Goaltending I: The Geometry of the Save', department: 'skills', phase: 2,
     description: 'Goaltending as a problem of angles: the shooter, the goal and the body between them. The course studies depth, angle and coverage as geometric quantities before any technique is named.',
     outcomes: [
@@ -549,6 +539,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'international-hockey': ['International hockey cultures', 'International competitions', 'Comparative traditions', 'Organizations'],
   'womens-hockey': ['Women’s hockey'],
   'para-ice-hockey': ['Para ice hockey'],
+  'equipment-and-materials': ['Equipment and material science'],
   'skating-edges': ['Edge control', 'Turning and transitions', 'Balance and body positioning', 'Acceleration and deceleration'],
   'shooting-mechanics': ['Shooting mechanics', 'Stick mechanics'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],
