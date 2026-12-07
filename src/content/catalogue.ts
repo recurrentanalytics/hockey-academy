@@ -34,16 +34,6 @@ const ENTRIES: Entry[] = [
     prerequisites: ['hockey-knowledge'], subjects: ['Biomechanics'],
   },
   {
-    id: 'stick-and-puck', code: 'SKB 210', title: 'The Stick and the Puck: Handling, Passing and Receiving', department: 'skills', phase: 2,
-    description: 'The stick as a lever and a spring, and the puck as an object that slides, rolls and rebounds. The course studies how a player controls, moves, passes and receives the puck, and what the stick contributes to each.',
-    outcomes: [
-      'Describe the stick as a mechanical system: lever, flex and blade.',
-      'Explain what makes a pass receivable, in terms of speed, placement and timing.',
-      'Analyse a puckhandling movement for how it protects or exposes the puck.',
-    ],
-    prerequisites: ['hockey-knowledge'], subjects: ['Puckhandling', 'Stick mechanics', 'Passing and receiving'],
-  },
-  {
     id: 'goaltending-geometry', code: 'SKB 230', title: 'Goaltending I: The Geometry of the Save', department: 'skills', phase: 2,
     description: 'Goaltending as a problem of angles: the shooter, the goal and the body between them. The course studies depth, angle and coverage as geometric quantities before any technique is named.',
     outcomes: [
@@ -530,6 +520,7 @@ const FOUNDATION_SUBJECTS: Record<string, string[]> = {
   'para-ice-hockey': ['Para ice hockey'],
   'equipment-and-materials': ['Equipment and material science'],
   'equipment-evolution': ['Equipment evolution'],
+  'stick-and-puck': ['Puckhandling', 'Stick mechanics', 'Passing and receiving'],
   'skating-edges': ['Edge control', 'Turning and transitions', 'Balance and body positioning', 'Acceleration and deceleration'],
   'shooting-mechanics': ['Shooting mechanics', 'Stick mechanics'],
   'skating-stride': ['Skating mechanics', 'Acceleration and deceleration', 'Movement efficiency'],

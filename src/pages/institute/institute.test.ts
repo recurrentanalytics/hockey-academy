@@ -10,14 +10,15 @@ import { layout, neighbourhood, overview, sideOf } from './graph.ts';
 import { emptyPlan, reviewPlan, supervisorPrompt } from './research.ts';
 import { inlineTokens, plainText } from './inlineTokens.ts';
 
-const FOUNDATION_PHASE: Record<string, number> = { 'rules-and-rink': 1, 'hockey-knowledge': 1, 'positions-and-structure': 1, 'first-statistics': 1, 'principles-of-play': 3, forechecking: 3, 'watching-the-game': 1, 'history-of-the-game': 1, 'hockey-world-today': 1, 'skating-stride': 2, 'international-hockey': 7, 'womens-hockey': 7, 'skating-edges': 2, 'shooting-mechanics': 2, 'para-ice-hockey': 7, 'equipment-and-materials': 2, 'equipment-evolution': 7 };
+const FOUNDATION_PHASE: Record<string, number> = { 'rules-and-rink': 1, 'hockey-knowledge': 1, 'positions-and-structure': 1, 'first-statistics': 1, 'principles-of-play': 3, forechecking: 3, 'watching-the-game': 1, 'history-of-the-game': 1, 'hockey-world-today': 1, 'skating-stride': 2, 'international-hockey': 7, 'womens-hockey': 7, 'skating-edges': 2, 'shooting-mechanics': 2, 'para-ice-hockey': 7, 'equipment-and-materials': 2, 'equipment-evolution': 7, 'stick-and-puck': 2 };
 const stub = (id: string): Course => ({ id, code: id, title: id, department: 'studies', phase: FOUNDATION_PHASE[id], status: 'in-preparation', description: '', outcomes: [], prerequisites: [], lessons: [], examTaskIds: [] });
 
 describe('catalogue', () => {
   const all = [...FOUNDATION_COURSE_IDS.map(stub), ...CATALOGUE];
   it('is a coherent announced curriculum', () => {
-    expect(CATALOGUE.length).toBeGreaterThanOrEqual(45);
-    expect(CATALOGUE.length).toBeLessThanOrEqual(60);
+    // courses leave the catalogue as they open; the curriculum as a whole keeps its size
+    expect(all.length).toBeGreaterThanOrEqual(60);
+    expect(all.length).toBeLessThanOrEqual(75);
     expect(new Set(CATALOGUE.map((c) => c.id)).size).toBe(CATALOGUE.length);
     expect(new Set(CATALOGUE.map((c) => c.code)).size).toBe(CATALOGUE.length);
     for (const c of CATALOGUE) {

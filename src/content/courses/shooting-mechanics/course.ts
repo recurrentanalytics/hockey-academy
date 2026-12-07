@@ -14,8 +14,7 @@ export const course: Course = {
     'Relate release time, puck speed and accuracy as competing demands on a shot, using flight time and the reaction budget.',
     'Report what a published study of shooting measured without overstating it, and say where studies of stick stiffness conflict.',
   ],
-  // The catalogue named stick-and-puck (SKB 210); until that course opens, the stick model of Biomechanics I is the foundation.
-  prerequisites: ['biomechanics-of-movement'],
+  prerequisites: ['stick-and-puck', 'biomechanics-of-movement'],
   lessons: [
     'shooting-mechanics.1-three-shots',
     'shooting-mechanics.2-the-stick-as-a-spring',
