@@ -141,7 +141,7 @@ export default function ThreeLab() {
             curve through the keyframes, at rest only at the start, at the end, and where the drawing has a skater stand or turn back; the vectors on
             the ice show that curve, not a skater’s real stride.
           </ModelNote>
-          <Panel title="Compare">
+          <Panel fold title="Compare">
             <div className="stack" style={{ gap: 'var(--s-2)' }}>
               <Toggle label="Show a second scenario alongside" checked={!!compareId}
                 onChange={(v) => setCompareId(v ? (LIBRARY.find((x) => x.family === s.family && x.id !== s.id) ?? LIBRARY.find((x) => x.id !== s.id)!).id : null)} />

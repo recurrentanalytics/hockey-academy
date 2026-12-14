@@ -53,6 +53,15 @@ export function Segmented<T extends string>({ options, value, onChange, label }:
   );
 }
 
+/** Views of one page, as links: each view has its own address, so Back works and a view can be linked to. */
+export function ViewTabs({ items, current, label }: { items: readonly { id: string; label: string; href: string; count?: number }[]; current: string; label: string }) {
+  return (
+    <nav className="view-tabs" aria-label={label}>
+      {items.map((t) => <a key={t.id} href={t.href} aria-current={t.id === current ? 'page' : undefined}>{t.label}{t.count !== undefined ? <span className="n">{t.count}</span> : null}</a>)}
+    </nav>
+  );
+}
+
 export function Slider({ label, value, min, max, step = 1, unit = '', onChange, format, hint }: {
   label: string; value: number; min: number; max: number; step?: number; unit?: string;
   onChange: (v: number) => void; format?: (v: number) => string; hint?: ReactNode;
@@ -104,7 +113,19 @@ export function PageHeader({ code, title, lede, children }: { code: string; titl
   );
 }
 
-export function Panel({ title, actions, children, flush, className = '' }: { title?: ReactNode; actions?: ReactNode; children: ReactNode; flush?: boolean; className?: string }) {
+/** True on a phone-sized screen, read once when the component mounts. */
+const narrowNow = () => typeof window !== 'undefined' && !!window.matchMedia?.('(max-width: 900px)').matches;
+
+/** A panel. With `fold`, it is a secondary panel: open on a wide screen, folded to its title on a phone. */
+export function Panel({ title, actions, children, flush, className = '', fold }: { title?: ReactNode; actions?: ReactNode; children: ReactNode; flush?: boolean; className?: string; fold?: boolean }) {
+  if (fold && title) {
+    return (
+      <details className={`panel panel-fold ${flush ? 'flush' : ''} ${className}`} open={!narrowNow()}>
+        <summary>{<h3>{title}</h3>}{actions ? <div className="row">{actions}</div> : null}</summary>
+        <div className="panel-body">{children}</div>
+      </details>
+    );
+  }
   return (
     <section className={`panel ${flush ? 'flush' : ''} ${className}`}>
       {title || actions ? <header>{title ? <h3>{title}</h3> : <span />}{actions ? <div className="row">{actions}</div> : null}</header> : null}

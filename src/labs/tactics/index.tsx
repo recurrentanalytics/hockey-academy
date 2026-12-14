@@ -276,7 +276,7 @@ export default function TacticsLab() {
           ) : null}
 
           {tab === 'notes' ? (
-            <Panel title="Coaching notes">
+            <Panel fold title="Coaching notes">
               <div className="stack" style={{ gap: 'var(--s-2)' }}>
                 <textarea rows={8} value={s.notes} onFocus={ed.begin} onChange={(e) => ed.change({ ...s, notes: e.target.value })}
                   placeholder="What is the structure trying to take away? What does it concede? What would you change, and what does the model say about it?" />
@@ -289,7 +289,7 @@ export default function TacticsLab() {
             </Panel>
           ) : null}
 
-          <Panel title="Compare">
+          <Panel fold title="Compare">
             <div className="stack" style={{ gap: 'var(--s-2)' }}>
               <Toggle label="Show a second scenario alongside" checked={!!compareId}
                 onChange={(v) => setCompareId(v ? (LIBRARY.find((x) => x.family === s.family && x.id !== s.id) ?? LIBRARY.find((x) => x.id !== s.id)!).id : null)} />

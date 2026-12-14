@@ -83,6 +83,20 @@ each with a German equivalent — 133 established terms and 66 renderings of the
 
 ### Rooms
 
+The rooms fall into five parts, by what one comes to do:
+
+| Part | Rooms |
+|---|---|
+| **Today** | Academy (continue, daily training, standing, progress in detail), Records & Settings |
+| **Learn** | Curriculum (path · courses · coverage), Lecture Hall, Examination Office, Academic Transcript (overview · concepts · evidence), Faculty Office |
+| **Watch** | Your Team, Game Log, Exhibition |
+| **Explore** | Atlas, Research Library (sources · rules & facts · glossary), Almanac |
+| **Labs** | the seven laboratories |
+
+On a phone the five parts sit in a bar at the bottom and the rooms of the current part as tabs above the page; a part
+returns to the room last open in it. Long lists fold to one line per group, and long pages show their parts as views
+with their own address, so Back works and a view can be linked. Nothing is left out: folded is not removed.
+
 | Room | Status |
 |---|---|
 | Academy, Curriculum, Atlas, Research Library | open |

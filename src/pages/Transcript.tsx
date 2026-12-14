@@ -1,6 +1,6 @@
 /** Academic Transcript: the student's standing, derived from the evidence ledger and nothing else. */
 import { Fragment, useMemo, useState } from 'react';
-import { Button, Empty, LevelMeter, PageHeader, Select, fmt } from '../ui/index.tsx';
+import { Button, Empty, LevelMeter, PageHeader, Select, ViewTabs, fmt } from '../ui/index.tsx';
 import { href, useRoute } from '../app/router.ts';
 import { useSettings } from '../app/settings.ts';
 import { DEPARTMENTS } from '../content/institution.ts';
@@ -24,8 +24,12 @@ export default function Page() {
   const cat = catalog(), ledger = useLedger(), progress = useProgress(), settings = useSettings();
   const comp = useMemo(() => new Map(cat.concepts.map((c) => [c.id, competencyFor(c.id, ledger)])), [ledger]); // eslint-disable-line
   const name = (id: string) => cat.concept(id)?.name ?? id;
+  // Printing shows every part with every department open, so the printed transcript is complete.
+  const [printing, setPrinting] = useState(false);
+  const printAll = () => { setPrinting(true); setTimeout(() => { window.print(); setPrinting(false); }, 50); };
   if (params.concept) return <ConceptDetail id={params.concept} ledger={ledger} />;
 
+  const view = params.view === 'concepts' || params.view === 'evidence' ? params.view : 'overview';
   const open = cat.openCourses();
   const inCourse = new Set(open.flatMap((c) => cat.conceptsOf(c)));
   const hist = levelHistogram(comp.values()), most = Math.max(1, ...hist);
@@ -54,9 +58,16 @@ export default function Page() {
       <PageHeader code="12 · Academic Transcript" title="Academic Transcript" lede="Competency levels are never asserted; each is derived from the evidence on file. Hatched meters rest on self-assessed work." />
       <div className="spread">
         <p className="small muted">{settings.studentName ? `${settings.studentName} · ` : ''}Issued {fmt.date(new Date().toISOString())} · {ledger.length} {ledger.length === 1 ? "piece" : "pieces"} of evidence · {cat.concepts.length} concepts in the Atlas</p>
-        <div className="row st-noprint"><Button small variant="ghost" onClick={exportJson}>Export as JSON</Button><Button small variant="ghost" onClick={() => window.print()}>Print</Button></div>
+        <div className="row st-noprint"><Button small variant="ghost" onClick={exportJson}>Export as JSON</Button><Button small variant="ghost" onClick={printAll}>Print</Button></div>
       </div>
 
+      <ViewTabs label="Parts of the transcript" current={view} items={[
+        { id: 'overview', label: 'Overview', href: href('transcript') },
+        { id: 'concepts', label: 'Concepts', href: href('transcript', { view: 'concepts' }), count: cat.concepts.length },
+        { id: 'evidence', label: 'Evidence', href: href('transcript', { view: 'evidence' }), count: ledger.length },
+      ]} />
+
+      {view === 'overview' || printing ? <>
       <h2>Courses</h2>
       {open.length ? (
         <div className="tbl-wrap"><table className="tbl">
@@ -71,22 +82,29 @@ export default function Page() {
       </div>
       <p className="small faint measure">Level 1 needs {RULES.recallItems} recall items at {fmt.pct(RULES.recallAccuracy)} recent accuracy; levels 2 and 3 a rubric-graded explanation and analysis at {fmt.pct(RULES.pass)}; level 4 an Examiner-graded laboratory artefact; level 5 a defended critique or paper at {fmt.pct(RULES.passTop)}.</p>
 
+      </> : null}
+
+      {view === 'concepts' || printing ? <>
       <h2>Standing by department</h2>
       {DEPARTMENTS.map((d) => {
         const courses = open.filter((c) => c.department === d.id);
         const other = cat.concepts.filter((k) => k.department === d.id && !inCourse.has(k.id)).map((k) => k.id);
         if (!courses.length && !other.length) return null;
         return (
-          <section key={d.id}>
-            <h3><span className="mono faint">{d.numeral}</span> {d.name}</h3>
+          <details key={d.id} className="fold" open={printing}>
+            <summary><span className="mono">{d.numeral}</span><span className="fold-t">{d.name}</span><span className="fold-d">{courses.length} {courses.length === 1 ? 'course' : 'courses'} · {cat.concepts.filter((k) => k.department === d.id).length} concepts</span></summary>
             {courses.map((c) => <div key={c.id}><p className="label">{c.code} · {c.title}</p>{rows(cat.conceptsOf(c))}</div>)}
             {other.length ? <div><p className="label">Further concepts of the department</p>{rows(other)}</div> : null}
-          </section>
+          </details>
         );
       })}
 
+      </> : null}
+
+      {view === 'evidence' || printing ? <>
       <h2>Evidence ledger</h2>
       <Ledger ledger={ledger} />
+      </> : null}
     </div>
   );
 }

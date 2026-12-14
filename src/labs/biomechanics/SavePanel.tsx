@@ -46,7 +46,7 @@ export function SavePanel({ def, params, summary, standard, onLoad }: {
   };
 
   return (
-    <Panel title="Laboratory notebook">
+    <Panel fold title="Laboratory notebook">
       <div className="bm-save">
         <div className="field">
           <label className="label" htmlFor="bm-title">Title of this parameter set</label>

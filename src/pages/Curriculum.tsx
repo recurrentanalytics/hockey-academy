@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import './institute/institute.css';
 import { COURSES, LESSONS, TASKS, course as courseById, lessonsOf } from '../content/index.ts';
 import { DEPARTMENTS, PHASES } from '../content/institution.ts';
@@ -7,7 +7,7 @@ import { href, navigate, useRoute } from '../app/router.ts';
 import { useLedger } from '../learning/ledger.ts';
 import { courseStanding, useProgress, type CourseStanding } from '../learning/progress.ts';
 import { FORMAT_LABEL, type ExamFormat } from '../learning/types.ts';
-import { Empty, LinkButton, PageHeader, Select, Tag, fmt } from '../ui/index.tsx';
+import { Empty, LinkButton, PageHeader, Select, Tag, ViewTabs, fmt } from '../ui/index.tsx';
 import { countBy, coverageMatrix, unlocks } from './institute/audit.ts';
 import { currentLevel, levelProgress, pathState, type PathState } from '../learning/standing.ts';
 import { LEVELS, STRAND_AIM, STRAND_LABEL, nextOnPath, type Strand } from '../content/path.ts';
@@ -52,11 +52,13 @@ function LearningPath() {
               <span className="path-track"><i className="o" style={{ width: `${(p.open / p.total) * 100}%` }} /><i className="e" style={{ width: `${(p.examined / p.total) * 100}%` }} /></span>
               <span className="small faint">{p.examined}/{p.total} examined · {p.open} open</span>
             </div>
+            <details className="path-courses" open={l.id === here.id}><summary className="small">The {p.total} courses</summary>
             {(Object.keys(STRAND_LABEL) as Strand[]).map((k) => l.courses[k].length ? (
               <div key={k} className="path-strand"><div className="label">{STRAND_LABEL[k]}</div>
                 <ol>{l.courses[k].map((id) => { const c = courseById(id)!; const m = pathState(c, state(c), examined); return (
                   <li key={id} data-mark={m} data-next={next.open?.id === id || undefined}><i className="path-mark" data-mark={m} title={MARK[m]} aria-hidden="true" /><a href={href('curriculum', { course: id })}><span className="mono">{c.code}</span> {c.title}</a><span className="sr-only"> — {MARK[m]}</span></li>); })}</ol>
               </div>) : null)}
+            </details>
           </div>); })}
       </div>
     </section>
@@ -70,21 +72,32 @@ function Overview() {
   const filter = (DEPARTMENTS.some((d) => d.id === params.dept) ? params.dept : '') as DepartmentId | '';
   const matrix = useMemo(() => coverageMatrix(COURSES, PHASES.map((p) => p.id), DEPARTMENTS.map((d) => d.id)), []);
   const open = COURSES.filter((c) => c.status === 'open').length;
+  const view = params.view === 'courses' || params.view === 'coverage' ? params.view : params.dept || params.phase ? 'courses' : 'path';
+  const phase = PHASES.some((p) => String(p.id) === params.phase) ? Number(params.phase) : null;
+  useEffect(() => { if (view === 'courses' && phase) document.getElementById(`phase-${phase}`)?.scrollIntoView(); }, [view, phase]);
+  const inPhase = (id: number) => COURSES.filter((c) => c.phase === id && (!filter || c.department === filter));
   return (
     <div className="page">
       <PageHeader code="01 · Curriculum" title="Curriculum"
         lede={<>Eight phases, seven departments. {open} {open === 1 ? 'course is' : 'courses are'} open and can be studied; {COURSES.length - open} are announced and in preparation. An announced course has a description and outcomes, and nothing else yet.</>} />
 
-      <LearningPath />
+      <ViewTabs label="Views of the curriculum" current={view} items={[
+        { id: 'path', label: 'Path', href: href('curriculum') },
+        { id: 'courses', label: 'Courses', href: href('curriculum', { view: 'courses' }), count: COURSES.length },
+        { id: 'coverage', label: 'Coverage', href: href('curriculum', { view: 'coverage' }) },
+      ]} />
 
-      <h2 className="rule-top" style={{ marginTop: 'var(--s-8)' }}>Phases and departments</h2>
+      {view === 'path' ? <LearningPath /> : null}
+
+      {view === 'coverage' ? (
       <section aria-label="Coverage by phase and department">
+        <h2 className="rule-top">Phases and departments</h2>
         <div className="ins-scroll">
           <table className="ins-matrix">
-            <thead><tr><th>Phase</th>{DEPARTMENTS.map((d) => <th key={d.id} title={d.name}><a href={href('curriculum', { dept: d.id })} style={{ color: 'inherit' }}>{d.prefix}</a></th>)}</tr></thead>
+            <thead><tr><th>Phase</th>{DEPARTMENTS.map((d) => <th key={d.id} title={d.name}><a href={href('curriculum', { view: 'courses', dept: d.id })} style={{ color: 'inherit' }}>{d.prefix}</a></th>)}</tr></thead>
             <tbody>
               {PHASES.map((p, pi) => (
-                <tr key={p.id}><th scope="row"><a href={`#curriculum-phase-${p.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(`phase-${p.id}`)?.scrollIntoView({ behavior: 'smooth' }); }} style={{ color: 'inherit', textDecoration: 'none' }}>{p.id} · {p.title}</a></th>
+                <tr key={p.id}><th scope="row"><a href={href('curriculum', { view: 'courses', phase: String(p.id) })} style={{ color: 'inherit', textDecoration: 'none' }}>{p.id} · {p.title}</a></th>
                   {matrix[pi].map((cell, di) => (
                     <td key={di} title={[...cell.open, ...cell.prep].map((c) => `${c.code} ${c.title}`).join('\n')} aria-label={`${cell.open.length} open, ${cell.prep.length} in preparation`}>
                       {cell.open.map((c) => <i key={c.id} className="o" />)}{cell.prep.map((c) => <i key={c.id} />)}
@@ -96,19 +109,24 @@ function Overview() {
             </tbody>
           </table>
         </div>
-        <p className="small faint" style={{ marginTop: 8 }}>Filled square: open course. Dashed square: in preparation. Figures: open / announced in total.</p>
+        <p className="small faint" style={{ marginTop: 8 }}>Filled square: open course. Dashed square: in preparation. Figures: open / announced in total. A phase or a department opens its courses.</p>
       </section>
+      ) : null}
 
-      <div className="ins-tools" style={{ marginTop: 'var(--s-6)', marginBottom: 0 }}>
-        <Select label="Department" value={filter} onChange={(v) => navigate('curriculum', { dept: v }, true)}
+      {view === 'courses' ? <>
+      <div className="ins-tools" style={{ marginBottom: 0 }}>
+        <Select label="Department" value={filter} onChange={(v) => navigate('curriculum', { view: 'courses', dept: v }, true)}
           options={[{ value: '', label: 'All departments' }, ...DEPARTMENTS.map((d) => ({ value: d.id, label: `${d.numeral} · ${d.name}` }))]} />
         {filter ? <p className="small muted" style={{ margin: 0, flex: '2 1 300px' }}>{dept(filter).aim}</p> : null}
       </div>
 
-      {PHASES.map((p) => {
-        const cs = COURSES.filter((c) => c.phase === p.id && (!filter || c.department === filter));
+      {PHASES.map((p, pi) => {
+        const cs = inPhase(p.id);
+        const openHere = cs.filter((c) => c.status === 'open').length;
         return (
-          <section key={p.id} id={`phase-${p.id}`} className="ins-phase">
+          <details key={p.id} id={`phase-${p.id}`} className="fold ins-phase-fold" open={phase ? phase === p.id : pi === 0 || !!filter}>
+            <summary><span className="mono">{p.id}</span><span className="fold-t">{p.title}</span><span className="fold-d">{openHere}/{cs.length} open</span></summary>
+          <section className="ins-phase">
             <header><span className="ins-big">{p.id}</span><h2>{p.title}</h2><p>{p.aim}</p></header>
             {cs.length ? cs.map((c) => {
               const st = c.status === 'open' ? courseStanding(c, progress, ledger) : null;
@@ -127,8 +145,10 @@ function Overview() {
               );
             }) : <p className="faint small">No course of this department in this phase.</p>}
           </section>
+          </details>
         );
       })}
+      </> : null}
     </div>
   );
 }

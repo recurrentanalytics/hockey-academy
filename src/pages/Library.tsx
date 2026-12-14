@@ -5,7 +5,7 @@ import { REFERENCES, RULE_FACTS, fullCite, ruleCite, shortCite } from '../conten
 import type { Reference, RuleFact } from '../content/schema.ts';
 import { href, navigate, useRoute } from '../app/router.ts';
 import { records, useRecord, type Doc } from '../records/store.ts';
-import { Empty, PageHeader, Segmented, Select, Tag } from '../ui/index.tsx';
+import { Button, Empty, PageHeader, Segmented, Select, Tag, ViewTabs } from '../ui/index.tsx';
 import { ACCESS_LABEL, accessOf, citationIndex, filterReferences, pairRules, ruleSubject, type Access, type Use } from './institute/audit.ts';
 
 type Tab = 'sources' | 'rules' | 'glossary';
@@ -61,6 +61,14 @@ function RefRow({ r, uses, open }: { r: Reference; uses?: Use[]; open: boolean }
   );
 }
 
+/** Long lists show a first page and grow on request; a record linked to directly is always within reach. */
+function useShown(total: number, step = 30, mustShow = -1) {
+  const [n, setN] = useState(step);
+  const shown = Math.max(n, mustShow + 1);
+  const more = shown < total ? <div className="lib-more"><Button variant="ghost" onClick={() => setN(shown + step)}>Show {Math.min(step, total - shown)} more</Button><span className="small faint">{shown} of {total} shown</span></div> : null;
+  return { shown, more };
+}
+
 function Sources({ q, refId, uses }: { q: string; refId?: string; uses: Map<string, Use[]> }) {
   const [f, setF] = useState({ author: '', type: '', topic: '', access: '', status: '', from: '', to: '' });
   const set = (k: keyof typeof f) => (v: string) => setF((s) => ({ ...s, [k]: v }));
@@ -69,29 +77,35 @@ function Sources({ q, refId, uses }: { q: string; refId?: string; uses: Map<stri
   const list = useMemo(() => filterReferences(REFERENCES, { q, ...f, yearFrom: Number(f.from) || undefined, yearTo: Number(f.to) || undefined }), [q, f]);
   const lost = REFERENCES.filter((r) => r.status === 'not_found');
   const n = (a: Access) => citable.filter((r) => accessOf(r) === a).length;
+  const page = useShown(list.length, 30, refId ? list.findIndex((r) => r.id === refId) : -1);
+  const extra = !!(f.author || f.type || f.topic || f.status || f.from || f.to);
   useEffect(() => { if (refId) document.getElementById(`ref-${refId}`)?.scrollIntoView({ block: 'start' }); }, [refId]);
   return (
     <>
       <p className="small muted measure">{citable.length} works may be cited: {n('full-text')} read in full, {n('abstract')} by abstract, {n('bibliographic-only')} confirmed bibliographically only. The label on each record says how much of the work was actually read.</p>
       <div className="ins-tools">
         <div className="field q"><label className="label" htmlFor="lib-q">Search</label><input id="lib-q" type="search" value={q} placeholder="Title, finding, venue, topic" onChange={(e) => navigate('library', { tab: 'sources', q: e.target.value }, true)} /></div>
-        <div className="field"><label className="label" htmlFor="lib-a">Author</label><input id="lib-a" type="text" value={f.author} onChange={(e) => set('author')(e.target.value)} /></div>
         <Select label="Access" value={f.access} onChange={set('access')} options={[{ value: '', label: 'Any' }, ...(Object.keys(ACCESS_LABEL) as Access[]).map((a) => ({ value: a, label: ACCESS_LABEL[a] }))]} />
+      </div>
+      <details className="lib-filters" open={extra}><summary className="small">More filters{extra ? ' · in use' : ''}</summary>
+      <div className="ins-tools">
+        <div className="field"><label className="label" htmlFor="lib-a">Author</label><input id="lib-a" type="text" value={f.author} onChange={(e) => set('author')(e.target.value)} /></div>
         <Select label="Type" value={f.type} onChange={set('type')} options={opt(types, 'Any')} />
         <Select label="Topic" value={f.topic} onChange={set('topic')} options={opt(topics, 'Any')} />
         <Select label="Status" value={f.status} onChange={set('status')} options={[{ value: '', label: 'Verified and corrected' }, { value: 'verified', label: 'Verified' }, { value: 'corrected', label: 'Corrected' }]} />
         <div className="field" style={{ maxWidth: 110 }}><label className="label" htmlFor="lib-y0">From year</label><input id="lib-y0" type="number" value={f.from} onChange={(e) => set('from')(e.target.value)} /></div>
         <div className="field" style={{ maxWidth: 110 }}><label className="label" htmlFor="lib-y1">To year</label><input id="lib-y1" type="number" value={f.to} onChange={(e) => set('to')(e.target.value)} /></div>
       </div>
+      </details>
       <div className="kicker" style={{ borderBottom: '2px solid var(--ink)', paddingBottom: 6 }}>{list.length} of {citable.length} records</div>
-      {list.length ? list.map((r) => <RefRow key={r.id} r={r} uses={uses.get(r.id)} open={r.id === refId} />) : <Empty title="No record matches">Loosen a filter. The Library holds only what passed verification.</Empty>}
+      {list.length ? <>{list.slice(0, page.shown).map((r) => <RefRow key={r.id} r={r} uses={uses.get(r.id)} open={r.id === refId} />)}{page.more}</> : <Empty title="No record matches">Loosen a filter. The Library holds only what passed verification.</Empty>}
       {lost.length ? (
-        <section style={{ marginTop: 'var(--s-8)' }}>
-          <h2 className="rule-top">Could not be verified — never cited</h2>
+        <details className="fold" style={{ marginTop: 'var(--s-8)' }}>
+          <summary><span className="fold-t">Could not be verified — never cited</span><span className="fold-d">{lost.length}</span></summary>
           <p className="small muted measure">These were looked for and not found in a reliable source. They are kept so that the search is not repeated in ignorance, and the validator refuses any lesson that cites them.</p>
           {lost.map((r) => <details className="ins-ref" key={r.id}><summary><span className="who">{r.title}</span><span className="ins-access" data-a="bibliographic-only">Not found</span></summary>
             <div className="body"><p style={{ margin: 0 }}>{r.finding}</p>{r.correctionNote ? <p className="small muted" style={{ margin: 0 }}>{r.correctionNote}</p> : null}</div></details>)}
-        </section>
+        </details>
       ) : null}
     </>
   );
@@ -113,6 +127,7 @@ function Rules({ q, uses }: { q: string; uses: Map<string, Use[]> }) {
   const w = q.toLowerCase().trim();
   const match = (f: RuleFact) => !w || `${f.id} ${f.subject} ${f.statement} ${f.rule} ${f.quote ?? ''}`.toLowerCase().includes(w);
   const rows = regs.filter((f) => (!league || f.league === league) && (!subject || ruleSubject(f) === subject) && match(f));
+  const page = useShown(rows.length, 20, rows.findIndex((f) => f.id === q.trim()));
   const pairs = pairRules(RULE_FACTS).filter((p) => (!subject || ruleSubject((p.nhl ?? p.iihf)!) === subject) && [p.nhl, p.iihf].some((f) => f && match(f)));
   const side = (f?: RuleFact) => f ? <div><span className="mono">{ruleCite(f)}{f.status !== 'verified' ? ' · not found in the rule text' : ''}</span>{f.statement}{f.note ? <span className="small faint" style={{ display: 'block' }}>{f.note}</span> : null}</div> : <div className="faint">No record.</div>;
   const list = (items: RuleFact[]) => (
@@ -130,13 +145,13 @@ function Rules({ q, uses }: { q: string; uses: Map<string, Use[]> }) {
       </div>
       {view === 'table' ? (
         <div className="tbl-wrap"><table className="tbl"><thead><tr><th>League</th><th>Rule</th><th>Subject</th><th>Statement</th><th>Edition</th></tr></thead>
-          <tbody>{rows.map((f) => <tr key={f.id} id={`rule-${f.id}`}><td>{f.league}</td><td className="mono" style={{ whiteSpace: 'nowrap' }}>{f.rule}</td><td><strong>{f.subject}</strong><br /><span className="mono faint">{f.id}</span></td>
+          <tbody>{rows.slice(0, page.shown).map((f) => <tr key={f.id} id={`rule-${f.id}`}><td>{f.league}</td><td className="mono" style={{ whiteSpace: 'nowrap' }}>{f.rule}</td><td><strong>{f.subject}</strong><br /><span className="mono faint">{f.id}</span></td>
             <td style={{ minWidth: 280 }}>{f.statement}{f.quote ? <span className="small muted" style={{ display: 'block' }}><q>{f.quote}</q></span> : null}{f.note ? <span className="small faint" style={{ display: 'block' }}>Note: {f.note}</span> : null}{uses.get(f.id) ? <span className="small" style={{ display: 'block' }}>Cited in: <Uses uses={uses.get(f.id)} /></span> : null}</td><td className="mono">{f.edition}</td></tr>)}</tbody></table>
-          {!rows.length ? <p className="faint small">No rule matches.</p> : null}</div>
+          {!rows.length ? <p className="faint small">No rule matches.</p> : null}{page.more}</div>
       ) : view === 'pairs' ? pairs.map((p) => <div className="ins-pair" key={p.suffix}><h4>{(p.nhl ?? p.iihf)!.subject} <span className="mono faint">{p.suffix}</span></h4>{side(p.nhl)}{side(p.iihf)}</div>)
         : view === 'diff' ? list(ok.filter((f) => f.id.startsWith('diff.'))) : list(ok.filter((f) => f.kind === 'history'))}
-      {lost.length ? (<section style={{ marginTop: 'var(--s-7)' }}><h3 className="hair-top">Looked for and not found — never cited</h3>
-        <ul className="ins-list">{lost.map((f) => <li key={f.id}><span className="t" style={{ fontWeight: 550 }}>{f.subject} <span className="mono faint">{f.id}</span></span><span className="r">{f.league}</span><span className="d">{f.statement} {f.note}</span></li>)}</ul></section>) : null}
+      {lost.length ? (<details className="fold" style={{ marginTop: 'var(--s-7)' }}><summary><span className="fold-t">Looked for and not found — never cited</span><span className="fold-d">{lost.length}</span></summary>
+        <ul className="ins-list">{lost.map((f) => <li key={f.id}><span className="t" style={{ fontWeight: 550 }}>{f.subject} <span className="mono faint">{f.id}</span></span><span className="r">{f.league}</span><span className="d">{f.statement} {f.note}</span></li>)}</ul></details>) : null}
     </>
   );
 }
@@ -149,7 +164,8 @@ function Glossary({ q }: { q: string }) {
     <>
       <div className="ins-tools"><div className="field q"><label className="label" htmlFor="gl-q">Search</label><input id="gl-q" type="search" value={q} onChange={(e) => navigate('library', { tab: 'glossary', q: e.target.value }, true)} placeholder="English or German term" /></div>
         <p className="small muted" style={{ margin: 0 }}>{CONCEPTS.length} terms, {CONCEPTS.filter((c) => c.de && !c.deCoined).length} with an established German equivalent, {CONCEPTS.filter((c) => c.deCoined).length} with the Academy’s own rendering (marked *).</p></div>
-      {list.length ? <div className="ins-gloss">{letters.map((L) => <section key={L}><h3>{L}</h3>{list.filter((c) => c.name[0].toUpperCase() === L).map((c) => <div key={c.id}><a href={href('atlas', { concept: c.id })}>{c.name}</a>{c.de ? <i lang="de">{c.de}{c.deCoined ? ' *' : ''}</i> : null}</div>)}</section>)}</div>
+      {letters.length > 3 ? <nav className="gl-az" aria-label="Letters">{letters.map((L) => <a key={L} href={`#gl-${L}`} onClick={(e) => { e.preventDefault(); document.getElementById(`gl-${L}`)?.scrollIntoView({ behavior: 'smooth' }); }}>{L}</a>)}</nav> : null}
+      {list.length ? <div className="ins-gloss">{letters.map((L) => <section key={L} id={`gl-${L}`}><h3>{L}</h3>{list.filter((c) => c.name[0].toUpperCase() === L).map((c) => <div key={c.id}><a href={href('atlas', { concept: c.id })}>{c.name}</a>{c.de ? <i lang="de">{c.de}{c.deCoined ? ' *' : ''}</i> : null}</div>)}</section>)}</div>
         : <Empty title="No term">{CONCEPTS.length ? 'No term matches.' : 'The Atlas has no concepts yet.'}</Empty>}
     </>
   );
@@ -174,9 +190,11 @@ export default function Library() {
           <li>Rules are recorded from the rulebook edition actually read, with the rule number as printed.</li>
         </ol>
       </details>
-      <div style={{ marginBottom: 'var(--s-5)' }}>
-        <Segmented label="Section" value={tab} onChange={(t) => navigate('library', { tab: t })} options={[{ value: 'sources', label: `Sources · ${REFERENCES.filter((r) => r.status !== 'not_found').length}` }, { value: 'rules', label: `Rules & facts · ${RULE_FACTS.filter((f) => f.status === 'verified').length}` }, { value: 'glossary', label: `Glossary · ${CONCEPTS.length}` }]} />
-      </div>
+      <ViewTabs label="Sections of the Library" current={tab} items={[
+        { id: 'sources', label: 'Sources', href: href('library'), count: REFERENCES.filter((r) => r.status !== 'not_found').length },
+        { id: 'rules', label: 'Rules & facts', href: href('library', { tab: 'rules' }), count: RULE_FACTS.filter((f) => f.status === 'verified').length },
+        { id: 'glossary', label: 'Glossary', href: href('library', { tab: 'glossary' }), count: CONCEPTS.length },
+      ]} />
       {tab === 'sources' ? <Sources q={q} refId={params.ref} uses={uses} /> : tab === 'rules' ? <Rules q={q} uses={uses} /> : <Glossary q={q} />}
     </div>
   );

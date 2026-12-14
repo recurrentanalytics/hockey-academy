@@ -208,7 +208,7 @@ export default function Page() {
     <div className="gk-figs">
       {top}
       <div className="stack">
-        <Panel title="Legend">
+        <Panel fold title="Legend">
           <div className="gk-ramp" role="img" aria-label="Colour scale: transparent means none of the mouth is open, full blue means all of it">
             <div className="bar" />
             <div className="ticks"><span>0 %</span><span>50 %</span><span>100 % of mouth open</span></div>
@@ -267,7 +267,7 @@ export default function Page() {
             </div>
           </Panel>
 
-          <Panel title="Goalkeeper model" actions={<Assumed />}>
+          <Panel fold title="Goalkeeper model" actions={<Assumed />}>
             <div className="gk-fields">
               <Segmented label="Silhouette preset" options={(Object.keys(PRESETS) as Preset[]).map((k) => ({ value: k, label: PRESETS[k].label, title: PRESETS[k].note }))} value={state.preset}
                 onChange={(k: Preset) => set({ preset: k, width: PRESETS[k].width, height: PRESETS[k].height })} />
@@ -302,7 +302,7 @@ export default function Page() {
           </Panel>
 
           {view === 'recovery' ? (
-            <Panel title="Pass and movement" actions={<Assumed />}>
+            <Panel fold title="Pass and movement" actions={<Assumed />}>
               <div className="gk-fields">
                 <Slider label="Pass speed" value={state.passSpeed} min={5} max={40} step={1} unit="m/s" onChange={(passSpeed) => set({ passSpeed })} hint={`${(state.passSpeed * 3.6).toFixed(0)} km/h · assumed`} />
                 <Slider label="Release delay after the pass arrives" value={state.releaseDelay} min={0} max={1} step={0.05} unit="s" format={(v) => v.toFixed(2)} onChange={(releaseDelay) => set({ releaseDelay })} hint="0 = one-timer · assumed" />
@@ -314,7 +314,7 @@ export default function Page() {
             </Panel>
           ) : null}
 
-          <Panel title="Notebook">
+          <Panel fold title="Notebook">
             <div className="gk-fields">
               <div className="field">
                 <label className="label" htmlFor="gk-title">Title</label>
@@ -345,7 +345,7 @@ export default function Page() {
             </div>
           </Panel>
 
-          <Panel title="Measured values in the Library">
+          <Panel fold title="Measured values in the Library">
             {measured.length ? (
               <div className="tbl-wrap">
                 <table className="tbl">

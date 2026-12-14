@@ -256,3 +256,13 @@
 .ins-daily-body { display: flex; flex-direction: column; gap: var(--s-3); min-width: 0; }
 .ins-badges-all { margin-top: 8px; }
 .ins-badges-all > summary { cursor: pointer; color: var(--ink-3); }
+.ins-phase-fold .ins-phase header .ins-big, .ins-phase-fold .ins-phase header h2 { display: none; }
+.ins-phase-fold .ins-phase { margin-top: 0; padding-bottom: var(--s-5); }
+.ins-phase-fold .ins-phase > header { border-top: 0; padding-top: 0; display: block; }
+.path-courses > summary { cursor: pointer; color: var(--ink-3); margin-top: 10px; }
+.lib-more { display: flex; align-items: center; gap: 12px; margin: var(--s-4) 0; }
+.lib-filters { margin: -8px 0 var(--s-4); }
+.lib-filters > summary { cursor: pointer; color: var(--ink-3); }
+.lib-filters[open] > summary { margin-bottom: 10px; }
+.gl-az { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 var(--s-5); }
+.gl-az a { min-width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; font: 600 .85rem var(--font-mono); color: var(--ink-2); }

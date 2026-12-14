@@ -4,7 +4,7 @@ import { href, navigate, useRoute } from '../app/router.ts';
 import { KIND_LABEL, LEAGUES, LEAGUES_NOT_FOUND, REGION_LABEL, SOURCE_LABEL, TEAMS, foundedYear, league as leagueById, teamFor, type League, type Region, type Sourced, type Team } from '../content/almanac.ts';
 import { records, useRecord, type Doc } from '../records/store.ts';
 import { RULE_FACTS } from '../content/library.ts';
-import { Empty, PageHeader, Segmented, Select, Tag } from '../ui/index.tsx';
+import { Empty, PageHeader, Segmented, Select, Tag, ViewTabs } from '../ui/index.tsx';
 
 type View = 'leagues' | 'teams' | 'timeline';
 const REGIONS = Object.keys(REGION_LABEL) as Region[];
@@ -69,24 +69,30 @@ function Leagues({ q, id }: { q: string; id?: string }) {
     && (!w || `${l.name} ${l.abbr} ${l.countries.join(' ')} ${l.championship?.value ?? ''} ${l.teams?.names.join(' ') ?? ''}`.toLowerCase().includes(w))), [f, w]);
   useEffect(() => { if (id) document.getElementById(`alm-${id}`)?.scrollIntoView({ block: 'start' }); }, [id]);
   const groups = REGIONS.map((r) => ({ r, items: list.filter((l) => l.region === r) })).filter((g) => g.items.length);
+  const filtered = !!(f.region || f.sex || f.kind || f.state);
+  const unfold = filtered || !!w || groups.length === 1;
   return (
     <>
       <div className="ins-tools">
         <div className="field q"><label className="label" htmlFor="alm-q">Search</label><input id="alm-q" type="search" value={q} placeholder="League, country, trophy, team" onChange={(e) => navigate('almanac', { q: e.target.value }, true)} /></div>
+      </div>
+      <details className="lib-filters" open={filtered}><summary className="small">Filters{filtered ? ' · in use' : ''}</summary>
+      <div className="ins-tools">
         <Select label="Region" value={f.region} onChange={set('region')} options={[{ value: '', label: 'All' }, ...REGIONS.map((r) => ({ value: r, label: REGION_LABEL[r] }))]} />
         <Select label="Played by" value={f.sex} onChange={set('sex')} options={[{ value: '', label: 'All' }, { value: 'men', label: 'Men' }, { value: 'women', label: 'Women' }, { value: 'mixed', label: 'Mixed' }]} />
         <Select label="Kind" value={f.kind} onChange={set('kind')} options={[{ value: '', label: 'All' }, ...Object.entries(KIND_LABEL).map(([value, label]) => ({ value, label }))]} />
         <Select label="State" value={f.state} onChange={set('state')} options={[{ value: '', label: 'Active and historical' }, { value: 'active', label: 'Active' }, { value: 'historical', label: 'Historical' }]} />
       </div>
+      </details>
       <div className="kicker" style={{ borderBottom: '2px solid var(--ink)', paddingBottom: 6 }}>{list.length} of {LEAGUES.length} leagues and competitions</div>
-      {groups.length ? groups.map((g) => <section key={g.r}><h2 className="rule-top">{REGION_LABEL[g.r]}</h2>{g.items.map((l) => <LeagueRow key={l.id} l={l} open={l.id === id} />)}</section>)
+      {groups.length ? groups.map((g) => <details key={g.r} className="fold" open={unfold || g.items.some((l) => l.id === id)}><summary><span className="fold-t">{REGION_LABEL[g.r]}</span><span className="fold-d">{g.items.length}</span></summary>{g.items.map((l) => <LeagueRow key={l.id} l={l} open={l.id === id} />)}</details>)
         : <Empty title="Nothing matches">Loosen a filter.</Empty>}
       {LEAGUES_NOT_FOUND.length ? (
-        <section style={{ marginTop: 'var(--s-8)' }}>
-          <h2 className="rule-top">Looked for, not confirmed</h2>
+        <details className="fold" style={{ marginTop: 'var(--s-8)' }}>
+          <summary><span className="fold-t">Looked for, not confirmed</span><span className="fold-d">{LEAGUES_NOT_FOUND.length}</span></summary>
           <p className="small muted measure">No reliable source confirmed these. They are listed so the search is not repeated in ignorance; nothing is stated about them.</p>
           <ul className="small">{LEAGUES_NOT_FOUND.map((l) => <li key={l.id}>{l.name}{l.notes ? <span className="faint"> — {l.notes}</span> : null}</li>)}</ul>
-        </section>
+        </details>
       ) : null}
     </>
   );
@@ -133,7 +139,7 @@ function Teams({ q, id }: { q: string; id?: string }) {
         <Select label="League" value={lg} onChange={setLg} options={[{ value: '', label: 'All' }, ...leagues.map((l) => ({ value: l, label: leagueById(l)?.abbr || l }))]} />
       </div>
       <div className="kicker" style={{ borderBottom: '2px solid var(--ink)', paddingBottom: 6 }}>{list.length} of {TEAMS.length} teams</div>
-      {leagues.filter((l) => !lg || l === lg).map((l) => { const items = list.filter((t) => t.league === l); return items.length ? <section key={l}><h2 className="rule-top">{leagueById(l)?.name ?? l}</h2>{items.map((t) => <TeamRow key={t.id} t={t} open={t.id === id} />)}</section> : null; })}
+      {leagues.filter((l) => !lg || l === lg).map((l) => { const items = list.filter((t) => t.league === l); return items.length ? <details key={l} className="fold" open={!!lg || !!w || items.some((t) => t.id === id)}><summary><span className="fold-t">{leagueById(l)?.name ?? l}</span><span className="fold-d">{items.length}</span></summary>{items.map((t) => <TeamRow key={t.id} t={t} open={t.id === id} />)}</details> : null; })}
     </>
   );
 }
@@ -180,9 +186,14 @@ export default function Almanac() {
     <div className="page">
       <PageHeader code="04 · Almanac" title="Almanac"
         lede={`The hockey world as a reference: ${LEAGUES.length} leagues and competitions (${active} active, ${LEAGUES.length - active} historical). Every fact carries a quote and the page it was read on; team lists carry the season they were read for and will age.`} />
+      <details className="lib-filters" style={{ marginBottom: 'var(--s-5)' }}><summary className="small">How far to trust it</summary>
       <p className="small muted measure">How far to trust it: {ENC} of {LEAGUES.length} records rest wholly or partly on an encyclopedia, because the league's own pages could not be read; the source list of each record names the kind of every page. Pages were read through a fetch tool that returns extracts, so a quote can be an infobox value or a close extract rather than a full sentence; where the researcher noticed this, the record's notes say so. Kinds such as “semi-professional” and tiers that no source stated are flagged in the notes.</p>
-      <div className="ins-tools"><div className="field"><span className="label">View</span>
-        <Segmented label="View" value={view} onChange={(v) => navigate('almanac', { view: v === 'leagues' ? undefined : v })} options={[{ value: 'leagues', label: 'Leagues' }, { value: 'teams', label: 'Teams' }, { value: 'timeline', label: 'Timeline' }]} /></div></div>
+      </details>
+      <ViewTabs label="Views of the Almanac" current={view} items={[
+        { id: 'leagues', label: 'Leagues', href: href('almanac'), count: LEAGUES.length },
+        { id: 'teams', label: 'Teams', href: href('almanac', { view: 'teams' }), count: TEAMS.length },
+        { id: 'timeline', label: 'Timeline', href: href('almanac', { view: 'timeline' }) },
+      ]} />
       {view === 'timeline' ? <Timeline /> : view === 'teams' ? <Teams q={params.q ?? ''} id={params.team} /> : <Leagues q={params.q ?? ''} id={params.id} />}
     </div>
   );

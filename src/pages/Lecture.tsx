@@ -51,12 +51,13 @@ function Index({ only }: { only?: string }) {
           {open.filter((c) => c.phase === p.id).map((c) => {
             const st = courseStanding(c, progress, ledger);
             return (
-              <article key={c.id} className="st-course">
-                <header className="spread">
-                  <div><span className="kicker">{c.code}</span><h3><a href={href('lecture', { course: c.id })}>{c.title}</a></h3></div>
+              <details key={c.id} className="st-course st-fold" open={!!only || st.state === 'in-progress' || st.state === 'lessons-complete'}>
+                <summary className="spread">
+                  <div><span className="kicker">{c.code}</span><h3>{c.title}</h3></div>
                   <span className="small muted">{st.lessonsDone}/{st.lessonsTotal} worked through{st.examTaken ? ` · examined ${fmt.pct(st.examScore ?? 0)}` : ''}</span>
-                </header>
+                </summary>
                 {only ? <><p className="measure">{c.description}</p><ul className="st-outcomes measure">{c.outcomes.map((o, i) => <li key={i}>{o}</li>)}</ul></> : null}
+                {!only ? <p className="small" style={{ margin: '0 0 6px' }}><a href={href('lecture', { course: c.id })}>Course page: description and outcomes</a></p> : null}
                 <ol className="st-lessons">
                   {cat.lessonsOf(c).map((l, i) => {
                     const pr = progress.find((x) => x.id === l.id);
@@ -72,7 +73,7 @@ function Index({ only }: { only?: string }) {
                   })}
                   <li><span className="mono faint">E</span><a href={href('examinations', { tab: 'exams', course: c.id })}>Course examination</a><Tag>{MODE_LABEL.examination}</Tag><span className="mono faint">{c.examTaskIds.length} items</span><span className="small st-state" data-done={st.examTaken}>{st.examTaken ? `Taken · ${fmt.pct(st.examScore ?? 0)}` : '—'}</span></li>
                 </ol>
-              </article>
+              </details>
             );
           })}
         </section>
@@ -127,6 +128,12 @@ function Reader({ lesson: l }: { lesson: Lesson }) {
             return <li key={id}><a href={href('atlas', { concept: id })}>{k?.name ?? id}</a><LevelMeter level={cp.level} self={cp.selfAssessed} showNumber={false} /></li>;
           })}
         </ul>
+        {heads.length > 2 ? (
+          <details className="st-toc-m">
+            <summary className="small">In this lesson · {heads.length} sections</summary>
+            <ol>{heads.map((h) => <li key={h.k}><button type="button" onClick={(e) => { (e.currentTarget.closest('details') as HTMLDetailsElement).open = false; document.getElementById(headingId(h.k))?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>{h.text}</button></li>)}</ol>
+          </details>
+        ) : null}
       </header>
       <div className="st-reader-body">
         <Blocks blocks={l.blocks} ctx={{ onRecall, recallNote }} reading={voice.block} />

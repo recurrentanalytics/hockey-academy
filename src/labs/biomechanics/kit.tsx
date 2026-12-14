@@ -214,9 +214,9 @@ export function ModelLayout({ figure, instruments, results, note, cls = 'M', equ
         <ModelNote cls={cls}>{note}</ModelNote>
         {extra}
         <div className="bm-text">
-          <Panel title="Equations"><div className="bm-eqs">{equations}</div></Panel>
-          <Panel title="Assumptions"><ul className="bm-list">{assumptions.map((a, i) => <li key={i}>{a}</li>)}</ul></Panel>
-          <Panel title="What this omits"><ul className="bm-list">{omits.map((a, i) => <li key={i}>{a}</li>)}</ul></Panel>
+          <Panel fold title="Equations"><div className="bm-eqs">{equations}</div></Panel>
+          <Panel fold title="Assumptions"><ul className="bm-list">{assumptions.map((a, i) => <li key={i}>{a}</li>)}</ul></Panel>
+          <Panel fold title="What this omits"><ul className="bm-list">{omits.map((a, i) => <li key={i}>{a}</li>)}</ul></Panel>
         </div>
         <MeasuredPanel def={def} />
       </div>
@@ -230,7 +230,7 @@ export function MeasuredPanel({ def }: { def: ModelDef }) {
   const gaps = def.gaps ? documentedGaps(def.gaps.map((g) => g.id), REFERENCES).map((id) => def.gaps!.find((g) => g.id === id)!) : [];
   const total = groups.reduce((s, g) => s + g.entries.length, 0);
   return (
-    <Panel title="Measured values in the Library" actions={<EvidenceChip cls="E" detail={total ? `${total} values · ${groups.length} sources` : undefined} />}>
+    <Panel fold title="Measured values in the Library" actions={<EvidenceChip cls="E" detail={total ? `${total} values · ${groups.length} sources` : undefined} />}>
       <p className="small muted bm-measured-lede">
         Quoted exactly as the verified source states them, with the population they were measured on. They are <em>not</em> fed into the
         model: set a slider yourself if you want to try one, and mind whether its population fits your question.

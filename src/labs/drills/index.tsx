@@ -156,7 +156,7 @@ export default function DrillDesigner() {
             </div>
           </Panel>
           <Panel title="Selected piece"><PieceInspector ed={ed} /></Panel>
-          <Panel title="Transcript">
+          <Panel fold title="Transcript">
             <div className="stack" style={{ gap: 'var(--s-2)' }}>
               <p className="small"><EvidenceChip cls="C" /> A drill is a design. That it trains what its objective says is your claim, to be argued, not something this room can show.</p>
               <Button small variant="ghost" onClick={fileIt}>File in transcript</Button>

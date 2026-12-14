@@ -89,14 +89,14 @@ function SeasonTab({ ctx, draft, setDraft, seedText, setSeedText, simulate }: { 
         <Synth on={!!season} />
         <p className="small muted measure">Win 2 points, overtime loss 1, regulation loss 0; a game level after 60 minutes is decided by a fair coin. Talents are hidden by default: rank the teams from the evidence first, then reveal. Talents are log multipliers (0 = league average).</p>
         {season ? (
-          <Panel title="How this league is generated">
+          <Panel fold title="How this league is generated">
             {describeGenerator(season.params, season.calibration).map((l) => (
               <div key={l.title} style={{ marginBottom: 12 }}><div className="label">{l.title}</div><div className="anx-eq">{l.formula}</div><div className="small muted">{l.note}</div></div>
             ))}
           </Panel>
         ) : null}
       </div>
-      <Panel title="Assumptions of the league">
+      <Panel fold title="Assumptions of the league">
         <div className="stack">
           <div className="field"><label className="label" htmlFor="anx-seed">Seed</label><input id="anx-seed" type="text" value={seedText} onChange={(e) => setSeedText(e.target.value)} /><div className="hint">Same seed and parameters → the same season, on any device.</div></div>
           <Slider label="Teams" value={draft.teams} min={4} max={24} step={2} onChange={(v) => set('teams', v)} />
@@ -224,7 +224,7 @@ function PossessionTab({ ctx }: { ctx: Ctx }) {
         </table></div>
       </Panel>
       <Synth on={!!season} />
-      <Panel title="Definitions">
+      <Panel fold title="Definitions">
         <div className="grid grid-3">{METRIC_DEFS.map((d) => <div key={d.key}><div className="label">{d.label} · {d.name}</div><div className="anx-eq">{d.formula}</div><div className="small muted">{d.definition}</div></div>)}</div>
         <p className="small muted" style={{ marginTop: 12 }}>C = blocked + missed + saved + goals · F = missed + saved + goals · S = saved + goals. X/60 = X ÷ (games × 60 min) × 60.</p>
       </Panel>
@@ -289,7 +289,7 @@ function XgTab({ ctx }: { ctx: Ctx }) {
     <div className="stack">
       <div className="lab">
         <div className="stack">
-          <Panel title="Coefficients (fitted on training games)" flush>
+          <Panel fold title="Coefficients (fitted on training games)" flush>
             <div className="tbl-wrap"><table className="tbl">
               <thead><tr><th>Term</th><th className="n">β</th><th className="n">SE</th><th className="n">z</th><th className="n">odds ratio e^β</th>{reveal && season ? <th className="n">true β</th> : null}</tr></thead>
               <tbody>{res.fit.names.map((nm, k) => { const tb = season ? trueCoefficient(nm, season.params.truth, season.calibration.intercept) : undefined; return (
@@ -328,7 +328,7 @@ function XgTab({ ctx }: { ctx: Ctx }) {
         </Panel>
       </div>
       <ShotsTab ctx={ctx} weight={{ index: res.index, value: res.predicted }} />
-      <Panel title="What this model cannot know">
+      <Panel fold title="What this model cannot know">
         <ul className="small measure anx-read">
           <li>Anything the event file does not record. {season ? 'This league has a hidden cross-slot pass before some shots: it changes the true probability, and the model only sees it if you switch on “Hidden pass”.' : ''}</li>
           <li>Who shoots and who is in goal. {season ? 'Team finishing and goaltending talent multiply the true probability; the model treats every shooter and goalkeeper alike, so GF − xGF mixes talent with luck.' : ''}</li>
@@ -369,7 +369,7 @@ function PullTab() {
           <Stat label="At the optimum" value={pct(best.value)} unit="%" /><Stat label="Never pulling" value={pct(best.never)} unit="%" />
           <Stat label="Gain" value={`+${pct(best.gain, 2)}`} unit="pts" note={`State-dependent optimum: ${pct(opt.value)} % (pull at ${mmss(opt.pullAt[1])} when down 1${cfg.deficit > 1 ? `, ${mmss(opt.pullAt[2])} when down 2` : ''})`} />
         </div>
-        <Panel title="Assumptions and omissions">
+        <Panel fold title="Assumptions and omissions">
           <ul className="small measure anx-read">
             <li>Scoring is a Poisson process whose rate depends only on manpower (5v5, 6v5 / empty net), constant in time.</li>
             <li>Policy: pull once the clock reaches the chosen time and stay pulled while trailing; the goalkeeper returns when level.</li>
@@ -379,7 +379,7 @@ function PullTab() {
           <Button small variant="ghost" onClick={() => downloadText('pull-curve.csv', toCsv(['pull_time_s', 'probability'], curve.map((p) => [p.tau, Number(p.value.toFixed(6))])), 'text/csv')}>Export curve CSV</Button>
         </Panel>
       </div>
-      <Panel title="Your assumptions">
+      <Panel fold title="Your assumptions">
         <div className="stack">
           <Segmented label="Deficit" value={deficit} onChange={setDeficit} options={[{ value: '1', label: 'Down 1' }, { value: '2', label: 'Down 2' }]} />
           <Slider label="Time remaining" value={minutes} min={2} max={20} unit="min" onChange={setMinutes} />
@@ -452,7 +452,7 @@ function DataTab({ ctx, setImported, simulate }: { ctx: Ctx; setImported: (d: Da
           </div>
         </Panel>
         <div className="stack">
-          <Panel title="Saved datasets">
+          <Panel fold title="Saved datasets">
             {saved.length === 0 ? <p className="small muted">None yet. A simulated season is stored as seed + parameters, never as events.</p> : saved.map((d) => <div key={d.id} className="spread hair-top"><span className="small">{d.label} <span className="faint mono">{d.kind}{d.rows ? ` · ${d.rows} rows` : ''} · {fmt.date(d.savedAt)}</span></span><span className="row"><Button small variant="ghost" onClick={() => load(d)}>Load</Button><Button small variant="quiet" danger onClick={() => records().remove('datasets', d.id)}>Delete</Button></span></div>)}
           </Panel>
           <Panel title="Analyses">
