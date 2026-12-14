@@ -1,5 +1,5 @@
 /** Today's training on the Home page: recall, the play of the day, the concept of the day — about ten minutes. */
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { CONCEPTS, LESSONS, concept as conceptById, course as courseById, lessonsOf } from '../../content/index.ts';
 import { Inline } from '../../content/render/Inline.tsx';
 import { FigureView } from '../../content/render/figures/Figure.tsx';
@@ -31,6 +31,14 @@ export function DailyTraining({ today, due, readLessons }: { today: string; due:
   useEffect(() => { if (recallDone && !rec.recall) mark('recall'); }, [recallDone, rec.recall]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const n = streak(days, today), complete = isComplete(rec);
+  // On a phone the three steps fold: the first one not done is open, the others show only their line.
+  const [open, setOpen] = useState<Step | 'none' | null>(null);
+  const shown = open ?? (['recall', 'play', 'concept'] as Step[]).find((s) => !rec[s]) ?? null;
+  const Head = ({ step, n: i, title }: { step: Step; n: number; title: ReactNode }) => (
+    <button type="button" className="ins-daily-head" aria-expanded={shown === step} onClick={() => setOpen(shown === step ? 'none' : step)}>
+      <span className="kicker">{i} · {title} · {STEP_MINUTES[step]} min</span>{rec[step] ? <span className="ins-daily-ok" aria-label="done">✓</span> : null}
+    </button>
+  );
   const minutesLeft = (['recall', 'play', 'concept'] as Step[]).filter((s) => !rec[s]).reduce((m, s) => m + STEP_MINUTES[s], 0);
 
   return (
@@ -40,26 +48,31 @@ export function DailyTraining({ today, due, readLessons }: { today: string; due:
         <span className="ins-daily-meta">{complete ? 'Done for today' : `About ${minutesLeft} min left`} · {n ? `${n} ${n === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</span>
       </header>
       <div className="ins-daily-grid">
-        <article className={rec.recall ? 'done' : ''}>
-          <div className="kicker">1 · Recall · {STEP_MINUTES.recall} min</div>
+        <article className={rec.recall ? 'done' : ''} data-open={shown === 'recall'}>
+          <Head step="recall" n={1} title="Recall" />
+          <div className="ins-daily-body">
           {rec.recall
             ? <p>{readLessons.length ? 'Nothing left to recall today.' : 'Recall begins after your first lesson: its questions become cards.'}</p>
             : <p><span className="ins-big">{due}</span> {due === 1 ? 'card is' : 'cards are'} due, plus new cards from lessons you have read.</p>}
           {!rec.recall ? <LinkButton href={href('examinations', { tab: 'recall' })}>Start recall</LinkButton> : <span className="ins-daily-tick" aria-label="Done">✓</span>}
+          </div>
         </article>
 
-        <article className={rec.play ? 'done' : ''}>
-          <div className="kicker">2 · Play of the day · {STEP_MINUTES.play} min</div>
+        <article className={rec.play ? 'done' : ''} data-open={shown === 'play'}>
+          <Head step="play" n={2} title="Play of the day" />
+          <div className="ins-daily-body">
           {play ? <>
             <h3>{play.title}</h3>
             <FigureView figure={{ kind: 'scenario', scenarioId: play.id, overlay: 'none' }} />
             <p className="small muted">{play.summary}</p>
             {rec.play ? <span className="ins-daily-tick" aria-label="Done">✓</span> : <Button variant="ghost" onClick={() => mark('play')}>Watched it</Button>}
           </> : null}
+          </div>
         </article>
 
-        <article className={rec.concept ? 'done' : ''}>
-          <div className="kicker">3 · Concept of the day · {STEP_MINUTES.concept} min</div>
+        <article className={rec.concept ? 'done' : ''} data-open={shown === 'concept'}>
+          <Head step="concept" n={3} title="Concept of the day" />
+          <div className="ins-daily-body">
           {c ? <>
             <h3>{c.name}{c.de ? <span className="muted" lang="de"> · {c.de}</span> : null}</h3>
             <p><Inline text={c.definition} /></p>
@@ -70,6 +83,7 @@ export function DailyTraining({ today, due, readLessons }: { today: string; due:
               {rec.concept ? <span className="ins-daily-tick" aria-label="Done">✓</span> : <Button variant="ghost" onClick={() => mark('concept')}>Got it</Button>}
             </div>
           </> : null}
+          </div>
         </article>
       </div>
     </section>

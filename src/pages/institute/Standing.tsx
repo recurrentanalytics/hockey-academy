@@ -7,7 +7,7 @@ import { useCollection } from '../../records/store.ts';
 import type { DayRecord } from '../../learning/daily.ts';
 import type { Evidence } from '../../learning/types.ts';
 import { courseStanding, type LessonProgress } from '../../learning/progress.ts';
-import { badges, currentLevel, levelProgress, longestStreak } from '../../learning/standing.ts';
+import { badges, currentLevel, levelProgress, longestStreak, type Badge } from '../../learning/standing.ts';
 
 const WRITTEN = new Set(['explanation', 'analysis', 'critique', 'research-paper']);
 
@@ -45,16 +45,21 @@ export function Standing({ ledger, progress }: { ledger: Evidence[]; progress: L
         </div>
         <div>
           <div className="label">Badges · {earned} of {s.list.length}</div>
-          <ul className="ins-badges">
-            {s.list.map((b) => (
-              <li key={b.id} data-earned={b.earned || undefined} title={b.earned ? `${b.title} — earned` : b.hint}>
-                <span className="ins-badge-mark" aria-hidden="true">{b.earned ? '★' : '☆'}</span>{b.title}<span className="sr-only">{b.earned ? ' — earned' : ` — not yet: ${b.hint}`}</span>
-              </li>
-            ))}
-          </ul>
+          {earned ? <ul className="ins-badges">{s.list.filter((b) => b.earned).map((b) => <Chip key={b.id} b={b} />)}</ul> : null}
           {nextBadge ? <p className="small muted ins-badge-next"><span className="label">Next badge</span> {nextBadge.title}: {nextBadge.hint.replace(/\.$/, '').toLowerCase()}.</p> : null}
+          <details className="ins-badges-all"><summary className="small">All {s.list.length} badges</summary>
+            <ul className="ins-badges">{s.list.map((b) => <Chip key={b.id} b={b} />)}</ul>
+          </details>
         </div>
       </div>
     </section>
+  );
+}
+
+function Chip({ b }: { b: Badge }) {
+  return (
+    <li data-earned={b.earned || undefined} title={b.earned ? `${b.title} — earned` : b.hint}>
+      <span className="ins-badge-mark" aria-hidden="true">{b.earned ? '★' : '☆'}</span>{b.title}<span className="sr-only">{b.earned ? ' — earned' : ` — not yet: ${b.hint}`}</span>
+    </li>
   );
 }

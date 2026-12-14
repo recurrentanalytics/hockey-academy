@@ -48,6 +48,8 @@ export default function Home() {
   const exams = data.rows.filter((r) => r.standing.state === 'lessons-complete');
   const start = nextOnPath((id) => { const c = courseById(id); return !!c && c.status === 'open' && courseStanding(c, progress, ledger).state === 'examined'; }).open ?? courseById('rules-and-rink');
   const maxFore = Math.max(1, ...data.fore), maxHist = Math.max(1, ...data.hist);
+  const started = data.hist.slice(1).reduce((a, b) => a + b, 0);
+  const cont = data.rows.find((r) => r.next) ;
 
   return (
     <div className="page">
@@ -62,6 +64,18 @@ export default function Home() {
           <figcaption>{g.spec.label} · {formatBoth(g.halfLength * 2)} × {formatBoth(g.halfWidth * 2)} · drawn from the rulebook</figcaption>
         </figure>
       </header>
+
+      {!firstRun && (cont?.next || exams.length) ? (
+        <section className="ins-continue" aria-label="Continue">
+          {cont?.next ? <>
+            <div className="label">Continue · {cont.course.code} {cont.course.title}</div>
+            <a className="ins-continue-t" href={lessonHref(cont.next.id)}>{cont.next.title}</a>
+            <div className="small muted">{MODE_LABEL[cont.next.mode]} · {cont.next.minutes} min · lesson {cont.standing.lessonsDone + 1} of {cont.standing.lessonsTotal}</div>
+            <LinkButton href={lessonHref(cont.next.id)}>Open the lesson</LinkButton>
+          </> : null}
+          {exams.length ? <p className="small" style={{ margin: cont?.next ? 'var(--s-3) 0 0' : 0 }}><b>Examination ready:</b> {exams.map(({ course }, i) => <span key={course.id}>{i ? ', ' : ''}<a href={href('examinations', { course: course.id })}>{course.code} {course.title}</a></span>)}</p> : null}
+        </section>
+      ) : null}
 
       <div className="ins-cols" style={{ marginBottom: 'var(--s-7)' }}><DailyTraining today={today} due={data.fore[0]} readLessons={progress.map((p) => p.id)} /><Standing ledger={ledger} progress={progress} /></div>
 
@@ -109,6 +123,13 @@ export default function Home() {
             ) : <p className="muted">No course is in progress. {start ? <>Next on your learning path: <a href={href('curriculum', { course: start.id })}>{start.code} {start.title}</a>.</> : null}</p>}
           </section>
 
+        </div>
+      )}
+
+      {firstRun ? null : (
+        <details className="ins-more">
+          <summary><span className="ins-more-t">Your progress in detail</span><span className="ins-more-d">{data.fore[0]} {data.fore[0] === 1 ? 'card' : 'cards'} due · {started} of {CONCEPTS.length} concepts begun · {exams.length} {exams.length === 1 ? 'examination' : 'examinations'} ready</span></summary>
+          <div className="ins-cols">
           <section className="ins-sec narrow">
             <header><h2>Recall</h2><a href={href('examinations', { tab: 'recall' })}>Start recall</a></header>
             <div className="row" style={{ alignItems: 'flex-end', gap: 'var(--s-5)', flexWrap: 'nowrap' }}>
@@ -176,12 +197,13 @@ export default function Home() {
               </ul>
             ) : <p className="muted">No research plan and no laboratory artefact on record. Each open course ends with a research prompt.</p>}
           </section>
-        </div>
+          </div>
+        </details>
       )}
 
       <nav className="ins-labs" aria-label="Laboratories" style={{ marginTop: 'var(--s-8)' }}>
         <span className="kicker">Laboratories</span>
-        {DESTINATIONS.filter((d) => d.group === 'Laboratories').map((d) => <a key={d.id} href={href(d.id)} title={d.blurb}><span className="ins-code">{d.code}</span>{d.label}</a>)}
+        {DESTINATIONS.filter((d) => d.group === 'Labs').map((d) => <a key={d.id} href={href(d.id)} title={d.blurb}><span className="ins-code">{d.code}</span>{d.label}</a>)}
       </nav>
     </div>
   );

@@ -1,5 +1,5 @@
 import { Component, Suspense, useEffect, useState, type ReactNode } from 'react';
-import { DESTINATIONS, GROUPS, destination } from './destinations.ts';
+import { DESTINATIONS, GROUPS, GROUP_INFO, destination, type Group } from './destinations.ts';
 import { href, useRoute } from './router.ts';
 import { applyTheme, saveSettings, useSettings } from './settings.ts';
 import { records } from '../records/store.ts';
@@ -35,6 +35,10 @@ function Loading() {
   return <div className="page"><p className="kicker">Opening…</p></div>;
 }
 
+/** The room last visited in each part, so that a tab returns to where one was. */
+const lastIn = (g: Group) => { try { return sessionStorage.getItem(`nav:${g}`); } catch { return null; } };
+const tabTarget = (g: Group, current: Group) => (g === current ? GROUP_INFO[g].home : lastIn(g) ?? GROUP_INFO[g].home);
+
 export function App() {
   const route = useRoute();
   const settings = useSettings();
@@ -45,6 +49,8 @@ export function App() {
   useEffect(() => { applyTheme(settings.theme); }, [settings.theme]);
   useEffect(() => { setOpen(false); window.scrollTo(0, 0); }, [route.name]);
   useEffect(() => { document.title = `${dest.label} — The Hockey Academy`; }, [dest.label]);
+  useEffect(() => { try { sessionStorage.setItem(`nav:${dest.group}`, dest.id); } catch { /* private mode */ } }, [dest.id, dest.group]);
+  const siblings = DESTINATIONS.filter((d) => d.group === dest.group && !d.chromeless);
 
   if (dest.chromeless) {
     return <Boundary name={dest.id}><Suspense fallback={<Loading />}><Page /></Suspense></Boundary>;
@@ -65,8 +71,8 @@ export function App() {
           <span>Institute for the Study<br />of Ice Hockey</span>
         </a>
         {GROUPS.map((group) => (
-          <div className="nav-group" key={group}>
-            <span className="kicker">{group}</span>
+          <div className="nav-group" key={group} data-current={group === dest.group || undefined}>
+            <span className="nav-group-head"><b>{group}</b><span>{GROUP_INFO[group].blurb}</span></span>
             {DESTINATIONS.filter((d) => d.group === group).map((d) => (
               <a key={d.id} className="nav-link" href={href(d.id)} aria-current={d.id === dest.id ? 'page' : undefined}>
                 <span className="mono">{d.code}</span>{d.label}
@@ -85,12 +91,20 @@ export function App() {
         </div>
       </nav>
       <main className="main">
+        {siblings.length > 1 ? (
+          <nav className="subnav" aria-label={`${dest.group}: rooms`}>
+            {siblings.map((d) => <a key={d.id} href={href(d.id)} aria-current={d.id === dest.id ? 'page' : undefined}>{d.label}</a>)}
+          </nav>
+        ) : null}
         <Boundary name={dest.id}>
           <Suspense fallback={<Loading />}>
             <Page />
           </Suspense>
         </Boundary>
       </main>
+      <nav className="tabbar" aria-label="Parts of the Academy">
+        {GROUPS.map((g) => <a key={g} href={href(tabTarget(g, dest.group))} aria-current={g === dest.group ? 'true' : undefined}><i data-g={g} aria-hidden="true" />{g}</a>)}
+      </nav>
     </div>
   );
 }
